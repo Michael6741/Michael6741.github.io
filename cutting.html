@@ -151,14 +151,14 @@
           <h2 id="brief">Project Brief</h2>
           <p><span class="badge">Goal</span> Create a modern, engineering-forward logo for an oxy-hydrogen (HHO) generator company, optimized for laser-etching, 3D printing, and small UI sizes.</p>
           <div class="meta" role="list">
-            <div role="listitem"><strong>Deliverables:</strong> SVG, PDF, PNG (1x/2x/4x), favicon + app icons</div>
+            <div role="listitem"><strong>Deliverables:</strong> Multicolor vinyl sticker</div>
             <div role="listitem"><strong>Constraints:</strong> 1-color friendly, high contrast, clean geometry, no tiny interior gaps</div>
           </div>
           <div class="callout">Concept keywords: hydrogen, spark/arc, molecule lattice, water → gas, efficiency, safety.</div>
         </section>
 
         <section aria-labelledby="research">
-          <h2 id="research">Research & Moodboard</h2>
+          <h2 id="research">Research & Progress</h2>
           <figure class="gallery" aria-label="Reference grid">
             <!-- Replace with your images -->
             <img src="cutting/affinity.png" alt="Arc welding symbol close-up" />
@@ -169,76 +169,12 @@
           <figcaption>First, the logo was designed and layered in affinity. Second, the vinyl colors were then chosen and put into the cricut cutter. Finally, the vinyl was taken out of the cutter and the sticker was made. </figcaption>
         </section>
 
-        <section aria-labelledby="sketches">
-          <h2 id="sketches">Sketches → Direction</h2>
-          <div class="hero">
-            <img src="/assets/logo/process/sketches-sheet.jpg" alt="Sheet of pencil sketches exploring arcs, droplets, and hexagonal frames" />
-          </div>
-          <p>Three directions emerged: (A) Droplet + bolt, (B) Hex-cell with H-nodes, (C) Interlocking O-H ring. Direction <strong>B</strong> won for manufacturability and brand distinctiveness.</p>
-        </section>
+       
 
-        <section aria-labelledby="vector">
-          <h2 id="vector">Vector Build</h2>
-          <figure class="wide">
-            <img src="/assets/logo/process/grid-build.svg" alt="Vector grid construction of the hexagonal H-node mark" />
-          </figure>
-          <ul>
-            <li>Built on a 12-pt grid with 60° increments; outer hex set by circumscribed circle diameter 180.</li>
-            <li>Node circles sized to survive laser-etch at 8px; minimum stroke 1.25px @ 24px icon.</li>
-            <li>All joins expanded + boolean-united for clean single path exports.</li>
-          </ul>
-          <details>
-            <summary>Path hygiene (click to expand)</summary>
-            <p>Removed overlaps, rounded joins to 8px radius equivalents, normalized winding rules. Verified with outline mode and SVGOMG cleanup.</p>
-          </details>
-        </section>
-
-        <section aria-labelledby="iterations">
-          <h2 id="iterations">Iterations & Feedback</h2>
-          <details open>
-            <summary>v0.2 — Node size too small</summary>
-            <p>At favicon sizes nodes collapsed. Increased node diameter by 18% and thickened connectors by 0.25pt.</p>
-          </details>
-          <details>
-            <summary>v0.6 — Droplet countershape</summary>
-            <p>Introduced negative-space droplet in the center; improved category signaling without adding complexity.</p>
-          </details>
-          <details>
-            <summary>v0.9 — Final geometry lock</summary>
-            <p>Set final proportions; converted strokes to outlines; merged paths for single-color engraving.</p>
-          </details>
-        </section>
-
-        <section aria-labelledby="exports">
-          <h2 id="exports">Exports & File Organization</h2>
-          <div class="specs">
-            <div>
-              <h3>Vector</h3>
-              <ul class="mono">
-                <li>/brand/logo/primary.svg</li>
-                <li>/brand/logo/mono-black.svg</li>
-                <li>/brand/logo/mono-white.svg</li>
-                <li>/brand/logo/print.pdf (CMYK)</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Raster</h3>
-              <ul class="mono">
-                <li>/brand/logo/png/primary-512.png</li>
-                <li>/brand/logo/png/primary-1024.png</li>
-                <li>/brand/logo/png/primary-2048.png</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Icons</h3>
-              <ul class="mono">
-                <li>/brand/icons/favicon.svg</li>
-                <li>/brand/icons/favicon-32.png</li>
-                <li>/brand/icons/apple-touch-icon.png</li>
-                <li>/brand/icons/site.webmanifest</li>
-              </ul>
-            </div>
-          </div>
+        
+        
+        
+             
           <div class="btnrow" role="group" aria-label="Downloads">
             <!-- Update these links to your real files -->
             <a class="btn" href="/brand/logo/primary.svg" download>Download SVG</a>
@@ -289,49 +225,16 @@
             <span class="chip" style="background:#FFFFFF"></span>
             <div><strong>Steel</strong><br><span class="mono">#FFFFFF   </span></div> 
           </div>
-          <p class="callout">For print: convert spot to Pantone Bridge nearest; for CMYK start with C70 M0 Y40 K0 and adjust by proof.</p>
-        </section>
+          
 
-        <section aria-labelledby="type">
-          <h2 id="type">Typography</h2>
-          <ul>
-            <li><strong>Wordmark:</strong> Inter / Satoshi / SF Pro (SemiBold)</li>
-            <li><strong>UI:</strong> System stack for performance</li>
-            <li><strong>Spacing:</strong> Optical kerning; tracking −1% at display sizes</li>
-          </ul>
-          <p class="callout">When paired with the mark, maintain a 1x cap-height gap between symbol and type.</p>
-        </section>
+        
 
-        <section aria-labelledby="spacing">
-          <h2 id="spacing">Clear Space & Minimums</h2>
-          <figure>
-            <img src="/assets/logo/process/clearspace.svg" alt="Clear-space diagram showing 1x node diameter padding around the mark" />
-          </figure>
-          <ul>
-            <li><strong>Clear space:</strong> 1× node diameter on all sides</li>
-            <li><strong>Min size (screen):</strong> 20px height (mono), 28px (full color)</li>
-          </ul>
-        </section>
+        
 
-        <section aria-labelledby="howto">
-          <h2 id="howto">How to Recreate (Quick)</h2>
-          <ol>
-            <li>Set a 12-pt isometric grid (60°) in your vector app.</li>
-            <li>Draw outer hex; place six nodes on vertices.</li>
-            <li>Connect nodes with rounded joins; create central negative droplet.</li>
-            <li>Expand strokes, unite paths, remove overlaps.</li>
-            <li>Export SVG (responsive), plus PNGs at 1×/2×/4×.</li>
-          </ol>
-          <p>Apps used: Figma and Illustrator. Shortcuts: <kbd>Ctrl/Cmd</kbd> + <kbd>'</kbd> (grid), <kbd>Shift</kbd> + drag (constrain angles).</p>
-        </section>
+       
+          
 
-        <section aria-labelledby="changelog">
-          <h2 id="changelog">Changelog</h2>
-          <ul class="mono">
-            <li>2025-09-08 — Geometry lock, export set finalized</li>
-            <li>2025-09-06 — Color & mono variants approved</li>
-            <li>2025-09-05 — Direction B chosen after sketches</li>
-          </ul>
+        
         </section>
       </aside>
     </div>
