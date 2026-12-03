@@ -553,5 +553,164 @@
     "overlay": "both"
    }
   }
+ },
+ "Team vote": {
+  "cash": 8465.574979752315,
+  "units": {
+   "BTC": 0.02849576802203813,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T17:21:38+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9997.701809754995
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9997.7
+   ]
+  ]
+ },
+ "Market mood switch": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T17:21:38+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Conviction sizing": {
+  "cash": 8714.404107424181,
+  "units": {
+   "BTC": 0.013284879304480239,
+   "ETH": 0.3532973900396563
+  },
+  "started": "2026-12-03T17:21:38+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC+ETH",
+   "value": 9998.074494419507
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9998.07
+   ]
+  ]
+ },
+ "Funding-rate guard": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T17:21:38+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Fear & Greed contrarian": {
+  "cash": -15.0,
+  "units": {
+   "BTC": 0.18598831026272336,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T17:21:38+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9985.0
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Fear & Greed trend": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T17:21:38+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
  }
 }
