@@ -1,0 +1,37 @@
+---
+type: index
+updated: "2026-12-03 15:59 UTC"
+tags: [agent, hub]
+---
+# Agent leaderboard
+
+All 20 methods from the [[Strategy shootout (Dec 2026)]] trade their own $10,000 paper account every day. They're a live experiment: the real bot only follows [[Twin Trend]], and an agent only gets near it through a tested review ([[How the bot learns]]).
+
+**[[Twin Trend]] (the bot):** paper account $10,000.00 (+0.0%).
+
+| Agent | Family | Signal | Winning votes (365d) | Paper since start | Last 365 days (sim.) | Worst drop (365d) | Tests passed |
+|---|---|---|---|---|---|---|---|
+| [[Time-series momentum agent\|Time-series momentum]] | Trend | out | 7/22 | +0.0% | +11.4% | -17.6% | 4/6 |
+| [[Moving-average filter agent\|Moving-average filter]] | Trend | out | 5/21 | +0.0% | +4.9% | -15.4% | 1/6 |
+| [[Moving-average crossover agent\|Moving-average crossover]] | Trend | out | 2/5 | +0.0% | +1.5% | -19.8% | 5/6 |
+| [[MACD agent\|MACD]] | Trend | in | 4/12 | -0.1% | +1.3% | -15.3% | 3/6 |
+| [[Multi-length trend vote agent\|Multi-length trend vote]] | Trend | out | 3/25 | +0.0% | +0.5% | -17.1% | 5/6 |
+| [[Halving cycle agent\|Halving cycle]] | Calendar | out | 0/0 | +0.0% | +0.0% | +0.0% | 5/6 |
+| [[MVRV valuation bands agent\|MVRV valuation bands]] | On-chain | offline | 0/0 | +0.0% | +0.0% | +0.0% | 5/6 |
+| [[Active-address momentum agent\|Active-address momentum]] | On-chain | offline | 0/0 | +0.0% | +0.0% | +0.0% | 1/6 |
+| [[Hash-rate ribbon agent\|Hash-rate ribbon]] | On-chain | offline | 0/0 | +0.0% | +0.0% | +0.0% | 0/6 |
+| [[Exchange net flows agent\|Exchange net flows]] | On-chain | offline | 0/0 | +0.0% | +0.0% | +0.0% | 1/6 |
+| [[Donchian breakout agent\|Donchian breakout]] | Trend | out | 3/9 | +0.0% | -6.5% | -17.4% | 3/6 |
+| [[RSI dip-buying in uptrends agent\|RSI dip-buying in uptrends]] | Mean reversion | out | 0/1 | +0.0% | -8.6% | -11.4% | 1/6 |
+| [[Bollinger band reversion agent\|Bollinger band reversion]] | Mean reversion | in | 2/3 | -0.1% | -8.9% | -18.1% | 1/6 |
+| [[Adaptive moving average (KAMA) agent\|Adaptive moving average (KAMA)]] | Trend | out | 4/23 | +0.0% | -18.3% | -24.3% | 2/6 |
+| [[Volatility targeting agent\|Volatility targeting]] | Volatility | in | 0/0 | -0.1% | -30.1% | -35.8% | 1/6 |
+| [[Low-volatility regime agent\|Low-volatility regime]] | Volatility | in | 2/4 | -0.1% | -30.8% | -34.3% | 1/6 |
+| [[Buy after deep crashes agent\|Buy after deep crashes]] | Mean reversion | in | 0/0 | -0.1% | -35.7% | -39.7% | 0/6 |
+| [[Turn of the month agent\|Turn of the month]] | Calendar | in | 5/11 | -0.1% | -39.5% | -43.2% | 4/6 |
+| [[ETH-BTC rotation agent\|ETH-BTC rotation]] | Cross-asset | in | 8/25 | -0.1% | -41.9% | -49.7% | 1/6 |
+| [[Day-of-week agent\|Day-of-week]] | Calendar | in | 20/51 | -0.1% | -45.7% | -47.8% | 0/6 |
+
+"Last 365 days" replays each agent's exact rules over the past year with costs, so it means something from day one; "paper since start" is the live record. A year is short: don't crown a winner from this table alone ([[Lesson - Few independent cases]], [[Overfitting]]).
+
+Website: https://michael6741.github.io/agents.html

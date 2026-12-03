@@ -10,6 +10,7 @@ Ideas in this folder:
 - [[Halving cycle as a filter]]
 - [[Paid on-chain data for MVRV]]
 - [[Faster exit in crashes]]
+- [[Similar past markets as a vote]]
 
 The bot counts ideas with `status: inbox` and lists them as a flag in [[Trade memory]], so they don't get forgotten.
 

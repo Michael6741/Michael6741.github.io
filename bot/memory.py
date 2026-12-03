@@ -97,8 +97,36 @@ def _reason(sig, gap, band, traded, paused, already):
     return f"{why} Target is only {gap:.0%} away from the current mix (fee guard {band:.0%}), so it held."
 
 
-def record_decision(vault, close_day, sig, gap, band, trades, value, cash, paused, already):
+def _concepts(sig, market, traded, paused):
+    """Links from a day's note into the vault's concept, regime and event notes (the graph)."""
+    coins = [c for c in sig if not c.startswith("_")]
+    links = ["[[Daily close]]", "[[50-day moving average]]", "[[Trend following]]", "[[Volatility targeting]]", "[[Strength tilt]]"]
+    links += [f"[[{c}]]" for c in coins]
+    links.append("[[Rebalancing]]" if traded else "[[Fee guard]]")
+    if all(sig[c]["target"] < 1e-9 for c in coins):
+        links.append("[[Cash as a position]]")
+    if paused:
+        links.append("[[Controls]]")
+    market = market or {}
+    regs = {(market.get(c) or {}).get("regime") for c in coins} - {None}
+    links += ["[[Bull market]]" if r == "bull" else "[[Bear market]]" for r in sorted(regs)]
+    for c in coins:
+        ev = (market.get(c) or {}).get("event")
+        for e in (ev.split(", ") if ev else []):
+            if e not in links:
+                links.append(e)
+    if any((market.get(c) or {}).get("analogs") for c in coins):
+        links.append("[[Similar past markets]]")
+    if market.get("fear_greed"):
+        links.append("[[Fear and Greed index]]")
+    return links
+
+
+def record_decision(vault, close_day, sig, gap, band, trades, value, cash, paused, already, context="", market=None):
     """Journal note per close + one note per trade. Returns names of new trade notes."""
+    links = _concepts(sig, market, bool(trades), paused)
+    regime_tag = [f"{(market or {}).get(c, {}).get('regime')}-market" for c in sig
+                  if not c.startswith("_") and (market or {}).get(c, {}).get("regime")]
     vault = Path(vault)
     if already:
         return []
@@ -113,14 +141,18 @@ def record_decision(vault, close_day, sig, gap, band, trades, value, cash, pause
                     "usd": round(t["usd"], 2), "cost_usd": round(abs(t["fill_price"] - t["price"]) * t["qty"], 2),
                     "above_sma": s["above_sma"], "dist_sma": round(s["dist_sma"], 4), "vol30": round(s["vol30"], 4),
                     "target_weight": round(s["target"], 4), "tilt": sig.get("_tilt", ""),
-                    "strategy": "[[Twin Trend]]", "outcome": "open", "tags": ["trade", t["coin"].lower()]})
+                    "strategy": "[[Twin Trend]]", "outcome": "open",
+                    "tags": ["trade", t["coin"].lower(), t["side"].lower()] + sorted(set(regime_tag))})
         body += (f"# {t['side']} {t['qty']:.6f} {t['coin']} at {_money(t['fill_price'])}\n\n"
                  f"Paper trade on the {close_day} daily close, worth {_money(t['usd'])} "
                  f"(fees and slippage about {_money(abs(t['fill_price'] - t['price']) * t['qty'])}).\n\n"
                  f"**Why:** {t['coin']} was {'above' if s['above_sma'] else 'below'} its 50-day average "
                  f"by {_pct(s['dist_sma'])}, 30-day volatility {s['vol30']:.0%}/yr, so [[Twin Trend]] wanted "
                  f"{s['target']:.0%} of the account in {t['coin']}. Tilt favored {sig.get('_tilt', '?')}.\n\n"
-                 f"Day: [[{close_day}]] · Results so far: [[Trade memory]]\n")
+                 f"Day: [[{close_day}]] · Results so far: [[Trade memory]]\n\n"
+                 f"Concepts: [[{t['coin']}]] · [[Trend following]] · [[50-day moving average]] · [[Position sizing]] · "
+                 f"[[Volatility targeting]] · [[Strength tilt]] · [[Trading costs]] · [[Slippage]] · "
+                 + " · ".join(l for l in links if "market]]" in l or l.startswith("[[20") or "(" in l) + "\n")
         (vault / "Trades" / f"{name}.md").write_text(body)
         names.append(name)
     reason = _reason(sig, gap, band, bool(trades), paused, already)
@@ -129,14 +161,17 @@ def record_decision(vault, close_day, sig, gap, band, trades, value, cash, pause
              "gap": round(gap, 4), "portfolio_usd": round(value, 2), "cash_usd": round(cash, 2),
              **{f"{c}_close": round(sig[c]["close"], 2) for c in coins},
              **{f"{c}_target": round(sig[c]["target"], 4) for c in coins},
-             "tags": ["journal"]})
+             "tags": ["journal"] + sorted(set(regime_tag)) + (["traded"] if trades else [])})
     rows = "\n".join(f"| {c} | {_money(sig[c]['close'])} | {_money(sig[c]['sma'])} | {_pct(sig[c]['dist_sma'])} "
                      f"| {sig[c]['vol30']:.0%} | {sig[c]['target']:.0%} |" for c in coins)
     j += (f"# {close_day}\n\n{reason}\n\n"
           f"| Coin | Close | 50-day avg | Distance | Volatility | Target |\n|---|---|---|---|---|---|\n{rows}\n\n"
           f"Account after the decision: {_money(value)} ({_money(cash)} cash). Tilt: {sig.get('_tilt', '?')}.\n\n"
+          + (f"**History says:** {context} Context only, see [[Market now]].\n\n" if context else "")
           + ("Trades: " + ", ".join(f"[[{n}]]" for n in names) + "\n\n" if names else "")
-          + "Strategy: [[Twin Trend]] · Memory: [[Trade memory]]\n")
+          + "Strategy: [[Twin Trend]] · Memory: [[Trade memory]] · Previous day: "
+          + f"[[{(pd.Timestamp(close_day) - pd.Timedelta(days=1)).strftime('%Y-%m-%d')}]]\n\n"
+          + "Concepts: " + " · ".join(links) + "\n")
     (vault / "Journal" / f"{close_day}.md").write_text(j)
     return names
 
@@ -217,11 +252,11 @@ def update_memory(vault, paper_dir, px, value, start_capital, started, paused):
              "> Written by the bot every hour. Don't edit this note; your changes would be overwritten. "
              "Put thoughts in [[Ideas inbox]] instead.", "",
              "## Scoreboard",
-             f"- Paper account: {_money(value)} from {_money(start_capital)} ({_pct(ret)}) over {days_live} days",
+             f"- [[Paper trading|Paper account]]: {_money(value)} from {_money(start_capital)} ({_pct(ret)}) over {days_live} days",
              f"- Holding 50/50 BTC+ETH over the same time: {_pct(hold_ret) if hold_ret is not None else 'n/a'}",
-             f"- Worst drop so far: {dd:.1%} (backtest worst {EXPECT['max_dd']:.0%}, stress tests {EXPECT['worst_stress_dd']:.0%})",
-             f"- Fills: {len(trades)} · fees and slippage paid: {_money(costs)}",
-             f"- Completed rides: {len(rides)} · winners: {len(wins)} · whipsaws (loss in under {WHIPSAW_DAYS} days): {len(whips)}",
+             f"- Worst [[Drawdown|drop]] so far: {dd:.1%} (backtest worst {EXPECT['max_dd']:.0%}, stress tests {EXPECT['worst_stress_dd']:.0%})",
+             f"- Fills: {len(trades)} · [[Trading costs|fees and slippage]] paid: {_money(costs)}",
+             f"- Completed rides: {len(rides)} · winners: {len(wins)} · [[Whipsaw|whipsaws]] (loss in under {WHIPSAW_DAYS} days): {len(whips)}",
              f"- Open positions: {', '.join(sorted(open_r)) or 'none (all cash)'}", "",
              "## Flags for the next review"]
     lines += [f"- {f}" for f in flags] or ["- Nothing unusual. The bot is behaving like its backtest."]
@@ -235,7 +270,7 @@ def update_memory(vault, paper_dir, px, value, start_capital, started, paused):
         lines.append("None yet. A ride is complete when the bot goes from cash into a coin and fully back out.")
     lines += ["", "## Lessons so far",
               _lessons(rides, wins, whips, ret, hold_ret, days_live), "",
-              "See also: [[Twin Trend]] · [[How the bot learns]] · [[Home]]", ""]
+              "See also: [[Twin Trend]] · [[Market now]] · [[Lessons learned]] · [[How the bot learns]] · [[Home]]", ""]
     (vault / "Memory" / "Trade memory.md").write_text("\n".join(lines))
     _mark_closed_trades(vault, rides)
     return summary

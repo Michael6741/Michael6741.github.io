@@ -14,4 +14,5 @@ The research that produced [[Twin Trend]]. Report: https://claude.ai/artifact/7q
 - Costs: 0.10% fee plus 0.05% slippage on BTC/ETH (0.15% on alts), each side.
 - Winner: [[Twin Trend]], about 21%/yr with a 28% worst drop in the test window.
 - Rejected: [[Alt-coin momentum rotation]], [[Breadth filter]].
+- Concepts: [[Backtesting]] · [[Out-of-sample test]] · [[Survivorship bias]] · [[Trading costs]] · [[Overfitting]] · [[200-day moving average]]
 - Raw numbers live in the repo's `results/` folder.

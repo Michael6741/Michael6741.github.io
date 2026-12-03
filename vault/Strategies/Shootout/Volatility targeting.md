@@ -29,14 +29,17 @@ Method 11 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Volatility. Set
 ## Crashes
 | Crash | This method | Holding BTC |
 |---|---|---|
-| 2011 bubble burst | -38% | -91% |
-| 2014-15 Mt. Gox bear | -54% | -83% |
-| 2018 bear | -50% | -84% |
-| Mar 2020 Covid crash | -30% | -52% |
-| 2022 Luna/FTX bear | -51% | -76% |
-| Oct 2025 to now | -45% | -52% |
+| [[2011 bubble burst]] | -38% | -91% |
+| [[Mt. Gox collapse (2014)]] | -54% | -83% |
+| [[2018 crypto winter]] | -50% | -84% |
+| [[Covid crash (March 2020)]] | -30% | -52% |
+| [[2022 Terra-Luna collapse]] | -51% | -76% |
+| [[2025-26 bear market]] | -45% | -52% |
 
 ## What it taught
 Volatility on its own isn't a timing signal, but as a sizing tool (inside Twin Trend) it cuts crash damage.
 
-Compared with: [[Twin Trend]] (what the bot trades)
+Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Volatility targeting agent]]
+
+Concepts: [[Volatility]] · [[Position sizing]] · [[Volatility history]] · [[Lesson - Calm markets were better to hold]]
+Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]

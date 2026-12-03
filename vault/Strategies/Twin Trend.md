@@ -33,7 +33,14 @@ From the [[Strategy shootout (Dec 2026)]], it beat all 20 methods and [[Consensu
 ## Live record
 The bot keeps its own record: [[Trade memory]] (scoreboard, rides, flags), one note per day in `Journal/`, one per trade in `Trades/`.
 
+## Concepts
+[[Trend following]] · [[50-day moving average]] · [[Volatility targeting]] · [[Position sizing]] · [[Strength tilt]] · [[ETH-BTC ratio]] · [[Fee guard]] · [[Rebalancing]] · [[Daily close]] · [[Cash as a position]] · [[Risk management]] · [[Execution delay]]
+
+Lessons: [[Lesson - Trend following works in crypto]] · [[Lesson - Timing matters]] · [[Lesson - Simpler beat fancier]] · [[Lesson - Holding wins on return, not on risk]]
+
+Agents: [[Agent leaderboard]]
+
 ## Known weak spots
-- Lags hard in fast bull runs (2017: +222% vs Bitcoin +1,369%).
+- Lags hard in fast bull runs like the [[2017 bubble]] (2017: +222% vs Bitcoin +1,369%).
 - Choppy, sideways markets cause whipsaws around the 50-day average.
 - Only BTC and ETH. Alt-coins were tested and rejected: [[Alt-coin momentum rotation]].

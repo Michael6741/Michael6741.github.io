@@ -9,6 +9,8 @@ tags: [research]
 20 trading methods on Bitcoin daily prices from January 2011 to December 2026, all through the same six tests. Settings picked on 2011 to 2018 only; judged on 2019 to May 2026. Full report: https://claude.ai/artifact/JJQAc3SCJxJgojQ3fnNP1k
 
 ## The six tests
+Concepts: [[Backtesting]] · [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Monte Carlo test]] · [[Sharpe ratio]]
+
 1. **Out of sample.** Beats holding on return per unit of risk in 2019 to 2026.
 2. **Walk-forward.** Still beats holding when re-tuned each January on earlier data only.
 3. **Nearby settings.** At least 60% of nearby settings also beat holding.
@@ -38,7 +40,7 @@ tags: [research]
 | [[Active-address momentum]] | On-chain | 1/6 | rejected |
 | [[Hash-rate ribbon]] | On-chain | 0/6 | rejected |
 | [[Exchange net flows]] | On-chain | 1/6 | rejected |
-| [[ETH/BTC rotation]] | Cross-asset | 1/6 | rejected |
+| [[ETH-BTC rotation]] | Cross-asset | 1/6 | rejected |
 | [[Consensus Trend]] | New, combined | 6/6 | runner-up |
 
 ## Takeaways

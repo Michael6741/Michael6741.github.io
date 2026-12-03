@@ -29,14 +29,17 @@ Method 5 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Trend. Settings 
 ## Crashes
 | Crash | This method | Holding BTC |
 |---|---|---|
-| 2011 bubble burst | -50% | -91% |
-| 2014-15 Mt. Gox bear | -43% | -83% |
-| 2018 bear | -39% | -84% |
-| Mar 2020 Covid crash | -18% | -52% |
-| 2022 Luna/FTX bear | -57% | -76% |
-| Oct 2025 to now | -13% | -52% |
+| [[2011 bubble burst]] | -50% | -91% |
+| [[Mt. Gox collapse (2014)]] | -43% | -83% |
+| [[2018 crypto winter]] | -39% | -84% |
+| [[Covid crash (March 2020)]] | -18% | -52% |
+| [[2022 Terra-Luna collapse]] | -57% | -76% |
+| [[2025-26 bear market]] | -13% | -52% |
 
 ## What it taught
 Trend-following works in crypto; momentum over about 3 months was the strongest single price signal.
 
-Compared with: [[Twin Trend]] (what the bot trades)
+Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Multi-length trend vote agent]]
+
+Concepts: [[Trend following]] · [[Moving average]] · [[Momentum]]
+Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]

@@ -1,0 +1,543 @@
+{
+ "Moving-average filter": {
+  "oos_CAGR": 0.2924,
+  "oos_Sharpe": 0.8109,
+  "oos_MaxDD": -0.6512,
+  "wf_Sharpe": 0.7777,
+  "timing_p": 0.1163,
+  "passes": 1,
+  "trades_per_year": 42.8696,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.5692,
+   "2014-15 Mt. Gox bear": -0.356,
+   "2018 bear": -0.2132,
+   "Mar 2020 Covid crash": -0.1519,
+   "2022 Luna/FTX bear": -0.5301,
+   "Oct 2025 to now": -0.1113
+  }
+ },
+ "Moving-average crossover": {
+  "oos_CAGR": 0.4669,
+  "oos_Sharpe": 1.083,
+  "oos_MaxDD": -0.5494,
+  "wf_Sharpe": 0.9791,
+  "timing_p": 0.0598,
+  "passes": 5,
+  "trades_per_year": 8.7903,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": true,
+   "Walk-forward (re-tuned each year on past data only) beats holding": true,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": true,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.3885,
+   "2014-15 Mt. Gox bear": -0.5499,
+   "2018 bear": -0.6714,
+   "Mar 2020 Covid crash": -0.1768,
+   "2022 Luna/FTX bear": -0.4723,
+   "Oct 2025 to now": -0.1257
+  }
+ },
+ "Donchian breakout": {
+  "oos_CAGR": 0.3538,
+  "oos_Sharpe": 0.9728,
+  "oos_MaxDD": -0.5849,
+  "wf_Sharpe": 0.9728,
+  "timing_p": 0.0498,
+  "passes": 3,
+  "trades_per_year": 17.8511,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": true,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.3078,
+   "2014-15 Mt. Gox bear": -0.2938,
+   "2018 bear": -0.3232,
+   "Mar 2020 Covid crash": -0.0668,
+   "2022 Luna/FTX bear": -0.4865,
+   "Oct 2025 to now": -0.14
+  }
+ },
+ "Time-series momentum": {
+  "oos_CAGR": 0.5556,
+  "oos_Sharpe": 1.237,
+  "oos_MaxDD": -0.5028,
+  "wf_Sharpe": 1.0308,
+  "timing_p": 0.0066,
+  "passes": 4,
+  "trades_per_year": 44.4924,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": true,
+   "Walk-forward (re-tuned each year on past data only) beats holding": true,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.652,
+   "2014-15 Mt. Gox bear": -0.3138,
+   "2018 bear": -0.5241,
+   "Mar 2020 Covid crash": -0.0734,
+   "2022 Luna/FTX bear": -0.4669,
+   "Oct 2025 to now": 0.0122
+  }
+ },
+ "Multi-length trend vote": {
+  "oos_CAGR": 0.3881,
+  "oos_Sharpe": 1.0122,
+  "oos_MaxDD": -0.6131,
+  "wf_Sharpe": 1.0122,
+  "timing_p": 0.0299,
+  "passes": 5,
+  "trades_per_year": 96.6932,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": true,
+   "Walk-forward (re-tuned each year on past data only) beats holding": true,
+   "Most nearby settings also beat holding": true,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.4995,
+   "2014-15 Mt. Gox bear": -0.4285,
+   "2018 bear": -0.3867,
+   "Mar 2020 Covid crash": -0.1755,
+   "2022 Luna/FTX bear": -0.5743,
+   "Oct 2025 to now": -0.1332
+  }
+ },
+ "MACD": {
+  "oos_CAGR": 0.3706,
+  "oos_Sharpe": 0.9586,
+  "oos_MaxDD": -0.5311,
+  "wf_Sharpe": 0.9045,
+  "timing_p": 0.0864,
+  "passes": 3,
+  "trades_per_year": 25.8299,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": true,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.8046,
+   "2014-15 Mt. Gox bear": -0.2151,
+   "2018 bear": -0.4564,
+   "Mar 2020 Covid crash": -0.0448,
+   "2022 Luna/FTX bear": -0.4373,
+   "Oct 2025 to now": -0.1466
+  }
+ },
+ "Adaptive moving average (KAMA)": {
+  "oos_CAGR": 0.3232,
+  "oos_Sharpe": 0.879,
+  "oos_MaxDD": -0.6304,
+  "wf_Sharpe": 0.879,
+  "timing_p": 0.093,
+  "passes": 2,
+  "trades_per_year": 38.8125,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.6549,
+   "2014-15 Mt. Gox bear": -0.4341,
+   "2018 bear": -0.2861,
+   "Mar 2020 Covid crash": -0.1519,
+   "2022 Luna/FTX bear": -0.5514,
+   "Oct 2025 to now": -0.2616
+  }
+ },
+ "RSI dip-buying in uptrends": {
+  "oos_CAGR": -0.0363,
+  "oos_Sharpe": -0.0809,
+  "oos_MaxDD": -0.5822,
+  "wf_Sharpe": -0.2158,
+  "timing_p": 0.8638,
+  "passes": 1,
+  "trades_per_year": 4.3275,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.4237,
+   "2014-15 Mt. Gox bear": -0.0904,
+   "2018 bear": -0.3635,
+   "Mar 2020 Covid crash": -0.0085,
+   "2022 Luna/FTX bear": -0.1866,
+   "Oct 2025 to now": -0.1347
+  }
+ },
+ "Bollinger band reversion": {
+  "oos_CAGR": 0.0676,
+  "oos_Sharpe": 0.3834,
+  "oos_MaxDD": -0.4578,
+  "wf_Sharpe": 0.3834,
+  "timing_p": 0.3887,
+  "passes": 1,
+  "trades_per_year": 5.6799,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": 0.1588,
+   "2014-15 Mt. Gox bear": -0.627,
+   "2018 bear": -0.2037,
+   "Mar 2020 Covid crash": -0.4372,
+   "2022 Luna/FTX bear": -0.0664,
+   "Oct 2025 to now": -0.1694
+  }
+ },
+ "Buy after deep crashes": {
+  "oos_CAGR": 0.4526,
+  "oos_Sharpe": 0.9379,
+  "oos_MaxDD": -0.7667,
+  "wf_Sharpe": 0.932,
+  "timing_p": 0.3189,
+  "passes": 0,
+  "trades_per_year": 0.2705,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": false
+  },
+  "crash": {
+   "2011 bubble burst": -0.9094,
+   "2014-15 Mt. Gox bear": -0.8333,
+   "2018 bear": -0.8378,
+   "Mar 2020 Covid crash": -0.5213,
+   "2022 Luna/FTX bear": -0.7648,
+   "Oct 2025 to now": -0.3155
+  }
+ },
+ "Volatility targeting": {
+  "oos_CAGR": 0.3066,
+  "oos_Sharpe": 0.9737,
+  "oos_MaxDD": -0.5164,
+  "wf_Sharpe": 0.9737,
+  "timing_p": 0.2558,
+  "passes": 1,
+  "trades_per_year": 350.9355,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.3832,
+   "2014-15 Mt. Gox bear": -0.5359,
+   "2018 bear": -0.5026,
+   "Mar 2020 Covid crash": -0.2982,
+   "2022 Luna/FTX bear": -0.5138,
+   "Oct 2025 to now": -0.4468
+  }
+ },
+ "Low-volatility regime": {
+  "oos_CAGR": 0.3576,
+  "oos_Sharpe": 0.8686,
+  "oos_MaxDD": -0.7455,
+  "wf_Sharpe": 0.6487,
+  "timing_p": 0.4352,
+  "passes": 1,
+  "trades_per_year": 10.9541,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.8451,
+   "2014-15 Mt. Gox bear": -0.7052,
+   "2018 bear": -0.6198,
+   "Mar 2020 Covid crash": -0.5225,
+   "2022 Luna/FTX bear": -0.7152,
+   "Oct 2025 to now": -0.4821
+  }
+ },
+ "Day-of-week": {
+  "oos_CAGR": 0.2811,
+  "oos_Sharpe": 0.7191,
+  "oos_MaxDD": -0.8187,
+  "wf_Sharpe": 0.7191,
+  "timing_p": 0.3621,
+  "passes": 0,
+  "trades_per_year": 104.2664,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": false
+  },
+  "crash": {
+   "2011 bubble burst": -0.9638,
+   "2014-15 Mt. Gox bear": -0.889,
+   "2018 bear": -0.8289,
+   "Mar 2020 Covid crash": -0.4963,
+   "2022 Luna/FTX bear": -0.7809,
+   "Oct 2025 to now": -0.6441
+  }
+ },
+ "Halving cycle": {
+  "oos_CAGR": 0.5311,
+  "oos_Sharpe": 1.1403,
+  "oos_MaxDD": -0.6145,
+  "wf_Sharpe": 1.1403,
+  "timing_p": 0.1628,
+  "passes": 5,
+  "trades_per_year": 0.5409,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": true,
+   "Walk-forward (re-tuned each year on past data only) beats holding": true,
+   "Most nearby settings also beat holding": true,
+   "Still beats holding with triple trading costs": true,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": 0.0,
+   "2014-15 Mt. Gox bear": 0.0,
+   "2018 bear": 0.0,
+   "Mar 2020 Covid crash": -0.5213,
+   "2022 Luna/FTX bear": 0.0,
+   "Oct 2025 to now": 0.0
+  }
+ },
+ "Turn of the month": {
+  "oos_CAGR": 0.4305,
+  "oos_Sharpe": 0.9833,
+  "oos_MaxDD": -0.5557,
+  "wf_Sharpe": 0.9833,
+  "timing_p": 0.0731,
+  "passes": 4,
+  "trades_per_year": 24.0719,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": true,
+   "Walk-forward (re-tuned each year on past data only) beats holding": true,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": true,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.8164,
+   "2014-15 Mt. Gox bear": -0.5046,
+   "2018 bear": -0.7885,
+   "Mar 2020 Covid crash": -0.1816,
+   "2022 Luna/FTX bear": -0.4646,
+   "Oct 2025 to now": -0.4235
+  }
+ },
+ "MVRV valuation bands": {
+  "oos_CAGR": 0.6109,
+  "oos_Sharpe": 1.1812,
+  "oos_MaxDD": -0.6145,
+  "wf_Sharpe": 1.1812,
+  "timing_p": 0.1063,
+  "passes": 5,
+  "trades_per_year": 0.2705,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": true,
+   "Walk-forward (re-tuned each year on past data only) beats holding": true,
+   "Most nearby settings also beat holding": true,
+   "Still beats holding with triple trading costs": true,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.5804,
+   "2014-15 Mt. Gox bear": -0.4675,
+   "2018 bear": -0.3364,
+   "Mar 2020 Covid crash": -0.5213,
+   "2022 Luna/FTX bear": -0.294,
+   "Oct 2025 to now": null
+  }
+ },
+ "Active-address momentum": {
+  "oos_CAGR": 0.3699,
+  "oos_Sharpe": 0.9041,
+  "oos_MaxDD": -0.6633,
+  "wf_Sharpe": 0.4776,
+  "timing_p": 0.1827,
+  "passes": 1,
+  "trades_per_year": 13.6588,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.531,
+   "2014-15 Mt. Gox bear": -0.8366,
+   "2018 bear": -0.8004,
+   "Mar 2020 Covid crash": -0.5213,
+   "2022 Luna/FTX bear": -0.5679,
+   "Oct 2025 to now": null
+  }
+ },
+ "Hash-rate ribbon": {
+  "oos_CAGR": 0.4406,
+  "oos_Sharpe": 0.9409,
+  "oos_MaxDD": -0.7939,
+  "wf_Sharpe": 0.7896,
+  "timing_p": 0.2458,
+  "passes": 0,
+  "trades_per_year": 16.093,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": false
+  },
+  "crash": {
+   "2011 bubble burst": -0.6492,
+   "2014-15 Mt. Gox bear": -0.8308,
+   "2018 bear": -0.6731,
+   "Mar 2020 Covid crash": -0.5213,
+   "2022 Luna/FTX bear": -0.7923,
+   "Oct 2025 to now": null
+  }
+ },
+ "Exchange net flows": {
+  "oos_CAGR": 0.2677,
+  "oos_Sharpe": 0.8176,
+  "oos_MaxDD": -0.647,
+  "wf_Sharpe": 0.8176,
+  "timing_p": 0.3355,
+  "passes": 1,
+  "trades_per_year": 10.4131,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": 0.0,
+   "2014-15 Mt. Gox bear": 0.0,
+   "2018 bear": 0.1242,
+   "Mar 2020 Covid crash": 0.0,
+   "2022 Luna/FTX bear": -0.6442,
+   "Oct 2025 to now": null
+  }
+ },
+ "ETH-BTC rotation": {
+  "oos_CAGR": 0.475,
+  "oos_Sharpe": 0.9072,
+  "oos_MaxDD": -0.7286,
+  "wf_Sharpe": 0.7952,
+  "timing_p": 0.1362,
+  "passes": 1,
+  "trades_per_year": 28.8051,
+  "tests": {
+   "Beats holding on risk-adjusted return out of sample": false,
+   "Walk-forward (re-tuned each year on past data only) beats holding": false,
+   "Most nearby settings also beat holding": false,
+   "Still beats holding with triple trading costs": false,
+   "Timing beats random luck (p < 0.10)": false,
+   "Smaller worst drop than holding": true
+  },
+  "crash": {
+   "2011 bubble burst": -0.9094,
+   "2014-15 Mt. Gox bear": -0.8333,
+   "2018 bear": -0.7522,
+   "Mar 2020 Covid crash": -0.5888,
+   "2022 Luna/FTX bear": -0.7119,
+   "Oct 2025 to now": -0.5792
+  }
+ },
+ "_twin": {
+  "full": {
+   "CAGR": 0.8052614406483745,
+   "Vol": 0.30715768575557534,
+   "Sharpe": 2.0771375826552383,
+   "MaxDD": -0.36515421822660854,
+   "Calmar": 2.2052639691776554
+  },
+  "oos": {
+   "CAGR": 0.4353180233458709,
+   "Vol": 0.2897395154684917,
+   "Sharpe": 1.392008919765604,
+   "MaxDD": -0.36515421822660865,
+   "Calmar": 1.1921484173454617
+  },
+  "crash": {
+   "2011 bubble burst": -0.08082592166320202,
+   "2014-15 Mt. Gox bear": -0.14728985584996201,
+   "2018 bear": -0.11006727581611742,
+   "Mar 2020 Covid crash": -0.10691453904685799,
+   "2022 Luna/FTX bear": -0.35319834369758174,
+   "Oct 2025 to now": 0.1241237590063824
+  }
+ },
+ "_hodl": {
+  "oos": {
+   "CAGR": 0.5070443851501554,
+   "Vol": 0.6176964825011836,
+   "Sharpe": 0.9768822618871998,
+   "MaxDD": -0.7666881595920355,
+   "Calmar": 0.6613437012252285
+  },
+  "crash": {
+   "2011 bubble burst": -0.9094,
+   "2014-15 Mt. Gox bear": -0.8333,
+   "2018 bear": -0.8378,
+   "2022 Luna/FTX bear": -0.7648,
+   "Mar 2020 Covid crash": -0.5213,
+   "Oct 2025 to now": -0.5177
+  }
+ }
+}

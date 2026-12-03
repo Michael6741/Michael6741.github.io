@@ -9,4 +9,4 @@ tags: [idea]
 
 Would a second, faster exit (for example price falls 15% below the 50-day average) cut losses in crashes like 2022, where Twin Trend still lost about 35%? Watch for more whipsaws.
 
-To test against: [[Twin Trend]]
+To test against: [[Twin Trend]] · How: [[Backtesting]] · [[Out-of-sample test]] · [[Stress test]]
