@@ -7,6 +7,7 @@ Run once a day, a few minutes after 00:00 UTC (the daily close), e.g. with cron:
 Each run: download daily closes -> compute today's target weights -> if the portfolio is more
 than 10% away from target, "trade" at the current price minus fees/slippage -> save state.
 State lives in paper/state.json, every fill in paper/trades.csv, daily values in paper/equity.csv.
+Memory (journal, trade notes, trade-memory summary) is written to the Obsidian vault in vault/ by memory.py.
 """
 import argparse, json, sys, time
 from datetime import datetime, timezone
@@ -14,7 +15,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-import engine as E, strategies as S, strategy as ST
+import engine as E, strategies as S, strategy as ST, memory as M
 
 UA = {"User-Agent": "Mozilla/5.0"}
 COINS = list(ST.PARAMS["syms"])
@@ -63,6 +64,7 @@ def main():
     ap.add_argument("--capital", type=float, default=10_000, help="starting paper USD (first run only)")
     ap.add_argument("--dry", action="store_true", help="show the decision without saving anything")
     ap.add_argument("--snapshot", help="also write a dashboard snapshot JSON to this path")
+    ap.add_argument("--vault", default=str(E.ROOT / "vault"), help="Obsidian vault the bot keeps its memory in")
     a = ap.parse_args()
     d = Path(a.dir); d.mkdir(parents=True, exist_ok=True)
     sp = d / "state.json"
@@ -87,8 +89,9 @@ def main():
     # Safe to run as often as you like: it trades at most once per daily close,
     # and other runs only re-price the account.
     already = state.get("last_decision_close") == close_day
+    controls = M.read_controls(a.vault)          # pause switch in vault/Rules/Controls.md
     trades = []
-    if not already and (gap > band or going_flat):
+    if not already and not controls["paused"] and (gap > band or going_flat):
         for c in COINS:
             usd = (target[c] - cur[c]) * value
             if abs(usd) < 1:
@@ -109,7 +112,7 @@ def main():
               "last_close_date": str(close.index[-1].date()), "prices": px,
               "target_weights": target.round(4).to_dict(), "weights_before": cur.round(4).to_dict(),
               "gap": round(gap, 4), "decision_already_made_for_this_close": already, "traded": bool(trades), "portfolio_usd": round(value_after, 2),
-              "cash_usd": round(state["cash"], 2)}
+              "cash_usd": round(state["cash"], 2), "paused": controls["paused"]}
     print(json.dumps(report, indent=1))
     if a.dry:
         print("(dry run: nothing saved)"); return
@@ -121,11 +124,16 @@ def main():
     pd.DataFrame([{"time": report["time_utc"], "portfolio_usd": value_after, "cash_usd": state["cash"],
                    **{f"{c}_units": state["units"][c] for c in COINS}, **{f"{c}_price": px[c] for c in COINS}}]
                  ).to_csv(ef, mode="a", header=not ef.exists(), index=False)
+    # memory: journal + trade notes once per close, then re-read every past trade into a summary
+    sig = M.signals(close, target, px, ST.PARAMS)
+    M.record_decision(a.vault, close_day, sig, gap, band, trades, value_after, state["cash"], controls["paused"], already)
+    mem = M.update_memory(a.vault, d, px, value_after, state["start_capital"], state.get("started"), controls["paused"])
+    print("memory:", json.dumps({k: mem[k] for k in ("rides_closed", "wins", "whipsaws", "max_dd", "flags")}, default=float))
     if a.snapshot:
-        write_snapshot(Path(a.snapshot), d, state, close, target, px, src, value_after)
+        write_snapshot(Path(a.snapshot), d, state, close, target, px, src, value_after, mem)
 
 
-def write_snapshot(path, d, state, close, target, px, src, value):
+def write_snapshot(path, d, state, close, target, px, src, value, mem=None):
     """Compact JSON the live dashboard renders (stored in the artifact's database)."""
     n = ST.PARAMS["lengths"][0]
     hist = close.tail(n + 180)
@@ -157,7 +165,7 @@ def write_snapshot(path, d, state, close, target, px, src, value):
             "history": {"dates": [x.strftime("%Y-%m-%d") for x in hist.index],
                         **{c: [round(float(v), 4) for v in hist[c]] for c in COINS},
                         **{c + "_sma": [round(float(v), 4) for v in sma[c]] for c in COINS}},
-            "equity": eq_pts, "trades": trades,
+            "equity": eq_pts, "trades": trades, "memory": mem or {},
             "backtest": {"stress": summ.get("stress", {}), "walk_forward": summ.get("walk_forward", {}).get("stats_2022_on", {})}}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(snap, default=float))

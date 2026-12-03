@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 data/prices.parquet
+# Obsidian's per-computer settings (layout, open tabs); notes themselves are committed
+vault/.obsidian/workspace*.json
+vault/.obsidian/cache
+vault/.trash/

@@ -90,8 +90,9 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
+ <p class="note" id="mem" hidden></p>
  <p class="note" id="bt"></p>
- <p class="note"><a href="report.html" style="color:var(--hot)">Full backtest report</a> · <a href="https://github.com/Michael6741/michael6741.github.io" style="color:var(--hot)">Bot code on GitHub</a></p>
+ <p class="note"><a href="report.html" style="color:var(--hot)">Full backtest report</a> · <a href="https://github.com/Michael6741/michael6741.github.io" style="color:var(--hot)">Bot code on GitHub</a> · <a href="https://github.com/Michael6741/michael6741.github.io/tree/main/vault" style="color:var(--hot)">Bot memory (Obsidian vault)</a></p>
 </div></section>
 
 <script>
@@ -150,6 +151,13 @@ function render(){
  $('trades').innerHTML = T.length ? `<div class="scroll"><table><tr><th>When (UTC)</th><th>Coin</th><th>Side</th><th>Quantity</th><th>Market</th><th>Fill</th><th>Total</th><th>Fees + slip.</th></tr>${[...T].reverse().map(t => `<tr><td>${esc(String(t.time).slice(0,19).replace('T',' '))}</td><td>${esc(t.coin)}</td><td class="${t.side==='BUY'?'pos':'neg'}">${esc(t.side)}</td><td>${esc(num(t.qty).toFixed(8))}</td><td>${esc(usd(t.price, 2))}</td><td>${esc(usd(t.fill_price, 2))}</td><td>${esc(usd(t.usd, 2))}</td><td>${esc(usd(num(t.qty)*Math.abs(num(t.fill_price)-num(t.price)), 2))}</td></tr>`).join('')}</table></div>`
   : `<div class="empty">No trades yet. The bot has been in cash since it started, because both coins are below their ${esc(S.params.sma)}-day averages. Its first buy comes the day one of them closes back above.</div>`;
 
+ const M = S.memory;
+ if (M && M.fills !== undefined) {
+  const rides = M.rides_closed ? `${M.wins} of ${M.rides_closed} completed rides made money, ${M.whipsaws} whipsaw${M.whipsaws===1?'':'s'}. ` : 'No completed rides yet. ';
+  const fl = (M.flags||[]).length ? `Flags: ${(M.flags||[]).join(' ')}` : 'No flags: it is behaving like its backtest.';
+  $('mem').textContent = `Bot memory: ${M.paused ? 'PAUSED. ' : ''}${rides}Worst drop so far ${pc0(M.max_dd)}. ${fl} Notes in the vault folder on GitHub.`;
+  $('mem').hidden = false;
+ }
  const st = S.backtest?.stress?.['As tested'], wf = S.backtest?.walk_forward;
  $('bt').textContent = st ? `For reference, the backtest from 2022 to Nov 2026 made ${pc0(st.CAGR)} a year with a worst drop of ${pc0(st.MaxDD)} (walk-forward version: ${pc0(wf?.CAGR)} a year). Prices from ${Object.values(S.source||{})[0] === 'coinbase' ? 'Coinbase' : 'Yahoo Finance'}, last completed daily close ${S.last_close_date}. Simulated fills include 0.10% fees and 0.05% slippage. Not financial advice.` : '';
  status();

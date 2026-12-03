@@ -13,6 +13,18 @@ in this repo and it cannot place real orders.
 
 You can also run it by hand from the Actions tab ("Refresh paper bot" → Run workflow).
 
+## The bot's memory (Obsidian vault)
+`vault/` is an Obsidian vault the bot writes to on every run (`bot/memory.py`):
+- `Journal/` one note per daily close: what it saw, what it decided, why
+- `Trades/` one note per paper trade, with the signal and, once the position is closed, the outcome
+- `Memory/Trade memory.md` rebuilt every hour from every past trade: rides won/lost, whipsaws, fees,
+  drawdown vs the backtest, and flags for review
+- `Strategies/`, `Research/`, `Reviews/`, `Ideas/`, `Rules/` the research so far and the rules for changing the bot
+
+Memory can pause the bot (`vault/Rules/Controls.md`, `paused: true`) and raise flags. It never changes
+the strategy; changes go through a tested review (`vault/Rules/How the bot learns.md`).
+Open it on a Mac: see `vault/Setup on your Mac.md`.
+
 ## Files
 - `bot/download.py`   daily USD prices for 99 coins (incl. dead ones) from Yahoo Finance -> data/prices.parquet
 - `bot/engine.py`     backtest engine (fees 0.10% + slippage 0.05% BTC/ETH, 0.15% alts, per side)
@@ -21,6 +33,7 @@ You can also run it by hand from the Actions tab ("Refresh paper bot" → Run wo
 - `bot/evaluate.py`   final evaluation, robustness, stress tests, walk-forward (results/)
 - `bot/strategy.py`   THE strategy the bot trades (Twin Trend: 50d trend, 40% vol target, ETH/BTC tilt, 10% band)
 - `bot/paper.py`      the paper-trading bot
+- `bot/memory.py`     writes the bot's journal, trade notes and trade memory into vault/
 
 ## Run
     pip install pandas numpy requests pyarrow
