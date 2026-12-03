@@ -81,3 +81,19 @@ summary{color:var(--hot)}
 @media(max-width:980px){.p-tick{grid-column:span 12}.p-book,.p-feed,.p-log{grid-column:span 6}.p-log{grid-column:span 12}}
 @media(max-width:640px){.p-book,.p-feed,.p-log{grid-column:span 12}body{font-size:14px}.fg b{font-size:18px!important}}
 @media(prefers-reduced-motion:reduce){.tape .track,h1::before,.feed div,.log div,.draw path.ln{animation:none!important}.draw path.ln{stroke-dashoffset:0}}
+
+/* agent network */
+.netbox{padding:14px 14px 10px;overflow:hidden}
+.nethead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px 24px;flex-wrap:wrap}
+.nethead h3{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--mut);display:flex;gap:12px;align-items:center;margin:0}
+.netstats{display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono)}
+.netstats div b{display:block;font-size:17px;color:var(--ink);font-weight:700}
+.netstats div span{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.netcv{position:relative;height:clamp(320px,38vw,440px);margin-top:6px;touch-action:pan-y}
+.netcv canvas{position:absolute;inset:0;width:100%;height:100%}
+.nettip{position:absolute;z-index:2;max-width:220px;padding:8px 10px;background:rgba(3,6,11,.95);border:1px solid var(--hot);font:12px/1.45 var(--mono);color:var(--mut);pointer-events:none;box-shadow:var(--glow)}
+.nettip b{color:var(--ink)}
+.netlegend{display:flex;flex-wrap:wrap;gap:6px 18px;font:11.5px var(--mono);color:var(--mut);margin-top:6px}
+.netlegend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.netlegend i.ln{width:16px;height:2px;border-radius:0}
+@media(max-width:640px){.netstats{gap:6px 14px}.netstats div b{font-size:15px}}
