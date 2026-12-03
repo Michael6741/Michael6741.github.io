@@ -1,0 +1,2543 @@
+{
+ "Moving-average filter": {
+  "upgraded": true,
+  "original": {
+   "base": {
+    "cagr": 0.27497317521074893,
+    "sharpe": 0.7866867553325269,
+    "max_dd": -0.6511645778128792
+   },
+   "cost3": {
+    "cagr": 0.118563278530041,
+    "sharpe": 0.4739341740762424,
+    "max_dd": -0.7506972431997047
+   },
+   "late": {
+    "cagr": 0.3387103340726765,
+    "sharpe": 0.8942508122818934,
+    "max_dd": -0.7135453684276811
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.3943152312507916,
+    "sharpe": 1.2416112649232862,
+    "max_dd": -0.4095796050787637
+   },
+   "cost3": {
+    "cagr": 0.30038045618984777,
+    "sharpe": 1.00715953319064,
+    "max_dd": -0.44880312605378136
+   },
+   "late": {
+    "cagr": 0.35070786510195684,
+    "sharpe": 1.1146270678195238,
+    "max_dd": -0.5172619128715916
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "n": 75
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "n": 20
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "n": 75
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2024": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "n": 40
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Moving-average crossover": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.4525531435037715,
+    "sharpe": 1.0753385637100041,
+    "max_dd": -0.5493644565732215
+   },
+   "cost3": {
+    "cagr": 0.41427433196148966,
+    "sharpe": 1.0130978102205586,
+    "max_dd": -0.5708841623906455
+   },
+   "late": {
+    "cagr": 0.4262772151039327,
+    "sharpe": 1.0332294867424514,
+    "max_dd": -0.5611890706859315
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.16754427526604143,
+    "sharpe": 0.6833152558809317,
+    "max_dd": -0.6664013562696067
+   },
+   "cost3": {
+    "cagr": 0.11670544947839012,
+    "sharpe": 0.5274269863292451,
+    "max_dd": -0.7106181133813091
+   },
+   "late": {
+    "cagr": 0.136297340539155,
+    "sharpe": 0.5835412224353087,
+    "max_dd": -0.7029055143497879
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "fast": 10,
+     "slow": 20
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "fast": 5,
+     "slow": 50
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "fast": 5,
+     "slow": 50
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "fast": 5,
+     "slow": 50
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "fast": 5,
+    "slow": 50
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 8,
+   "both": 3
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Donchian breakout": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.3180525746583096,
+    "sharpe": 0.9180717031476836,
+    "max_dd": -0.584915612473963
+   },
+   "cost3": {
+    "cagr": 0.24758409637380852,
+    "sharpe": 0.769379671985523,
+    "max_dd": -0.6287095080157821
+   },
+   "late": {
+    "cagr": 0.25516956340900365,
+    "sharpe": 0.7894126321604684,
+    "max_dd": -0.7247521850148395
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.23124234370050445,
+    "sharpe": 1.048804229874721,
+    "max_dd": -0.3675051081250996
+   },
+   "cost3": {
+    "cagr": 0.16486899061678884,
+    "sharpe": 0.791805824018148,
+    "max_dd": -0.41557373546336074
+   },
+   "late": {
+    "cagr": 0.1381671962095754,
+    "sharpe": 0.6896397857994594,
+    "max_dd": -0.5214405668894466
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2024": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "entry": 30,
+     "exit": 5
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "entry": 30,
+    "exit": 5
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Time-series momentum": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.5242979296443644,
+    "sharpe": 1.2067821551784579,
+    "max_dd": -0.5027936758662933
+   },
+   "cost3": {
+    "cagr": 0.33138903885163273,
+    "sharpe": 0.8819003089522737,
+    "max_dd": -0.5807891370494893
+   },
+   "late": {
+    "cagr": 0.40571481812263954,
+    "sharpe": 1.0072461870141074,
+    "max_dd": -0.5900438418650829
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.2985948544279098,
+    "sharpe": 1.0214740729327332,
+    "max_dd": -0.5000744562745264
+   },
+   "cost3": {
+    "cagr": 0.1825548874445766,
+    "sharpe": 0.7050362986497296,
+    "max_dd": -0.5554460471846805
+   },
+   "late": {
+    "cagr": 0.2443200818611153,
+    "sharpe": 0.8543783256799885,
+    "max_dd": -0.5709746192737328
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2024": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "lookback": 21
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "lookback": 21
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Multi-length trend vote": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.36809338154491034,
+    "sharpe": 0.988750111363203,
+    "max_dd": -0.6130551150643835
+   },
+   "cost3": {
+    "cagr": 0.2085640918183822,
+    "sharpe": 0.6724324436010239,
+    "max_dd": -0.668262270983523
+   },
+   "late": {
+    "cagr": 0.3862942032495853,
+    "sharpe": 1.0159540693767977,
+    "max_dd": -0.6151479957200071
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.2849868299111562,
+    "sharpe": 1.0280032903398653,
+    "max_dd": -0.47637730875432316
+   },
+   "cost3": {
+    "cagr": 0.1632534330471065,
+    "sharpe": 0.6723408859125316,
+    "max_dd": -0.5293389311207073
+   },
+   "late": {
+    "cagr": 0.26459608960582437,
+    "sharpe": 0.9620809159757163,
+    "max_dd": -0.5122691915565742
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "lengths": [
+      10,
+      30,
+      90
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "lengths": [
+      10,
+      30,
+      90
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2024": {
+    "settings": {
+     "lengths": [
+      10,
+      30,
+      90
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "lengths": [
+      10,
+      20,
+      50
+     ]
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "lengths": [
+     10,
+     20,
+     50
+    ]
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "MACD": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.34625548321295496,
+    "sharpe": 0.9280000347013361,
+    "max_dd": -0.531128330128365
+   },
+   "cost3": {
+    "cagr": 0.2436499257434539,
+    "sharpe": 0.732062640291021,
+    "max_dd": -0.6028047569478563
+   },
+   "late": {
+    "cagr": 0.3702983896794054,
+    "sharpe": 0.9583722332571069,
+    "max_dd": -0.6710380301810885
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.194765245986672,
+    "sharpe": 0.9277220158924799,
+    "max_dd": -0.2993201208139006
+   },
+   "cost3": {
+    "cagr": 0.1364045118671129,
+    "sharpe": 0.6924176256965249,
+    "max_dd": -0.3696854550411214
+   },
+   "late": {
+    "cagr": 0.2091589018877391,
+    "sharpe": 0.9751745460568612,
+    "max_dd": -0.29052292103205213
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "fast": 12,
+     "signal": 9,
+     "slow": 26
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "fast": 12,
+    "signal": 9,
+    "slow": 26
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Adaptive moving average (KAMA)": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.2847428652681261,
+    "sharpe": 0.8169580151201862,
+    "max_dd": -0.6304194689809235
+   },
+   "cost3": {
+    "cagr": 0.13741306308661838,
+    "sharpe": 0.5162600661460384,
+    "max_dd": -0.6753744670065029
+   },
+   "late": {
+    "cagr": 0.22098583476687073,
+    "sharpe": 0.6928354011352291,
+    "max_dd": -0.6961019961885094
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.2356661807610303,
+    "sharpe": 0.873663312404848,
+    "max_dd": -0.49390336887316877
+   },
+   "cost3": {
+    "cagr": 0.14022854311699873,
+    "sharpe": 0.5928465806947621,
+    "max_dd": -0.5654518862600537
+   },
+   "late": {
+    "cagr": 0.14954414170409014,
+    "sharpe": 0.6148879919986512,
+    "max_dd": -0.6570310907767938
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "er_n": 40,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "er_n": 40,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "er_n": 40,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "er_n": 20,
+     "slow": 100
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "er_n": 20,
+     "slow": 100
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "er_n": 40,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "er_n": 40,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "er_n": 40,
+     "slow": 60
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "er_n": 40,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "er_n": 40,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "er_n": 40,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "er_n": 40,
+    "slow": 30
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 10,
+   "both": 1
+  },
+  "oos_end": "2026-12-02"
+ },
+ "RSI dip-buying in uptrends": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": -0.04479497618709094,
+    "sharpe": -0.1318134935639677,
+    "max_dd": -0.5821982193546262
+   },
+   "cost3": {
+    "cagr": -0.057158070616532,
+    "sharpe": -0.19615888161526654,
+    "max_dd": -0.5973701902926241
+   },
+   "late": {
+    "cagr": -0.009838542115472526,
+    "sharpe": 0.04749468609963305,
+    "max_dd": -0.44150888763220386
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": -0.06645471717854323,
+    "sharpe": -0.4432942104526804,
+    "max_dd": -0.5299473211399495
+   },
+   "cost3": {
+    "cagr": -0.07114661442462122,
+    "sharpe": -0.47720975407743166,
+    "max_dd": -0.5384720010328866
+   },
+   "late": {
+    "cagr": -0.046581682957322124,
+    "sharpe": -0.2845225867409571,
+    "max_dd": -0.44150888763220353
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "buy": 40,
+     "n": 14
+    },
+    "overlay": "none"
+   },
+   "2017": {
+    "settings": {
+     "buy": 10,
+     "n": 7
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "buy": 40,
+     "n": 14
+    },
+    "overlay": "none"
+   },
+   "2019": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "buy": 40,
+     "n": 14
+    },
+    "overlay": "none"
+   },
+   "2022": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   },
+   "2024": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "buy": 30,
+     "n": 14
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "buy": 30,
+    "n": 14
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 8,
+   "none": 3
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Bollinger band reversion": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.041776181327238815,
+    "sharpe": 0.2958855291694092,
+    "max_dd": -0.45782581204703754
+   },
+   "cost3": {
+    "cagr": 0.023840238457567553,
+    "sharpe": 0.23292098059142188,
+    "max_dd": -0.45782581204703765
+   },
+   "late": {
+    "cagr": 0.05848181700313271,
+    "sharpe": 0.3578704487454382,
+    "max_dd": -0.45782581204703754
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.032342046936809865,
+    "sharpe": 0.2602207110909561,
+    "max_dd": -0.31228685622568164
+   },
+   "cost3": {
+    "cagr": 0.01767326846592643,
+    "sharpe": 0.18689406462895108,
+    "max_dd": -0.31843020298948865
+   },
+   "late": {
+    "cagr": 0.05009613357632037,
+    "sharpe": 0.3624734512884563,
+    "max_dd": -0.2575893430480354
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "k": 2.5,
+     "n": 10
+    },
+    "overlay": "none"
+   },
+   "2017": {
+    "settings": {
+     "k": 3.0,
+     "n": 50
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "k": 3.0,
+     "n": 50
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "k": 3.0,
+     "n": 50
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "k": 3.0,
+     "n": 50
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "k": 3.0,
+     "n": 50
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "k": 2.5,
+     "n": 20
+    },
+    "overlay": "none"
+   },
+   "2023": {
+    "settings": {
+     "k": 2.5,
+     "n": 20
+    },
+    "overlay": "none"
+   },
+   "2024": {
+    "settings": {
+     "k": 2.5,
+     "n": 20
+    },
+    "overlay": "none"
+   },
+   "2025": {
+    "settings": {
+     "k": 2.5,
+     "n": 20
+    },
+    "overlay": "none"
+   },
+   "2026": {
+    "settings": {
+     "k": 2.5,
+     "n": 20
+    },
+    "overlay": "none"
+   }
+  },
+  "current": {
+   "settings": {
+    "k": 2.5,
+    "n": 20
+   },
+   "overlay": "none"
+  },
+  "overlay_years": {
+   "none": 6,
+   "both": 5
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Buy after deep crashes": {
+  "upgraded": true,
+  "original": {
+   "base": {
+    "cagr": 0.370484808880015,
+    "sharpe": 0.8420423404516658,
+    "max_dd": -0.7666881595913877
+   },
+   "cost3": {
+    "cagr": 0.36944023137757886,
+    "sharpe": 0.8406977282983413,
+    "max_dd": -0.7666881595913877
+   },
+   "late": {
+    "cagr": 0.3686153345114511,
+    "sharpe": 0.8396110329116117,
+    "max_dd": -0.7666881595913877
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.3101974593459027,
+    "sharpe": 1.0377693793929341,
+    "max_dd": -0.44840030894884353
+   },
+   "cost3": {
+    "cagr": 0.27467372608044416,
+    "sharpe": 0.9466911971389013,
+    "max_dd": -0.471190404769533
+   },
+   "late": {
+    "cagr": 0.24861283640816967,
+    "sharpe": 0.8717372725359923,
+    "max_dd": -0.4015258245058718
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "dd": 0.3,
+     "hold": 365
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "dd": 0.3,
+     "hold": 365
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "dd": 0.2,
+     "hold": 180
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "dd": 0.3,
+     "hold": 365
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "dd": 0.3,
+    "hold": 365
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 9,
+   "vol40": 2
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Volatility targeting": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.24721146216966194,
+    "sharpe": 0.8338587391311376,
+    "max_dd": -0.5163557114177939
+   },
+   "cost3": {
+    "cagr": 0.21880670405082792,
+    "sharpe": 0.7648317036184423,
+    "max_dd": -0.5267652340763413
+   },
+   "late": {
+    "cagr": 0.2509717208085478,
+    "sharpe": 0.8352286049239951,
+    "max_dd": -0.5333002444617958
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.13680095896861766,
+    "sharpe": 0.8592639320335935,
+    "max_dd": -0.2494501239485516
+   },
+   "cost3": {
+    "cagr": 0.11618476296759273,
+    "sharpe": 0.747627638650408,
+    "max_dd": -0.2649494563499293
+   },
+   "late": {
+    "cagr": 0.11321176311071546,
+    "sharpe": 0.7233066316532264,
+    "max_dd": -0.2245012317221201
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "none"
+   },
+   "2017": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2018": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2019": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2020": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2021": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2022": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2023": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2024": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2025": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   },
+   "2026": {
+    "settings": {
+     "tv": 0.2
+    },
+    "overlay": "trend200"
+   }
+  },
+  "current": {
+   "settings": {
+    "tv": 0.2
+   },
+   "overlay": "trend200"
+  },
+  "overlay_years": {
+   "trend200": 10,
+   "none": 1
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Low-volatility regime": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.27350485449534423,
+    "sharpe": 0.74292908647708,
+    "max_dd": -0.745498951857205
+   },
+   "cost3": {
+    "cagr": 0.23293695360165434,
+    "sharpe": 0.6773473772064049,
+    "max_dd": -0.7530366580630896
+   },
+   "late": {
+    "cagr": 0.3163860267198413,
+    "sharpe": 0.8071559903946557,
+    "max_dd": -0.729481582985519
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.2401313199914339,
+    "sharpe": 0.8683414969453718,
+    "max_dd": -0.4793464921412208
+   },
+   "cost3": {
+    "cagr": 0.20347212618484045,
+    "sharpe": 0.7671264588173949,
+    "max_dd": -0.5033344101404255
+   },
+   "late": {
+    "cagr": 0.18905846585093689,
+    "sharpe": 0.720600521722168,
+    "max_dd": -0.41870640357775957
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "mult": 1.5,
+     "n": 60
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "mult": 1.5,
+    "n": 60
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Day-of-week": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.1856665391455583,
+    "sharpe": 0.5872129979559912,
+    "max_dd": -0.8186952221434085
+   },
+   "cost3": {
+    "cagr": -0.13337593008243476,
+    "sharpe": 0.045512388022642195,
+    "max_dd": -0.9563104316137949
+   },
+   "late": {
+    "cagr": -0.004147502658392477,
+    "sharpe": 0.26871961453488513,
+    "max_dd": -0.8007052961963197
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.11761653292444607,
+    "sharpe": 0.5216036778730468,
+    "max_dd": -0.4964532897987257
+   },
+   "cost3": {
+    "cagr": -0.05061384056420948,
+    "sharpe": -0.025399305729812572,
+    "max_dd": -0.7632568721543985
+   },
+   "late": {
+    "cagr": 0.032527542327182024,
+    "sharpe": 0.2538958399632202,
+    "max_dd": -0.511141876980735
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "days": "weekdays"
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "days": "no_sunday"
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "days": "no_sunday"
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 11
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Halving cycle": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.48816125060239157,
+    "sharpe": 1.101455119576771,
+    "max_dd": -0.6144650700582444
+   },
+   "cost3": {
+    "cagr": 0.48585511606062837,
+    "sharpe": 1.0979707804557122,
+    "max_dd": -0.6144650700582441
+   },
+   "late": {
+    "cagr": 0.46956689424120857,
+    "sharpe": 1.0759098807117742,
+    "max_dd": -0.614465070058245
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.1485218932612895,
+    "sharpe": 0.6603811853759229,
+    "max_dd": -0.4635421367698219
+   },
+   "cost3": {
+    "cagr": 0.12711162242810903,
+    "sharpe": 0.5884519615132009,
+    "max_dd": -0.4713350556207172
+   },
+   "late": {
+    "cagr": 0.14521096116278231,
+    "sharpe": 0.6434673124021656,
+    "max_dd": -0.47651813632691054
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "after": 365,
+     "before": 90
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "after": 365,
+     "before": 90
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "after": 540,
+     "before": 180
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "after": 365,
+     "before": 180
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "after": 540,
+     "before": 365
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "after": 540,
+    "before": 365
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "vol40": 6,
+   "both": 5
+  },
+  "oos_end": "2026-12-02"
+ },
+ "Turn of the month": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.326169288845672,
+    "sharpe": 0.8332512012244582,
+    "max_dd": -0.555659248559428
+   },
+   "cost3": {
+    "cagr": 0.23372057500047294,
+    "sharpe": 0.6792779093140118,
+    "max_dd": -0.6218799183396072
+   },
+   "late": {
+    "cagr": 0.3846937750185191,
+    "sharpe": 0.92194832097455,
+    "max_dd": -0.577033163386593
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.058283169958005976,
+    "sharpe": 0.3368387110890816,
+    "max_dd": -0.592687568456413
+   },
+   "cost3": {
+    "cagr": -0.005688775568657434,
+    "sharpe": 0.14306268898725757,
+    "max_dd": -0.6761598148807169
+   },
+   "late": {
+    "cagr": 0.10784273436401826,
+    "sharpe": 0.47571731028728764,
+    "max_dd": -0.49663388425546806
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "none"
+   },
+   "2017": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "none"
+   },
+   "2024": {
+    "settings": {
+     "k": 7
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "none"
+   },
+   "2026": {
+    "settings": {
+     "k": 10
+    },
+    "overlay": "none"
+   }
+  },
+  "current": {
+   "settings": {
+    "k": 10
+   },
+   "overlay": "none"
+  },
+  "overlay_years": {
+   "vol40": 5,
+   "none": 4,
+   "both": 2
+  },
+  "oos_end": "2026-12-02"
+ },
+ "MVRV valuation bands": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.6109102466151957,
+    "sharpe": 1.1812285283588733,
+    "max_dd": -0.6144650700582448
+   },
+   "cost3": {
+    "cagr": 0.6096473467406021,
+    "sharpe": 1.1797895723642242,
+    "max_dd": -0.6144650700582448
+   },
+   "late": {
+    "cagr": 0.6281630034965373,
+    "sharpe": 1.2009389815293674,
+    "max_dd": -0.6144650700582448
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.17501056715696683,
+    "sharpe": 0.6158546495454482,
+    "max_dd": -0.7427198329946563
+   },
+   "cost3": {
+    "cagr": 0.14290281877384925,
+    "sharpe": 0.5424466218609794,
+    "max_dd": -0.7587785808114831
+   },
+   "late": {
+    "cagr": 0.16133166943307353,
+    "sharpe": 0.5818241292116023,
+    "max_dd": -0.7232860252569955
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "hi": 4.0,
+     "lo": 0.8
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "hi": 3.5,
+     "lo": 0.8
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "hi": 3.5,
+     "lo": 0.8
+    },
+    "overlay": "vol40"
+   },
+   "2025": {
+    "settings": {
+     "hi": 3.5,
+     "lo": 0.8
+    },
+    "overlay": "vol40"
+   },
+   "2026": {
+    "settings": {
+     "hi": 3.5,
+     "lo": 0.8
+    },
+    "overlay": "vol40"
+   }
+  },
+  "current": {
+   "settings": {
+    "hi": 3.5,
+    "lo": 0.8
+   },
+   "overlay": "vol40"
+  },
+  "overlay_years": {
+   "both": 7,
+   "vol40": 4
+  },
+  "oos_end": "2026-05-23"
+ },
+ "Active-address momentum": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.3699419821507839,
+    "sharpe": 0.9040677733511132,
+    "max_dd": -0.663276518653842
+   },
+   "cost3": {
+    "cagr": 0.31475362938203655,
+    "sharpe": 0.8172620153430689,
+    "max_dd": -0.6752322061363332
+   },
+   "late": {
+    "cagr": 0.3340903212952573,
+    "sharpe": 0.8498725339156906,
+    "max_dd": -0.6867409112870828
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.19742249249099508,
+    "sharpe": 0.84171004499983,
+    "max_dd": -0.33619519883184945
+   },
+   "cost3": {
+    "cagr": 0.15866251457626324,
+    "sharpe": 0.7096444473917874,
+    "max_dd": -0.35772162932239593
+   },
+   "late": {
+    "cagr": 0.1624439385702492,
+    "sharpe": 0.7148443656512443,
+    "max_dd": -0.33522034340554263
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "fast": 30,
+     "slow": 90
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "fast": 30,
+    "slow": 90
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 11
+  },
+  "oos_end": "2026-05-23"
+ },
+ "Hash-rate ribbon": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.4406152134578263,
+    "sharpe": 0.9409006903676121,
+    "max_dd": -0.7939497596579541
+   },
+   "cost3": {
+    "cagr": 0.3724857328367486,
+    "sharpe": 0.8532225140726754,
+    "max_dd": -0.8072269124032675
+   },
+   "late": {
+    "cagr": 0.4659614054461261,
+    "sharpe": 0.9714791149066314,
+    "max_dd": -0.8076766972760686
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.17344507514414098,
+    "sharpe": 0.5853862772047616,
+    "max_dd": -0.773905933948458
+   },
+   "cost3": {
+    "cagr": 0.12042662186451514,
+    "sharpe": 0.48014738349382435,
+    "max_dd": -0.7918992416488084
+   },
+   "late": {
+    "cagr": 0.16760314401434195,
+    "sharpe": 0.5744072435534716,
+    "max_dd": -0.7746282168344555
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "fast": 7,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   },
+   "2017": {
+    "settings": {
+     "fast": 7,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "fast": 7,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "fast": 7,
+     "slow": 30
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "fast": 14,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "fast": 14,
+     "slow": 60
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "fast": 14,
+     "slow": 60
+    },
+    "overlay": "none"
+   },
+   "2023": {
+    "settings": {
+     "fast": 30,
+     "slow": 60
+    },
+    "overlay": "none"
+   },
+   "2024": {
+    "settings": {
+     "fast": 30,
+     "slow": 60
+    },
+    "overlay": "none"
+   },
+   "2025": {
+    "settings": {
+     "fast": 30,
+     "slow": 60
+    },
+    "overlay": "none"
+   },
+   "2026": {
+    "settings": {
+     "fast": 14,
+     "slow": 60
+    },
+    "overlay": "none"
+   }
+  },
+  "current": {
+   "settings": {
+    "fast": 14,
+    "slow": 60
+   },
+   "overlay": "none"
+  },
+  "overlay_years": {
+   "vol40": 6,
+   "none": 5
+  },
+  "oos_end": "2026-05-23"
+ },
+ "Exchange net flows": {
+  "upgraded": false,
+  "original": {
+   "base": {
+    "cagr": 0.26772758898382976,
+    "sharpe": 0.8175930543705118,
+    "max_dd": -0.6469519285687679
+   },
+   "cost3": {
+    "cagr": 0.22880298094732376,
+    "sharpe": 0.7349759178088145,
+    "max_dd": -0.6658563370630065
+   },
+   "late": {
+    "cagr": 0.29462350059494913,
+    "sharpe": 0.8762735212867775,
+    "max_dd": -0.6647158799256561
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.1908623531077387,
+    "sharpe": 0.7918087409000885,
+    "max_dd": -0.5282327440218209
+   },
+   "cost3": {
+    "cagr": 0.1470011321834559,
+    "sharpe": 0.6501445416183693,
+    "max_dd": -0.5569707154186907
+   },
+   "late": {
+    "cagr": 0.1655148680779308,
+    "sharpe": 0.7078289545299868,
+    "max_dd": -0.5638970825384433
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "both"
+   },
+   "2018": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "both"
+   },
+   "2019": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "vol40"
+   },
+   "2020": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "vol40"
+   },
+   "2021": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "vol40"
+   },
+   "2022": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "vol40"
+   },
+   "2023": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "n": 90
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "n": 14
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "n": 14
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 7,
+   "vol40": 4
+  },
+  "oos_end": "2026-05-23"
+ },
+ "ETH-BTC rotation": {
+  "upgraded": true,
+  "original": {
+   "base": {
+    "cagr": 0.40323589291847606,
+    "sharpe": 0.8396361813794632,
+    "max_dd": -0.7286242858368059
+   },
+   "cost3": {
+    "cagr": 0.15571736154651195,
+    "sharpe": 0.5665191946164497,
+    "max_dd": -0.8371388167527802
+   },
+   "late": {
+    "cagr": 0.40868157319860177,
+    "sharpe": 0.8441782390253091,
+    "max_dd": -0.6861789195658812
+   }
+  },
+  "smart": {
+   "base": {
+    "cagr": 0.35820152040040476,
+    "sharpe": 1.1241537478004002,
+    "max_dd": -0.3456047861728839
+   },
+   "cost3": {
+    "cagr": 0.19183112635455912,
+    "sharpe": 0.708584393617703,
+    "max_dd": -0.45602486550922006
+   },
+   "late": {
+    "cagr": 0.262615137617769,
+    "sharpe": 0.8907326966894032,
+    "max_dd": -0.40204608395969543
+   }
+  },
+  "picks": {
+   "2016": {
+    "settings": {
+     "lookback": 90
+    },
+    "overlay": "both"
+   },
+   "2017": {
+    "settings": {
+     "lookback": 90
+    },
+    "overlay": "vol40"
+   },
+   "2018": {
+    "settings": {
+     "lookback": 90
+    },
+    "overlay": "vol40"
+   },
+   "2019": {
+    "settings": {
+     "lookback": 30
+    },
+    "overlay": "both"
+   },
+   "2020": {
+    "settings": {
+     "lookback": 30
+    },
+    "overlay": "both"
+   },
+   "2021": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   },
+   "2022": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   },
+   "2023": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   },
+   "2024": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   },
+   "2025": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   },
+   "2026": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   }
+  },
+  "current": {
+   "settings": {
+    "lookback": 14
+   },
+   "overlay": "both"
+  },
+  "overlay_years": {
+   "both": 9,
+   "vol40": 2
+  },
+  "oos_end": "2026-12-02"
+ },
+ "_twin": {
+  "base": {
+   "cagr": 0.4434394445973826,
+   "sharpe": 1.4108062055532826,
+   "max_dd": -0.36515421829305916
+  },
+  "cost3": {
+   "cagr": 0.3416516663305138,
+   "sharpe": 1.1553317132869199,
+   "max_dd": -0.41108031860333716
+  },
+  "late": {
+   "cagr": 0.37306165827604376,
+   "sharpe": 1.2281239426170256,
+   "max_dd": -0.4412025067714601
+  }
+ },
+ "_hold": {
+  "base": {
+   "cagr": 0.4184089422668251,
+   "sharpe": 0.8837178179276541,
+   "max_dd": -0.7666881595913877
+  }
+ }
+}

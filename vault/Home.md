@@ -14,6 +14,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[How the bot learns]] and [[Limits]]: the rules
 - [[Controls]]: pause switch
 
+- [[Trade database]]: 1.24 million simulated trades from all 20 agents on 31 coins since 2010, and [[Smarter agents]]: what they learned from it
 - [[Agent leaderboard]]: all 20 tested methods running as paper-trading agents
 - [[Concepts]], [[Market events]], [[Lessons learned]]: the brain's building blocks
 
@@ -26,6 +27,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]]
 - `Reviews/` decisions, newest last
 - `Ideas/` your inbox
+- `Database/` the trade database summary, the smarter-agents results and a sortable agents table (Agents.base)
 - `Agents/` one memory note per agent, written by the bot
 - `Concepts/`, `Events/`, `Lessons/` small linked notes
 - `Templates/` Idea and Review templates

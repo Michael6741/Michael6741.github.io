@@ -2,11 +2,14 @@
 type: agent
 family: "Calendar"
 signal: "in"
-paper_value: 9985.0
-paper_return: -0.0015
+paper_value: 9989.52
+paper_return: -0.0010
 last_365d_return: -0.3945
 tests_passed: 4
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 47804
+db_win_rate: 0.476
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, calendar, in]
 ---
 # Turn of the month agent
@@ -17,8 +20,20 @@ tags: [agent, calendar, in]
 
 ## Right now (2026-12-02 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,985.00 from $10,000 (-0.1%) since 2026-12-03
+- Paper account: $9,989.52 from $10,000 (-0.1%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -39.5%, worst drop -43.2%, invested 66% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +32.6%/yr, Sharpe 0.83, worst drop -55.6%
+- Self-tuning, 2019 on: +5.8%/yr, Sharpe 0.34, worst drop -59.3%
+
+## What the [[Trade database]] says
+- 47,804 simulated trades across all its settings and coins; 48% made money, median trade -0.4%
+- Won 60% of trades started in a [[Bull market]] vs 35% in a [[Bear market]]
+- Calm markets 50% vs wild markets 49% ([[Volatility]])
+- Far above the [[50-day moving average]] 54% vs far below 48%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"k": 10}` with no add-on, average +3.4%, 46% won, 3102 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

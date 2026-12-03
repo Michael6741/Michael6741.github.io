@@ -30,6 +30,14 @@ Memory can pause the bot (`vault/Rules/Controls.md`, `paused: true`) and raise f
 the strategy; changes go through a tested review (`vault/Rules/How the bot learns.md`).
 Open it on a Mac: see `vault/Setup on your Mac.md`.
 
+## Trade database and smarter agents
+`python3 bot/tradedb.py` (needs pyarrow, about a minute on 4 cores) replays all 20 agents with every
+setting in `agents.GRIDS` and four add-ons on 31 coins (`data/history/`) and saves every simulated trade
+to `data/tradedb/*.parquet` (about 1.24 million rows). It then tests a self-tuning version of each agent
+(re-picks settings + add-on every January from earlier data only) against the original from 2019 on,
+with triple costs and one-day-late stress tests, and keeps the upgrade only if it wins
+(`results/agent_upgrades.json`). Upgraded agents re-tune themselves on the runner each January.
+
 ## The 20 agents
 `bot/agents.py` runs every method from the strategy shootout as its own $10,000 paper account, using the
 settings the shootout picked on 2011-2018 data. Each hourly run updates their signals and accounts

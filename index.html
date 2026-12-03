@@ -309,10 +309,10 @@ load(); setInterval(load, 5*60e3);
  const row = (n, a, bot) => { const v = a.votes_365 || {};
   return `<tr${bot?' style="font-weight:600"':''}><td>${esc(n)}${bot?' (the bot)':''}</td><td>${esc(bot ? (Object.values(a.target||{}).some(x=>x>0)?'Invested':'In cash') : sig[a.signal])}</td>
    <td>${v.votes ? `${v.wins} of ${v.votes}` : '–'}</td><td>${v.votes ? Math.round(v.win_rate*100)+'%' : '–'}</td>
-   <td class="${cls(a.last365?.return)}">${pct(a.last365?.return)}</td><td>${bot ? '–' : (a.research?.passes ?? '?') + '/6'}</td></tr>`; };
+   <td class="${cls(a.last365?.return)}">${pct(a.last365?.return)}</td><td>${bot ? '–' : (a.research?.passes ?? '?') + '/6'}</td><td>${bot ? '–' : a.smart ? 'Self-tuning' : '–'}</td></tr>`; };
  fetch('data/agents.json?t=' + Date.now()).then(r => r.ok ? r.json() : Promise.reject()).then(D => {
   const A = Object.entries(D.agents).sort((x,y) => (y[1].last365?.return ?? 0) - (x[1].last365?.return ?? 0));
-  document.getElementById('agTable').innerHTML = `<table><tr><th>Agent</th><th>Now</th><th>Votes that made money</th><th>Win rate</th><th>Last 365 days</th><th>Tests passed</th></tr>${row('Twin Trend', D.bot, true)}${A.map(([n,a]) => row(n, a, false)).join('')}</table>`;
+  document.getElementById('agTable').innerHTML = `<table><tr><th>Agent</th><th>Now</th><th>Votes that made money</th><th>Win rate</th><th>Last 365 days</th><th>Tests passed</th><th>Smarter</th></tr>${row('Twin Trend', D.bot, true)}${A.map(([n,a]) => row(n, a, false)).join('')}</table>`;
  }).catch(() => {});
 }
 </script>

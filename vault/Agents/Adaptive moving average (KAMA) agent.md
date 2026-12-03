@@ -6,7 +6,10 @@ paper_value: 10000.0
 paper_return: 0.0000
 last_365d_return: -0.1834
 tests_passed: 2
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 128928
+db_win_rate: 0.223
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, trend, out]
 ---
 # Adaptive moving average (KAMA) agent
@@ -19,6 +22,18 @@ tags: [agent, trend, out]
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -18.3%, worst drop -24.3%, invested 40% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +28.5%/yr, Sharpe 0.82, worst drop -63.0%
+- Self-tuning, 2019 on: +23.6%/yr, Sharpe 0.87, worst drop -49.4%
+
+## What the [[Trade database]] says
+- 128,928 simulated trades across all its settings and coins; 22% made money, median trade -2.1%
+- Won 32% of trades started in a [[Bull market]] vs 10% in a [[Bear market]]
+- Calm markets 29% vs wild markets 21% ([[Volatility]])
+- Far above the [[50-day moving average]] 24% vs far below 18%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"er_n": 40, "slow": 100}` with no add-on, average +4.1%, 19% won, 2877 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

@@ -1,0 +1,34 @@
+filters:
+  and:
+    - file.inFolder("Agents")
+    - file.hasTag("agent")
+views:
+  - type: table
+    name: All agents
+    order:
+      - file.name
+      - family
+      - smart
+      - signal
+      - db_trades
+      - db_win_rate
+      - last_365d_return
+      - paper_return
+      - tests_passed
+properties:
+  note.family:
+    displayName: Family
+  note.smart:
+    displayName: Self-tuning
+  note.signal:
+    displayName: Now
+  note.db_trades:
+    displayName: Trades in database
+  note.db_win_rate:
+    displayName: Database win rate
+  note.last_365d_return:
+    displayName: Last 365 days
+  note.paper_return:
+    displayName: Paper since start
+  note.tests_passed:
+    displayName: Tests passed

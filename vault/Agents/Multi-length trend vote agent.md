@@ -6,7 +6,10 @@ paper_value: 10000.0
 paper_return: 0.0000
 last_365d_return: 0.0045
 tests_passed: 5
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 100596
+db_win_rate: 0.146
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, trend, out]
 ---
 # Multi-length trend vote agent
@@ -19,6 +22,18 @@ tags: [agent, trend, out]
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +0.5%, worst drop -17.1%, invested 62% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +36.8%/yr, Sharpe 0.99, worst drop -61.3%
+- Self-tuning, 2019 on: +28.5%/yr, Sharpe 1.03, worst drop -47.6%
+
+## What the [[Trade database]] says
+- 100,596 simulated trades across all its settings and coins; 15% made money, median trade -1.2%
+- Won 27% of trades started in a [[Bull market]] vs 6% in a [[Bear market]]
+- Calm markets 22% vs wild markets 14% ([[Volatility]])
+- Far above the [[50-day moving average]] 20% vs far below 11%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"lengths": [20, 50, 100]}` with only above the 200-day average, average +3.5%, 15% won, 1742 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
