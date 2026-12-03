@@ -1,0 +1,707 @@
+{
+ "_twin": {
+  "base": {
+   "cagr": 0.4434394445973826,
+   "sharpe": 1.4108062055532826,
+   "max_dd": -0.36515421829305916
+  },
+  "cost3": {
+   "cagr": 0.3416516663305138,
+   "sharpe": 1.1553317132869199,
+   "max_dd": -0.41108031860333716
+  },
+  "late": {
+   "cagr": 0.37306165827604376,
+   "sharpe": 1.2281239426170256,
+   "max_dd": -0.4412025067714601
+  }
+ },
+ "_hold": {
+  "base": {
+   "cagr": 0.4184089422668251,
+   "sharpe": 0.8837178179276541,
+   "max_dd": -0.7666881595913877
+  },
+  "cost3": {
+   "cagr": 0.4184089422668251,
+   "sharpe": 0.8837178179276541,
+   "max_dd": -0.7666881595913877
+  },
+  "late": {
+   "cagr": 0.4184089422668251,
+   "sharpe": 0.8837178179276541,
+   "max_dd": -0.7666881595913877
+  }
+ },
+ "agents": {
+  "Team vote": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.30194057818196285,
+     "sharpe": 0.9539969435430927,
+     "max_dd": -0.4539736261185102
+    },
+    "cost3": {
+     "cagr": 0.22071511711132596,
+     "sharpe": 0.7606651707694176,
+     "max_dd": -0.49958236929726285
+    },
+    "late": {
+     "cagr": 0.2669025653375279,
+     "sharpe": 0.8748807882923944,
+     "max_dd": -0.5283382705603465
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "now": {
+    "Time-series momentum": 0.315,
+    "Moving-average filter": 0.271,
+    "MACD": 0.153,
+    "Buy after deep crashes": 0.113,
+    "Moving-average crossover": 0.107,
+    "Multi-length trend vote": 0.041
+   }
+  },
+  "Team vote + Twin Trend": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.3199489094362773,
+     "sharpe": 1.0199628007045989,
+     "max_dd": -0.4327625688176304
+    },
+    "cost3": {
+     "cagr": 0.23840947765960419,
+     "sharpe": 0.8213842562709817,
+     "max_dd": -0.4764578772011835
+    },
+    "late": {
+     "cagr": 0.2825768861051039,
+     "sharpe": 0.9328949060514719,
+     "max_dd": -0.48516365462236033
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "variant": true
+  },
+  "Market mood switch": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.3406486043138255,
+     "sharpe": 1.0272982783143365,
+     "max_dd": -0.4897943755719202
+    },
+    "cost3": {
+     "cagr": 0.24666387773486131,
+     "sharpe": 0.812106419151527,
+     "max_dd": -0.5286667764392705
+    },
+    "late": {
+     "cagr": 0.30224723254569175,
+     "sharpe": 0.9447499445723916,
+     "max_dd": -0.5506117934732071
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "picks": {
+    "2016": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Moving-average crossover",
+      "Time-series momentum"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2017": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "Volatility targeting"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Moving-average crossover",
+      "Time-series momentum"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2018": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "Volatility targeting"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Moving-average crossover",
+      "Time-series momentum"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2019": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2020": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Donchian breakout",
+      "Multi-length trend vote"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2021": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Volatility targeting",
+      "Donchian breakout"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Donchian breakout",
+      "Multi-length trend vote"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2022": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "MACD",
+      "Donchian breakout"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Donchian breakout",
+      "Multi-length trend vote"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2023": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "MACD",
+      "Donchian breakout"
+     ],
+     "bear": [
+      "Halving cycle",
+      "MACD",
+      "Donchian breakout"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Moving-average crossover"
+     ]
+    },
+    "2024": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "bear": [
+      "Halving cycle",
+      "MACD",
+      "Donchian breakout"
+     ],
+     "sideways": [
+      "Donchian breakout",
+      "Time-series momentum",
+      "Volatility targeting"
+     ]
+    },
+    "2025": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Moving-average crossover",
+      "MACD"
+     ],
+     "sideways": [
+      "Time-series momentum",
+      "Donchian breakout",
+      "Volatility targeting"
+     ]
+    },
+    "2026": {
+     "bull": [
+      "Adaptive moving average (KAMA)",
+      "Donchian breakout",
+      "MACD"
+     ],
+     "bear": [
+      "Halving cycle",
+      "Moving-average crossover",
+      "Donchian breakout"
+     ],
+     "sideways": [
+      "Time-series momentum",
+      "Donchian breakout",
+      "Volatility targeting"
+     ]
+    }
+   },
+   "mood_now": "bear",
+   "mood_days": {
+    "bull": 1496,
+    "bear": 822,
+    "sideways": 575
+   }
+  },
+  "Conviction sizing": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.31518070749685045,
+     "sharpe": 1.1859237349473486,
+     "max_dd": -0.35262424984726815
+    },
+    "cost3": {
+     "cagr": 0.21942044028293983,
+     "sharpe": 0.8921647098907819,
+     "max_dd": -0.3986448167347555
+    },
+    "late": {
+     "cagr": 0.28840399925006777,
+     "sharpe": 1.0931984950798956,
+     "max_dd": -0.42062759934683835
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "agree_now": {
+    "BTC": 0.143,
+    "ETH": 0.143
+   }
+  },
+  "Funding-rate guard": {
+   "online": true,
+   "oos_start": "2020-04-29",
+   "score": {
+    "base": {
+     "cagr": 0.4160717898301074,
+     "sharpe": 1.1442589769780107,
+     "max_dd": -0.577153089649981
+    },
+    "cost3": {
+     "cagr": 0.30160796244513244,
+     "sharpe": 0.9056689371377912,
+     "max_dd": -0.6075565711650445
+    },
+    "late": {
+     "cagr": 0.44732826769606215,
+     "sharpe": 1.2097900024730974,
+     "max_dd": -0.5935532536421373
+    }
+   },
+   "twin": {
+    "base": {
+     "cagr": 0.41583378736582,
+     "sharpe": 1.3642459200540902,
+     "max_dd": -0.3651542182930586
+    },
+    "cost3": {
+     "cagr": 0.31095568925838823,
+     "sharpe": 1.0904883621243726,
+     "max_dd": -0.41108031860333716
+    },
+    "late": {
+     "cagr": 0.34793331956890006,
+     "sharpe": 1.1776910734718213,
+     "max_dd": -0.4412025067714601
+    }
+   },
+   "beats_twin": false,
+   "data_from": "2019-04-30"
+  },
+  "Fear & Greed contrarian": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.09449317315235684,
+     "sharpe": 0.4333034013217171,
+     "max_dd": -0.6897870747852256
+    },
+    "cost3": {
+     "cagr": 0.09118073435753526,
+     "sharpe": 0.4270194297398375,
+     "max_dd": -0.6900516494794576
+    },
+    "late": {
+     "cagr": 0.11548695771703321,
+     "sharpe": 0.47263125327574296,
+     "max_dd": -0.6897870747852257
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "data_from": "2018-02-01"
+  },
+  "Fear & Greed trend": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.40860586855526426,
+     "sharpe": 1.0851138067733785,
+     "max_dd": -0.5771530896499807
+    },
+    "cost3": {
+     "cagr": 0.32219293797869364,
+     "sharpe": 0.9152905459755751,
+     "max_dd": -0.6075565711650442
+    },
+    "late": {
+     "cagr": 0.39158934612880203,
+     "sharpe": 1.0416009639642279,
+     "max_dd": -0.5935532536421366
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "data_from": "2018-02-01"
+  },
+  "Twin Trend + funding guard": {
+   "online": true,
+   "oos_start": "2020-04-29",
+   "score": {
+    "base": {
+     "cagr": 0.32649732008395205,
+     "sharpe": 1.2176816245603346,
+     "max_dd": -0.36515421829305983
+    },
+    "cost3": {
+     "cagr": 0.216451595263361,
+     "sharpe": 0.8811585602699237,
+     "max_dd": -0.4156632914910573
+    },
+    "late": {
+     "cagr": 0.2754431253489218,
+     "sharpe": 1.058806111529112,
+     "max_dd": -0.44120250677146033
+    }
+   },
+   "twin": {
+    "base": {
+     "cagr": 0.41583378736582,
+     "sharpe": 1.3642459200540902,
+     "max_dd": -0.3651542182930586
+    },
+    "cost3": {
+     "cagr": 0.31095568925838823,
+     "sharpe": 1.0904883621243726,
+     "max_dd": -0.41108031860333716
+    },
+    "late": {
+     "cagr": 0.34793331956890006,
+     "sharpe": 1.1776910734718213,
+     "max_dd": -0.4412025067714601
+    }
+   },
+   "beats_twin": false,
+   "variant": true
+  },
+  "Twin Trend + greed guard": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.35563397895635673,
+     "sharpe": 1.2521351567831551,
+     "max_dd": -0.36515421829305894
+    },
+    "cost3": {
+     "cagr": 0.2596066832104158,
+     "sharpe": 0.9798034006358914,
+     "max_dd": -0.41108031860333716
+    },
+    "late": {
+     "cagr": 0.2966584645779522,
+     "sharpe": 1.076732660685117,
+     "max_dd": -0.44120250677145967
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "variant": true
+  },
+  "Twin Trend + conviction": {
+   "online": true,
+   "oos_start": "2019-01-01",
+   "score": {
+    "base": {
+     "cagr": 0.4120535193888153,
+     "sharpe": 1.4449571597520552,
+     "max_dd": -0.31567069124994573
+    },
+    "cost3": {
+     "cagr": 0.3123379580465786,
+     "sharpe": 1.1631170450163426,
+     "max_dd": -0.36041667814095724
+    },
+    "late": {
+     "cagr": 0.3360426611282661,
+     "sharpe": 1.2218419946732426,
+     "max_dd": -0.40400951678444685
+    }
+   },
+   "twin": null,
+   "beats_twin": false,
+   "variant": true
+  }
+ },
+ "sources": {
+  "fear_greed": {
+   "rows": 3224,
+   "first": "2018-02-01",
+   "last": "2026-12-03",
+   "note": ""
+  },
+  "funding_deribit_BTC-PERPETUAL": {
+   "rows": 2775,
+   "first": "2019-04-30",
+   "last": "2026-12-03",
+   "note": ""
+  },
+  "funding_deribit_ETH-PERPETUAL": {
+   "rows": 2775,
+   "first": "2019-04-30",
+   "last": "2026-12-03",
+   "note": ""
+  },
+  "funding_kraken_BTC": {
+   "rows": 366,
+   "first": "2025-12-03",
+   "last": "2026-12-03",
+   "note": ""
+  },
+  "funding_kraken_ETH": {
+   "rows": 366,
+   "first": "2025-12-03",
+   "last": "2026-12-03",
+   "note": ""
+  },
+  "binance_BTC": {
+   "error": "451 Client Error:  for url: https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1567296000000&limit=1000"
+  },
+  "binance_ETH": {
+   "error": "451 Client Error:  for url: https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1567296000000&limit=1000"
+  },
+  "coinmetrics_CapMVRVCur": {
+   "rows": 5982,
+   "first": "2010-07-18",
+   "last": "2026-12-02",
+   "note": ""
+  },
+  "coinmetrics_AdrActCnt": {
+   "rows": 5999,
+   "first": "2010-07-01",
+   "last": "2026-12-02",
+   "note": ""
+  },
+  "coinmetrics_HashRate": {
+   "rows": 5999,
+   "first": "2010-07-01",
+   "last": "2026-12-02",
+   "note": ""
+  },
+  "coinmetrics_FlowInExUSD": {
+   "rows": 5702,
+   "first": "2011-04-24",
+   "last": "2026-12-02",
+   "note": ""
+  },
+  "coinmetrics_FlowOutExUSD": {
+   "rows": 5702,
+   "first": "2011-04-24",
+   "last": "2026-12-02",
+   "note": ""
+  },
+  "coinmetrics_SplyExNtv": {
+   "rows": 5702,
+   "first": "2011-04-24",
+   "last": "2026-12-02",
+   "note": ""
+  },
+  "coinbase_4h_BTC-USD": {
+   "rows": 21751,
+   "first": "2016-12-30",
+   "last": "2026-12-03",
+   "note": ""
+  },
+  "coinbase_4h_ETH-USD": {
+   "rows": 21751,
+   "first": "2016-12-30",
+   "last": "2026-12-03",
+   "note": ""
+  }
+ },
+ "four_hour": {
+  "first": "2018-01-01",
+  "last": "2026-12-03",
+  "tests": {
+   "Moving-average filter (20 days)": {
+    "daily": {
+     "cagr": 0.27177706180203187,
+     "sharpe": 0.7756014188312963,
+     "max_dd": -0.6826663117519667,
+     "trades_per_year": 40.31911629334152
+    },
+    "4h": {
+     "cagr": 0.40552979672733236,
+     "sharpe": 1.0235145897007942,
+     "max_dd": -0.5554231086918573,
+     "trades_per_year": 77.73027156958011
+    },
+    "4h_fast": {
+     "cagr": -0.03814144281872611,
+     "sharpe": 0.12069324521312597,
+     "max_dd": -0.8803563771062166,
+     "trades_per_year": 198.02178693806576
+    }
+   },
+   "Moving-average filter (50 days)": {
+    "daily": {
+     "cagr": 0.5842755392591825,
+     "sharpe": 1.2702098211709685,
+     "max_dd": -0.5925539690529578,
+     "trades_per_year": 18.815587603559376
+    },
+    "4h": {
+     "cagr": 0.5562821546759342,
+     "sharpe": 1.249736854271601,
+     "max_dd": -0.5188449440125025,
+     "trades_per_year": 42.33723725259551
+    },
+    "4h_fast": {
+     "cagr": 0.19864040224393498,
+     "sharpe": 0.6436886576835529,
+     "max_dd": -0.6001025355674584,
+     "trades_per_year": 107.52314222881398
+    }
+   },
+   "Time-series momentum (14 days)": {
+    "daily": {
+     "cagr": 0.49020606787972576,
+     "sharpe": 1.1417567065657526,
+     "max_dd": -0.5332800506255737,
+     "trades_per_year": 43.90303774163854
+    },
+    "4h": {
+     "cagr": 0.31056791631517977,
+     "sharpe": 0.8544027030842911,
+     "max_dd": -0.6043839478828469,
+     "trades_per_year": 103.71503094154349
+    },
+    "4h_fast": {
+     "cagr": -0.07485150298934762,
+     "sharpe": 0.025589533078020327,
+     "max_dd": -0.8830565133884629,
+     "trades_per_year": 221.5424743006188
+    }
+   },
+   "Donchian breakout (20/10 days)": {
+    "daily": {
+     "cagr": 0.3302533457142782,
+     "sharpe": 0.9333224945659704,
+     "max_dd": -0.563751759360688,
+     "trades_per_year": 17.023626879410863
+    },
+    "4h": {
+     "cagr": 0.3072852872457361,
+     "sharpe": 0.9028853750580516,
+     "max_dd": -0.6527424942506184,
+     "trades_per_year": 16.352477880632126
+    },
+    "4h_fast": {
+     "cagr": 0.22092475713610615,
+     "sharpe": 0.7350092478312944,
+     "max_dd": -0.5170044472187241,
+     "trades_per_year": 64.51388533728839
+    }
+   },
+   "MACD (12/26/9)": {
+    "daily": {
+     "cagr": 0.3133766444199697,
+     "sharpe": 0.8614518035340443,
+     "max_dd": -0.5402679065373888,
+     "trades_per_year": 26.767413316968398
+    },
+    "4h": {
+     "cagr": 0.3053639446196048,
+     "sharpe": 0.8546719906119997,
+     "max_dd": -0.644548175020489,
+     "trades_per_year": 25.648749552498337
+    },
+    "4h_fast": {
+     "cagr": 0.13447700262582885,
+     "sharpe": 0.5102122831494543,
+     "max_dd": -0.6983273884993589,
+     "trades_per_year": 114.01933207180483
+    }
+   }
+  }
+ },
+ "updated": "2026-12-03T16:55:30+00:00"
+}

@@ -18,5 +18,6 @@ What the research and the bot have taught so far. New lessons come from reviews 
 - [[Lesson - Simpler beat fancier]]
 - [[Lesson - Volatility sizing was the most useful add-on]]
 - [[Lesson - Self-tuning rarely beats good fixed settings]]
+- [[Lesson - Combining agents did not beat Twin Trend]]
 
 See also: [[Concepts]] · [[Trade memory]]

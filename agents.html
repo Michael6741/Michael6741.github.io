@@ -63,7 +63,7 @@ details ul{margin:0;padding-left:18px}
 <body>
 <section class="band"><div class="wrap">
  <div class="head">
-  <div><h1>The 20 agents</h1><p class="note" style="margin:6px 0 0">Every method from the strategy shootout runs as its own agent with a $10,000 paper account, making one decision a day at the 00:00 UTC close. The real bot still trades only Twin Trend; agents are a live experiment and a source of ideas.</p></div>
+  <div><h1>The agents</h1><p class="note" style="margin:6px 0 0">Every method from the strategy shootout runs as its own agent with a $10,000 paper account, making one decision a day at the 00:00 UTC close. Six newer agents combine the others (team vote, market mood, conviction) or read new data (futures funding rates, the Fear &amp; Greed index). The real bot still trades only Twin Trend; agents are a live experiment and a source of ideas.</p></div>
   <p class="note" style="margin:0"><a href="index.html">← Back to Twin Trend</a></p>
  </div>
  <div class="figs" id="figs"></div>
@@ -78,6 +78,14 @@ details ul{margin:0;padding-left:18px}
  <div class="legend" style="margin-bottom:14px"><span><i></i>Agent, last 365 days (simulated, after costs)</span><span><i class="b"></i>Twin Trend, same period</span></div>
  <div class="grid" id="grid"></div>
  <p class="note" style="margin-top:22px" id="foot"></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2 style="margin:0 0 6px">Did any of the new ideas beat Twin Trend?</h2>
+ <p class="note" style="margin:0 0 12px">Each idea was tested on 2019 onwards without peeking (it only used earlier data to choose), then stress-tested with triple trading costs and with every trade made a day late. To replace Twin Trend it must beat it by at least 0.10 Sharpe, have a worst drop no more than 5 points deeper, and still win both stress tests.</p>
+ <div id="lab"></div>
+ <h2 style="margin:28px 0 6px">The real paper account (Alpaca)</h2>
+ <div id="alpaca"><p class="note">Loading…</p></div>
 </div></section>
 
 <script>
@@ -106,7 +114,28 @@ const ABOUT = {
  'Volatility': 'Volatility: uses how wild the market is to decide how much to hold, not which way it will go.',
  'Calendar': 'Calendar: trades on dates (weekdays, month ends, halvings). Most calendar patterns turned out to be noise.',
  'On-chain': 'On-chain: reads data from the Bitcoin network itself. Needs a live data feed; sits in cash without one.',
- 'Cross-asset': 'Cross-asset: switches between BTC and ETH, whichever has been stronger.'};
+ 'Cross-asset': 'Cross-asset: switches between BTC and ETH, whichever has been stronger.',
+ 'Team': 'Team: does not read the market itself. It combines the other agents, choosing whom to follow using only their past results.',
+ 'New data': 'New data: adds a signal the original agents never had (futures funding rates or the Fear & Greed index). Sits in cash when the data feed is unreachable.'};
+const sh = x => x ? num(x.sharpe).toFixed(2) : 'n/a';
+function teamBlock(a){
+ const t = a.team; if (!t) return '';
+ let h = '';
+ const m = Object.entries(t.members||{});
+ if (t.mood) h += `<h4>Market mood today: ${esc(t.mood)}</h4>`;
+ if (m.length) h += `<h4>Following now</h4><ul>${m.map(([n,v]) => `<li>${esc(n)}${v !== 1 ? ` (${Math.round(v*100)}% say)` : ''}</li>`).join('')}</ul>`;
+ if (t.agree) h += `<h4>Trend agents agreeing now</h4><p style="margin:0">BTC ${Math.round(num(t.agree.BTC)*100)}%, ETH ${Math.round(num(t.agree.ETH)*100)}%</p>`;
+ if (t.fng_now != null) h += `<h4>Fear &amp; Greed now</h4><p style="margin:0">${t.fng_now} (data to ${esc(t.data_last)})</p>`;
+ if (t.funding_now != null) h += `<h4>BTC funding now</h4><p style="margin:0">${(t.funding_now*100).toFixed(4)}% per 8 hours (data to ${esc(t.data_last)})</p>`;
+ if (t.test) {
+  const tw = t.twin || D.twin_oos || {};
+  h += `<h4>Tested ${esc(t.oos_start||'2019')} on vs Twin Trend (Sharpe)</h4><table><tr><td></td><td>Agent</td><td>Twin Trend</td></tr>
+   <tr><td>Normal costs</td><td>${sh(t.test.base)}</td><td>${sh(tw.base)}</td></tr><tr><td>Triple costs</td><td>${sh(t.test.cost3)}</td><td>${sh(tw.cost3)}</td></tr>
+   <tr><td>A day late</td><td>${sh(t.test.late)}</td><td>${sh(tw.late)}</td></tr><tr><td>Worst drop</td><td>${pct(t.test.base?.max_dd,0)}</td><td>${pct(tw.base?.max_dd,0)}</td></tr></table>
+   <p style="margin:4px 0 0">${t.beats_twin ? '<b>Beat Twin Trend on every test.</b> It still needs a review before the bot would switch.' : 'Did not beat Twin Trend, so the bot does not use it.'}</p>`;
+ }
+ return h;
+}
 const TESTS = {'Beats holding on risk-adjusted return out of sample':'Beat holding 2019 to 2026 (not used for tuning)','Walk-forward (re-tuned each year on past data only) beats holding':'Walk-forward (re-tuned yearly on past data)','Most nearby settings also beat holding':'Nearby settings also work','Still beats holding with triple trading costs':'Survives triple trading costs','Timing beats random luck (p < 0.10)':'Timing beats random luck','Smaller worst drop than holding':'Smaller worst drop than holding'};
 function vbox(v){
  if (!v || !v.votes) return `<div class="votes"><b>–</b><span>${v && v.open ? `No finished votes in the last year; holding since ${esc(v.open.since)} (${pct(v.open.ret)})` : 'No votes in the last year'}</span></div>`;
@@ -137,13 +166,14 @@ function more(name, a, isBot){
  const lv = a.votes_live || {};
  return `<details><summary>More about this agent</summary>
   <p style="margin:8px 0 0">${esc(isBot ? 'The strategy the bot actually trades. Trend-following on BTC and ETH, sized by volatility.' : ABOUT[a.family]||'')}</p>
-  <h4>Settings</h4><p style="margin:0">${esc(set)}${isBot?'':' (picked on 2011 to 2018 data)'}</p>
+  <h4>Settings</h4><p style="margin:0">${esc(set)}${isBot||a.team?'':' (picked on 2011 to 2018 data)'}</p>
   <h4>Votes</h4><ul>
    <li>Since 2019: ${v19.votes ? `${v19.wins} of ${v19.votes} made money (${Math.round(v19.win_rate*100)}%)` : 'none finished'}${v19.avg_win!=null?`, average win ${pct(v19.avg_win)}`:''}${v19.avg_loss!=null?`, average loss ${pct(v19.avg_loss)}`:''}</li>
    <li>Live paper: ${lv.wins ?? 0} of ${lv.votes ?? 0} finished votes made money${lv.open ? `, one open since ${esc(lv.open.close)}` : ''}</li></ul>
   ${rec ? `<h4>Latest votes (last 365 days)</h4><table>${rec}</table>` : ''}
-  <h4>Research, 2019 to 2026</h4><p style="margin:0">${isBot ? `${pct(r.oos?.CAGR,0)}/yr, worst drop ${pct(r.oos?.MaxDD,0)}, Sharpe ${num(r.oos?.Sharpe).toFixed(2)}` : `${pct(r.oos_CAGR,0)}/yr, worst drop ${pct(r.oos_MaxDD,0)}, Sharpe ${num(r.oos_Sharpe).toFixed(2)}, about ${Math.round(num(r.trades_per_year))} trades a year`}</p>
-  ${tests}
+  ${a.team ? '' : `<h4>Research, 2019 to 2026</h4>`}<p style="margin:0">${a.team ? '' : isBot ? `${pct(r.oos?.CAGR,0)}/yr, worst drop ${pct(r.oos?.MaxDD,0)}, Sharpe ${num(r.oos?.Sharpe).toFixed(2)}` : `${pct(r.oos_CAGR,0)}/yr, worst drop ${pct(r.oos_MaxDD,0)}, Sharpe ${num(r.oos_Sharpe).toFixed(2)}, about ${Math.round(num(r.trades_per_year))} trades a year`}</p>
+  ${a.team ? '' : tests}
+  ${teamBlock(a)}
   ${dbBlock(a)}
   ${crash ? `<h4>In big crashes</h4><table><tr><td></td><td>Agent</td><td>Holding BTC</td></tr>${crash}</table>` : ''}
  </details>`;
@@ -163,8 +193,8 @@ function card(name, a, isBot){
    <div><span>Last 365 days (sim.)</span><b class="${cls(a.last365?.return)}">${pct(a.last365?.return)}</b></div>
    <div><span>Worst drop (365d)</span><b>${pct(a.last365?.max_dd)}</b></div>
    <div><span>Paper since start</span><b class="${cls(a.return)}">${esc(usd(a.value))}</b></div>
-   <div><span>${isBot ? '2019 to 2026 (research)' : 'Tests passed'}</span><b>${isBot ? pct(r.oos?.CAGR,0)+'/yr' : dots(r.passes)}</b></div>
-   ${isBot ? '' : `<div><span>2019 to 2026 (research)</span><b>${pct(r.oos_CAGR,0)}/yr</b></div><div><span>Invested (365d)</span><b>${pct(a.last365?.time_in,0).replace('+','')}</b></div>`}
+   <div><span>${isBot ? '2019 to 2026 (research)' : a.team ? 'Sharpe vs Twin Trend' : 'Tests passed'}</span><b>${isBot ? pct(r.oos?.CAGR,0)+'/yr' : a.team ? (a.team.test ? sh(a.team.test.base) + ' vs ' + sh((a.team.twin || D.twin_oos || {}).base) : 'no data yet') : dots(r.passes)}</b></div>
+   ${isBot ? '' : `<div><span>2019 to 2026 (${a.team ? 'tested' : 'research'})</span><b>${pct(a.team ? a.team.test?.base?.cagr : r.oos_CAGR,0)}/yr</b></div><div><span>Invested (365d)</span><b>${pct(a.last365?.time_in,0).replace('+','')}</b></div>`}
   </div>${more(name, a, isBot)}</article>`;
 }
 
@@ -191,9 +221,38 @@ function figs(){
   ['', pct(ba.last365?.return), `Best agent: ${bn}`],
   ['', D.db?.rows ? (D.db.rows/1e6).toFixed(2) + 'M' : 'n/a', `Simulated trades in the database, ${D.db?.coins?.length || 0} coins since ${(D.db?.first||'').slice(0,4)}`],
   ['', `${A.filter(a => a.smart).length} of ${A.length}`, 'Agents upgraded to self-tuning'],
+  ...(D.lab && D.lab.agents ? [['', `${Object.values(D.lab.agents).filter(x => x.beats_twin).length} of ${Object.values(D.lab.agents).filter(x => x.online).length}`, 'New ideas that beat Twin Trend in testing']] : []),
  ].map(([c,b,s]) => `<div class="fg ${c}"><b class="mono">${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
  const t = new Date(D.updated_utc);
  $('foot').innerHTML = `Updated ${esc(t.toLocaleString())}, decisions on the ${esc(D.close)} daily close. "Last 365 days" replays each agent's exact rules over the past year with 0.15% costs per trade, so it means something from day one; "paper since start" is the live record from when the agents started. Settings are the ones the shootout picked on 2011 to 2018 data. On-chain agents need a live data feed and sit in cash when none is reachable${D.onchain_online ? '' : ' (none is right now)'}. One year is a short test: an agent that tops this table has not earned a place in the bot until it passes a full review. Each agent's memory is in the <a href="https://github.com/Michael6741/michael6741.github.io/tree/main/vault/Agents">Obsidian vault</a>. Not financial advice.`;
+}
+
+function lab(){
+ const L = D.lab; if (!L || !L.agents) { $('lab').innerHTML = '<p class="note">Results appear after the next research run.</p>'; return; }
+ const tw = L._twin || {};
+ const row = (n, x, ref) => `<tr><td>${esc(n)}</td><td>${sh(x.base)}</td><td>${pct(x.base?.cagr,0)}</td><td>${pct(x.base?.max_dd,0)}</td><td>${sh(x.cost3)}</td><td>${sh(x.late)}</td><td>${ref}</td></tr>`;
+ let rows = row('Twin Trend (the bot)', tw, '–') + (L._hold ? row('Just holding BTC', L._hold, '–') : '');
+ for (const [n, a] of Object.entries(L.agents)) {
+  if (!a.online) { rows += `<tr><td>${esc(n)}</td><td colspan="6">no data reachable yet</td></tr>`; continue; }
+  rows += row(n + (a.oos_start && a.oos_start !== '2019-01-01' ? ` (from ${a.oos_start.slice(0,7)}; Twin Trend ${sh(a.twin?.base)} then)` : ''), a.score, a.beats_twin ? '<b class="pos">Yes</b>' : 'No');
+ }
+ let h = `<details open><summary>Results, 2019 to now</summary><table><tr><td></td><td>Sharpe</td><td>Per year</td><td>Worst drop</td><td>Triple costs</td><td>A day late</td><td>Beats Twin Trend?</td></tr>${rows}</table></details>`;
+ const F = L.four_hour;
+ if (F && F.tests) {
+  const r4 = Object.entries(F.tests).map(([n,x]) => `<tr><td>${esc(n)}</td><td>${sh(x.daily)}</td><td>${sh(x['4h'])}</td><td>${sh(x['4h_fast'])}</td><td>${Math.round(num(x.daily.trades_per_year))} / ${Math.round(num(x['4h'].trades_per_year))} / ${Math.round(num(x['4h_fast'].trades_per_year))}</td></tr>`).join('');
+  h += `<details open><summary>Daily vs 4-hour decisions (BTC, after 0.15% costs a side)</summary><p style="margin:8px 0 0">Same rules decided every 4 hours instead of once a day. "4-hour" keeps the same time span (a 20-day average becomes 120 bars); "4-hour fast" reacts four times quicker.</p><table><tr><td>Sharpe, 2019 on</td><td>Daily</td><td>4-hour</td><td>4-hour fast</td><td>Trades a year</td></tr>${r4}</table></details>`;
+ } else h += '<p class="note">The 4-hour test needs hourly price data, which was not reachable.</p>';
+ $('lab').innerHTML = h;
+}
+function alpaca(P){
+ if (!P || !P.runs) { $('alpaca').innerHTML = '<p class="note">No results from the Alpaca paper account yet.</p>'; return; }
+ const ord = (P.orders||[]).slice().reverse().slice(0,10).map(o => `<tr><td>${esc(o.close_day)}</td><td>${esc(o.side)} ${esc(o.coin)}</td><td>${esc(usd(o.usd))}</td><td>${esc(o.status||'')}</td></tr>`).join('');
+ $('alpaca').innerHTML = `<p class="note" style="margin:0 0 10px">A separate, private bot trades Twin Trend in an Alpaca <b>paper</b> (practice money) account, using real exchange prices and orders. These are its own numbers, copied after each run.</p>
+  <div class="figs"><div class="fg sig"><b class="mono">${esc(usd(P.equity))}</b><span>Account value (${esc(P.account || 'paper')})</span></div>
+  <div class="fg"><b class="mono ${cls(P.return)}">${pct(P.return)}</b><span>Since its first run (${esc((P.first_run||'').slice(0,10))})</span></div>
+  <div class="fg"><b class="mono">${P.order_count}</b><span>Orders sent</span></div>
+  <div class="fg"><b class="mono">${P.runs}</b><span>Runs, last ${esc(new Date(P.last_run).toLocaleString())}</span></div></div>
+  ${ord ? `<details open><summary>Latest orders</summary><table>${ord}</table></details>` : '<p class="note">No orders yet: Twin Trend has been in cash since the account started.</p>'}`;
 }
 
 $('sort').addEventListener('click', e => {
@@ -205,8 +264,9 @@ $('sort').addEventListener('click', e => {
 try { const k = localStorage.getItem('agentSort'); if (k) { key = k; document.querySelectorAll('#sort button').forEach(x => x.classList.toggle('on', x.dataset.k === k)); } } catch {}
 
 fetch('data/agents.json?t=' + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
- .then(j => { D = j; figs(); render(); })
+ .then(j => { D = j; figs(); render(); lab(); })
  .catch(() => { $('msg').hidden = false; $('msg').textContent = "The agents haven't reported yet. They start on the bot's next hourly run."; });
+fetch('data/alpaca.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(alpaca).catch(() => alpaca(null));
 }
 </script>
 </body>

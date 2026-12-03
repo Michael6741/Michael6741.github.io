@@ -398,6 +398,7 @@ def run(root, hist, px, close_day, research):
     dbf = root / "results" / "tradedb_summary.json"
     dbs = json.loads(dbf.read_text()).get("agents", {}) if dbf.exists() else {}
     year = pd.Timestamp(close_day).year
+    plan = []
     for name, (fn, kw, fam, rule) in AGENTS.items():
         st = state.setdefault(name, {"cash": START_CAPITAL, "units": {"BTC": 0.0, "ETH": 0.0}, "started": now,
                                      "last_decision_close": None, "flips": []})
@@ -422,10 +423,24 @@ def run(root, hist, px, close_day, research):
             w = overlay(w.reindex(close.index).fillna(0.0), close, smart["overlay"]) if w is not None else None
         else:
             w = fn(close, oc, **kw)
+        if smart:
+            rule = (f"{rule} Self-tuning: re-picks its settings every January from the trade database; this year "
+                    f"{json.dumps(smart['settings']).strip('{}').replace(chr(34), '')} with {OV.get(smart['overlay'], smart['overlay'])}.")
+        plan.append((name, fam, rule, w, smart["settings"] if smart else kw, smart, up, None))
+    # team agents: built from the agents above and from the newer data (see bot/team.py)
+    try:
+        import team as T
+        T.refresh_extra()
+        plan += T.live(close, upgrades)
+    except Exception as e:
+        print(f"team agents skipped: {e}")
+    for name, fam, rule, w, settings, smart, up, extra in plan:
+        st = state.setdefault(name, {"cash": START_CAPITAL, "units": {"BTC": 0.0, "ETH": 0.0}, "started": now,
+                                     "last_decision_close": None, "flips": []})
         online = w is not None
         if not online:
             w = _w(close, 0.0)
-        w = w.reindex(close.index).fillna(0.0)
+        w = w.reindex(close.index).fillna(0.0)[["BTC", "ETH"]]
         target = w.iloc[-1]
         value = st["cash"] + sum(st["units"][c] * px[c] for c in ("BTC", "ETH"))
         cur = {c: st["units"][c] * px[c] / value if value else 0 for c in ("BTC", "ETH")}
@@ -466,10 +481,7 @@ def run(root, hist, px, close_day, research):
         v365, v19 = votes(w, close, yr_ago), votes(w, close, "2019-01-01")
         live = st.get("trips", [])
         res = research.get(name, {})
-        if smart:
-            rule = (f"{rule} Self-tuning: re-picks its settings every January from the trade database; this year "
-                    f"{json.dumps(smart['settings']).strip('{}').replace(chr(34), '')} with {OV.get(smart['overlay'], smart['overlay'])}.")
-        out[name] = {"family": fam, "rule": rule, "settings": smart["settings"] if smart else kw, "online": online,
+        out[name] = {"family": fam, "rule": rule, "settings": settings, "online": online, "team": extra,
                      "smart": smart, "upgrade": {k: up.get(k) for k in ("upgraded", "original", "smart", "overlay_years")} if up else None,
                      "db": {k: v for k, v in (dbs.get(name) or {}).items() if k not in ("by_coin",)} or None, "signal": st["signal"],
                      "target": {c: round(float(target[c]), 4) for c in ("BTC", "ETH")},
@@ -487,7 +499,18 @@ def run(root, hist, px, close_day, research):
     dbt = json.loads(dbf.read_text()) if dbf.exists() else {}
     return {"updated_utc": now, "close": close_day, "onchain_online": oc is not None, "agents": out,
             "db": {k: dbt.get(k) for k in ("rows", "completed", "coins", "first", "last")},
-            "twin_oos": upgrades.get("_twin"), "hold_oos": upgrades.get("_hold")}
+            "twin_oos": upgrades.get("_twin"), "hold_oos": upgrades.get("_hold"), "lab": _lab(root)}
+
+
+def _lab(root):
+    """Team research results for the website (bot/team.py), without the bulky per-year picks."""
+    f = Path(root) / "results" / "team_research.json"
+    if not f.exists():
+        return None
+    j = json.loads(f.read_text())
+    j["agents"] = {n: {k: v for k, v in a.items() if k not in ("picks", "now")} for n, a in j.get("agents", {}).items()}
+    j.pop("sources", None)
+    return j
 
 
 # ---------- vault ----------
@@ -541,6 +564,35 @@ def _db_section(a):
             + "\n")
 
 
+def _team_section(a):
+    t = a.get("team")
+    if t is None:
+        return ""
+    out = "## Team details ([[Team agents]])\n"
+    if t.get("mood"):
+        out += f"- Market mood today: **{t['mood']}** ([[Market regime|market mood]])\n"
+    if t.get("members"):
+        out += "- Following now: " + ", ".join(f"[[{n} agent|{n}]]" + (f" ({v:.0%})" if v != 1 else "") for n, v in t["members"].items()) + "\n"
+    if t.get("agree"):
+        out += f"- Trend agents agreeing: BTC {t['agree']['BTC']:.0%}, ETH {t['agree']['ETH']:.0%}\n"
+    if t.get("fng_now") is not None:
+        out += f"- [[Fear and Greed index]] now: {t['fng_now']} (data to {t['data_last']})\n"
+    if t.get("funding_now") is not None:
+        out += f"- BTC [[Funding rates|funding rate]] now: {t['funding_now'] * 100:.4f}% per 8 hours (data to {t['data_last']})\n"
+    if t.get("test"):
+        tw = t.get("twin") or {}
+        tb = lambda k, x: f"{(x or {}).get(k, {}).get('sharpe', 0):.2f}"
+        out += (f"\n### Tested from {t.get('oos_start') or '2019-01-01'} vs [[Twin Trend]] ([[Walk-forward test]])\n"
+                f"| | This agent | Twin Trend |\n|---|---|---|\n"
+                f"| Sharpe, normal costs | {tb('base', t['test'])} | {tb('base', tw) if tw else 'see [[Team agents]]'} |\n"
+                f"| Sharpe, triple costs | {tb('cost3', t['test'])} | {tb('cost3', tw) if tw else ''} |\n"
+                f"| Sharpe, a day late | {tb('late', t['test'])} | {tb('late', tw) if tw else ''} |\n"
+                f"| Worst drop | {_p(t['test']['base']['max_dd'])} | {_p(tw['base']['max_dd']) if tw else ''} |\n\n"
+                + ("**Beat Twin Trend on every test.** It still needs a review before the bot would switch.\n" if t.get("beats_twin")
+                   else "Did not beat Twin Trend, so the bot does not use it.\n"))
+    return out + "\n"
+
+
 def write_vault(vault, data, bot):
     """One memory note per agent + a leaderboard. Called once per daily close."""
     d = Path(vault) / "Agents"
@@ -553,9 +605,12 @@ def write_vault(vault, data, bot):
         sig = {"in": "invested", "out": "in cash", "offline": "offline (no live data)"}[a["signal"]]
         tgt = ", ".join(f"{c} {v:.0%}" for c, v in a["target"].items() if v > 0) or "all cash"
         tags = ["agent", a["family"].lower().replace(" ", "-"), a["signal"]]
-        offline = ("\n> This agent needs on-chain data. The free Coin Metrics feed it was tested on stopped updating, so it "
+        offline = ("\n> This agent needs data that is not reachable right now (funding rates or the Fear & Greed index), so it sits in "
+                   "cash until it is. See [[Team agents]].\n" if not a["online"] and a.get("team") is not None else
+                   "\n> This agent needs on-chain data. The free Coin Metrics feed it was tested on stopped updating, so it "
                    "sits in cash until a live source works. See [[On-chain data]] and [[Paid on-chain data for MVRV]].\n"
                    if not a["online"] else "")
+        team = _team_section(a)
         (d / f"{name} agent.md").write_text(f"""---
 type: agent
 family: "{a['family']}"
@@ -587,19 +642,19 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 - Since 2019: {_votes(a['votes_2019'])}
 - Live paper: {a['votes_live']['wins']} of {a['votes_live']['votes']} closed votes made money{' (one open since ' + a['votes_live']['open']['close'] + ')' if a['votes_live'].get('open') else ''}
 
-## From the research ([[Strategy shootout (Dec 2026)]])
+{team or f'''## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed {res.get('passes', '?')} of 6 tests · 2019-2026: {_p(res.get('oos_CAGR'))}/yr, Sharpe {res.get('oos_Sharpe', 0):.2f}, worst drop {_p(res.get('oos_MaxDD'))}
-
+'''}
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
 {flips}
 
-Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio'}[a['family']] }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
+Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
 """)
     rows = sorted(ag.items(), key=lambda kv: -kv[1]["last365"]["return"])
     lines = "\n".join(f"| [[{n} agent\\|{n}]] | {a['family']} | {a['signal']} | {a['votes_365']['wins']}/{a['votes_365']['votes']} | {_p(a['return'])} | {_p(a['last365']['return'])} | "
-                      f"{_p(a['last365']['max_dd'])} | {a['research'].get('passes', '?')}/6 |" for n, a in rows)
+                      f"{_p(a['last365']['max_dd'])} | {(str(a['research'].get('passes', '?')) + '/6') if not a.get('team') else ('beat Twin Trend' if a['team'].get('beats_twin') else 'lost to Twin Trend')} |" for n, a in rows)
     (d / "Agent leaderboard.md").write_text(f"""---
 type: index
 updated: "{data['updated_utc'][:16].replace('T', ' ')} UTC"
@@ -607,7 +662,7 @@ tags: [agent, hub]
 ---
 # Agent leaderboard
 
-All 20 methods from the [[Strategy shootout (Dec 2026)]] trade their own $10,000 paper account every day. They're a live experiment: the real bot only follows [[Twin Trend]], and an agent only gets near it through a tested review ([[How the bot learns]]).
+All 20 methods from the [[Strategy shootout (Dec 2026)]], plus six newer [[Team agents]], trade their own $10,000 paper account every day. They're a live experiment: the real bot only follows [[Twin Trend]], and an agent only gets near it through a tested review ([[How the bot learns]]).
 
 **[[Twin Trend]] (the bot):** paper account ${bot['value']:,.2f} ({_p(bot['return'])}).
 

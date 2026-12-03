@@ -84,7 +84,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 
 <section class="band"><div class="wrap">
  <div class="head">
-  <div><h1>Twin Trend, live</h1><p class="note" style="margin:6px 0 0">Paper trading with pretend money. Prices and account value update live from Coinbase; the bot makes its one decision a day within the hour after the 00:00 UTC close (about 5 PM Pacific). <a href="agents.html" style="color:var(--hot)">See the 20 agents →</a></p></div>
+  <div><h1>Twin Trend, live</h1><p class="note" style="margin:6px 0 0">Paper trading with pretend money. Prices and account value update live from Coinbase; the bot makes its one decision a day within the hour after the 00:00 UTC close (about 5 PM Pacific). <a href="agents.html" style="color:var(--hot)">See the agents →</a></p></div>
   <div class="status" style="flex-direction:column;align-items:flex-end;gap:4px"><span style="display:flex;align-items:center;gap:8px"><i class="dot" id="dot"></i><span id="upd">Connecting to the bot's data…</span></span><span class="live" id="livetag" hidden><i></i><span id="livetxt">Live prices</span></span></div>
  </div>
  <div class="figs" id="figs"></div>
@@ -128,15 +128,16 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 </div></section>
 
 <section class="band" style="padding-top:0" id="agents"><div class="wrap">
- <div class="head"><div><h2>The 20 agents</h2><p class="note" style="margin:6px 0 0">Every method from the strategy research trades its own paper account next to the bot. A vote is one stretch holding a position, buy to sell, after costs. Counts are for the last 365 days, replaying each agent's exact rules.</p></div>
+ <div class="head"><div><h2>The agents</h2><p class="note" style="margin:6px 0 0">Every method from the strategy research, plus six team agents (team vote, market mood, conviction, funding rates, Fear &amp; Greed), trades its own paper account next to the bot. A vote is one stretch holding a position, buy to sell, after costs. Counts are for the last 365 days, replaying each agent's exact rules.</p></div>
  <p class="note" style="margin:0"><a href="agents.html" style="color:var(--hot)">Every agent in detail →</a></p></div>
  <div class="scroll" id="agTable"><div class="empty">The agents report on the bot's next hourly run.</div></div>
+ <p class="note" id="alpacaLine" hidden></p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
  <p class="note" id="mem" hidden></p>
  <p class="note" id="bt"></p>
- <p class="note"><a href="agents.html" style="color:var(--hot)">The 20 agents</a> · <a href="report.html" style="color:var(--hot)">Full backtest report</a> · <a href="https://github.com/Michael6741/michael6741.github.io" style="color:var(--hot)">Bot code on GitHub</a> · <a href="https://github.com/Michael6741/michael6741.github.io/tree/main/vault" style="color:var(--hot)">Bot memory (Obsidian vault)</a></p>
+ <p class="note"><a href="agents.html" style="color:var(--hot)">The agents</a> · <a href="report.html" style="color:var(--hot)">Full backtest report</a> · <a href="https://github.com/Michael6741/michael6741.github.io" style="color:var(--hot)">Bot code on GitHub</a> · <a href="https://github.com/Michael6741/michael6741.github.io/tree/main/vault" style="color:var(--hot)">Bot memory (Obsidian vault)</a></p>
 </div></section>
 
 <script>
@@ -309,10 +310,15 @@ load(); setInterval(load, 5*60e3);
  const row = (n, a, bot) => { const v = a.votes_365 || {};
   return `<tr${bot?' style="font-weight:600"':''}><td>${esc(n)}${bot?' (the bot)':''}</td><td>${esc(bot ? (Object.values(a.target||{}).some(x=>x>0)?'Invested':'In cash') : sig[a.signal])}</td>
    <td>${v.votes ? `${v.wins} of ${v.votes}` : '–'}</td><td>${v.votes ? Math.round(v.win_rate*100)+'%' : '–'}</td>
-   <td class="${cls(a.last365?.return)}">${pct(a.last365?.return)}</td><td>${bot ? '–' : (a.research?.passes ?? '?') + '/6'}</td><td>${bot ? '–' : a.smart ? 'Self-tuning' : '–'}</td></tr>`; };
+   <td class="${cls(a.last365?.return)}">${pct(a.last365?.return)}</td><td>${bot ? '–' : a.team ? (a.team.beats_twin ? 'Beat Twin Trend' : a.team.test ? 'Lost to Twin Trend' : 'No data') : (a.research?.passes ?? '?') + '/6'}</td><td>${bot ? '–' : a.smart ? 'Self-tuning' : '–'}</td></tr>`; };
  fetch('data/agents.json?t=' + Date.now()).then(r => r.ok ? r.json() : Promise.reject()).then(D => {
   const A = Object.entries(D.agents).sort((x,y) => (y[1].last365?.return ?? 0) - (x[1].last365?.return ?? 0));
   document.getElementById('agTable').innerHTML = `<table><tr><th>Agent</th><th>Now</th><th>Votes that made money</th><th>Win rate</th><th>Last 365 days</th><th>Tests passed</th><th>Smarter</th></tr>${row('Twin Trend', D.bot, true)}${A.map(([n,a]) => row(n, a, false)).join('')}</table>`;
+ }).catch(() => {});
+ fetch('data/alpaca.json?t=' + Date.now()).then(r => r.ok ? r.json() : Promise.reject()).then(P => {
+  if (!P.runs) return;
+  const el = document.getElementById('alpacaLine'); el.hidden = false;
+  el.innerHTML = `<b>Real paper account (Alpaca):</b> $${Number(P.equity).toLocaleString('en-US', {maximumFractionDigits:0})} (${pct(P.return)} since ${esc((P.first_run||'').slice(0,10))}), ${P.order_count} orders. <a href="agents.html#alpaca" style="color:var(--hot)">Details →</a>`;
  }).catch(() => {});
 }
 </script>
