@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Buy after deep c
 
 Concepts: [[Mean reversion]] · [[Lesson - Buying dips failed]] · [[Drawdown]] · [[All-time high]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Buy after deep crashes]] · Indicators: [[Drawdown from high]] · [[Overlay (add-on)]]

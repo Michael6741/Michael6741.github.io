@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Time-series mome
 
 Concepts: [[Trend following]] · [[Moving average]] · [[Momentum]] · [[Momentum]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Time-series momentum]] · Indicators: [[Lookback period]] · [[Rate of change]]

@@ -55,3 +55,9 @@ Every idea the bot and its research rely on, one note each.
 - [[Bitcoin halving]]
 
 See also: [[Market events]] · [[Lessons learned]] · [[Home]]
+
+<!-- web -->
+## More concepts
+[[Proof of work]] · [[Proof of stake]] · [[Smart contracts]] · [[DeFi]] · [[Stablecoins]] · [[Layer 1 blockchains]] · [[Meme coins]] · [[Privacy coins]] · [[Forks]] · [[Perpetual futures]] · [[Open interest]] · [[Liquidation]] · [[Bubble]] · [[Round numbers]] · [[Market capitalization]] · [[Order book]] · [[Bid-ask spread]] · [[Maker and taker fees]] · [[Limit order]] · [[Market order]] · [[Self-custody]] · [[Compounding]] · [[Base rate]] · [[Sideways market]] · [[Kelly criterion]] · [[Tail risk]] · [[Time in market]]
+
+Also: [[Indicators]] · [[Risks]] · [[Coins]] · [[Who's who]]

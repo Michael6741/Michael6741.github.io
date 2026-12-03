@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[RSI dip-buying i
 
 Concepts: [[Mean reversion]] · [[Lesson - Buying dips failed]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - RSI dip-buying in uptrends]] · Indicators: [[RSI indicator]]

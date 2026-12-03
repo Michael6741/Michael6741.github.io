@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Moving-average c
 
 Concepts: [[Trend following]] · [[Moving average]] · [[Momentum]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Moving-average crossover]] · Indicators: [[Simple moving average]] · [[Moving-average crossover rule]] · [[Crossover]]

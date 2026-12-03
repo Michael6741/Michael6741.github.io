@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Turn of the mont
 
 Concepts: [[Lesson - Calendar effects are noise]] · [[Seasonality]] · [[Bitcoin halving]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Turn of the month]] · Indicators: [[Turn-of-the-month effect]]

@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Adaptive moving 
 
 Concepts: [[Trend following]] · [[Moving average]] · [[Momentum]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Adaptive moving average (KAMA)]] · Indicators: [[KAMA indicator]] · [[Efficiency ratio]]

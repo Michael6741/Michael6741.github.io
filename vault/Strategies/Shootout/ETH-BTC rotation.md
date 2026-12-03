@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[ETH-BTC rotation
 
 Concepts: [[ETH-BTC ratio]] · [[Strength tilt]] · [[Diversification]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - ETH-BTC rotation]] · Indicators: [[Lookback period]] · [[Rate of change]] · [[Overlay (add-on)]]

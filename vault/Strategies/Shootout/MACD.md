@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[MACD agent]]
 
 Concepts: [[Trend following]] · [[Moving average]] · [[Momentum]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - MACD]] · Indicators: [[Exponential moving average]] · [[MACD indicator]] · [[Crossover]]
