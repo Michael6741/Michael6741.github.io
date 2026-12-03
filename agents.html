@@ -42,12 +42,22 @@ a{color:var(--hot)}
 .kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;font-size:14px}
 .kv span{display:block;color:var(--mut);font-size:12px}
 .kv b{font-variant-numeric:tabular-nums;white-space:nowrap}
-.dots{display:inline-flex;gap:3px;vertical-align:middle}.dots i{flex:none;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink)}.dots i.on{background:var(--ink)}
+.dots{display:inline-flex;gap:3px;vertical-align:middle}.dots i{display:inline-block;flex:none;width:9px;height:9px;margin-right:3px;border-radius:50%;border:1.5px solid var(--ink)}.dots i.on{background:var(--ink)}
 .pos{color:var(--good)}.neg{color:var(--bad)}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--mut);flex-wrap:wrap}
 .legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px;background:var(--ink)}
 .legend i.b{background:var(--hot);opacity:.5}
 #msg{margin-top:14px}
+.votes{padding:10px 0 2px;border-top:1px solid var(--rule)}
+.votes b{font:700 26px/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.votes span{display:block;margin-top:4px;font-size:13px;color:var(--mut)}
+.vbar{display:flex;gap:2px;flex-wrap:wrap}.vbar i{flex:none;width:7px;height:14px;border-radius:1px;background:var(--bad);opacity:.8}.vbar i.w{background:var(--good)}
+details{font-size:14px;border-top:1px solid var(--rule);padding-top:8px}
+summary{cursor:pointer;font-weight:600;color:var(--hot)}
+details h4{font:600 13px Inter,sans-serif;color:var(--mut);margin:12px 0 4px;text-transform:none}
+details table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+details td{padding:3px 4px;border-bottom:1px solid var(--rule);text-align:right}details td:first-child{text-align:left}
+details ul{margin:0;padding-left:18px}
 </style>
 </head>
 <body>
@@ -62,8 +72,9 @@ a{color:var(--hot)}
 
 <section class="band" style="padding-top:0"><div class="wrap">
  <div class="bar" id="sort"><span>Sort by</span>
-  <button data-k="last" class="on">Last 365 days</button><button data-k="tests">Tests passed</button><button data-k="live">Paper since start</button><button data-k="fam">Family</button>
+  <button data-k="last" class="on">Last 365 days</button><button data-k="votes">Winning votes</button><button data-k="tests">Tests passed</button><button data-k="live">Paper since start</button><button data-k="fam">Family</button>
  </div>
+ <p class="note" style="margin:0 0 10px">A <b>vote</b> is one stretch an agent held a position, from its buy to its sell, after costs. Green squares made money, red lost; each card counts its votes over the last 365 days.</p>
  <div class="legend" style="margin-bottom:14px"><span><i></i>Agent, last 365 days (simulated, after costs)</span><span><i class="b"></i>Twin Trend, same period</span></div>
  <div class="grid" id="grid"></div>
  <p class="note" style="margin-top:22px" id="foot"></p>
@@ -89,6 +100,38 @@ function spark(cv, ref){
   <polyline points="${path(cv)}" fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
 const dots = n => n == null ? 'n/a' : `<span class="dots" aria-label="${n} of 6 tests">${[0,1,2,3,4,5].map(i => `<i class="${i<n?'on':''}"></i>`).join('')}</span> ${n}/6`;
+const ABOUT = {
+ 'Trend': 'Trend-following: rides moves that are already under way and steps aside when they fade. Usually wins less than half its votes but makes it up on a few long ones.',
+ 'Mean reversion': 'Mean reversion: bets that big drops bounce back. In crypto, drops tend to keep going, which is why this family failed in testing.',
+ 'Volatility': 'Volatility: uses how wild the market is to decide how much to hold, not which way it will go.',
+ 'Calendar': 'Calendar: trades on dates (weekdays, month ends, halvings). Most calendar patterns turned out to be noise.',
+ 'On-chain': 'On-chain: reads data from the Bitcoin network itself. Needs a live data feed; sits in cash without one.',
+ 'Cross-asset': 'Cross-asset: switches between BTC and ETH, whichever has been stronger.'};
+const TESTS = {'Beats holding on risk-adjusted return out of sample':'Beat holding 2019 to 2026 (not used for tuning)','Walk-forward (re-tuned each year on past data only) beats holding':'Walk-forward (re-tuned yearly on past data)','Most nearby settings also beat holding':'Nearby settings also work','Still beats holding with triple trading costs':'Survives triple trading costs','Timing beats random luck (p < 0.10)':'Timing beats random luck','Smaller worst drop than holding':'Smaller worst drop than holding'};
+function vbox(v){
+ if (!v || !v.votes) return `<div class="votes"><b>–</b><span>${v && v.open ? `No finished votes in the last year; holding since ${esc(v.open.since)} (${pct(v.open.ret)})` : 'No votes in the last year'}</span></div>`;
+ return `<div class="votes"><b>${v.wins} of ${v.votes}</b><span>votes made money in the last 365 days (${Math.round(v.win_rate*100)}%)${v.open ? `. Open since ${esc(v.open.since)}: ${pct(v.open.ret)}` : ''}</span></div>
+  <div class="vbar" aria-hidden="true">${Array.from({length:v.votes},(_,i)=>`<i class="${i<v.wins?'w':''}"></i>`).join('')}</div>`;
+}
+function more(name, a, isBot){
+ const r = a.research || {}, v19 = a.votes_2019 || {}, v = a.votes_365 || {};
+ const set = isBot ? '50-day average, 40% volatility budget, 75/25 tilt, 10% fee guard' : Object.entries(a.settings||{}).map(([k,x]) => `${k} = ${Array.isArray(x)?x.join('/'):x}`).join(', ') || 'none';
+ const tests = isBot ? '' : `<h4>Stress tests (${r.passes ?? '?'} of 6 passed)</h4><ul>${Object.entries(r.tests||{}).map(([k,ok]) => `<li>${ok?'✓':'✗'} ${esc(TESTS[k]||k)}</li>`).join('')}</ul>`;
+ const crash = Object.entries((isBot ? r.crash : r.crash) || {}).map(([k,x]) => `<tr><td>${esc(k)}</td><td class="${cls(x)}">${pct(x,0)}</td><td>${pct(D.bot.hodl?.crash?.[k],0)}</td></tr>`).join('');
+ const rec = (v.recent||[]).slice().reverse().map(t => `<tr><td>${esc(t.in)} → ${esc(t.out)}</td><td class="${cls(t.ret)}">${pct(t.ret)}</td></tr>`).join('');
+ const lv = a.votes_live || {};
+ return `<details><summary>More about this agent</summary>
+  <p style="margin:8px 0 0">${esc(isBot ? 'The strategy the bot actually trades. Trend-following on BTC and ETH, sized by volatility.' : ABOUT[a.family]||'')}</p>
+  <h4>Settings</h4><p style="margin:0">${esc(set)}${isBot?'':' (picked on 2011 to 2018 data)'}</p>
+  <h4>Votes</h4><ul>
+   <li>Since 2019: ${v19.votes ? `${v19.wins} of ${v19.votes} made money (${Math.round(v19.win_rate*100)}%)` : 'none finished'}${v19.avg_win!=null?`, average win ${pct(v19.avg_win)}`:''}${v19.avg_loss!=null?`, average loss ${pct(v19.avg_loss)}`:''}</li>
+   <li>Live paper: ${lv.wins ?? 0} of ${lv.votes ?? 0} finished votes made money${lv.open ? `, one open since ${esc(lv.open.close)}` : ''}</li></ul>
+  ${rec ? `<h4>Latest votes (last 365 days)</h4><table>${rec}</table>` : ''}
+  <h4>Research, 2019 to 2026</h4><p style="margin:0">${isBot ? `${pct(r.oos?.CAGR,0)}/yr, worst drop ${pct(r.oos?.MaxDD,0)}, Sharpe ${num(r.oos?.Sharpe).toFixed(2)}` : `${pct(r.oos_CAGR,0)}/yr, worst drop ${pct(r.oos_MaxDD,0)}, Sharpe ${num(r.oos_Sharpe).toFixed(2)}, about ${Math.round(num(r.trades_per_year))} trades a year`}</p>
+  ${tests}
+  ${crash ? `<h4>In big crashes</h4><table><tr><td></td><td>Agent</td><td>Holding BTC</td></tr>${crash}</table>` : ''}
+ </details>`;
+}
 const SIG = {in:['in','Invested'], out:['out','In cash'], offline:['offline','Offline: no data']};
 
 function card(name, a, isBot){
@@ -99,19 +142,21 @@ function card(name, a, isBot){
   <div class="ct"><div><h3>${esc(name)}</h3><span class="fam">${esc(isBot ? 'The bot · Trend' : a.family)}</span></div><span class="pill ${c}">${esc(label)}${tgt && a.signal==='in' ? ' · '+esc(tgt) : ''}</span></div>
   <p class="rule">${esc(a.rule)}</p>
   <div class="spark">${spark(a.curve||[1,1], isBot ? null : D.bot.curve)}</div>
+  ${vbox(a.votes_365)}
   <div class="kv">
    <div><span>Last 365 days (sim.)</span><b class="${cls(a.last365?.return)}">${pct(a.last365?.return)}</b></div>
    <div><span>Worst drop (365d)</span><b>${pct(a.last365?.max_dd)}</b></div>
    <div><span>Paper since start</span><b class="${cls(a.return)}">${esc(usd(a.value))}</b></div>
    <div><span>${isBot ? '2019 to 2026 (research)' : 'Tests passed'}</span><b>${isBot ? pct(r.oos?.CAGR,0)+'/yr' : dots(r.passes)}</b></div>
    ${isBot ? '' : `<div><span>2019 to 2026 (research)</span><b>${pct(r.oos_CAGR,0)}/yr</b></div><div><span>Invested (365d)</span><b>${pct(a.last365?.time_in,0).replace('+','')}</b></div>`}
-  </div></article>`;
+  </div>${more(name, a, isBot)}</article>`;
 }
 
 function render(){
  const A = Object.entries(D.agents);
  const sorters = {last: ([,a]) => -num(a.last365?.return), tests: ([,a]) => -num(a.research?.passes) - num(a.last365?.return)/100,
-  live: ([,a]) => -num(a.return), fam: ([,a]) => a.family};
+  live: ([,a]) => -num(a.return), fam: ([,a]) => a.family,
+  votes: ([,a]) => -(num(a.votes_365?.win_rate) + num(a.votes_365?.votes)/1e4)};
  A.sort((x,y) => { const f = sorters[key], a = f(x), b = f(y); return a < b ? -1 : a > b ? 1 : 0; });
  const bot = {...D.bot, signal: Object.values(D.bot.target||{}).some(v => v > 0) ? 'in' : 'out',
   rule: 'Holds BTC and ETH while each is above its 50-day average, sized to 40% volatility, tilted 75/25 to the stronger coin.'};

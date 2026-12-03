@@ -207,6 +207,35 @@ def backtest(w, close):
     return gross - (w - drift).abs().sum(axis=1) * COST
 
 
+def votes(w, close, since):
+    """Each 'vote' is one stretch the agent held a position (cash -> coin -> cash, or a switch between
+    coins), measured after costs. Returns counts, win rate and the last few votes, for votes started on
+    or after `since`."""
+    r = backtest(w, close)
+    held = w.gt(1e-9)
+    state = held["BTC"].astype(int) + 2 * held["ETH"].astype(int)       # 0 cash, 1 BTC, 2 ETH, 3 both
+    out, start, cur = [], None, 0
+    idx = list(w.index)
+    for i, d in enumerate(idx):
+        st = int(state.iloc[i])
+        if st != cur:
+            if cur != 0 and start is not None:
+                out.append((idx[start], d, float((1 + r.iloc[start:i + 1]).prod() - 1), True))
+            start = i if st != 0 else None
+            cur = st
+    if cur != 0 and start is not None:
+        out.append((idx[start], None, float((1 + r.iloc[start:]).prod() - 1), False))
+    openv = out[-1] if out and not out[-1][3] else None
+    done = [v for v in out if v[3] and v[0] >= pd.Timestamp(since)]
+    wins = [v for v in done if v[2] > 0]
+    return {"votes": len(done), "wins": len(wins), "win_rate": len(wins) / len(done) if done else None,
+            "avg_win": float(np.mean([v[2] for v in wins])) if wins else None,
+            "avg_loss": float(np.mean([v[2] for v in done if v[2] <= 0])) if len(wins) < len(done) else None,
+            "open": {"since": openv[0].strftime("%Y-%m-%d"), "ret": openv[2]} if openv else None,
+            "recent": [{"in": a.strftime("%Y-%m-%d"), "out": b.strftime("%Y-%m-%d"), "ret": round(x, 4)}
+                       for a, b, x, _ in done[-6:]]}
+
+
 def _stats(r, w=None):
     eq = (1 + r).cumprod()
     return {"return": float(eq.iloc[-1] - 1), "max_dd": float((eq / eq.cummax() - 1).min()),
@@ -259,6 +288,14 @@ def run(root, hist, px, close_day, research):
                     t = {"time": now, "agent": name, "coin": c, "side": "BUY" if qty > 0 else "SELL",
                          "qty": abs(qty), "price": px[c], "fill_price": fill, "usd": abs(qty * fill)}
                     traded.append(t); trades_log.append(t)
+            val_now = st["cash"] + sum(st["units"][c] * px[c] for c in ("BTC", "ETH"))
+            hold_now = "+".join(c for c in ("BTC", "ETH") if target[c] > 1e-9) or "cash"
+            if st.get("trip_open") and st["trip_open"]["holding"] != hold_now:
+                t0 = st.pop("trip_open")
+                st.setdefault("trips", []).append({"in": t0["close"], "out": close_day, "holding": t0["holding"],
+                                                   "ret": round(val_now / t0["value"] - 1, 5)})
+            if hold_now != "cash" and not st.get("trip_open"):
+                st["trip_open"] = {"close": close_day, "holding": hold_now, "value": val_now}
             prev = st.get("signal")
             sig = "offline" if not online else ("in" if target.sum() > 1e-9 else "out")
             if prev != sig:
@@ -270,12 +307,18 @@ def run(root, hist, px, close_day, research):
             st["daily"] = st["daily"][-400:]
         value = st["cash"] + sum(st["units"][c] * px[c] for c in ("BTC", "ETH"))
         last365, crv = last_year(w, close)
+        yr_ago = (close.index[-1] - pd.Timedelta(days=365)).strftime("%Y-%m-%d")
+        v365, v19 = votes(w, close, yr_ago), votes(w, close, "2019-01-01")
+        live = st.get("trips", [])
         res = research.get(name, {})
         out[name] = {"family": fam, "rule": rule, "settings": kw, "online": online, "signal": st["signal"],
                      "target": {c: round(float(target[c]), 4) for c in ("BTC", "ETH")},
                      "value": round(value, 2), "return": value / START_CAPITAL - 1, "started": st["started"],
                      "flips": st["flips"][-5:],
-                     "last365": last365, "curve": crv, "research": res, "traded_now": bool(traded)}
+                     "last365": last365, "curve": crv, "research": res, "traded_now": bool(traded),
+                     "votes_365": v365, "votes_2019": v19,
+                     "votes_live": {"votes": len(live), "wins": sum(1 for t in live if t["ret"] > 0),
+                                    "open": st.get("trip_open")}}
     sp.parent.mkdir(parents=True, exist_ok=True)
     sp.write_text(json.dumps(state, indent=1, default=float))
     if trades_log:
@@ -287,6 +330,17 @@ def run(root, hist, px, close_day, research):
 # ---------- vault ----------
 def _p(x, signed=True):
     return "n/a" if x is None else (f"{x:+.1%}" if signed else f"{x:.0%}")
+
+
+def _votes(v):
+    if not v["votes"]:
+        return "no completed votes" + (f" (holding since {v['open']['since']}, {_p(v['open']['ret'])})" if v.get("open") else "")
+    s = f"**{v['wins']} of {v['votes']}** made money ({v['win_rate']:.0%})"
+    if v.get("avg_win") is not None:
+        s += f", average win {_p(v['avg_win'])}"
+    if v.get("avg_loss") is not None:
+        s += f", average loss {_p(v['avg_loss'])}"
+    return s
 
 
 def write_vault(vault, data, bot):
@@ -326,6 +380,12 @@ tags: [{', '.join(tags)}]
 - Paper account: ${a['value']:,.2f} from ${START_CAPITAL:,} ({_p(a['return'])}) since {a['started'][:10]}
 - Same rules over the last 365 days, after costs: {_p(a['last365']['return'])}, worst drop {_p(a['last365']['max_dd'])}, invested {_p(a['last365']['time_in'], False)} of days
 
+## Votes that made money
+Each vote is one stretch holding a position, from buying to selling, after costs.
+- Last 365 days: {_votes(a['votes_365'])}
+- Since 2019: {_votes(a['votes_2019'])}
+- Live paper: {a['votes_live']['wins']} of {a['votes_live']['votes']} closed votes made money{' (one open since ' + a['votes_live']['open']['close'] + ')' if a['votes_live'].get('open') else ''}
+
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed {res.get('passes', '?')} of 6 tests · 2019-2026: {_p(res.get('oos_CAGR'))}/yr, Sharpe {res.get('oos_Sharpe', 0):.2f}, worst drop {_p(res.get('oos_MaxDD'))}
 
@@ -337,7 +397,7 @@ tags: [{', '.join(tags)}]
 Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio'}[a['family']] }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
 """)
     rows = sorted(ag.items(), key=lambda kv: -kv[1]["last365"]["return"])
-    lines = "\n".join(f"| [[{n} agent\\|{n}]] | {a['family']} | {a['signal']} | {_p(a['return'])} | {_p(a['last365']['return'])} | "
+    lines = "\n".join(f"| [[{n} agent\\|{n}]] | {a['family']} | {a['signal']} | {a['votes_365']['wins']}/{a['votes_365']['votes']} | {_p(a['return'])} | {_p(a['last365']['return'])} | "
                       f"{_p(a['last365']['max_dd'])} | {a['research'].get('passes', '?')}/6 |" for n, a in rows)
     (d / "Agent leaderboard.md").write_text(f"""---
 type: index
@@ -350,8 +410,8 @@ All 20 methods from the [[Strategy shootout (Dec 2026)]] trade their own $10,000
 
 **[[Twin Trend]] (the bot):** paper account ${bot['value']:,.2f} ({_p(bot['return'])}).
 
-| Agent | Family | Signal | Paper since start | Last 365 days (sim.) | Worst drop (365d) | Tests passed |
-|---|---|---|---|---|---|---|
+| Agent | Family | Signal | Winning votes (365d) | Paper since start | Last 365 days (sim.) | Worst drop (365d) | Tests passed |
+|---|---|---|---|---|---|---|---|
 {lines}
 
 "Last 365 days" replays each agent's exact rules over the past year with costs, so it means something from day one; "paper since start" is the live record. A year is short: don't crown a winner from this table alone ([[Lesson - Few independent cases]], [[Overfitting]]).

@@ -140,12 +140,15 @@ def main():
             ag = AG.run(E.ROOT, hist, px, close_day, research)
             ch = pd.DataFrame({c: hist[c] for c in COINS})
             ch = ch[ch.index <= pd.Timestamp(close_day)]
-            tw_stats, tw_curve = AG.last_year(ST.target_weights(ch)[COINS].fillna(0), ch)
+            tw = ST.target_weights(ch)[COINS].fillna(0)
+            tw_stats, tw_curve = AG.last_year(tw, ch)
+            yr_ago = (ch.index[-1] - pd.Timedelta(days=365)).strftime("%Y-%m-%d")
             hold_w = pd.DataFrame({"BTC": 1.0, "ETH": 0.0}, index=ch.index)
             hd_stats, hd_curve = AG.last_year(hold_w, ch)
             ag["hold_btc"] = {"last365": hd_stats, "curve": hd_curve}
             ag["bot"] = {"value": value_after, "return": value_after / state["start_capital"] - 1,
                          "last365": tw_stats, "curve": tw_curve,
+                         "votes_365": AG.votes(tw, ch, yr_ago), "votes_2019": AG.votes(tw, ch, "2019-01-01"),
                          "target": target.round(4).to_dict(), "research": research.get("_twin"), "hodl": research.get("_hodl")}
             (E.ROOT / "data" / "agents.json").write_text(json.dumps(ag, default=float))
             if not already:
