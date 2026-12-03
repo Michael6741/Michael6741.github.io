@@ -1,0 +1,83 @@
+/* Terminal theme, shared by every page. Loaded after each page's own <style>, so it overrides its tokens.
+   Dark trading-terminal: near-black ground, faint grid, neon cyan for the bot/signal, green/red for up/down. */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+:root,:root[data-theme]{color-scheme:dark;
+ --bg:#03060b;--card:rgba(10,20,32,.78);--ink:#d9f6ff;--mut:#6d8ba0;--rule:#143046;
+ --hot:#21e6ff;--mag:#ff2bd6;--good:#2bff88;--bad:#ff3d6e;--amber:#ffb627;
+ --hold:rgba(33,230,255,.09);--glow:0 0 18px rgba(33,230,255,.35);
+ --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+html{background:var(--bg)}
+body{background:
+  radial-gradient(1200px 600px at 85% -10%,rgba(33,230,255,.10),transparent 60%),
+  radial-gradient(900px 500px at -10% 30%,rgba(255,43,214,.07),transparent 60%),
+  linear-gradient(rgba(33,230,255,.035) 1px,transparent 1px) 0 0/100% 28px,
+  linear-gradient(90deg,rgba(33,230,255,.035) 1px,transparent 1px) 0 0/28px 100%,
+  var(--bg);background-attachment:fixed;color:var(--ink);font-family:var(--mono);font-size:15px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
+ background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+h1,h2,h3{font-family:"Space Grotesk",var(--mono);letter-spacing:-.01em}
+h1{text-transform:uppercase;letter-spacing:.02em;text-shadow:0 0 24px rgba(33,230,255,.45)}
+h1::before{content:"▍";color:var(--hot);animation:blink 1.1s steps(1) infinite;margin-right:4px}
+h2{text-transform:uppercase;letter-spacing:.06em;font-size:17px;color:var(--hot)}
+h2::before{content:"// ";color:var(--mut)}
+@keyframes blink{50%{opacity:0}}
+a{color:var(--hot)}
+.note,.fg span,.kv span,.kv div span,th,.status,.fam,.legend{font-family:var(--mono);font-size:12.5px;letter-spacing:.01em}
+.figs{border-top:1px solid var(--hot)!important;box-shadow:0 -1px 0 rgba(33,230,255,.25),0 -8px 24px -12px rgba(33,230,255,.6)}
+.fg b,.ch .px,.votes b,.fld input{font-family:var(--mono)!important;letter-spacing:-.03em}
+.fg b{font-size:clamp(20px,2.3vw,30px)!important}
+.fg span{text-transform:uppercase;letter-spacing:.08em}
+.fg.sig b{color:var(--hot);text-shadow:var(--glow)}
+.coin,.card,.ticket,.panel{background:var(--card);border:1px solid var(--rule);border-radius:2px;position:relative;backdrop-filter:blur(3px)}
+.coin::before,.card::before,.ticket::before,.panel::before{content:"";position:absolute;inset:-1px;pointer-events:none;border-radius:2px;
+ background:linear-gradient(var(--hot),var(--hot)) 0 0/10px 1px no-repeat,linear-gradient(var(--hot),var(--hot)) 0 0/1px 10px no-repeat,
+ linear-gradient(var(--hot),var(--hot)) 100% 100%/10px 1px no-repeat,linear-gradient(var(--hot),var(--hot)) 100% 100%/1px 10px no-repeat}
+.card.bot{border:1px solid var(--hot);box-shadow:var(--glow)}
+.pill{font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;border-radius:1px}
+.pill.on,.pill.in{background:transparent;color:var(--good);border:1px solid var(--good);box-shadow:0 0 10px rgba(43,255,136,.35)}
+.pill.off,.pill.out{background:transparent;color:var(--amber);border:1px solid var(--amber)}
+svg text{font-family:var(--mono)!important;font-size:11px!important;stroke:var(--bg)!important}
+table{font-family:var(--mono);font-size:12.5px}
+th{text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+tr:hover td{background:rgba(33,230,255,.05)}
+.btn{font-family:var(--mono)!important;text-transform:uppercase;letter-spacing:.08em;border-radius:1px;background:var(--hot);color:#001018;box-shadow:var(--glow)}
+.btn.ghost{background:transparent;color:var(--mut);box-shadow:none}
+.seg,.quick button,.bar button,.fld input{border-radius:1px!important}
+.seg button,.quick button,.bar button{font-family:var(--mono)!important;text-transform:uppercase;letter-spacing:.06em}
+.seg button.on,.bar button.on{background:var(--hot);color:#001018;border-color:var(--hot)}
+.fld input{background:#02050a;color:var(--hot)}
+.dot{box-shadow:0 0 8px currentColor;color:var(--good)}
+.live{color:var(--good)}.live i{background:var(--good);box-shadow:0 0 8px var(--good)}
+summary{color:var(--hot)}
+.dots i{border-color:var(--mut)}
+
+/* ticker tape */
+.tape{position:sticky;top:0;z-index:40;overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--rule);
+ background:rgba(3,6,11,.92);backdrop-filter:blur(6px);font:600 12.5px/1 var(--mono);height:32px;display:flex;align-items:center}
+.tape .track{display:flex;flex:none;width:max-content;animation:tape 60s linear infinite;will-change:transform}
+.tape .grp{display:flex;flex:none}
+.tape .it{flex:none;padding:0 22px;border-right:1px solid var(--rule)}
+.tape:hover .track{animation-play-state:paused}
+.tape span{color:var(--mut)}.tape b{color:var(--ink);font-weight:600}
+@keyframes tape{to{transform:translateX(-50%)}}
+
+/* market pulse */
+.pulse{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.panel{padding:14px}
+.panel h3{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--mut);display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}
+.panel h3 b{color:var(--ink);font-weight:600}
+.p-tick{grid-column:span 6}.p-book{grid-column:span 4}.p-feed{grid-column:span 4}.p-log{grid-column:span 4}
+.cv{position:relative;height:170px}.cv canvas{position:absolute;inset:0;width:100%;height:100%}
+.p-book .cv{height:190px}
+.feed,.log{height:190px;overflow:hidden;font:12px/1.55 var(--mono);mask-image:linear-gradient(#000 70%,transparent)}
+.feed div{display:grid;grid-template-columns:9ch 8ch 1fr 9ch;gap:8px;animation:in .35s ease-out}
+.feed .b{color:var(--good)}.feed .s{color:var(--bad)}.feed .big{background:rgba(33,230,255,.08)}
+.log div{color:var(--mut);animation:in .35s ease-out;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.log div b{color:var(--hot);font-weight:600}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.tick-px{font:700 22px var(--mono);color:var(--ink)}
+.stats{display:flex;gap:14px;flex-wrap:wrap;font:12px var(--mono);color:var(--mut);margin-top:6px}.stats b{color:var(--ink);font-weight:600}
+.draw path.ln{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:980px){.p-tick{grid-column:span 12}.p-book,.p-feed,.p-log{grid-column:span 6}.p-log{grid-column:span 12}}
+@media(max-width:640px){.p-book,.p-feed,.p-log{grid-column:span 12}body{font-size:14px}.fg b{font-size:18px!important}}
+@media(prefers-reduced-motion:reduce){.tape .track,h1::before,.feed div,.log div,.draw path.ln{animation:none!important}.draw path.ln{stroke-dashoffset:0}}
