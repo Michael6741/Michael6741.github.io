@@ -36,6 +36,8 @@ The bot keeps its own record: [[Trade memory]] (scoreboard, rides, flags), one n
 ## Concepts
 [[Trend following]] · [[50-day moving average]] · [[Volatility targeting]] · [[Position sizing]] · [[Strength tilt]] · [[ETH-BTC ratio]] · [[Fee guard]] · [[Rebalancing]] · [[Daily close]] · [[Cash as a position]] · [[Risk management]] · [[Execution delay]]
 
+Add-ons tested since (Dec 2026): faster exits, a halving-cycle filter, MVRV and similar-day votes, see [[Ideas inbox review (Dec 2026)]]. Only the halving filter cleared the bar, and it awaits a decision ([[2026-12-03 Ideas inbox review]]).
+
 Lessons: [[Lesson - Trend following works in crypto]] · [[Lesson - Timing matters]] · [[Lesson - Simpler beat fancier]] · [[Lesson - Holding wins on return, not on risk]]
 
 Agents: [[Agent leaderboard]]
