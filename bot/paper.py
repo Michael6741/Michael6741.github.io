@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-import engine as E, strategies as S, strategy as ST, memory as M
+import engine as E, strategies as S, strategy as ST, memory as M, market as MK
 
 UA = {"User-Agent": "Mozilla/5.0"}
 COINS = list(ST.PARAMS["syms"])
@@ -126,10 +126,22 @@ def main():
                  ).to_csv(ef, mode="a", header=not ef.exists(), index=False)
     # memory: journal + trade notes once per close, then re-read every past trade into a summary
     sig = M.signals(close, target, px, ST.PARAMS)
-    M.record_decision(a.vault, close_day, sig, gap, band, trades, value_after, state["cash"], controls["paused"], already)
+    market = {}
+    try:   # market knowledge is context only: it never touches target or trades above
+        hist = MK.append_closes(close)
+        if not already:
+            MK.build_notes(a.vault, hist)
+        market = MK.market_now(a.vault, hist, MK.fear_greed())
+    except Exception as e:
+        print("market notes skipped:", e)
+    M.record_decision(a.vault, close_day, sig, gap, band, trades, value_after, state["cash"], controls["paused"], already,
+                      MK.one_liner(market) if market else "")
     mem = M.update_memory(a.vault, d, px, value_after, state["start_capital"], state.get("started"), controls["paused"])
     print("memory:", json.dumps({k: mem[k] for k in ("rides_closed", "wins", "whipsaws", "max_dd", "flags")}, default=float))
     if a.snapshot:
+        mem = {**mem, "market": {c: {k: v for k, v in (market.get(c) or {}).items() if k != "analogs"}
+                                 | {"analog_up30": ((market.get(c) or {}).get("analogs") or {}).get("fwd30_up")}
+                                 for c in COINS if market.get(c)}, "fear_greed": market.get("fear_greed")}
         write_snapshot(Path(a.snapshot), d, state, close, target, px, src, value_after, mem)
 
 

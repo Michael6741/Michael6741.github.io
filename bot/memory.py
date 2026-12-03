@@ -97,7 +97,7 @@ def _reason(sig, gap, band, traded, paused, already):
     return f"{why} Target is only {gap:.0%} away from the current mix (fee guard {band:.0%}), so it held."
 
 
-def record_decision(vault, close_day, sig, gap, band, trades, value, cash, paused, already):
+def record_decision(vault, close_day, sig, gap, band, trades, value, cash, paused, already, context=""):
     """Journal note per close + one note per trade. Returns names of new trade notes."""
     vault = Path(vault)
     if already:
@@ -135,6 +135,7 @@ def record_decision(vault, close_day, sig, gap, band, trades, value, cash, pause
     j += (f"# {close_day}\n\n{reason}\n\n"
           f"| Coin | Close | 50-day avg | Distance | Volatility | Target |\n|---|---|---|---|---|---|\n{rows}\n\n"
           f"Account after the decision: {_money(value)} ({_money(cash)} cash). Tilt: {sig.get('_tilt', '?')}.\n\n"
+          + (f"**History says:** {context} Context only, see [[Market now]].\n\n" if context else "")
           + ("Trades: " + ", ".join(f"[[{n}]]" for n in names) + "\n\n" if names else "")
           + "Strategy: [[Twin Trend]] · Memory: [[Trade memory]]\n")
     (vault / "Journal" / f"{close_day}.md").write_text(j)
@@ -235,7 +236,7 @@ def update_memory(vault, paper_dir, px, value, start_capital, started, paused):
         lines.append("None yet. A ride is complete when the bot goes from cash into a coin and fully back out.")
     lines += ["", "## Lessons so far",
               _lessons(rides, wins, whips, ret, hold_ret, days_live), "",
-              "See also: [[Twin Trend]] · [[How the bot learns]] · [[Home]]", ""]
+              "See also: [[Twin Trend]] · [[Market now]] · [[How the bot learns]] · [[Home]]", ""]
     (vault / "Memory" / "Trade memory.md").write_text("\n".join(lines))
     _mark_closed_trades(vault, rides)
     return summary

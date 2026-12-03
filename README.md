@@ -19,6 +19,9 @@ You can also run it by hand from the Actions tab ("Refresh paper bot" → Run wo
 - `Trades/` one note per paper trade, with the signal and, once the position is closed, the outcome
 - `Memory/Trade memory.md` rebuilt every hour from every past trade: rides won/lost, whipsaws, fees,
   drawdown vs the backtest, and flags for review
+- `Market/` 16 years of BTC/ETH history turned into notes (bull and bear markets, crashes, volatility,
+  signal stats, halvings) plus `Market now`: today vs history and what followed similar past days
+  (`bot/market.py`, data in `data/history/`). Context only; it never changes a trade
 - `Strategies/`, `Research/`, `Reviews/`, `Ideas/`, `Rules/` the research so far and the rules for changing the bot
 
 Memory can pause the bot (`vault/Rules/Controls.md`, `paused: true`) and raise flags. It never changes
@@ -33,6 +36,7 @@ Open it on a Mac: see `vault/Setup on your Mac.md`.
 - `bot/evaluate.py`   final evaluation, robustness, stress tests, walk-forward (results/)
 - `bot/strategy.py`   THE strategy the bot trades (Twin Trend: 50d trend, 40% vol target, ETH/BTC tilt, 10% band)
 - `bot/paper.py`      the paper-trading bot
+- `bot/market.py`     market history notes and today's similar-past-markets note
 - `bot/memory.py`     writes the bot's journal, trade notes and trade memory into vault/
 
 ## Run

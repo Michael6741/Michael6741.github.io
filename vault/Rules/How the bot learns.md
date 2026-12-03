@@ -8,7 +8,7 @@ A trading bot doesn't get smarter by remembering more; it gets smarter by **test
 
 ## The loop
 1. **Remember.** Every day the bot writes a note in `Journal/` (what it saw, what it did, why). Every trade gets a note in `Trades/`. Every hour it rebuilds [[Trade memory]]: completed rides, wins, whipsaws, fees, drawdown vs the backtest, and flags.
-2. **Notice.** Flags in [[Trade memory]] and your own thoughts go in the [[Ideas inbox]] (use the Idea template).
+2. **Notice.** Flags in [[Trade memory]], patterns in [[Market data]] and [[Market now]], and your own thoughts go in the [[Ideas inbox]] (use the Idea template).
 3. **Test.** In a review (ask Claude: "review the ideas inbox"), each idea is backtested with the same six tests used in the [[Strategy shootout (Dec 2026)]].
 4. **Decide.** Write the result as a note in `Reviews/` and in a strategy note. Rejected ideas stay, so they aren't re-tried by accident.
 5. **Change.** `bot/strategy.py` changes only if the idea clears the bar below.

@@ -8,6 +8,8 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 ## Start here
 - [[Trade memory]]: live scoreboard, completed trades, lessons and flags (written by the bot)
 - [[Twin Trend]]: the strategy the bot trades and why
+- [[Market now]]: BTC and ETH today against 16 years of history, and what happened after similar markets
+- [[Market data]]: bull and bear markets, crashes, volatility, signal stats, halvings
 - [[Ideas inbox]]: things to test next
 - [[How the bot learns]] and [[Limits]]: the rules
 - [[Controls]]: pause switch
@@ -17,6 +19,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Trades/` one note per paper trade, written by the bot
 - `Memory/` the bot's running summary
 - `Strategies/` every method tested, with results and why it passed or failed (`Shootout/` has the 20)
+- `Market/` market history and today's context, rebuilt by the bot
 - `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]]
 - `Reviews/` decisions, newest last
 - `Ideas/` your inbox

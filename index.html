@@ -193,7 +193,9 @@ function render(){
  if (M && M.fills !== undefined) {
   const rides = M.rides_closed ? `${M.wins} of ${M.rides_closed} completed rides made money, ${M.whipsaws} whipsaw${M.whipsaws===1?'':'s'}. ` : 'No completed rides yet. ';
   const fl = (M.flags||[]).length ? `Flags: ${(M.flags||[]).join(' ')}` : 'No flags: it is behaving like its backtest.';
-  $('mem').textContent = `Bot memory: ${M.paused ? 'PAUSED. ' : ''}${rides}Worst drop so far ${pc0(M.max_dd)}. ${fl} Notes in the vault folder on GitHub.`;
+  const an = M.market?.BTC?.analog_up30, fg = M.fear_greed;
+  const ctx = (an != null ? `In the 15 most similar past markets, BTC was higher a month later ${pc0(an)} of the time. ` : '') + (fg ? `Fear & Greed ${fg.value} (${fg.label}). ` : '');
+  $('mem').textContent = `Bot memory: ${M.paused ? 'PAUSED. ' : ''}${rides}Worst drop so far ${pc0(M.max_dd)}. ${ctx}${fl} Notes in the vault folder on GitHub.`;
   $('mem').hidden = false;
  }
  const st = S.backtest?.stress?.['As tested'], wf = S.backtest?.walk_forward;
