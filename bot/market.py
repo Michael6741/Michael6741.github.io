@@ -339,7 +339,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
             return pc(x.iloc[0] / p0 - 1) if len(x) else "n/a"
         before = btc[btc.index <= d - pd.Timedelta(days=365)]
         hrows.append(f"| {h} | {usd(p0)} | {pc(p0 / before.iloc[-1] - 1) if len(before) else 'n/a'} | {after(180)} | {after(365)} | {after(540)} | {after(730)} |")
-    write(vault, "Halving cycle", fm({"type": "market", "tags": "[market]"}) + f"""# Halving cycle
+    write(vault, "Halving history", fm({"type": "market", "tags": "[market]"}) + f"""# Halving history
 
 Every four years the new-bitcoin reward halves. Past halvings and what BTC did around them:
 
@@ -384,7 +384,7 @@ Facts about how BTC and ETH have behaved, rebuilt from the full price history ev
 - [[Crashes and recoveries]]: every 30%+ fall, how deep, how long
 - [[Volatility]]: calm vs wild markets and what followed
 - [[Signal stats]]: trend, momentum and drop-from-high vs the next 30 and 90 days
-- [[Halving cycle]] and [[Seasonality]]
+- [[Halving history]] and [[Seasonality]]
 
 Data: BTC {btc.index[0]:%Y-%m-%d} to {btc.index[-1]:%Y-%m-%d}{f", ETH {eth.index[0]:%Y-%m-%d} on" if eth is not None else ""}. Coin Metrics community data to 2026-05-23, Yahoo Finance and Coinbase after. Prices before 2013 come from thin exchanges.
 """ + FOOT)

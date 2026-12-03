@@ -12,7 +12,7 @@ Facts about how BTC and ETH have behaved, rebuilt from the full price history ev
 - [[Crashes and recoveries]]: every 30%+ fall, how deep, how long
 - [[Volatility]]: calm vs wild markets and what followed
 - [[Signal stats]]: trend, momentum and drop-from-high vs the next 30 and 90 days
-- [[Halving cycle]] and [[Seasonality]]
+- [[Halving history]] and [[Seasonality]]
 
 Data: BTC 2010-07-18 to 2026-12-02, ETH 2015-08-08 on. Coin Metrics community data to 2026-05-23, Yahoo Finance and Coinbase after. Prices before 2013 come from thin exchanges.
 
