@@ -45,3 +45,9 @@ Dashboard: https://michael6741.github.io
 - [[Market events]]: hacks, crashes, bans, ETFs, halvings
 - [[Findings]]: what the trade database says per agent, mood and coin
 - [[Indicators]], [[Risks]], [[Who's who]], [[Data sources]]
+
+<!-- stocks -->
+## Stocks
+- [[Stock brain]]: 13 stock agents on 20 years of S&P 500 data, the quarterly champion review, and what the Alpaca paper account holds
+- [[How the stock side learns]] · [[Stock leaderboard]] · [[Stock reviews]] · [[Stock years]] · [[Testing the learning rule]]
+<!-- /stocks -->
