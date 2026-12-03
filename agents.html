@@ -113,6 +113,21 @@ function vbox(v){
  return `<div class="votes"><b>${v.wins} of ${v.votes}</b><span>votes made money in the last 365 days (${Math.round(v.win_rate*100)}%)${v.open ? `. Open since ${esc(v.open.since)}: ${pct(v.open.ret)}` : ''}</span></div>
   <div class="vbar" aria-hidden="true">${Array.from({length:v.votes},(_,i)=>`<i class="${i<v.wins?'w':''}"></i>`).join('')}</div>`;
 }
+const OV = {none:'no add-on', trend200:'only above the 200-day average', vol40:'volatility sizing', both:'200-day filter + volatility sizing'};
+function dbBlock(a){
+ const d = a.db, u = a.upgrade; let h = '';
+ if (u && u.original) {
+  const l = x => `${pct(x.cagr,0)}/yr, Sharpe ${num(x.sharpe).toFixed(2)}, worst drop ${pct(x.max_dd,0)}`;
+  h += `<h4>Smarter version (re-tunes every January from past trades)</h4><ul><li>Original, 2019 on: ${l(u.original.base)}</li><li>Self-tuning, 2019 on: ${l(u.smart.base)}</li><li>${u.upgraded ? `<b>Upgraded.</b> This year: ${esc(Object.entries(a.smart?.settings||{}).map(([k,v])=>k+' '+v).join(', '))}, ${esc(OV[a.smart?.overlay]||'')}` : 'Kept original: the self-tuning version did not beat it under the stress tests'}</li></ul>`;
+ }
+ if (d && d.all) {
+  const g = (k,x) => d[k]?.[x]?.win_rate;
+  const w = v => v == null ? 'n/a' : Math.round(v*100) + '%';
+  h += `<h4>Trade database</h4><ul><li>${num(d.all.votes).toLocaleString()} simulated trades across its settings and coins; ${w(d.all.win_rate)} made money</li>
+   <li>Bull market ${w(g('by_regime','bull'))} vs bear ${w(g('by_regime','bear'))}; calm ${w(g('by_vol','calm'))} vs wild ${w(g('by_vol','wild'))}</li></ul>`;
+ }
+ return h;
+}
 function more(name, a, isBot){
  const r = a.research || {}, v19 = a.votes_2019 || {}, v = a.votes_365 || {};
  const set = isBot ? '50-day average, 40% volatility budget, 75/25 tilt, 10% fee guard' : Object.entries(a.settings||{}).map(([k,x]) => `${k} = ${Array.isArray(x)?x.join('/'):x}`).join(', ') || 'none';
@@ -129,6 +144,7 @@ function more(name, a, isBot){
   ${rec ? `<h4>Latest votes (last 365 days)</h4><table>${rec}</table>` : ''}
   <h4>Research, 2019 to 2026</h4><p style="margin:0">${isBot ? `${pct(r.oos?.CAGR,0)}/yr, worst drop ${pct(r.oos?.MaxDD,0)}, Sharpe ${num(r.oos?.Sharpe).toFixed(2)}` : `${pct(r.oos_CAGR,0)}/yr, worst drop ${pct(r.oos_MaxDD,0)}, Sharpe ${num(r.oos_Sharpe).toFixed(2)}, about ${Math.round(num(r.trades_per_year))} trades a year`}</p>
   ${tests}
+  ${dbBlock(a)}
   ${crash ? `<h4>In big crashes</h4><table><tr><td></td><td>Agent</td><td>Holding BTC</td></tr>${crash}</table>` : ''}
  </details>`;
 }
@@ -139,7 +155,7 @@ function card(name, a, isBot){
  const tgt = Object.entries(a.target||{}).filter(([,v]) => v > 0).map(([k,v]) => `${k} ${Math.round(v*100)}%`).join(', ');
  const r = a.research || {};
  return `<article class="card${isBot?' bot':''}">
-  <div class="ct"><div><h3>${esc(name)}</h3><span class="fam">${esc(isBot ? 'The bot · Trend' : a.family)}</span></div><span class="pill ${c}">${esc(label)}${tgt && a.signal==='in' ? ' · '+esc(tgt) : ''}</span></div>
+  <div class="ct"><div><h3>${esc(name)}</h3><span class="fam">${esc(isBot ? 'The bot · Trend' : a.family)}${a.smart ? ' · <b style="color:var(--hot)">Self-tuning</b>' : ''}</span></div><span class="pill ${c}">${esc(label)}${tgt && a.signal==='in' ? ' · '+esc(tgt) : ''}</span></div>
   <p class="rule">${esc(a.rule)}</p>
   <div class="spark">${spark(a.curve||[1,1], isBot ? null : D.bot.curve)}</div>
   ${vbox(a.votes_365)}
@@ -173,6 +189,8 @@ function figs(){
   ['', `${beat} of ${A.length}`, 'Agents that beat Twin Trend over that year'],
   ['', `${inv} of ${on.length}`, `Agents invested now${A.length - on.length ? ` (${A.length - on.length} offline)` : ''}`],
   ['', pct(ba.last365?.return), `Best agent: ${bn}`],
+  ['', D.db?.rows ? (D.db.rows/1e6).toFixed(2) + 'M' : 'n/a', `Simulated trades in the database, ${D.db?.coins?.length || 0} coins since ${(D.db?.first||'').slice(0,4)}`],
+  ['', `${A.filter(a => a.smart).length} of ${A.length}`, 'Agents upgraded to self-tuning'],
  ].map(([c,b,s]) => `<div class="fg ${c}"><b class="mono">${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
  const t = new Date(D.updated_utc);
  $('foot').innerHTML = `Updated ${esc(t.toLocaleString())}, decisions on the ${esc(D.close)} daily close. "Last 365 days" replays each agent's exact rules over the past year with 0.15% costs per trade, so it means something from day one; "paper since start" is the live record from when the agents started. Settings are the ones the shootout picked on 2011 to 2018 data. On-chain agents need a live data feed and sit in cash when none is reachable${D.onchain_online ? '' : ' (none is right now)'}. One year is a short test: an agent that tops this table has not earned a place in the bot until it passes a full review. Each agent's memory is in the <a href="https://github.com/Michael6741/michael6741.github.io/tree/main/vault/Agents">Obsidian vault</a>. Not financial advice.`;

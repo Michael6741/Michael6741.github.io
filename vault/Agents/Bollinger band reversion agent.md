@@ -2,11 +2,14 @@
 type: agent
 family: "Mean reversion"
 signal: "in"
-paper_value: 9985.0
-paper_return: -0.0015
+paper_value: 9989.52
+paper_return: -0.0010
 last_365d_return: -0.0892
 tests_passed: 1
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 37890
+db_win_rate: 0.548
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, mean-reversion, in]
 ---
 # Bollinger band reversion agent
@@ -17,8 +20,20 @@ tags: [agent, mean-reversion, in]
 
 ## Right now (2026-12-02 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,985.00 from $10,000 (-0.1%) since 2026-12-03
+- Paper account: $9,989.52 from $10,000 (-0.1%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -8.9%, worst drop -18.1%, invested 18% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +4.2%/yr, Sharpe 0.30, worst drop -45.8%
+- Self-tuning, 2019 on: +3.2%/yr, Sharpe 0.26, worst drop -31.2%
+
+## What the [[Trade database]] says
+- 37,890 simulated trades across all its settings and coins; 55% made money, median trade +1.0%
+- Won 74% of trades started in a [[Bull market]] vs 46% in a [[Bear market]]
+- Calm markets 63% vs wild markets 54% ([[Volatility]])
+- Far above the [[50-day moving average]] 62% vs far below 52%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"k": 3.0, "n": 50}` with no add-on, average +4.0%, 55% won, 236 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

@@ -2,11 +2,14 @@
 type: agent
 family: "On-chain"
 signal: "offline"
-paper_value: 10000.0
-paper_return: 0.0000
+paper_value: 9974.52
+paper_return: -0.0025
 last_365d_return: 0.0000
 tests_passed: 1
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 3398
+db_win_rate: 0.529
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, on-chain, offline]
 ---
 # Exchange net flows agent
@@ -19,14 +22,26 @@ tags: [agent, on-chain, offline]
 
 ## Right now (2026-12-02 close)
 - Signal: **offline (no live data)** (all cash)
-- Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
+- Paper account: $9,974.52 from $10,000 (-0.3%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +0.0%, worst drop +0.0%, invested 0% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +26.8%/yr, Sharpe 0.82, worst drop -64.7%
+- Self-tuning, 2019 on: +19.1%/yr, Sharpe 0.79, worst drop -52.8%
+
+## What the [[Trade database]] says
+- 3,398 simulated trades across all its settings and coins; 53% made money, median trade +0.3%
+- Won 57% of trades started in a [[Bull market]] vs 37% in a [[Bear market]]
+- Calm markets 49% vs wild markets 58% ([[Volatility]])
+- Far above the [[50-day moving average]] 65% vs far below 56%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"n": 60}` with no add-on, average +4.7%, 58% won, 100 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: no completed votes
 - Since 2019: no completed votes
-- Live paper: 0 of 0 closed votes made money
+- Live paper: 0 of 1 closed votes made money
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 1 of 6 tests · 2019-2026: +26.8%/yr, Sharpe 0.82, worst drop -64.7%
@@ -34,6 +49,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
-| 2026-12-02 | start → offline | $58,868 |
+| 2026-12-02 | in → offline | $58,868 |
+| 2026-12-02 | start → in | $58,868 |
 
 Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]

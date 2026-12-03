@@ -107,6 +107,15 @@ def no_sunday(c, o):
     return _w(c, pd.Series(nxt != 6, index=c.index))
 
 
+DAYSETS = {"weekdays": {0, 1, 2, 3, 4}, "weekend": {5, 6}, "mon_thu": {0, 1, 2, 3}, "no_sunday": {0, 1, 2, 3, 4, 5},
+           "fri_sun": {4, 5, 6}}
+
+
+def weekday(c, o, days):
+    nxt = (c.index + pd.Timedelta(days=1)).dayofweek
+    return _w(c, pd.Series([d in DAYSETS[days] for d in nxt], index=c.index))
+
+
 HALVINGS = pd.to_datetime(["2012-11-28", "2016-07-09", "2020-05-11", "2024-04-20", "2028-04-15"])
 
 
@@ -177,6 +186,127 @@ AGENTS = {
     "Exchange net flows": (exchange_flow, dict(n=90), "On-chain", "Holds BTC while more money left exchanges than arrived over 90 days."),
     "ETH-BTC rotation": (eth_btc, dict(lookback=30), "Cross-asset", "Holds whichever of BTC or ETH rose more over the last 30 days."),
 }
+
+
+# Settings each agent may choose from when it re-tunes itself (see bot/tradedb.py and smart_pick()).
+GRIDS = {
+    "Moving-average filter": (sma_filter, [dict(n=n) for n in (5, 10, 15, 20, 30, 40, 50, 60, 75, 100, 125, 150, 200, 250, 300)]),
+    "Moving-average crossover": (ma_cross, [dict(fast=f, slow=s) for f in (5, 10, 20, 30, 50) for s in (20, 30, 50, 100, 150, 200) if f < s]),
+    "Donchian breakout": (donchian, [dict(entry=a, exit=b) for a in (10, 20, 30, 50, 100, 200) for b in (5, 10, 20, 50) if b < a]),
+    "Time-series momentum": (ts_momentum, [dict(lookback=l) for l in (7, 14, 21, 30, 45, 60, 90, 120, 180, 270, 365)]),
+    "Multi-length trend vote": (trend_vote, [dict(lengths=l) for l in ((10, 20, 50), (20, 50, 100), (20, 50, 100, 200), (50, 100, 200),
+                                                                        (10, 30, 90), (30, 60, 120, 240), (50, 100, 150, 200, 300), (5, 10, 20))]),
+    "MACD": (macd, [dict(fast=a, slow=b, signal=c) for a, b, c in ((5, 35, 5), (8, 17, 9), (12, 26, 9), (24, 52, 18), (50, 100, 30))]),
+    "Adaptive moving average (KAMA)": (kama, [dict(er_n=e, slow=s) for e in (10, 20, 40) for s in (30, 60, 100)]),
+    "RSI dip-buying in uptrends": (rsi_dip, [dict(n=n, buy=b) for n in (2, 7, 14) for b in (10, 20, 30, 40)]),
+    "Bollinger band reversion": (bollinger, [dict(n=n, k=k) for n in (10, 20, 50) for k in (1.5, 2.0, 2.5, 3.0)]),
+    "Buy after deep crashes": (deep_dip, [dict(dd=d, hold=h) for d in (0.2, 0.3, 0.5, 0.7) for h in (90, 180, 365, 730)]),
+    "Volatility targeting": (vol_target, [dict(tv=t) for t in (0.2, 0.3, 0.4, 0.6, 0.8, 1.0)]),
+    "Low-volatility regime": (low_vol, [dict(mult=m, n=n) for m in (0.8, 1.0, 1.2, 1.5) for n in (14, 30, 60)]),
+    "Day-of-week": (weekday, [dict(days=d) for d in DAYSETS]),
+    "Halving cycle": (halving, [dict(before=b, after=a) for b in (90, 180, 365) for a in (180, 365, 540, 720)]),
+    "Turn of the month": (turn_of_month, [dict(k=k) for k in (2, 3, 5, 7, 10)]),
+    "MVRV valuation bands": (mvrv, [dict(hi=h, lo=l) for h in (2.5, 3.0, 3.5, 4.0) for l in (0.8, 1.0, 1.5, 2.0)]),
+    "Active-address momentum": (addresses, [dict(fast=f, slow=s) for f, s in ((7, 30), (14, 60), (30, 90), (60, 180), (90, 365))]),
+    "Hash-rate ribbon": (hash_ribbon, [dict(fast=f, slow=s) for f, s in ((7, 30), (14, 60), (30, 60), (30, 120))]),
+    "Exchange net flows": (exchange_flow, [dict(n=n) for n in (7, 14, 30, 60, 90, 180)]),
+    "ETH-BTC rotation": (eth_btc, [dict(lookback=l) for l in (7, 14, 30, 60, 90, 180)]),
+}
+OVERLAYS = ("none", "trend200", "vol40", "both")
+
+
+def overlay(w, close, kind, coin="BTC"):
+    """Optional add-ons an agent can learn: only hold while the coin is above its 200-day average
+    (trend200), size positions to ~40% yearly volatility (vol40), or both."""
+    if kind == "none":
+        return w
+    w = w.copy()
+    for c in w.columns:
+        p = close[c] if c in close else None
+        if p is None or p.isna().all():
+            continue
+        if kind in ("trend200", "both"):
+            w[c] = w[c] * (p > p.rolling(200).mean()).astype(float)
+        if kind in ("vol40", "both"):
+            rv = p.pct_change(fill_method=None).ewm(span=30).std() * np.sqrt(365)
+            w[c] = w[c] * (0.4 / rv).clip(upper=1).fillna(0)
+    return w
+
+
+def era_cost(index, coin="BTC", mult=1.0):
+    """Fee + slippage per side by era (early exchanges were thin): 0.6% before 2014, 0.3% to 2017, 0.15% after.
+    Coins other than BTC pay 0.05% more."""
+    c = np.where(index < pd.Timestamp("2014-01-01"), 0.006, np.where(index < pd.Timestamp("2018-01-01"), 0.003, 0.0015))
+    return pd.Series((c + (0 if coin == "BTC" else 0.0005)) * mult, index=index)
+
+
+def bt(w, close, mult=1.0, delay=0):
+    """Daily returns after era costs; weights decided at a close are held from the next day."""
+    w = w.reindex(close.index).fillna(0.0).shift(delay).fillna(0.0)
+    rets = close[w.columns].pct_change(fill_method=None).fillna(0.0)
+    held = w.shift(1).fillna(0.0)
+    gross = (held * rets).sum(axis=1)
+    drift = (held * (1 + rets)).div((1 + gross).replace(0, np.nan), axis=0).fillna(0)
+    turn = (w - drift).abs()
+    return gross - sum(turn[c] * era_cost(close.index, c, mult) for c in w.columns)
+
+
+def sharpe(r):
+    r = r.dropna()
+    return float(r.mean() / r.std() * np.sqrt(365)) if len(r) > 30 and r.std() > 0 else 0.0
+
+
+def perf(r):
+    r = r.dropna()
+    if len(r) < 30:
+        return {"cagr": 0.0, "sharpe": 0.0, "max_dd": 0.0}
+    eq = (1 + r).cumprod()
+    return {"cagr": float(eq.iloc[-1] ** (365 / len(r)) - 1), "sharpe": sharpe(r), "max_dd": float((eq / eq.cummax() - 1).min())}
+
+
+def pick_for_year(cands, year, min_days=730):
+    """The (settings, overlay) with the best Sharpe on all data before `year`. cands: {key: returns}."""
+    best, score = None, -9
+    for k, r in cands.items():
+        past = r[:f"{year - 1}-12-31"]
+        past = past[past.index >= past.ne(0).idxmax()] if past.ne(0).any() else past.iloc[:0]
+        if len(past) < min_days:
+            continue
+        sc = sharpe(past)
+        if sc > score:
+            best, score = k, sc
+    return best
+
+
+def candidates(name, close, oc=None):
+    """Every (settings, overlay) the agent may choose from, as {key: (weights)}. key = (json settings, overlay)."""
+    fn, grid = GRIDS[name]
+    out = {}
+    for kw in grid:
+        w0 = fn(close, oc, **kw)
+        if w0 is None:
+            continue
+        w0 = w0.reindex(close.index).fillna(0.0)
+        for ov in OVERLAYS:
+            out[(json.dumps(kw, sort_keys=True), ov)] = overlay(w0, close, ov)
+    return out
+
+
+def smart_weights(name, close, oc=None, start_year=2016):
+    """The self-tuning agent: each January it switches to whichever settings+overlay had the best Sharpe
+    on all earlier data (walk-forward, no peeking). Returns (weights, picks by year)."""
+    W = candidates(name, close, oc)
+    R = {k: bt(w, close) for k, w in W.items()}
+    last = close.index[-1].year
+    picks, parts = {}, []
+    for y in range(start_year, last + 1):
+        k = pick_for_year(R, y)
+        if k is None:
+            continue
+        picks[y] = {"settings": json.loads(k[0]), "overlay": k[1]}
+        parts.append(W[k][f"{y}-01-01":f"{y}-12-31"])
+    w = pd.concat(parts) if parts else None
+    return (w.reindex(close.index).fillna(0.0) if w is not None else None), picks
 
 
 def onchain():
@@ -263,10 +393,35 @@ def run(root, hist, px, close_day, research):
     oc = onchain()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     out, trades_log = {}, []
+    upf = root / "results" / "agent_upgrades.json"
+    upgrades = json.loads(upf.read_text()) if upf.exists() else {}
+    dbf = root / "results" / "tradedb_summary.json"
+    dbs = json.loads(dbf.read_text()).get("agents", {}) if dbf.exists() else {}
+    year = pd.Timestamp(close_day).year
     for name, (fn, kw, fam, rule) in AGENTS.items():
         st = state.setdefault(name, {"cash": START_CAPITAL, "units": {"BTC": 0.0, "ETH": 0.0}, "started": now,
                                      "last_decision_close": None, "flips": []})
-        w = fn(close, oc, **kw)
+        up = upgrades.get(name, {})
+        smart = None
+        if up.get("upgraded"):
+            # self-tuning version: settings + add-on picked each January from all earlier data
+            picks = st.setdefault("smart_picks", {})
+            pick = picks.get(str(year)) or up.get("picks", {}).get(str(year))
+            if pick is None:
+                try:
+                    W = candidates(name, close, oc)
+                    k = pick_for_year({kk: bt(ww, close) for kk, ww in W.items()}, year)
+                    pick = {"settings": json.loads(k[0]), "overlay": k[1]} if k else None
+                except Exception:
+                    pick = None
+            if pick:
+                picks[str(year)] = pick
+                smart = pick
+        if smart:
+            w = GRIDS[name][0](close, oc, **smart["settings"])
+            w = overlay(w.reindex(close.index).fillna(0.0), close, smart["overlay"]) if w is not None else None
+        else:
+            w = fn(close, oc, **kw)
         online = w is not None
         if not online:
             w = _w(close, 0.0)
@@ -311,7 +466,12 @@ def run(root, hist, px, close_day, research):
         v365, v19 = votes(w, close, yr_ago), votes(w, close, "2019-01-01")
         live = st.get("trips", [])
         res = research.get(name, {})
-        out[name] = {"family": fam, "rule": rule, "settings": kw, "online": online, "signal": st["signal"],
+        if smart:
+            rule = (f"{rule} Self-tuning: re-picks its settings every January from the trade database; this year "
+                    f"{json.dumps(smart['settings']).strip('{}').replace(chr(34), '')} with {OV.get(smart['overlay'], smart['overlay'])}.")
+        out[name] = {"family": fam, "rule": rule, "settings": smart["settings"] if smart else kw, "online": online,
+                     "smart": smart, "upgrade": {k: up.get(k) for k in ("upgraded", "original", "smart", "overlay_years")} if up else None,
+                     "db": {k: v for k, v in (dbs.get(name) or {}).items() if k not in ("by_coin",)} or None, "signal": st["signal"],
                      "target": {c: round(float(target[c]), 4) for c in ("BTC", "ETH")},
                      "value": round(value, 2), "return": value / START_CAPITAL - 1, "started": st["started"],
                      "flips": st["flips"][-5:],
@@ -324,7 +484,10 @@ def run(root, hist, px, close_day, research):
     if trades_log:
         tf = root / "paper" / "agent_trades.csv"
         pd.DataFrame(trades_log).to_csv(tf, mode="a", header=not tf.exists(), index=False)
-    return {"updated_utc": now, "close": close_day, "onchain_online": oc is not None, "agents": out}
+    dbt = json.loads(dbf.read_text()) if dbf.exists() else {}
+    return {"updated_utc": now, "close": close_day, "onchain_online": oc is not None, "agents": out,
+            "db": {k: dbt.get(k) for k in ("rows", "completed", "coins", "first", "last")},
+            "twin_oos": upgrades.get("_twin"), "hold_oos": upgrades.get("_hold")}
 
 
 # ---------- vault ----------
@@ -341,6 +504,41 @@ def _votes(v):
     if v.get("avg_loss") is not None:
         s += f", average loss {_p(v['avg_loss'])}"
     return s
+
+
+OV = {"none": "no add-on", "trend200": "only above the 200-day average", "vol40": "volatility sizing", "both": "200-day filter + volatility sizing"}
+
+
+def _smart_section(a):
+    u = a.get("upgrade")
+    if not u:
+        return ""
+    o, s = u["original"]["base"], u["smart"]["base"]
+    line = lambda x: f"{_p(x['cagr'])}/yr, Sharpe {x['sharpe']:.2f}, worst drop {_p(x['max_dd'])}"
+    if u.get("upgraded"):
+        sm = a.get("smart") or {}
+        head = (f"**Upgraded: this agent now re-tunes itself every January** from all earlier trades in the [[Trade database]]. "
+                f"This year it uses `{json.dumps(sm.get('settings'))}` with {OV.get(sm.get('overlay'), sm.get('overlay'))}.")
+    else:
+        head = "Its self-tuning version didn't clear the bar, so it keeps its original settings."
+    return (f"## Smarter version ([[Smarter agents]])\n{head}\n- Original, 2019 on: {line(o)}\n- Self-tuning, 2019 on: {line(s)}\n\n")
+
+
+def _db_section(a):
+    d = a.get("db")
+    if not d:
+        return ""
+    g = lambda k, x: (d.get(k, {}).get(x) or {}).get("win_rate")
+    best = d.get("best_settings") or []
+    b = best[0] if best else None
+    return (f"## What the [[Trade database]] says\n"
+            f"- {d['all']['votes']:,} simulated trades across all its settings and coins; {_p(d['all']['win_rate'], False)} made money, median trade {_p(d['all'].get('median'))}\n"
+            f"- Won {_p(g('by_regime', 'bull'), False)} of trades started in a [[Bull market]] vs {_p(g('by_regime', 'bear'), False)} in a [[Bear market]]\n"
+            f"- Calm markets {_p(g('by_vol', 'calm'), False)} vs wild markets {_p(g('by_vol', 'wild'), False)} ([[Volatility]])\n"
+            f"- Far above the [[50-day moving average]] {_p(g('by_trend', 'far above'), False)} vs far below {_p(g('by_trend', 'far below'), False)}\n"
+            + (f"- Best setting by average trade (100+ trades, gains capped at 200%): `{b['settings']}` with {OV.get(b['overlay'], b['overlay'])}, "
+               f"average {_p(b['avg'])}, {_p(b['win_rate'], False)} won, {b['votes']:.0f} trades\n" if b else "")
+            + "\n")
 
 
 def write_vault(vault, data, bot):
@@ -366,6 +564,9 @@ paper_value: {a['value']}
 paper_return: {a['return']:.4f}
 last_365d_return: {a['last365']['return']:.4f}
 tests_passed: {res.get('passes', 'n/a')}
+smart: "{'yes' if a.get('smart') else 'no'}"
+db_trades: {(a.get('db') or {}).get('all', {}).get('votes', 0)}
+db_win_rate: {round((a.get('db') or {}).get('all', {}).get('win_rate') or 0, 3)}
 updated: "{data['updated_utc'][:16].replace('T', ' ')} UTC"
 tags: [{', '.join(tags)}]
 ---
@@ -380,7 +581,7 @@ tags: [{', '.join(tags)}]
 - Paper account: ${a['value']:,.2f} from ${START_CAPITAL:,} ({_p(a['return'])}) since {a['started'][:10]}
 - Same rules over the last 365 days, after costs: {_p(a['last365']['return'])}, worst drop {_p(a['last365']['max_dd'])}, invested {_p(a['last365']['time_in'], False)} of days
 
-## Votes that made money
+{_smart_section(a)}{_db_section(a)}## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: {_votes(a['votes_365'])}
 - Since 2019: {_votes(a['votes_2019'])}

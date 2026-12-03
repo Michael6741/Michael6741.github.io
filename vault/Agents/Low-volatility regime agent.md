@@ -2,11 +2,14 @@
 type: agent
 family: "Volatility"
 signal: "in"
-paper_value: 9985.0
-paper_return: -0.0015
+paper_value: 9989.52
+paper_return: -0.0010
 last_365d_return: -0.3084
 tests_passed: 1
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 63288
+db_win_rate: 0.389
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, volatility, in]
 ---
 # Low-volatility regime agent
@@ -17,8 +20,20 @@ tags: [agent, volatility, in]
 
 ## Right now (2026-12-02 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,985.00 from $10,000 (-0.1%) since 2026-12-03
+- Paper account: $9,989.52 from $10,000 (-0.1%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -30.8%, worst drop -34.3%, invested 82% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +27.4%/yr, Sharpe 0.74, worst drop -74.5%
+- Self-tuning, 2019 on: +24.0%/yr, Sharpe 0.87, worst drop -47.9%
+
+## What the [[Trade database]] says
+- 63,288 simulated trades across all its settings and coins; 39% made money, median trade -2.0%
+- Won 51% of trades started in a [[Bull market]] vs 26% in a [[Bear market]]
+- Calm markets 42% vs wild markets 39% ([[Volatility]])
+- Far above the [[50-day moving average]] 37% vs far below 44%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"mult": 1.5, "n": 60}` with no add-on, average +32.6%, 59% won, 217 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

@@ -6,7 +6,10 @@ paper_value: 10000.0
 paper_return: 0.0000
 last_365d_return: -0.0855
 tests_passed: 1
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 52668
+db_win_rate: 0.552
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, mean-reversion, out]
 ---
 # RSI dip-buying in uptrends agent
@@ -19,6 +22,18 @@ tags: [agent, mean-reversion, out]
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -8.6%, worst drop -11.4%, invested 4% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: -4.5%/yr, Sharpe -0.13, worst drop -58.2%
+- Self-tuning, 2019 on: -6.6%/yr, Sharpe -0.44, worst drop -53.0%
+
+## What the [[Trade database]] says
+- 52,668 simulated trades across all its settings and coins; 55% made money, median trade +0.7%
+- Won 69% of trades started in a [[Bull market]] vs 38% in a [[Bear market]]
+- Calm markets 60% vs wild markets 54% ([[Volatility]])
+- Far above the [[50-day moving average]] 63% vs far below 40%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"buy": 10, "n": 2}` with no add-on, average +0.0%, 59% won, 1461 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

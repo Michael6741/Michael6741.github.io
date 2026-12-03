@@ -2,11 +2,14 @@
 type: agent
 family: "Trend"
 signal: "in"
-paper_value: 9985.0
-paper_return: -0.0015
+paper_value: 9989.52
+paper_return: -0.0010
 last_365d_return: 0.0132
 tests_passed: 3
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 53130
+db_win_rate: 0.335
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, trend, in]
 ---
 # MACD agent
@@ -17,8 +20,20 @@ tags: [agent, trend, in]
 
 ## Right now (2026-12-02 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,985.00 from $10,000 (-0.1%) since 2026-12-03
+- Paper account: $9,989.52 from $10,000 (-0.1%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +1.3%, worst drop -15.3%, invested 51% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +34.6%/yr, Sharpe 0.93, worst drop -53.1%
+- Self-tuning, 2019 on: +19.5%/yr, Sharpe 0.93, worst drop -29.9%
+
+## What the [[Trade database]] says
+- 53,130 simulated trades across all its settings and coins; 33% made money, median trade -2.3%
+- Won 46% of trades started in a [[Bull market]] vs 19% in a [[Bear market]]
+- Calm markets 41% vs wild markets 32% ([[Volatility]])
+- Far above the [[50-day moving average]] 34% vs far below 32%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"fast": 50, "signal": 30, "slow": 100}` with no add-on, average +16.2%, 40% won, 872 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

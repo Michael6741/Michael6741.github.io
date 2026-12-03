@@ -6,7 +6,10 @@ paper_value: 10000.0
 paper_return: 0.0000
 last_365d_return: 0.0000
 tests_passed: 0
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 1506
+db_win_rate: 0.463
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, on-chain, offline]
 ---
 # Hash-rate ribbon agent
@@ -22,6 +25,18 @@ tags: [agent, on-chain, offline]
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +0.0%, worst drop +0.0%, invested 0% of days
 
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +44.1%/yr, Sharpe 0.94, worst drop -79.4%
+- Self-tuning, 2019 on: +17.3%/yr, Sharpe 0.59, worst drop -77.4%
+
+## What the [[Trade database]] says
+- 1,506 simulated trades across all its settings and coins; 46% made money, median trade -0.4%
+- Won 54% of trades started in a [[Bull market]] vs 26% in a [[Bear market]]
+- Calm markets 51% vs wild markets 54% ([[Volatility]])
+- Far above the [[50-day moving average]] 54% vs far below 46%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"fast": 7, "slow": 30}` with only above the 200-day average, average +7.2%, 45% won, 172 trades
+
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: no completed votes
@@ -34,6 +49,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
-| 2026-12-02 | start → offline | $58,868 |
+| 2026-12-02 | out → offline | $58,868 |
+| 2026-12-02 | start → out | $58,868 |
 
 Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]

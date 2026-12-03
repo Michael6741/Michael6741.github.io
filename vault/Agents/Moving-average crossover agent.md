@@ -6,7 +6,10 @@ paper_value: 10000.0
 paper_return: 0.0000
 last_365d_return: 0.0151
 tests_passed: 5
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 99642
+db_win_rate: 0.288
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, trend, out]
 ---
 # Moving-average crossover agent
@@ -19,6 +22,18 @@ tags: [agent, trend, out]
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +1.5%, worst drop -19.8%, invested 49% of days
+
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +45.3%/yr, Sharpe 1.08, worst drop -54.9%
+- Self-tuning, 2019 on: +16.8%/yr, Sharpe 0.68, worst drop -66.6%
+
+## What the [[Trade database]] says
+- 99,642 simulated trades across all its settings and coins; 29% made money, median trade -3.1%
+- Won 42% of trades started in a [[Bull market]] vs 11% in a [[Bear market]]
+- Calm markets 38% vs wild markets 27% ([[Volatility]])
+- Far above the [[50-day moving average]] 30% vs far below 21%
+- Best setting by average trade (100+ trades, gains capped at 200%): `{"fast": 20, "slow": 100}` with no add-on, average +12.1%, 35% won, 577 trades
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.

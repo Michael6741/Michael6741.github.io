@@ -6,7 +6,10 @@ paper_value: 10000.0
 paper_return: 0.0000
 last_365d_return: 0.0000
 tests_passed: 5
-updated: "2026-12-03 15:59 UTC"
+smart: "no"
+db_trades: 1460
+db_win_rate: 0.346
+updated: "2026-12-03 16:25 UTC"
 tags: [agent, on-chain, offline]
 ---
 # MVRV valuation bands agent
@@ -22,6 +25,17 @@ tags: [agent, on-chain, offline]
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +0.0%, worst drop +0.0%, invested 0% of days
 
+## Smarter version ([[Smarter agents]])
+Its self-tuning version didn't clear the bar, so it keeps its original settings.
+- Original, 2019 on: +61.1%/yr, Sharpe 1.18, worst drop -61.4%
+- Self-tuning, 2019 on: +17.5%/yr, Sharpe 0.62, worst drop -74.3%
+
+## What the [[Trade database]] says
+- 1,460 simulated trades across all its settings and coins; 35% made money, median trade -1.9%
+- Won 36% of trades started in a [[Bull market]] vs 31% in a [[Bear market]]
+- Calm markets 35% vs wild markets 43% ([[Volatility]])
+- Far above the [[50-day moving average]] 27% vs far below 60%
+
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: no completed votes
@@ -34,6 +48,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
-| 2026-12-02 | start → offline | $58,868 |
+| 2026-12-02 | out → offline | $58,868 |
+| 2026-12-02 | start → out | $58,868 |
 
 Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
