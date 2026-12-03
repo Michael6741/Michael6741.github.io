@@ -29,14 +29,17 @@ Method 8 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Mean reversion. 
 ## Crashes
 | Crash | This method | Holding BTC |
 |---|---|---|
-| 2011 bubble burst | -42% | -91% |
-| 2014-15 Mt. Gox bear | -9% | -83% |
-| 2018 bear | -36% | -84% |
-| Mar 2020 Covid crash | -1% | -52% |
-| 2022 Luna/FTX bear | -19% | -76% |
-| Oct 2025 to now | -13% | -52% |
+| [[2011 bubble burst]] | -42% | -91% |
+| [[Mt. Gox collapse (2014)]] | -9% | -83% |
+| [[2018 crypto winter]] | -36% | -84% |
+| [[Covid crash (March 2020)]] | -1% | -52% |
+| [[2022 Terra-Luna collapse]] | -19% | -76% |
+| [[2025-26 bear market]] | -13% | -52% |
 
 ## What it taught
 Dip-buying failed: in crypto, falling prices tend to keep falling.
 
-Compared with: [[Twin Trend]] (what the bot trades)
+Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[RSI dip-buying in uptrends agent]]
+
+Concepts: [[Mean reversion]] · [[Lesson - Buying dips failed]]
+Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]

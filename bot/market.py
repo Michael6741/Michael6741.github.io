@@ -100,6 +100,24 @@ FOOT = ("\n---\nBuilt by `bot/market.py` from daily closes in `data/history/`. C
         "trading rule. See [[How the bot learns]].\n")
 
 
+# Events (vault/Events) by date range, so tables link into the graph
+EVENTS = [("2011-06-01", "2011-12-31", "2011 bubble burst"), ("2013-11-01", "2015-12-31", "Mt. Gox collapse (2014)"),
+          ("2017-01-01", "2017-12-17", "2017 bubble"), ("2017-12-16", "2018-12-31", "2018 crypto winter"),
+          ("2020-02-01", "2020-03-31", "Covid crash (March 2020)"), ("2020-10-01", "2021-11-30", "2021 bull run"),
+          ("2022-04-01", "2022-06-30", "2022 Terra-Luna collapse"), ("2022-09-10", "2022-09-30", "The Merge (2022)"),
+          ("2022-11-01", "2022-11-30", "FTX collapse (2022)"), ("2024-01-01", "2024-03-31", "Spot Bitcoin ETFs approved (2024)"),
+          ("2025-10-01", "2099-01-01", "2025-26 bear market")]
+
+
+def event_for(*dates):
+    """Wiki links to events that overlap any of these dates."""
+    out = []
+    for a, b, n in EVENTS:
+        if any(d is not None and pd.Timestamp(a) <= d <= pd.Timestamp(b) for d in dates) and f"[[{n}]]" not in out:
+            out.append(f"[[{n}]]")
+    return ", ".join(out)
+
+
 # ---------- analysis ----------
 def drawdowns(s, min_depth=0.3):
     """Every fall of at least min_depth from an all-time high: peak, bottom, depth, recovery."""
@@ -226,7 +244,8 @@ Daily closes from {since} to {s.index[-1]:%Y-%m-%d} ({len(s):,} days).
 |---|---|---|---|
 {chr(10).join(yrows)}
 
-See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility]]
+See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility history]] · [[Market events]]
+Concepts: [[Volatility]] · [[Drawdown]] · [[All-time high]] · [[50-day moving average]] · [[Market regime]]
 """ + FOOT)
 
 
@@ -242,12 +261,13 @@ def build_notes(vault, hist):
     for c, s in hist.items():
         rows = []
         for kind, a, b, pa, pb in regimes(s):
-            rows.append(f"| {kind} | {a:%Y-%m-%d} | {b:%Y-%m-%d} | {(b - a).days:,} | {usd(pa)} → {usd(pb)} | {pc(pb / pa - 1)} |")
+            link = "[[Bull market\\|" if kind.startswith("Bull") else "[[Bear market\\|"
+            rows.append(f"| {link}{kind}]] | {a:%Y-%m-%d} | {b:%Y-%m-%d} | {(b - a).days:,} | {usd(pa)} → {usd(pb)} | {pc(pb / pa - 1)} | {event_for(a, b)} |")
         n_bull = [r for r in regimes(s) if r[0] == "Bull"]
         n_bear = [r for r in regimes(s) if r[0] == "Bear"]
         parts.append(f"""## {c}
-| Phase | From | To | Days | Price | Move |
-|---|---|---|---|---|---|
+| Phase | From | To | Days | Price | Move | Events |
+|---|---|---|---|---|---|---|
 {chr(10).join(rows)}
 
 Completed bulls lasted {np.median([(b - a).days for _, a, b, _, _ in n_bull]):.0f} days at the median; bears {np.median([(b - a).days for _, a, b, _, _ in n_bear]):.0f} days.
@@ -260,22 +280,27 @@ A bear market here is a fall of at least 50% from a high; a bull market is a ris
 ## What this means for the bot
 - [[Twin Trend]] is built to sit out bears (price below the 50-day average) and ride bulls. Its biggest weakness is the first weeks of a new bull, when it waits for the trend to show, and sharp drops inside a bull, which cause whipsaws.
 - Bears in crypto have lasted about a year and cut prices 70 to 90%. Holding through them is what the bot avoids.
+
+Concepts: [[Market regime]] · [[Bull market]] · [[Bear market]] · [[Trend following]] · [[Cash as a position]] · [[Market events]]
 """ + FOOT)
 
     # crashes
     parts = []
     for c, s in hist.items():
         rows = [f"| {x['peak']:%Y-%m-%d} | {usd(x['peak_px'])} | {x['bottom']:%Y-%m-%d} | {usd(x['bottom_px'])} | {pc(x['depth'])} | "
+                f"{event_for(x['peak'], x['bottom'])} | "
                 f"{x['days_down']:,} | {x['recovered'].strftime('%Y-%m-%d') if x['recovered'] is not None else 'not yet'} | "
                 f"{x['days_to_recover'] if x['days_to_recover'] is not None else (s.index[-1] - x['bottom']).days}{'' if x['recovered'] is not None else '+'} |"
                 for x in drawdowns(s, 0.3)]
-        parts.append(f"## {c}: every fall of 30% or more from an all-time high\n| Peak | Price | Bottom | Price | Fall | Days falling | Back to the high | Days to recover |\n|---|---|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n")
+        parts.append(f"## {c}: every fall of 30% or more from an all-time high\n| Peak | Price | Bottom | Price | Fall | Event | Days falling | Back to the high | Days to recover |\n|---|---|---|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n")
     write(vault, "Crashes and recoveries", fm({"type": "market", "tags": "[market]"}) + f"""# Crashes and recoveries
 
 {chr(10).join(parts)}
 ## Lessons
 - Big falls take months to reach bottom and often years to recover. A strategy that cuts the fall in half needs far less time to get back.
 - How [[Twin Trend]] and the 20 tested methods did in the named crashes: [[Strategy shootout (Dec 2026)]].
+
+Concepts: [[Drawdown]] · [[All-time high]] · [[Bear market]] · [[Risk management]] · [[Lesson - Holding wins on return, not on risk]]
 """ + FOOT)
 
     # volatility
@@ -286,7 +311,7 @@ A bear market here is a fall of at least 50% from a high; a bull market is a ris
                                                   ["under 40%", "40-60%", "60-80%", "80-120%", "over 120%"]) + "\n")
     fb = features(btc)
     calm, wild = bucket_stats(fb, "vol30", 0, 0.4), bucket_stats(fb, "vol30", 1.2, 99)
-    write(vault, "Volatility", fm({"type": "market", "tags": "[market]"}) + f"""# Volatility
+    write(vault, "Volatility history", fm({"type": "market", "tags": "[market]"}) + f"""# Volatility history
 
 How wild the market was (30-day volatility, yearly), and what happened over the next 30 and 90 days. "Up after 30d" is the share of days that were higher 30 days later.
 
@@ -295,6 +320,8 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 - For BTC, calm markets (under 40%) were followed by a higher month {calm['up']:.0%} of the time (median {pc(calm['med'])}); very wild ones (over 120%) only {wild['up']:.0%} of the time, with a bad case of {pc(wild['bad'])} in 30 days.
 - That supports how [[Twin Trend]] uses volatility: it holds more when calm and shrinks its position when markets get wild (40% risk budget), rather than trying to predict direction from it.
 - BTC volatility now: {pc(fb.vol30.iloc[-1], False)} a year, higher than {(fb.vol30 < fb.vol30.iloc[-1]).mean():.0%} of past days.
+
+Concepts: [[Volatility]] · [[Volatility targeting]] · [[Position sizing]] · [[Lesson - Calm markets were better to hold]]
 """ + FOOT)
 
     # signal stats
@@ -325,6 +352,8 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 - Trend shows up: above its 50-day average, BTC was higher 30 days later {ab['up']:.0%} of the time (median next 90 days {pc(ab['med90'])}); below it, {be['up']:.0%} (median next 90 days {pc(be['med90'])}). The gap is modest for any one month. Twin Trend's edge comes mostly from being out of the market during long bears, not from calling the next month.
 - 20% or more below the average, the bad case for the next 30 days was {pc(deep['bad'])}. That's the zone Twin Trend sits out.
 - Days 75%+ below the all-time high were followed by strong 90-day gains (median {pc(bot['med90'])}), but nearly all of them come from four bear-market bottoms, so it's four cases, not {bot['n']:,}. Buying dips failed every test in the [[Strategy shootout (Dec 2026)]].
+
+Concepts: [[50-day moving average]] · [[Momentum]] · [[Mean reversion]] · [[Trend following]] · [[Lesson - Few independent cases]] · [[Lesson - Buying dips failed]] · [[Backtesting]]
 """ + FOOT)
 
     # halvings
@@ -352,6 +381,8 @@ Next halving: {NEXT_HALVING}.
 ## Lessons
 - So far, peaks came 12 to 18 months after each halving and bears followed. But there are only four data points, and the pattern has weakened as the market grew. In the [[Strategy shootout (Dec 2026)]], [[Halving cycle]] passed 5 of 6 tests but failed the luck test.
 - Open idea: [[Halving cycle as a filter]].
+
+Concepts: [[Bitcoin halving]] · [[Luck test]] · [[Market regime]] · Events: [[Spot Bitcoin ETFs approved (2024)]] · [[2021 bull run]] · [[2017 bubble]]
 """ + FOOT)
 
     # seasonality
@@ -372,6 +403,8 @@ Average daily move by weekday: {', '.join(f"{pd.Timestamp(2024, 1, 1 + i):%a} {v
 
 ## Lessons
 - With about 15 samples per month, none of these differences survive a luck test. Day-of-week and turn-of-month methods failed in the [[Strategy shootout (Dec 2026)]]. Kept here so nobody builds a strategy on them by accident.
+
+Concepts: [[Lesson - Calendar effects are noise]] · [[Overfitting]] · [[Day-of-week]] · [[Turn of the month]]
 """ + FOOT)
 
     write(vault, "Market data", fm({"type": "index", "tags": "[market]"}) + f"""# Market data
@@ -382,11 +415,13 @@ Facts about how BTC and ETH have behaved, rebuilt from the full price history ev
 - [[BTC]] and [[ETH]]: year by year, character, where they stand
 - [[Bull and bear markets]]: every phase since 2010
 - [[Crashes and recoveries]]: every 30%+ fall, how deep, how long
-- [[Volatility]]: calm vs wild markets and what followed
+- [[Volatility history]]: calm vs wild markets and what followed
 - [[Signal stats]]: trend, momentum and drop-from-high vs the next 30 and 90 days
 - [[Halving history]] and [[Seasonality]]
 
 Data: BTC {btc.index[0]:%Y-%m-%d} to {btc.index[-1]:%Y-%m-%d}{f", ETH {eth.index[0]:%Y-%m-%d} on" if eth is not None else ""}. Coin Metrics community data to 2026-05-23, Yahoo Finance and Coinbase after. Prices before 2013 come from thin exchanges.
+
+Also: [[Concepts]] · [[Market events]] · [[Lessons learned]]
 """ + FOOT)
 
 
@@ -397,18 +432,23 @@ def market_now(vault, hist, fg=None):
         f = features(s)
         a = analogs(f)
         last = f.iloc[-1]
+        reg = regimes(s)[-1][0]
         out[c] = {"dist50": float(last.dist50), "dd": float(last.dd), "vol30": float(last.vol30),
-                  "mom90": float(last.mom90), "analogs": a}
+                  "mom90": float(last.mom90), "analogs": a, "regime": "bull" if reg.startswith("Bull") else "bear",
+                  "event": event_for(s.index[-1])}
         if a is None:
             continue
         pr = a["pct_rank"]
-        parts.append(f"""## {c} on {s.index[-1]:%Y-%m-%d}
+        head = f"[[{c}]] on {s.index[-1]:%Y-%m-%d}: " + ("[[Bull market]]" if out[c]["regime"] == "bull" else "[[Bear market]]")
+        if out[c]["event"]:
+            head += ", " + out[c]["event"]
+        parts.append(f"""## {head}
 | Measure | Now | Higher than this share of past days |
 |---|---|---|
-| {FEATS['dist50']} | {pc(last.dist50)} | {pr['dist50']:.0%} |
-| {FEATS['vol30']} | {pc(last.vol30, False)} | {pr['vol30']:.0%} |
-| {FEATS['dd']} | {pc(last.dd)} | {pr['dd']:.0%} |
-| {FEATS['mom90']} | {pc(last.mom90)} | {pr['mom90']:.0%} |
+| [[50-day moving average\\|{FEATS['dist50']}]] | {pc(last.dist50)} | {pr['dist50']:.0%} |
+| [[Volatility\\|{FEATS['vol30']}]] | {pc(last.vol30, False)} | {pr['vol30']:.0%} |
+| [[All-time high\\|{FEATS['dd']}]] | {pc(last.dd)} | {pr['dd']:.0%} |
+| [[Momentum\\|{FEATS['mom90']}]] | {pc(last.mom90)} | {pr['mom90']:.0%} |
 
 **The {len(a['dates'])} most similar past days** (at least a month apart) were followed by:
 - Next 30 days: median {pc(a['fwd30_med'])}, higher {a['fwd30_up']:.0%} of the time (all days: {a['base30_up']:.0%}), range {pc(a['fwd30_worst'])} to {pc(a['fwd30_best'])}
@@ -417,7 +457,7 @@ def market_now(vault, hist, fg=None):
 
 Similar days: {', '.join(a['dates'])}
 """)
-    fgl = f"- Crypto Fear & Greed index: **{fg['value']} ({fg['label']})**. 0 is extreme fear, 100 extreme greed.\n" if fg else ""
+    fgl = f"- Crypto [[Fear and Greed index]]: **{fg['value']} ({fg['label']})**. 0 is extreme fear, 100 extreme greed.\n" if fg else ""
     write(vault, "Market now", fm({"type": "market", "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
                                    "tags": "[market]"}) + f"""# Market now
 
@@ -426,10 +466,10 @@ Similar days: {', '.join(a['dates'])}
 {fgl}
 {chr(10).join(parts)}
 ## How to read this
-- Similar days are matched on all four measures at once, by how unusual each is versus history. 15 cases is a small sample; treat a lopsided result as a lead, not a forecast.
+- [[Similar past markets]] are matched on all four measures at once, by how unusual each is versus history. 15 cases is a small sample; treat a lopsided result as a lead, not a forecast.
 - If the analogs keep disagreeing with the bot, write it up in the [[Ideas inbox]] so the next review can test it properly.
 
-More history: [[Market data]]
+More history: [[Market data]] · [[Signal stats]] · Concepts: [[Market regime]] · [[Market sentiment]] · [[Lesson - Few independent cases]]
 """ + FOOT)
     out["fear_greed"] = fg
     return out

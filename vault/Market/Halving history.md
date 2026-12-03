@@ -19,5 +19,7 @@ Next halving: 2028-04 (estimate).
 - So far, peaks came 12 to 18 months after each halving and bears followed. But there are only four data points, and the pattern has weakened as the market grew. In the [[Strategy shootout (Dec 2026)]], [[Halving cycle]] passed 5 of 6 tests but failed the luck test.
 - Open idea: [[Halving cycle as a filter]].
 
+Concepts: [[Bitcoin halving]] · [[Luck test]] · [[Market regime]] · Events: [[Spot Bitcoin ETFs approved (2024)]] · [[2021 bull run]] · [[2017 bubble]]
+
 ---
 Built by `bot/market.py` from daily closes in `data/history/`. Context for reviews, not a trading rule. See [[How the bot learns]].

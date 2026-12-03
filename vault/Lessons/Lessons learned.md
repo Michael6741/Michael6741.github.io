@@ -1,0 +1,20 @@
+---
+type: lesson
+tags: [hub, lesson]
+---
+
+# Lessons learned
+
+What the research and the bot have taught so far. New lessons come from reviews ([[How the bot learns]]).
+
+- [[Lesson - Trend following works in crypto]]
+- [[Lesson - Buying dips failed]]
+- [[Lesson - Great backtests can be fake]]
+- [[Lesson - Timing matters]]
+- [[Lesson - Holding wins on return, not on risk]]
+- [[Lesson - Calendar effects are noise]]
+- [[Lesson - Calm markets were better to hold]]
+- [[Lesson - Few independent cases]]
+- [[Lesson - Simpler beat fancier]]
+
+See also: [[Concepts]] · [[Trade memory]]

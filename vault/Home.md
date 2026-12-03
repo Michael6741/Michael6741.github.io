@@ -14,6 +14,9 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[How the bot learns]] and [[Limits]]: the rules
 - [[Controls]]: pause switch
 
+- [[Agent leaderboard]]: all 20 tested methods running as paper-trading agents
+- [[Concepts]], [[Market events]], [[Lessons learned]]: the brain's building blocks
+
 ## Folders
 - `Journal/` one note per daily close, written by the bot
 - `Trades/` one note per paper trade, written by the bot
@@ -23,6 +26,8 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]]
 - `Reviews/` decisions, newest last
 - `Ideas/` your inbox
+- `Agents/` one memory note per agent, written by the bot
+- `Concepts/`, `Events/`, `Lessons/` small linked notes
 - `Templates/` Idea and Review templates
 
 Tip: open the Graph view (left sidebar) to see how strategies, trades and days link up.

@@ -36,7 +36,8 @@ Daily closes from 2015-08-08 to 2026-12-02 (4,135 days).
 | 2025 | -11% | -60% | $2,968 |
 | 2026 | -45% | -53% | $1,645 |
 
-See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility]]
+See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility history]] · [[Market events]]
+Concepts: [[Volatility]] · [[Drawdown]] · [[All-time high]] · [[50-day moving average]] · [[Market regime]]
 
 ---
 Built by `bot/market.py` from daily closes in `data/history/`. Context for reviews, not a trading rule. See [[How the bot learns]].

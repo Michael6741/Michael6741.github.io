@@ -29,13 +29,16 @@ Method 17 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: On-chain. Setti
 ## Crashes
 | Crash | This method | Holding BTC |
 |---|---|---|
-| 2011 bubble burst | -53% | -91% |
-| 2014-15 Mt. Gox bear | -84% | -83% |
-| 2018 bear | -80% | -84% |
-| Mar 2020 Covid crash | -52% | -52% |
-| 2022 Luna/FTX bear | -57% | -76% |
+| [[2011 bubble burst]] | -53% | -91% |
+| [[Mt. Gox collapse (2014)]] | -84% | -83% |
+| [[2018 crypto winter]] | -80% | -84% |
+| [[Covid crash (March 2020)]] | -52% | -52% |
+| [[2022 Terra-Luna collapse]] | -57% | -76% |
 
 ## What it taught
 MVRV was the best on raw return, but the free on-chain data stopped in May 2026, so a live bot can't use it without a paid feed.
 
-Compared with: [[Twin Trend]] (what the bot trades)
+Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Active-address momentum agent]]
+
+Concepts: [[On-chain data]] · [[Paid on-chain data for MVRV]]
+Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]

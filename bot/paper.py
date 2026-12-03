@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-import engine as E, strategies as S, strategy as ST, memory as M, market as MK
+import engine as E, strategies as S, strategy as ST, memory as M, market as MK, agents as AG
 
 UA = {"User-Agent": "Mozilla/5.0"}
 COINS = list(ST.PARAMS["syms"])
@@ -134,8 +134,26 @@ def main():
         market = MK.market_now(a.vault, hist, MK.fear_greed())
     except Exception as e:
         print("market notes skipped:", e)
+    try:   # the 20 shootout agents: separate paper accounts, never affect the bot's own trades
+        if market:
+            research = json.loads((E.ROOT / "results" / "agents_research.json").read_text())
+            ag = AG.run(E.ROOT, hist, px, close_day, research)
+            ch = pd.DataFrame({c: hist[c] for c in COINS})
+            ch = ch[ch.index <= pd.Timestamp(close_day)]
+            tw_stats, tw_curve = AG.last_year(ST.target_weights(ch)[COINS].fillna(0), ch)
+            hold_w = pd.DataFrame({"BTC": 1.0, "ETH": 0.0}, index=ch.index)
+            hd_stats, hd_curve = AG.last_year(hold_w, ch)
+            ag["hold_btc"] = {"last365": hd_stats, "curve": hd_curve}
+            ag["bot"] = {"value": value_after, "return": value_after / state["start_capital"] - 1,
+                         "last365": tw_stats, "curve": tw_curve,
+                         "target": target.round(4).to_dict(), "research": research.get("_twin"), "hodl": research.get("_hodl")}
+            (E.ROOT / "data" / "agents.json").write_text(json.dumps(ag, default=float))
+            if not already:
+                AG.write_vault(a.vault, ag, ag["bot"])
+    except Exception as e:
+        print("agents skipped:", e)
     M.record_decision(a.vault, close_day, sig, gap, band, trades, value_after, state["cash"], controls["paused"], already,
-                      MK.one_liner(market) if market else "")
+                      MK.one_liner(market) if market else "", market)
     mem = M.update_memory(a.vault, d, px, value_after, state["start_capital"], state.get("started"), controls["paused"])
     print("memory:", json.dumps({k: mem[k] for k in ("rides_closed", "wins", "whipsaws", "max_dd", "flags")}, default=float))
     if a.snapshot:

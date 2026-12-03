@@ -9,4 +9,4 @@ tags: [idea]
 
 [[MVRV valuation bands]] was the best single method on raw return. The free data stopped in May 2026. Is a paid feed worth it, and does MVRV help as a vote inside [[Twin Trend]]? In the shootout, adding it to Consensus Trend didn't help.
 
-To test against: [[Twin Trend]]
+To test against: [[Twin Trend]] · How: [[Backtesting]] · [[Out-of-sample test]] · [[Stress test]]

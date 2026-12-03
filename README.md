@@ -22,11 +22,20 @@ You can also run it by hand from the Actions tab ("Refresh paper bot" → Run wo
 - `Market/` 16 years of BTC/ETH history turned into notes (bull and bear markets, crashes, volatility,
   signal stats, halvings) plus `Market now`: today vs history and what followed similar past days
   (`bot/market.py`, data in `data/history/`). Context only; it never changes a trade
+- `Agents/` one memory note per agent plus `Agent leaderboard` (see below)
+- `Concepts/`, `Events/`, `Lessons/` small cross-linked notes so Obsidian's graph view shows how it all connects
 - `Strategies/`, `Research/`, `Reviews/`, `Ideas/`, `Rules/` the research so far and the rules for changing the bot
 
 Memory can pause the bot (`vault/Rules/Controls.md`, `paused: true`) and raise flags. It never changes
 the strategy; changes go through a tested review (`vault/Rules/How the bot learns.md`).
 Open it on a Mac: see `vault/Setup on your Mac.md`.
+
+## The 20 agents
+`bot/agents.py` runs every method from the strategy shootout as its own $10,000 paper account, using the
+settings the shootout picked on 2011-2018 data. Each hourly run updates their signals and accounts
+(`paper/agents.json`, `paper/agent_trades.csv`) and writes `data/agents.json`, which `agents.html`
+shows. On-chain agents need Coin Metrics' community API and sit in cash when it isn't reachable or is stale.
+Agents never affect the bot's own trades.
 
 ## Files
 - `bot/download.py`   daily USD prices for 99 coins (incl. dead ones) from Yahoo Finance -> data/prices.parquet
@@ -36,6 +45,7 @@ Open it on a Mac: see `vault/Setup on your Mac.md`.
 - `bot/evaluate.py`   final evaluation, robustness, stress tests, walk-forward (results/)
 - `bot/strategy.py`   THE strategy the bot trades (Twin Trend: 50d trend, 40% vol target, ETH/BTC tilt, 10% band)
 - `bot/paper.py`      the paper-trading bot
+- `bot/agents.py`     the 20 shootout methods as paper-trading agents
 - `bot/market.py`     market history notes and today's similar-past-markets note
 - `bot/memory.py`     writes the bot's journal, trade notes and trade memory into vault/
 

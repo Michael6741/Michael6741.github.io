@@ -23,4 +23,6 @@ Built from the strongest survivors of the [[Strategy shootout (Dec 2026)]]. For 
 - Moves with Twin Trend (correlation 0.79), so splitting money between them added little.
 - In the crash going on now (Oct 2025 onward) it was down 24% while Twin Trend was up 12%.
 
+Concepts: [[Trend following]] · [[Volatility targeting]] · [[Correlation]] · [[Diversification]] · [[Lesson - Simpler beat fancier]]
+
 Why it matters: it's the bar any new idea has to clear too. See [[How the bot learns]].

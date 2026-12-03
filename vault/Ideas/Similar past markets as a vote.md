@@ -11,4 +11,4 @@ tags: [idea]
 
 **What would prove it wrong:** in a walk-forward test (analogs found only from earlier data), it doesn't beat Twin Trend after costs, or it adds whipsaws. The [[Signal stats]] note warns that most patterns are weaker than they look because neighbouring days overlap.
 
-To test against: [[Twin Trend]]
+To test against: [[Twin Trend]] · How: [[Backtesting]] · [[Out-of-sample test]] · [[Stress test]]

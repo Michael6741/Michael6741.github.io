@@ -71,5 +71,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 - 20% or more below the average, the bad case for the next 30 days was -36%. That's the zone Twin Trend sits out.
 - Days 75%+ below the all-time high were followed by strong 90-day gains (median +34%), but nearly all of them come from four bear-market bottoms, so it's four cases, not 753. Buying dips failed every test in the [[Strategy shootout (Dec 2026)]].
 
+Concepts: [[50-day moving average]] · [[Momentum]] · [[Mean reversion]] · [[Trend following]] · [[Lesson - Few independent cases]] · [[Lesson - Buying dips failed]] · [[Backtesting]]
+
 ---
 Built by `bot/market.py` from daily closes in `data/history/`. Context for reviews, not a trading rule. See [[How the bot learns]].

@@ -29,14 +29,17 @@ Method 15 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Calendar. Setti
 ## Crashes
 | Crash | This method | Holding BTC |
 |---|---|---|
-| 2011 bubble burst | -82% | -91% |
-| 2014-15 Mt. Gox bear | -50% | -83% |
-| 2018 bear | -79% | -84% |
-| Mar 2020 Covid crash | -18% | -52% |
-| 2022 Luna/FTX bear | -46% | -76% |
-| Oct 2025 to now | -42% | -52% |
+| [[2011 bubble burst]] | -82% | -91% |
+| [[Mt. Gox collapse (2014)]] | -50% | -83% |
+| [[2018 crypto winter]] | -79% | -84% |
+| [[Covid crash (March 2020)]] | -18% | -52% |
+| [[2022 Terra-Luna collapse]] | -46% | -76% |
+| [[2025-26 bear market]] | -42% | -52% |
 
 ## What it taught
 Calendar effects were mostly noise; the halving cycle looked good but four halvings is too few to rule out luck.
 
-Compared with: [[Twin Trend]] (what the bot trades)
+Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Turn of the month agent]]
+
+Concepts: [[Lesson - Calendar effects are noise]] · [[Seasonality]] · [[Bitcoin halving]]
+Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]

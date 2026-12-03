@@ -19,5 +19,7 @@ An idea replaces or changes [[Twin Trend]] only if, on data it wasn't tuned on, 
 - has a smaller or equal worst drop, **and**
 - still wins with triple costs, trading one day late, and nearby settings.
 
+Concepts: [[Backtesting]] · [[Overfitting]] · [[Out-of-sample test]] · [[Paper trading]] · [[Lessons learned]] · [[Agent leaderboard]]
+
 ## Why the bot can't rewrite itself
 Letting a bot change its own rules after every loss is the fastest way to curve-fit noise. A few weeks of live trades is far too little data to judge a strategy. So the bot's memory can only **pause** it ([[Controls]]) and **raise flags**; strategy changes go through a tested review.

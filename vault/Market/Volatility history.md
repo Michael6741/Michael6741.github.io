@@ -2,7 +2,7 @@
 type: "market"
 tags: [market]
 ---
-# Volatility
+# Volatility history
 
 How wild the market was (30-day volatility, yearly), and what happened over the next 30 and 90 days. "Up after 30d" is the share of days that were higher 30 days later.
 
@@ -28,6 +28,8 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 - For BTC, calm markets (under 40%) were followed by a higher month 65% of the time (median +6%); very wild ones (over 120%) only 44% of the time, with a bad case of -35% in 30 days.
 - That supports how [[Twin Trend]] uses volatility: it holds more when calm and shrinks its position when markets get wild (40% risk budget), rather than trying to predict direction from it.
 - BTC volatility now: 37% a year, higher than 16% of past days.
+
+Concepts: [[Volatility]] · [[Volatility targeting]] · [[Position sizing]] · [[Lesson - Calm markets were better to hold]]
 
 ---
 Built by `bot/market.py` from daily closes in `data/history/`. Context for reviews, not a trading rule. See [[How the bot learns]].

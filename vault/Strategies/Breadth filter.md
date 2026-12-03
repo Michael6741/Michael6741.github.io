@@ -10,4 +10,4 @@ tags: [strategy]
 
 Only hold BTC/ETH when enough of the top 20 coins are also in uptrends.
 
-**Verdict: rejected.** It didn't improve [[Twin Trend]] in the test period and added a setting to overfit. Kept as a note so it isn't re-tried by accident.
+**Verdict: rejected.** It didn't improve [[Twin Trend]] in the test period and added a setting to overfit. Concepts: [[Overfitting]] · [[Trend following]]. Kept as a note so it isn't re-tried by accident.

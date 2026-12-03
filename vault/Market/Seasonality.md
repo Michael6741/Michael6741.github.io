@@ -24,5 +24,7 @@ Average daily move by weekday: Mon +0.49%, Tue +0.42%, Wed +0.48%, Thu +0.18%, F
 ## Lessons
 - With about 15 samples per month, none of these differences survive a luck test. Day-of-week and turn-of-month methods failed in the [[Strategy shootout (Dec 2026)]]. Kept here so nobody builds a strategy on them by accident.
 
+Concepts: [[Lesson - Calendar effects are noise]] · [[Overfitting]] · [[Day-of-week]] · [[Turn of the month]]
+
 ---
 Built by `bot/market.py` from daily closes in `data/history/`. Context for reviews, not a trading rule. See [[How the bot learns]].
