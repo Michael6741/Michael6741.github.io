@@ -21,7 +21,15 @@
     "2026-12-02",
     10000.0
    ]
-  ]
+  ],
+  "smart_picks": {
+   "2026": {
+    "settings": {
+     "n": 40
+    },
+    "overlay": "vol40"
+   }
+  }
  },
  "Moving-average crossover": {
   "cash": 10000,
@@ -252,7 +260,16 @@
     "2026-12-02",
     9985.0
    ]
-  ]
+  ],
+  "smart_picks": {
+   "2026": {
+    "settings": {
+     "dd": 0.3,
+     "hold": 365
+    },
+    "overlay": "both"
+   }
+  }
  },
  "Volatility targeting": {
   "cash": 1983.1678510672991,
@@ -527,6 +544,14 @@
     "2026-12-02",
     9985.0
    ]
-  ]
+  ],
+  "smart_picks": {
+   "2026": {
+    "settings": {
+     "lookback": 14
+    },
+    "overlay": "both"
+   }
+  }
  }
 }
