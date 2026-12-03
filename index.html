@@ -55,13 +55,28 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 .note{font-size:14px;color:var(--mut);max-width:72ch}
 .pos{color:var(--good)}.neg{color:var(--bad)}
 #msg{margin-top:14px}
+#simFigs .fg b{font-size:clamp(24px,2.6vw,34px)}
+.sim{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px;margin-top:24px}
+.ticket{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:12px;align-self:start}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.seg button,.quick button{font:600 15px Inter,sans-serif;padding:9px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.seg button[data-side=SELL].on{background:var(--bad);color:#fff}.seg button[data-side=BUY].on{background:var(--good);color:#fff}
+.fld span{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.fld input{width:100%;font:600 20px "Space Grotesk",sans-serif;padding:9px 10px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.quick button{border:1px solid var(--rule);border-radius:4px;font-size:13px;padding:6px}
+.preview{font-size:14px;display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:3px 12px;color:var(--mut)}.preview b{color:var(--ink);text-align:right}
+.btn{font:700 16px "Space Grotesk",sans-serif;padding:11px 16px;border:0;border-radius:4px;background:var(--hot);color:#fff;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--mut);border:1px solid var(--rule);font-size:14px;padding:7px 12px}
+button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .live{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--hot)}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--hot);animation:pulse 1.6s infinite}
 @keyframes pulse{50%{opacity:.25}}
 @media(prefers-reduced-motion:reduce){.live i{animation:none}}
 .flash{transition:color .6s}
 .mono{font-variant-numeric:tabular-nums}
-@media(max-width:820px){.coins,.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.coins,.lower,.sim{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
@@ -77,6 +92,29 @@ th{font-weight:600;color:var(--mut);font-size:13px}
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap coins" id="coins"></div></section>
+
+<section class="band" style="padding-top:0" id="practice"><div class="wrap">
+ <div class="head"><div><h2>Your practice account</h2><p class="note" style="margin:6px 0 0">Trade Bitcoin and Ether with $10,000 of fake money at live Coinbase prices. Every order pays a 0.10% fee and 0.05% slippage, like a real exchange. Your account is saved in this browser only.</p></div>
+ <button type="button" class="btn ghost" id="simReset">Reset to $10,000</button></div>
+ <div class="figs" id="simFigs"></div>
+ <div class="sim">
+  <form class="ticket" id="simForm" autocomplete="off">
+   <div class="seg" role="group" aria-label="Side"><button type="button" data-side="BUY" class="on">Buy</button><button type="button" data-side="SELL">Sell</button></div>
+   <div class="seg" role="group" aria-label="Coin"><button type="button" data-coin="BTC" class="on">BTC</button><button type="button" data-coin="ETH">ETH</button></div>
+   <label class="fld"><span id="simAmtLbl">Amount to spend (USD)</span><input id="simAmt" inputmode="decimal" placeholder="0.00"></label>
+   <div class="quick"><button type="button" data-pct="0.25">25%</button><button type="button" data-pct="0.5">50%</button><button type="button" data-pct="0.75">75%</button><button type="button" data-pct="1">Max</button></div>
+   <div class="preview mono" id="simPrev"></div>
+   <button type="submit" class="btn" id="simGo">Buy BTC</button>
+   <p class="note" id="simMsg" role="status" style="margin:0;min-height:1.5em"></p>
+  </form>
+  <div>
+   <h3 style="font-size:18px">Positions</h3>
+   <div class="scroll" id="simPos"></div>
+   <h3 style="font-size:18px;margin-top:22px">Your trades</h3>
+   <div class="scroll" id="simTrades"></div>
+  </div>
+ </div>
+</div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap lower">
  <div>
@@ -222,7 +260,8 @@ function liveTick(){
  $('livetxt').textContent = s > 120 ? 'Live prices paused, showing last known' : 'Live prices · ' + (s < 2 ? 'just now' : s + ' s ago');
 }
 setInterval(liveTick, 1000);
-function gotPrice(sym, price){ const k = sym.split('-')[0]; if (!(price > 0)) return; LIVE[k] = price; liveAt = Date.now(); applyLive(); }
+function gotPrice(sym, price){ const k = sym.split('-')[0]; if (!(price > 0)) return; LIVE[k] = price; liveAt = Date.now(); applyLive(); dispatchEvent(new Event('tt-price')); }
+window.TT = { price: k => LIVE[k] || S?.coins?.[k]?.price || 0, isLive: k => !!LIVE[k] && Date.now() - liveAt < 120e3, bot: () => S?.account };
 async function pollRest(){
  for (const k of ['BTC', 'ETH']) {
   try { const r = await fetch(`https://api.exchange.coinbase.com/products/${k}-USD/ticker`); if (r.ok) { gotPrice(k + '-USD', parseFloat((await r.json()).price)); continue; } } catch (e) {}
@@ -244,7 +283,7 @@ async function load(){
  try {
   const r = await fetch('data/snapshot.json?t=' + Date.now(), {cache: 'no-store'});
   if (!r.ok) throw new Error(r.status);
-  S = await r.json(); render(); applyLive();
+  S = await r.json(); render(); applyLive(); dispatchEvent(new Event('tt-price'));
   if (Date.now() - new Date(S.updated_utc) > 3*3600e3) fail('Last update was ' + ago(S.updated_utc) + '. The hourly refresh may be paused.');
  } catch (e) { if (!S) fail("Can't load the bot's data right now. Try reloading."); }
 }
@@ -252,5 +291,6 @@ load(); setInterval(load, 5*60e3);
 }
 </script>
 
+<script src="sim.js"></script>
 </body>
 </html>
