@@ -1,9 +1,9 @@
 ---
 type: "memory"
-updated: "2026-12-03 15:33 UTC"
+updated: "2026-12-03 16:18 UTC"
 days_live: 0
 return: 0.0
-hold_return: -0.0648
+hold_return: -0.0596
 max_drawdown: 0.0
 fills: 0
 rides_closed: 0
@@ -19,15 +19,15 @@ tags:
 > Written by the bot every hour. Don't edit this note; your changes would be overwritten. Put thoughts in [[Ideas inbox]] instead.
 
 ## Scoreboard
-- Paper account: $10,000.00 from $10,000.00 (+0.0%) over 0 days
-- Holding 50/50 BTC+ETH over the same time: -6.5%
-- Worst drop so far: 0.0% (backtest worst -28%, stress tests -36%)
-- Fills: 0 · fees and slippage paid: $0.00
-- Completed rides: 0 · winners: 0 · whipsaws (loss in under 10 days): 0
+- [[Paper trading|Paper account]]: $10,000.00 from $10,000.00 (+0.0%) over 0 days
+- Holding 50/50 BTC+ETH over the same time: -6.0%
+- Worst [[Drawdown|drop]] so far: 0.0% (backtest worst -28%, stress tests -36%)
+- Fills: 0 · [[Trading costs|fees and slippage]] paid: $0.00
+- Completed rides: 0 · winners: 0 · [[Whipsaw|whipsaws]] (loss in under 10 days): 0
 - Open positions: none (all cash)
 
 ## Flags for the next review
-- 3 idea(s) waiting for review in the Ideas inbox.
+- 4 idea(s) waiting for review in the Ideas inbox.
 
 ## Completed rides (newest first)
 None yet. A ride is complete when the bot goes from cash into a coin and fully back out.
@@ -35,4 +35,4 @@ None yet. A ride is complete when the bot goes from cash into a coin and fully b
 ## Lessons so far
 Too early to learn anything. Trend strategies need months and several completed rides before the numbers mean much; the backtest made about a dozen trades a year.
 
-See also: [[Twin Trend]] · [[How the bot learns]] · [[Home]]
+See also: [[Twin Trend]] · [[Market now]] · [[Lessons learned]] · [[How the bot learns]] · [[Home]]

@@ -1,0 +1,532 @@
+{
+ "Moving-average filter": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Moving-average crossover": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Donchian breakout": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Time-series momentum": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Multi-length trend vote": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "MACD": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Adaptive moving average (KAMA)": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "RSI dip-buying in uptrends": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Bollinger band reversion": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Buy after deep crashes": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Volatility targeting": {
+  "cash": 1983.1678510672991,
+  "units": {
+   "BTC": 0.1476252091384189,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9987.992762632652
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9987.99
+   ]
+  ]
+ },
+ "Low-volatility regime": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Day-of-week": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Halving cycle": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Turn of the month": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "MVRV valuation bands": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Active-address momentum": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "Hash-rate ribbon": {
+  "cash": 10000,
+  "units": {
+   "BTC": 0.0,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "out",
+    "btc": 58867.99
+   }
+  ],
+  "signal": "out",
+  "daily": [
+   [
+    "2026-12-02",
+    10000.0
+   ]
+  ]
+ },
+ "Exchange net flows": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ },
+ "ETH-BTC rotation": {
+  "cash": -15.000000000001819,
+  "units": {
+   "BTC": 0.18442028497728957,
+   "ETH": 0.0
+  },
+  "started": "2026-12-03T16:18:16+00:00",
+  "last_decision_close": "2026-12-02",
+  "flips": [
+   {
+    "close": "2026-12-02",
+    "from": null,
+    "to": "in",
+    "btc": 58867.99
+   }
+  ],
+  "trip_open": {
+   "close": "2026-12-02",
+   "holding": "BTC",
+   "value": 9984.999999999998
+  },
+  "signal": "in",
+  "daily": [
+   [
+    "2026-12-02",
+    9985.0
+   ]
+  ]
+ }
+}
