@@ -12,6 +12,11 @@
  const Q = {};                          // latest ticker message per coin (24h stats)
  let book = null, msgs = 0, rate = 0, snap = null, agents = null, wsUp = false;
  const dirty = new Set();
+ const WAIT = {'fxT-BTC': 'Waiting for live BTC prices…', 'fxT-ETH': 'Waiting for live ETH prices…', 'fxBook': 'Waiting for the order book…', 'fxFeed': 'Waiting for market trades…'};
+ for (const [id, t] of Object.entries(WAIT)) { const e = $(id); if (e) { e.classList.add('waiting'); e.dataset.wait = t; } }
+ const ready = id => { const e = $(id); if (e && e.classList.contains('waiting')) e.classList.remove('waiting'); };
+ setTimeout(() => { for (const id of Object.keys(WAIT)) { const e = $(id); if (e?.classList.contains('waiting')) e.dataset.wait = id === 'fxFeed' || id === 'fxBook'
+   ? "This browser couldn't open Coinbase's live feed. Prices still update below." : 'Live prices unavailable right now. Retrying…'; } }, 12000);
 
  // ---------- console ----------
  const logEl = $('fxLog');
@@ -28,7 +33,7 @@
   if (!W || !H) return;
   if (cv.width !== W * r) { cv.width = W * r; cv.height = H * r; }
   const g = cv.getContext('2d'); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, W, H);
-  const pts = T[k]; if (pts.length < 2) return;
+  const pts = T[k]; if (pts.length < 2) return; ready('fxT-' + k);
   const now = Date.now(), t0 = now - 60 * 60e3;
   const vis = pts.filter(p => p[0] >= t0); if (vis.length < 2) return;
   let lo = Infinity, hi = -Infinity; for (const [, v] of vis) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
@@ -66,7 +71,7 @@
 
  // ---------- order book depth ----------
  function drawBook(){
-  const el = $('fxBook'); if (!el || !book) return;
+  const el = $('fxBook'); if (!el || !book?.bids?.length || !book?.asks?.length) return; ready('fxBook');
   const cv = el.querySelector('canvas'), W = el.clientWidth, H = el.clientHeight, r = devicePixelRatio || 1;
   if (!W || !H) return;
   if (cv.width !== W * r) { cv.width = W * r; cv.height = H * r; }
@@ -86,6 +91,7 @@
   $('fxBookH').innerHTML = `BTC depth ±0.4% <b><span class="pos">${bsum.toFixed(2)}</span> / <span class="neg">${asum.toFixed(2)}</span> BTC</b>`;
  }
  async function pollBook(){
+  if (src === 'Kraken') return;
   try { const r = await fetch('https://api.exchange.coinbase.com/products/BTC-USD/book?level=2'); if (r.ok) { book = await r.json(); dirty.add('book'); } } catch (e) {}
  }
 
@@ -98,7 +104,7 @@
   if (usd >= 250000) log(`<b>large print</b> ${k} ${side} ${sz.toFixed(4)} @ $${f2(px)} ($${Math.round(usd).toLocaleString('en-US')})`);
  }
  function flushFeed(){
-  if (!feedEl || !feedQ.length) return;
+  if (!feedEl || !feedQ.length) return; ready('fxFeed');
   const batch = feedQ.slice(-6); feedQ = [];
   for (const t of batch) { const d = document.createElement('div'); if (t.usd >= 50000) d.className = 'big';
    d.innerHTML = `<span>${hhmmss(t.t)}</span><span class="${t.side === 'BUY' ? 'b' : 's'}">${t.k}&nbsp;${t.side}</span><span>$${f2(t.px)}</span><span style="text-align:right">${t.sz.toFixed(5)}</span>`; feedEl.prepend(d); }
@@ -106,21 +112,57 @@
  }
  setInterval(flushFeed, 250);
 
- // ---------- websocket ----------
- let ws;
+ // ---------- websockets: Coinbase first, Kraken if Coinbase's feed can't be reached ----------
+ let ws, src = 'Coinbase', gotTick = false, kbook = null;
+ const setSrc = n => { src = n; const e = $('fxSrc'); if (e) e.textContent = n.toUpperCase(); const e2 = $('fxSrc2'); if (e2) e2.textContent = n === 'Kraken' ? "Kraken (Coinbase's live feed isn't reachable from this browser)" : n; };
  function connect(){
-  try { ws = new WebSocket('wss://ws-feed.exchange.coinbase.com'); } catch (e) { return; }
-  ws.onopen = () => { wsUp = true; ws.send(JSON.stringify({type: 'subscribe', product_ids: ['BTC-USD', 'ETH-USD'], channels: ['ticker', 'matches']})); log('<b>feed</b> connected to Coinbase · channels ticker, matches'); };
+  gotTick = false;
+  try { ws = new WebSocket('wss://ws-feed.exchange.coinbase.com'); } catch (e) { connectKraken(); return; }
+  const giveUp = setTimeout(() => { if (!gotTick) { log('<b>feed</b> Coinbase feed not reachable from this browser · switching to Kraken'); try { ws.onclose = null; ws.close(); } catch (_) {} connectKraken(); } }, 7000);
+  ws.onopen = () => { ws.send(JSON.stringify({type: 'subscribe', product_ids: ['BTC-USD', 'ETH-USD'], channels: ['ticker', 'matches']})); };
   ws.onmessage = e => { msgs++; let m; try { m = JSON.parse(e.data); } catch (_) { return; }
    const k = (m.product_id || '').split('-')[0]; if (!T[k]) return;
+   if (!gotTick && (m.type === 'ticker' || m.type === 'match')) { gotTick = true; wsUp = true; clearTimeout(giveUp); setSrc('Coinbase'); log('<b>feed</b> connected to Coinbase · channels ticker, matches'); }
    if (m.type === 'ticker') { Q[k] = m; T[k].push([Date.now(), +m.price]); if (T[k].length > 6000) T[k].splice(0, 1000); dirty.add(k); }
    else if (m.type === 'match') pushTrade(m); };
-  ws.onclose = () => { if (wsUp) log('<b>feed</b> disconnected, retrying in 10s'); wsUp = false; setTimeout(connect, 10000); pollTicker(); };
+  ws.onerror = () => {};
+  ws.onclose = () => { clearTimeout(giveUp); if (wsUp) log('<b>feed</b> disconnected, retrying in 10s'); wsUp = false; if (gotTick) setTimeout(connect, 10000); else connectKraken(); pollTicker(); };
+ }
+ function connectKraken(){
+  if (ws && ws._kraken && ws.readyState < 2) return;
+  try { ws = new WebSocket('wss://ws.kraken.com/v2'); ws._kraken = true; } catch (e) { return; }
+  const SYM = {'BTC/USD': 'BTC', 'ETH/USD': 'ETH'}, syms = Object.keys(SYM);
+  ws.onopen = () => {
+   for (const params of [{channel: 'ticker', symbol: syms}, {channel: 'trade', symbol: syms}, {channel: 'ohlc', symbol: syms, interval: 1}, {channel: 'book', symbol: ['BTC/USD'], depth: 100}])
+    ws.send(JSON.stringify({method: 'subscribe', params}));
+  };
+  ws.onmessage = e => { msgs++; let m; try { m = JSON.parse(e.data); } catch (_) { return; }
+   if (!m.channel || !Array.isArray(m.data)) return;
+   if (!wsUp && m.channel !== 'heartbeat' && m.channel !== 'status') { wsUp = true; setSrc('Kraken'); log('<b>feed</b> connected to Kraken · channels ticker, trade, ohlc, book'); }
+   if (m.channel === 'ticker') for (const d of m.data) { const k = SYM[d.symbol]; if (!k) continue;
+    Q[k] = {open_24h: d.last / (1 + d.change_pct / 100), high_24h: d.high, low_24h: d.low, volume_24h: d.volume, best_bid: d.bid, best_ask: d.ask};
+    T[k].push([Date.now(), +d.last]); if (T[k].length > 6000) T[k].splice(0, 1000); dirty.add(k); }
+   else if (m.channel === 'trade') for (const d of m.data) { const k = SYM[d.symbol]; if (!k) continue;
+    // Kraken reports the taker side; pushTrade expects Coinbase's maker side, so flip it
+    pushTrade({product_id: k + '-USD', price: d.price, size: d.qty, side: d.side === 'buy' ? 'sell' : 'buy', time: d.timestamp}); }
+   else if (m.channel === 'ohlc' && m.type === 'snapshot') { for (const k of COINS) {
+    const rows = m.data.filter(d => SYM[d.symbol] === k).map(d => [Date.parse(d.interval_begin) + 60e3, +d.close]).filter(r => r[0] > Date.now() - 61 * 60e3).sort((a, b) => a[0] - b[0]);
+    if (rows.length && T[k].length < rows.length) { T[k] = rows.concat(T[k].filter(r => r[0] > rows.at(-1)[0])); dirty.add(k); log(`<b>history</b> ${k} · ${rows.length} one-minute candles loaded`); } } }
+   else if (m.channel === 'book') for (const d of m.data) {
+    if (m.type === 'snapshot' || !kbook) kbook = {b: new Map(), a: new Map()};
+    for (const [side, key] of [['bids', 'b'], ['asks', 'a']]) for (const l of d[side] || []) { if (+l.qty === 0) kbook[key].delete(+l.price); else kbook[key].set(+l.price, +l.qty); }
+    book = {bids: [...kbook.b].sort((x, y) => y[0] - x[0]), asks: [...kbook.a].sort((x, y) => x[0] - y[0])}; dirty.add('book'); }
+  };
+  ws.onerror = () => {};
+  ws.onclose = () => { if (wsUp) log('<b>feed</b> Kraken disconnected, retrying in 10s'); wsUp = false; setTimeout(connectKraken, 10000); pollTicker(); };
  }
  async function pollTicker(){   // fallback when the socket is down
-  for (const k of COINS) try { const r = await fetch(`https://api.exchange.coinbase.com/products/${k}-USD/ticker`); if (r.ok) { const j = await r.json(); T[k].push([Date.now(), +j.price]); dirty.add(k); } } catch (e) {}
+  for (const k of COINS) {
+   try { const r = await fetch(`https://api.exchange.coinbase.com/products/${k}-USD/ticker`); if (r.ok) { const j = await r.json(); T[k].push([Date.now(), +j.price]); dirty.add(k); continue; } } catch (e) {}
+   try { const r = await fetch(`https://api.coinbase.com/v2/prices/${k}-USD/spot`); if (r.ok) { const j = await r.json(); T[k].push([Date.now(), +j.data.amount]); dirty.add(k); } } catch (e) {}
+  }
  }
- setInterval(() => { if (!wsUp) pollTicker(); }, 10000);
+ setInterval(() => { if (!wsUp || !T.BTC.length) pollTicker(); }, 10000); pollTicker();
 
  // seed the last hour with real 1-minute candles so the charts are full on load
  async function seed(){
@@ -129,7 +171,14 @@
    const rows = (await r.json()).filter(c => c[0] * 1000 > Date.now() - 61 * 60e3).sort((a, b) => a[0] - b[0]);
    T[k] = rows.map(c => [c[0] * 1000 + 59e3, c[4]]).concat(T[k]); dirty.add(k);
    log(`<b>history</b> ${k} · ${rows.length} one-minute candles loaded`);
-  } catch (e) {}
+  } catch (e) {
+   try {   // fallback: CoinGecko 5-minute prices for the last day
+    const id = k === 'BTC' ? 'bitcoin' : 'ethereum';
+    const r = await fetch(`https://api.coingecko.com/api/v3/coins/${id}/market_chart?vs_currency=usd&days=1`); if (!r.ok) continue;
+    const rows = (await r.json()).prices.filter(p => p[0] > Date.now() - 61 * 60e3);
+    T[k] = rows.concat(T[k]); dirty.add(k); log(`<b>history</b> ${k} · ${rows.length} five-minute points loaded`);
+   } catch (_) {}
+  }
  }
 
  // ---------- bot + agents ----------

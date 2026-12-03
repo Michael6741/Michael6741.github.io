@@ -6,6 +6,7 @@
  const host = document.getElementById('netCv'); if (!host) return;
  const cv = host.querySelector('canvas'), tip = document.getElementById('netTip');
  const C = {hot: '#21e6ff', mag: '#ff2bd6', good: '#2bff88', bad: '#ff3d6e', amber: '#ffb627', mut: '#6d8ba0', rule: '#143046', ink: '#d9f6ff'};
+ host.classList.add('waiting'); host.dataset.wait = 'Loading the 26 agents…';
  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
  let D = null, nodes = [], byName = {}, bot, coins = {}, packets = [], bursts = [], W = 0, H = 0, hover = null, rr = 0;
  const lastPx = {BTC: 0, ETH: 0};
@@ -120,7 +121,8 @@
  host.addEventListener('pointerleave', () => { hover = null; tip.hidden = true; });
 
  async function load(){
-  try { const r = await fetch('data/agents.json?t=' + Date.now(), {cache: 'no-store'}); if (!r.ok) return; D = await r.json(); layout(); stats(); } catch (e) {}
+  try { const r = await fetch('data/agents.json?t=' + Date.now(), {cache: 'no-store'}); if (!r.ok) throw 0; D = await r.json(); layout(); stats(); host.classList.remove('waiting'); }
+  catch (e) { if (!D) host.dataset.wait = "Couldn't load the agents' data. Retrying in a minute…"; setTimeout(load, 60e3); }
  }
  new ResizeObserver(layout).observe(host);
  load(); setInterval(load, 5 * 60e3); requestAnimationFrame(draw);

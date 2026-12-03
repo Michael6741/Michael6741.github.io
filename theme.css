@@ -97,3 +97,9 @@ summary{color:var(--hot)}
 .netlegend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .netlegend i.ln{width:16px;height:2px;border-radius:0}
 @media(max-width:640px){.netstats{gap:6px 14px}.netstats div b{font-size:15px}}
+
+/* panels waiting for data show a message instead of sitting empty */
+.waiting{position:relative}
+.waiting::after{content:attr(data-wait);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;
+ font:12px/1.5 var(--mono);color:var(--mut);letter-spacing:.04em;animation:breathe 1.8s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.45}}

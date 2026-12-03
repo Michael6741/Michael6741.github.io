@@ -88,7 +88,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
  <div class="netbox panel">
   <div class="nethead"><h3>Agent network · live <b class="live"><i></i>streaming</b></h3><div class="netstats" id="netStats"></div></div>
   <div class="netcv" id="netCv"><canvas aria-label="Network of the 26 trading agents, the bot and the two coins"></canvas><div class="nettip" id="netTip" hidden></div></div>
-  <div class="netlegend"><span><i style="background:var(--good)"></i>holding a coin</span><span><i style="background:var(--amber)"></i>in cash</span><span><i class="ln" style="background:var(--mag)"></i>team links</span><span><i class="ln" style="background:var(--good)"></i>current holdings</span><span>Pulses: live Coinbase price ticks reaching the agents, and each agent's current vote reaching the bot. Hover a node for details.</span></div>
+  <div class="netlegend"><span><i style="background:var(--good)"></i>holding a coin</span><span><i style="background:var(--amber)"></i>in cash</span><span><i class="ln" style="background:var(--mag)"></i>team links</span><span><i class="ln" style="background:var(--good)"></i>current holdings</span><span>Pulses: live price ticks reaching the agents, and each agent's current vote reaching the bot. Hover a node for details.</span></div>
  </div>
 </div></section>
 
@@ -102,12 +102,12 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 </div></section>
 
 <section class="band" style="padding-top:0" id="pulse"><div class="wrap">
- <div class="head" style="margin-bottom:14px"><div><h2>Market pulse</h2><p class="note" style="margin:6px 0 0">Real-time Coinbase market data: every trade, the order book and the last hour of prices, streaming as they happen.</p></div></div>
+ <div class="head" style="margin-bottom:14px"><div><h2>Market pulse</h2><p class="note" style="margin:6px 0 0">Real-time exchange data: every trade, the order book and the last hour of prices, streaming as they happen. Source: <b id="fxSrc2">connecting…</b></p></div></div>
  <div class="pulse">
   <div class="panel p-tick"><h3>BTC/USD · last 60 min <b class="tick-px" id="fxP-BTC">…</b></h3><div class="cv" id="fxT-BTC"><canvas></canvas></div><div class="stats" id="fxS-BTC"></div></div>
   <div class="panel p-tick"><h3>ETH/USD · last 60 min <b class="tick-px" id="fxP-ETH">…</b></h3><div class="cv" id="fxT-ETH"><canvas></canvas></div><div class="stats" id="fxS-ETH"></div></div>
   <div class="panel p-book"><h3 id="fxBookH">BTC order book depth</h3><div class="cv" id="fxBook"><canvas></canvas></div></div>
-  <div class="panel p-feed"><h3>Market trades <b>BTC · ETH</b></h3><div class="feed" id="fxFeed"></div></div>
+  <div class="panel p-feed"><h3>Market trades <b><span id="fxSrc">…</span> · BTC · ETH</b></h3><div class="feed" id="fxFeed"></div></div>
   <div class="panel p-log"><h3>System console</h3><div class="log" id="fxLog"></div></div>
  </div>
 </div></section>
