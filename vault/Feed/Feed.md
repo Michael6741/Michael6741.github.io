@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-03 23:46 UTC
+updated: 2026-12-03 23:55 UTC
 tags: [feed]
 ---
 # Feed
@@ -8,8 +8,8 @@ tags: [feed]
 Outside information gathered automatically every 6 hours on GitHub's servers, even when no computer is on. It's **context, not signals**: nothing here changes [[Twin Trend]]'s trades ([[How the bot learns]]). A pattern worth testing goes in the [[Ideas inbox]].
 
 ## The whole market (CoinGecko)
-- Total crypto market cap: $1.92 trillion (-9.4% in 24 hours)
-- 24-hour trading volume: $220 billion
+- Total crypto market cap: $1.92 trillion (-9.5% in 24 hours)
+- 24-hour trading volume: $0 billion
 - [[BTC]] dominance: 55.4% · [[ETH]] dominance: 10.3%
 - Daily history: `data/feed/global.csv` (1 day)
 
@@ -43,7 +43,7 @@ Older days stay in this folder. Machine-readable copies: `data/feed/headlines.cs
 ## Research
 - [[Research papers]]: the newest crypto-trading papers from arXiv
 
-## Sources (last run 2026-12-03 23:46 UTC)
+## Sources (last run 2026-12-03 23:55 UTC)
 - CoinDesk: ok (25 items)
 - Cointelegraph: ok (30 items)
 - Decrypt: ok (37 items)
