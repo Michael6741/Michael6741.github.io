@@ -1,0 +1,34 @@
+# Twin Trend crypto bot
+
+Live dashboard: https://michael6741.github.io
+
+A research and paper-trading bot for Bitcoin and Ether. **Simulated money only**: there are no exchange keys
+in this repo and it cannot place real orders.
+
+## How the site updates
+`.github/workflows/refresh.yml` runs every hour. It runs `bot/paper.py`, which pulls public prices
+(Coinbase, falling back to Yahoo Finance), makes at most one trading decision per daily close, and writes:
+- `paper/` the paper account (`state.json`, `equity.csv`, `trades.csv`)
+- `data/snapshot.json` the data `index.html` renders
+
+You can also run it by hand from the Actions tab ("Refresh paper bot" → Run workflow).
+
+## Files
+- `bot/download.py`   daily USD prices for 99 coins (incl. dead ones) from Yahoo Finance -> data/prices.parquet
+- `bot/engine.py`     backtest engine (fees 0.10% + slippage 0.05% BTC/ETH, 0.15% alts, per side)
+- `bot/strategies.py` all candidate strategies tested
+- `bot/research.py`   grid search, research window 2018-03..2021-12, test 2022-01..now (results/grid.csv)
+- `bot/evaluate.py`   final evaluation, robustness, stress tests, walk-forward (results/)
+- `bot/strategy.py`   THE strategy the bot trades (Twin Trend: 50d trend, 40% vol target, ETH/BTC tilt, 10% band)
+- `bot/paper.py`      the paper-trading bot
+
+## Run
+    pip install pandas numpy requests pyarrow
+    python3 bot/download.py && python3 bot/research.py && python3 bot/evaluate.py
+    python3 bot/paper.py --dry            # today's decision, nothing saved
+    python3 bot/paper.py                  # record it in paper/ (state.json, trades.csv, equity.csv)
+Cron (just after the 00:00 UTC daily close):  5 0 * * *  cd /path/cryptobot && python3 bot/paper.py
+
+paper.py uses Coinbase public prices when reachable, else Yahoo Finance.
+Going live later: add an exchange client (e.g. ccxt) behind paper.py's fill step, with an API key that
+can trade but has withdrawals disabled. Not built on purpose.

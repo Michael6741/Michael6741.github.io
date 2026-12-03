@@ -1,460 +1,201 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <!--
-    High-End Engineering Portfolio
-    Author: Michael Pena
-    Notes:
-      - Fully responsive, accessible, and keyboard-friendly
-      - Fabrication submenu now toggles open/closed on repeated clicks
-      - Uses aria-expanded + aria-hidden syncing for a11y
-      - Smooth scrolling, sticky header, dark/light/auto theme toggle
-      - Replace placeholder text and links with your content
-  -->
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Michael Pena — Engineering Portfolio</title>
-    <meta name="description" content="Senior engineering portfolio: design project, fabrication projects, about me, contact." />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2300b894'/%3E%3Cpath d='M22 60 L50 20 L78 60 L50 80 Z' fill='white'/%3E%3C/svg%3E" />
-    <meta property="og:title" content="Michael Pena — Engineering Portfolio" />
-    <meta property="og:description" content="Senior Design Project, Mini Fabrication Projects, About, Contact." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="" />
-  </head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Twin Trend crypto paper-trading bot, updated hourly.">
+<title>Twin Trend Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a trading desk screen for one person checking their paper bot
+   IDEA a trading terminal's position monitor: signal, account, each coin against its trigger line
+   PICTURE two price charts with the 50-day line the bot trades on, shaded where it would hold
+   COLOUR ice ground, ink, hot pink for the bot / signal
+   TYPE Space Grotesk 500/700 + Inter
+   LAYOUT top: title + live status, figures row; then BTC and ETH charts side by side; account curve + trades below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f8);--mut:light-dark(#4b6874,#93b3bf);--rule:light-dark(#b5d3dd,#1d4252);--card:light-dark(#ecf8fb,#0b2e3c);--hot:#ff2e7e;--hold:light-dark(rgba(255,46,126,.12),rgba(255,46,126,.18));--good:light-dark(#0b7a4b,#3fd394);--bad:light-dark(#c8102e,#ff6b81)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4vw,44px);font-weight:700}
+h2{font-size:22px;font-weight:700}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px}
+.status{font-size:14px;color:var(--mut);display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--good);flex:none}
+.dot.stale{background:var(--bad)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:18px 28px;margin-top:22px;padding-top:16px;border-top:3px solid var(--ink)}
+.fg b{display:block;font:700 clamp(28px,3.2vw,38px)/1.05 "Space Grotesk",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.fg span{font-size:14px;color:var(--mut)}
+.fg.sig b{color:var(--hot)}
+.coins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.coin{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:18px}
+.ch{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ch .px{font:700 28px/1 "Space Grotesk",sans-serif;white-space:nowrap}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:3px;white-space:nowrap}
+.pill.on{background:var(--hot);color:#fff}.pill.off{background:var(--ink);color:var(--bg)}
+.fig{position:relative;height:240px;margin-top:12px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 14px;margin-top:12px;font-size:14px}
+.kv div span{display:block;color:var(--mut);font-size:13px}
+.kv div b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.lower{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px}
+.eqfig{position:relative;height:220px;margin-top:12px}.eqfig>svg{position:absolute;inset:0;width:100%;height:100%}
+.eqfig svg text{stroke:var(--bg)}
+.scroll{overflow-x:auto;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mut);font-size:13px}
+.empty{padding:22px 0;color:var(--mut);font-size:15px;border-bottom:1px solid var(--rule)}
+.note{font-size:14px;color:var(--mut);max-width:72ch}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+#msg{margin-top:14px}
+@media(max-width:820px){.coins,.lower{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
 
-  <body data-theme="auto">
-    <!-- ================================================================== -->
-    <!-- Skip link for keyboard users                                       -->
-    <!-- ================================================================== -->
-    <a class="skip-link" href="#main">Skip to content</a>
+<section class="band"><div class="wrap">
+ <div class="head">
+  <div><h1>Twin Trend, live</h1><p class="note" style="margin:6px 0 0">Paper trading with pretend money. Prices refresh every hour; the bot makes its one decision a day within the hour after the 00:00 UTC close (about 5 PM Pacific).</p></div>
+  <div class="status"><i class="dot" id="dot"></i><span id="upd">Connecting to the bot's data…</span></div>
+ </div>
+ <div class="figs" id="figs"></div>
+ <p class="note" id="msg" hidden></p>
+</div></section>
 
-    <!-- ================================================================== -->
-    <!-- Header / Navigation                                                -->
-    <!-- ================================================================== -->
-    <header class="site-header" role="banner">
-      <div class="container header-inner">
-        <a class="brand" href="#home" aria-label="Home">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-            <circle cx="32" cy="32" r="30" class="brand-circle"></circle>
-            <path d="M18 42 L32 18 L46 42 L32 50 Z" class="brand-glyph"></path>
-          </svg>
-          <span class="brand-text">Michael Pena</span>
-        </a>
+<section class="band" style="padding-top:0"><div class="wrap coins" id="coins"></div></section>
 
-        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
-          <span class="sr-only">Toggle navigation</span>
-          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-        </button>
+<section class="band" style="padding-top:0"><div class="wrap lower">
+ <div>
+  <h2>Paper account</h2>
+  <div class="eqfig" id="eq"></div>
+ </div>
+ <div>
+  <h2>Trades</h2>
+  <div id="trades"></div>
+ </div>
+</div></section>
 
-        <nav class="site-nav" id="siteNav" role="navigation" aria-label="Primary">
-          <ul class="nav-list">
-            <li><a class="nav-link" href="#senior-project">Senior Design</a></li>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <p class="note" id="bt"></p>
+ <p class="note"><a href="report.html" style="color:var(--hot)">Full backtest report</a> · <a href="https://github.com/Michael6741/michael6741.github.io" style="color:var(--hot)">Bot code on GitHub</a></p>
+</div></section>
 
-            <!-- Submenu group -->
-            <li class="has-sub">
-              <button class="nav-link sub-trigger" aria-expanded="false" aria-controls="subFab">Fabrication</button>
-              <ul id="subFab" class="sub-menu" aria-label="Mini Fabrication Projects" aria-hidden="true">
-                <li><a href="#fab-cutting">Computer Controlled Cutting</a></li>
-                <li><a href="#fab-embedded">Embedded Programming</a></li>
-                <li><a href="#fab-scanning">3D Scanning</a></li>
-                <li><a href="#fab-machining">Computer-Controlled Machining</a></li>
-                <li><a href="#fab-electronics">Electronics Production</a></li>
-                <li><a href="#fab-molding">Molding &amp; Casting</a></li>
-                <li><a href="#fab-wildcard">Wildcard</a></li>
-              </ul>
-            </li>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num = v => Number(v) || 0;
+const usd = (v, d=0) => '$' + num(v).toLocaleString('en-US', {minimumFractionDigits:d, maximumFractionDigits:d});
+const pct = (v, d=1) => (num(v) >= 0 ? '+' : '') + (num(v)*100).toFixed(d) + '%';
+const pc0 = v => Math.round(num(v)*100) + '%';
+const NAMES = {BTC:'Bitcoin', ETH:'Ether'};
+let S = null;
 
-            <li><a class="nav-link" href="#about">About</a></li>
-            <li><a class="nav-link" href="#contact">Contact</a></li>
-            <li>
-              <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark">
-                <span class="icon-sun" aria-hidden="true"></span>
-                <span class="icon-moon" aria-hidden="true"></span>
-              </button>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+function ago(iso){
+ const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+ return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.floor(m/60) + ' h ' + (m%60) + ' min ago';
+}
+function nextClose(){
+ const n = new Date(), t = Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate() + (n.getUTCHours() === 0 && n.getUTCMinutes() < 59 ? 0 : 1), 0, 59);
+ const m = Math.round((t - n) / 60000); return Math.floor(m/60) + ' h ' + (m%60) + ' min';
+}
+function status(){
+ if (!S) return;
+ const stale = (Date.now() - new Date(S.updated_utc)) > 3*3600e3;
+ $('dot').className = 'dot' + (stale ? ' stale' : '');
+ $('upd').textContent = 'Updated ' + ago(S.updated_utc) + ' · next decision in ' + nextClose();
+}
+setInterval(status, 30000);
 
-    <!-- ================================================================== -->
-    <!-- Hero / Intro                                                       -->
-    <!-- ================================================================== -->
-    <section id="home" class="hero" aria-label="Introduction">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <h1 class="hero-title">Senior Engineering Portfolio</h1>
-          <p class="hero-subtitle">
-           "Michael Peña’s portfolio — a collection of design, fabrication, and engineering projects that demonstrate skills in rapid prototyping, electronics, and mechanical systems."
-          </p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#senior-project">View Senior Project</a>
-            <a class="btn btn-ghost" href="#about">About Me</a>
-          </div>
-          <ul class="hero-highlights" role="list">
-            <li><strong>Focus:</strong> Mechatronics, CAD/CAM, PCB design</li>
-            <li><strong>Tooling:</strong> SolidWorks, Fusion 360, KiCad, MATLAB, Python, C/C++</li>
-            <li><strong>Values:</strong> reliability, clarity, iteration speed</li>
-          </ul>
-        </div>
-        <div class="hero-image-container">
-  <picture class="hero-photo">
-    <img src="profile.jpg" alt="Profile picture" class="hero-image" style="width:150px; height:auto;" />
-  </picture>
-</div>
-      </div>
-    </section>
+function render(){
+ const C = S.coins, A = S.account;
+ const tot = Object.values(C).reduce((a,c) => a + num(c.target), 0);
+ const sig = tot < 0.001 ? '100% cash' : Object.entries(C).filter(([,c]) => c.target > 0.001).map(([k,c]) => pc0(c.target)+' '+k).join(' · ');
+ const ret = num(A.value) / num(A.start || 1) - 1;
+ $('figs').innerHTML = [
+  ['sig', sig, "today's target"],
+  ['', usd(A.value, 2), 'paper account value'],
+  ['', pct(ret, 2), 'since start (' + (A.started ? new Date(A.started).toLocaleDateString('en-US',{month:'short',day:'numeric'}) : '') + ')'],
+  ['', usd(A.cash, 0), 'in cash']
+ ].map(([c,b,s]) => `<div class="fg ${c}"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+ const tl = S.tilt === 'ETH' ? 'ETH has been stronger than BTC, so when both are on it splits 75/25 toward ETH.' : 'BTC has been stronger than ETH, so when both are on it splits 75/25 toward BTC.';
+ $('msg').hidden = false; $('msg').textContent = tl + ' In the charts, pink shading marks days the price closed above its 50-day line (dashed), when the bot holds that coin.';
 
-    <!-- ================================================================== -->
-    <!-- Main content                                                       -->
-    <!-- ================================================================== -->
-    <main id="main" tabindex="-1">
-      <!-- ================================================================ -->
-      <!-- Senior Design Project                                            -->
-      <!-- ================================================================ -->
-      <section id="senior-project" class="section" aria-labelledby="senior-project-title">
-        <div class="container">
-          <header class="section-header">
-            <h2 id="senior-project-title">Senior Portfolio</h2>
-            <p class="section-lead">A capstone demonstrating full-stack hardware development from concept to validated prototype.</p>
-          </header>
+ $('coins').innerHTML = Object.keys(C).map(k => { const c = C[k], gap = num(c.sma)/num(c.close) - 1;
+  const line = c.above ? `Above its ${S.params.sma}-day average by ${pct(num(c.close)/num(c.sma)-1)}` : `Needs ${pct(gap)} to climb back above its ${S.params.sma}-day average`;
+  return `<div class="coin"><div class="ch"><div><h3>${esc(NAMES[k]||k)}</h3><span class="note">${esc(line)}</span></div><div style="text-align:right"><div class="px">${esc(usd(c.price, c.price < 100 ? 2 : 0))}</div><span class="pill ${c.above?'on':'off'}">${c.above?'Trend on':'Trend off, in cash'}</span></div></div>
+  <div class="fig" data-c="${esc(k)}"></div>
+  <div class="kv"><div><span>Since last close</span><b class="${c.chg1d>=0?'pos':'neg'}">${esc(pct(c.chg1d))}</b></div><div><span>30 days</span><b class="${c.chg30d>=0?'pos':'neg'}">${esc(pct(c.chg30d))}</b></div><div><span>Volatility (yr)</span><b>${esc(pc0(c.vol30))}</b></div>
+  <div><span>${S.params.sma}-day average</span><b>${esc(usd(c.sma, c.sma < 100 ? 2 : 0))}</b></div><div><span>Target weight</span><b>${esc(pc0(c.target))}</b></div><div><span>Holding</span><b>${esc(usd(c.usd))}</b></div></div></div>`; }).join('');
+ document.querySelectorAll('.fig[data-c]').forEach(el => { const ro = new ResizeObserver(() => drawCoin(el)); ro.observe(el); });
+ const roEq = new ResizeObserver(drawEq); roEq.observe($('eq'));
 
-          <!-- Problem Statement -->
-          <article class="project-card" id="problem-statement" aria-labelledby="problem-title">
-            <header class="card-header">
-              <h3 id="problem-title">Problem Statement</h3>
-              <div class="meta">
-                <span class="tag">Scope</span>
-                <span class="tag">Requirements</span>
-                <span class="tag">Constraints</span>
-              </div>
-            </header>
-            <div class="card-body">
-              <p>
-                <!-- TODO: Replace with your real text -->
-               Today, the global population faces the urgent problem that our reliance on fossil fuels continues to damage the environment worldwide, and without adopting cleaner alternatives soon, the future will see worsening climate change, making electrolysis-harvested hydrogen a critical solution for sustainable energy.
-              </p>
-              <ul class="detail-list">
-  <li><strong>Safety Procedures:</strong> Mandatory ventilation fan, safety goggles, and heat-resistant gloves. A kill switch is also required on the generator</li>
-  <li><strong>Solution:</strong> Our team plans on harnessing the thermal energy from the hydrogen and oxygen in water. These gases will be separated using electrolysis and burnt for energy.</li>
-  <li><strong>Important materials:</strong> 316 stainless steel, 48v power supply, sodium hydroxide</li>
-  <li>
-    <strong>Sources:</strong>
-    <a href="https://www.nature.com/articles/s41598-024-73534-1" target="_blank" rel="noopener noreferrer">Nature.com</a>,
-    <a href="https://www.sciencedirect.com/science/article/pii/S2352484722020625" target="_blank" rel="noopener noreferrer">Science.com</a>,
-    <a href="https://link.springer.com/article/10.1007/s13369-017-2821-7" target="_blank" rel="noopener noreferrer">Springer.com</a>,
-    <a href="https://www.energy.gov/eere/fuelcells/hydrogen-production-electrolysis" target="_blank" rel="noopener noreferrer">Energy.gov</a>
-  </li>
-</ul>
-              </ul>
-            </div>
-            <footer class="card-footer">
-              <a class="btn btn-outline" href="#" aria-label="Download Problem Statement PDF">Download PDF</a>
-            </footer>
-          </article>
+ const T = S.trades || [];
+ $('trades').innerHTML = T.length ? `<div class="scroll"><table><tr><th>When (UTC)</th><th>Coin</th><th>Side</th><th>Amount</th><th>Price</th></tr>${[...T].reverse().map(t => `<tr><td>${esc(String(t.time).slice(0,16).replace('T',' '))}</td><td>${esc(t.coin)}</td><td class="${t.side==='BUY'?'pos':'neg'}">${esc(t.side)}</td><td>${esc(usd(t.usd))}</td><td>${esc(usd(t.fill_price, 2))}</td></tr>`).join('')}</table></div>`
+  : `<div class="empty">No trades yet. The bot has been in cash since it started, because both coins are below their ${esc(S.params.sma)}-day averages. Its first buy comes the day one of them closes back above.</div>`;
 
-          <!-- PDR -->
-          <article class="project-card" id="pdr" aria-labelledby="pdr-title">
-            <header class="card-header">
-              <h3 id="pdr-title">Our Company</h3>
-              <div class="meta">
-                <span class="tag">Architecture</span>
-                <span class="tag">Trade Study</span>
-                <span class="tag">Risk</span>
-              </div>
-            </header>
-            <div class="card-body grid-2">
-              <div>
-                <p>
-                  <!-- TODO: Replace -->
-                  Our goal is to create a sustainable energy source by extracting and utilizing the hydrogen and oxygen present in water.
-                </p>
-                <ul class="bullets">
-                  <li>Company name: Hydroboom</li>
-                  <li>Values: Innovation, efficiency, sustainability</li>
-                  <li>Risk register v1</li>
-                </ul>
-              </div>
-              <aside class="artifact">
-                  <img src="logo.png">
-              </aside>
-            </div>
-            <footer class="card-footer">
-              <a class="btn btn-outline" href="preliminary.html" aria-label="View PDR slides">PDR Slides</a>
-              <a class="btn btn-outline" href="#" aria-label="Download PDR report">PDR Report</a>
-            </footer>
-          </article>
+ const st = S.backtest?.stress?.['As tested'], wf = S.backtest?.walk_forward;
+ $('bt').textContent = st ? `For reference, the backtest from 2022 to Nov 2026 made ${pc0(st.CAGR)} a year with a worst drop of ${pc0(st.MaxDD)} (walk-forward version: ${pc0(wf?.CAGR)} a year). Prices from ${Object.values(S.source||{})[0] === 'coinbase' ? 'Coinbase' : 'Yahoo Finance'}, last completed daily close ${S.last_close_date}. Simulated fills include 0.10% fees and 0.05% slippage. Not financial advice.` : '';
+ status();
+}
 
-          
+function drawCoin(el){
+ const k = el.dataset.c, H0 = S.history, px = H0[k], sm = H0[k+'_sma'], n = px.length;
+ const W = el.clientWidth, H = el.clientHeight, L = 8, R = 62, T = 8, B = 22;
+ const all = px.concat(sm).filter(v => v > 0), lo = Math.min(...all)*0.97, hi = Math.max(...all)*1.02;
+ const x = i => L + i/(n-1)*(W-L-R), y = v => T + (hi-v)/(hi-lo)*(H-T-B);
+ let s = '';
+ for (let i = 0; i < n; i++) { if (!(px[i] > sm[i])) continue; let j = i; while (j+1 < n && px[j+1] > sm[j+1]) j++;
+  s += `<rect x="${x(i)}" y="${T}" width="${Math.max(2, x(j)-x(i))}" height="${H-T-B}" fill="var(--hold)"/>`; i = j; }
+ const tk = [lo + (hi-lo)*0.15, lo + (hi-lo)*0.5, lo + (hi-lo)*0.85];
+ const fmt = v => v >= 10000 ? (v/1000).toFixed(0)+'k' : v >= 1000 ? (v/1000).toFixed(1)+'k' : v.toFixed(v < 10 ? 2 : 0);
+ tk.forEach(v => { s += `<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${W-R+6}" y="${y(v)+4}">${fmt(v)}</text>`; });
+ const months = []; H0.dates.forEach((d,i) => { if (d.endsWith('-01')) months.push(i); });
+ months.forEach((i,j) => { if (W < 420 && j%2) return; s += `<text x="${x(i)}" y="${H-5}" text-anchor="middle">${new Date(H0.dates[i]).toLocaleDateString('en-US',{month:'short',timeZone:'UTC'})}</text>`; });
+ const path = a => a.map((v,i) => (i?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1)).join('');
+ s += `<path d="${path(sm)}" fill="none" stroke="var(--mut)" stroke-width="1.6" stroke-dasharray="5 4"/>`;
+ s += `<path d="${path(px)}" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linejoin="round"/>`;
+ s += `<circle cx="${x(n-1)}" cy="${y(px[n-1])}" r="4" fill="var(--hot)"/>`;
+ s += `<text x="${x(n-1)-6}" y="${y(sm[n-1]) + (sm[n-1] > px[n-1] ? -8 : 16)}" text-anchor="end">${S.params.sma}-day avg</text>`;
+ el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
+}
 
-         
-      <!-- ================================================================ -->
-      <!-- Mini Fabrication Projects                                        -->
-      <!-- ================================================================ -->
-      <section id="fabrication" class="section" aria-labelledby="fab-title">
-        <div class="container">
-          <header class="section-header">
-            <h2 id="fab-title">Mini Fabrication Projects</h2>
-            <p class="section-lead">Hands-on projects across digital fabrication and embedded systems.</p>
-          </header>
+function drawEq(){
+ const el = $('eq'), W = el.clientWidth, H = el.clientHeight, L = 8, R = 72, T = 10, B = 22;
+ const E = (S.equity || []).map(([t,v]) => [new Date(t+'Z'), num(v)]);
+ if (E.length < 2) { el.innerHTML = '<p class="note">The account curve starts drawing after the second update.</p>'; return; }
+ const st = num(S.account.start), vs = E.map(e => e[1]).concat([st]);
+ let lo = Math.min(...vs), hi = Math.max(...vs); const pad = Math.max((hi-lo)*0.15, st*0.01); lo -= pad; hi += pad;
+ const t0 = +E[0][0], t1 = +E[E.length-1][0] || t0+1;
+ const x = t => L + (t-t0)/Math.max(1,t1-t0)*(W-L-R), y = v => T + (hi-v)/(hi-lo)*(H-T-B);
+ let s = `<line x1="${L}" x2="${W-R}" y1="${y(st)}" y2="${y(st)}" stroke="var(--mut)" stroke-dasharray="4 4"/><text x="${W-R+6}" y="${y(st)+4}">start</text>`;
+ s += `<path d="${E.map((e,i)=>(i?'L':'M')+x(+e[0]).toFixed(1)+','+y(e[1]).toFixed(1)).join('')}" fill="none" stroke="var(--hot)" stroke-width="2.4"/>`;
+ const last = E[E.length-1]; s += `<text x="${W-R+6}" y="${y(last[1]) + (Math.abs(y(last[1])-y(st))<14?-10:4)}" style="fill:var(--hot)">${usd(last[1])}</text>`;
+ s += `<text x="${L}" y="${H-5}">${E[0][0].toLocaleDateString('en-US',{month:'short',day:'numeric'})}</text><text x="${W-R}" y="${H-5}" text-anchor="end">now</text>`;
+ el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
+}
 
-          <div class="project-grid">
-            <article id="fab-cutting" class="mini-card">
-              <h3>Computer Controlled Cutting</h3>
-              <p>Parametric design cut on laser/CNC for press-fit assembly.</p>
-              <ul class="chips" role="list"><li>Fusion 360</li><li>DXF</li><li>Laser</li><li>CNC</li></ul>
-              <a class="mini-link" href="cutting.html">View build</a>
-            </article>
+function fail(text){ $('upd').textContent = text; $('dot').className = 'dot stale'; }
 
-            <article id="fab-embedded" class="mini-card">
-              <h3>Embedded Programming</h3>
-              <p>Bare-metal drivers for sensor fusion and control loops.</p>
-              <ul class="chips" role="list"><li>C/C++</li><li>RTOS</li><li>SPI/I2C</li><li>Unit Tests</li></ul>
-              <a class="mini-link" href="embedded_programming.html">View build</a>
-            </article>
+async function load(){
+ try {
+  const r = await fetch('data/snapshot.json?t=' + Date.now(), {cache: 'no-store'});
+  if (!r.ok) throw new Error(r.status);
+  S = await r.json(); render();
+  if (Date.now() - new Date(S.updated_utc) > 3*3600e3) fail('Last update was ' + ago(S.updated_utc) + '. The hourly refresh may be paused.');
+ } catch (e) { if (!S) fail("Can't load the bot's data right now. Try reloading."); }
+}
+load(); setInterval(load, 5*60e3);
+}
+</script>
 
-            <article id="fab-scanning" class="mini-card">
-              <h3>3D Scanning</h3>
-              <p>Photogrammetry + mesh cleanup for reverse engineering.</p>
-              <ul class="chips" role="list"><li>Photogrammetry</li><li>Meshing</li><li>STL</li><li>Remesh</li></ul>
-              <a class="mini-link" href="#">View build</a>
-            </article>
-
-            <article id="fab-machining" class="mini-card">
-              <h3>Computer-Controlled Machining</h3>
-              <p>3-axis toolpaths for a functional aluminum part.</p>
-              <ul class="chips" role="list"><li>CAM</li><li>Feeds/Speeds</li><li>Al-6061</li><li>Workholding</li></ul>
-              <a class="mini-link" href="#">View build</a>
-            </article>
-
-            <article id="fab-electronics" class="mini-card">
-              <h3>Electronics Production</h3>
-              <p>SMT reflow, rework, and bring-up of a custom PCB.</p>
-              <ul class="chips" role="list"><li>KiCad</li><li>DFM</li><li>Stencil</li><li>Reflow</li></ul>
-              <a class="mini-link" href="#">View build</a>
-            </article>
-
-            <article id="fab-molding" class="mini-card">
-              <h3>Molding &amp; Casting</h3>
-              <p>Two-part silicone mold; rigid urethane casting.</p>
-              <ul class="chips" role="list"><li>Silicone</li><li>Urethane</li><li>Degassing</li><li>Release</li></ul>
-              <a class="mini-link" href="#">View build</a>
-            </article>
-
-            <article id="fab-wildcard" class="mini-card">
-              <h3>Wildcard</h3>
-              <p>Choose-your-own: advanced process or unique prototype.</p>
-              <ul class="chips" role="list"><li>Experiment</li><li>R&amp;D</li><li>Optimization</li><li>Report</li></ul>
-              <a class="mini-link" href="#">View build</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================ -->
-      <!-- About                                                            -->
-      <!-- ================================================================ -->
-      <section id="about" class="section" aria-labelledby="about-title">
-        <div class="container">
-          <header class="section-header">
-            <h2 id="about-title">About Me</h2>
-            <p class="section-lead">Senior engineering student at Belen Jesuit Highschool.</p>
-          </header>
-
-          <div class="about-grid">
-            <div class="about-card">
-              <h3>Profile</h3>
-              <p>Highschool student in class of 2026</p>
-              <ul class="bullets">
-                <li>Taken 4 years of engineering-based classes like robotics, and principles of engineering</li>
-                <li>Active member of volleyball, track/field, and bowling teams, and the team captain of bowling and volleyball teams.</li>
-                <li>Experienced in automotive repair and aftermarket audio modifications. I have designed and fabricated my own automotive competition-grade audio system  </li>
-              </ul>
-            </div>
-
-            <div class="about-card">
-  <h3>Technical Skills</h3>
-  <ul class="skills" role="list">
-    <li>CAD: <strong>Fusion 360</strong>, <strong>Onshape</strong></li>
-    <li>Electrical: <strong>soldering</strong> &amp; <strong>wire splicing</strong> (incl. automotive harness work)</li>
-    <li>Automotive: experienced in <strong>repair</strong> &amp; <strong>modifications</strong></li>
-    <li>Specialty: <strong>car audio</strong> system design, installation &amp; <strong>fabrication</strong> (enclosures, deadening, tuning)</li>
-  </ul>
-</div>
-
-            <div class="about-card">
-              <h3>Experience</h3>
-              <ol class="timeline">
-                <li>
-                  <div class="time">2024–2025</div>
-                  <div class="desc">Capstone project lead — system architecture and validation.</div>
-                </li>
-                <li>
-                  <div class="time">2023</div>
-                  <div class="desc">Intern — prototyped embedded sensing platform.</div>
-                </li>
-              </ol>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================ -->
-      <!-- Contact                                                          -->
-      <!-- ================================================================ -->
-      <section id="contact" class="section" aria-labelledby="contact-title">
-        <div class="container">
-          <header class="section-header">
-            <h2 id="contact-title">Contact Me</h2>
-            <p class="section-lead">Let’s work together — I’m open to internships and full-time roles.</p>
-          </header>
-
-          <form class="contact-form" action="#" method="post" novalidate aria-describedby="contact-help">
-            <div class="form-row">
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required />
-            </div>
-
-            <div class="form-row">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required />
-            </div>
-
-            <div class="form-row">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="6" required></textarea>
-            </div>
-
-            <p id="contact-help" class="form-help">
-              I’ll get back to you within 2–3 business days. Fields marked required must be completed.
-            </p>
-
-            <div class="form-actions">
-              <button class="btn btn-primary" type="submit">Send</button>
-              <button class="btn btn-ghost" type="reset">Reset</button>
-            </div>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <!-- ================================================================== -->
-    <!-- Footer                                                             -->
-    <!-- ================================================================== -->
-    <footer class="site-footer" role="contentinfo">
-      <div class="container footer-inner">
-        <nav aria-label="Footer">
-          <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#senior-project">Senior Design</a></li>
-            <li><a href="#fabrication">Fabrication</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-        <p class="copyright">© <span id="year"></span> Michael Pena. All rights reserved.</p>
-      </div>
-      <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
-    </footer>
-
-    <!-- ================================================================== -->
-    <!-- Minimal JS                                                         -->
-    <!-- ================================================================== -->
-    <script>
-      // -----------------------
-      // Mobile nav toggle
-      // -----------------------
-      const navToggle = document.getElementById('navToggle');
-      const siteNav = document.getElementById('siteNav');
-
-      navToggle?.addEventListener('click', () => {
-        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
-        navToggle.setAttribute('aria-expanded', String(!expanded));
-        siteNav.classList.toggle('open');
-      });
-
-      // -----------------------
-      // Submenu expand/collapse
-      // - FIX: clicking again now closes it
-      // - Syncs aria-expanded on button and aria-hidden on menu
-      // -----------------------
-      document.querySelectorAll('.sub-trigger').forEach((btn) => {
-        const menu = btn.nextElementSibling;
-        btn.addEventListener('click', () => {
-          const isOpen = btn.getAttribute('aria-expanded') === 'true';
-          btn.setAttribute('aria-expanded', String(!isOpen));
-          menu.classList.toggle('open', !isOpen);
-          menu.setAttribute('aria-hidden', String(isOpen));
-        });
-      });
-
-      // Close submenu when clicking outside
-      document.addEventListener('click', (e) => {
-        document.querySelectorAll('.has-sub').forEach((wrapper) => {
-          if (!wrapper.contains(e.target)) {
-            const trigger = wrapper.querySelector('.sub-trigger');
-            const menu = wrapper.querySelector('.sub-menu');
-            if (trigger && menu) {
-              trigger.setAttribute('aria-expanded', 'false');
-              menu.classList.remove('open');
-              menu.setAttribute('aria-hidden', 'true');
-            }
-          }
-        });
-      });
-
-      // ESC closes any open submenu
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-          document.querySelectorAll('.has-sub .sub-trigger').forEach((trigger) => {
-            const menu = trigger.nextElementSibling;
-            trigger.setAttribute('aria-expanded', 'false');
-            menu?.classList.remove('open');
-            menu?.setAttribute('aria-hidden', 'true');
-          });
-        }
-      });
-
-      // -----------------------
-      // Theme toggle (light/dark/auto)
-      // -----------------------
-      const themeBtn = document.getElementById('themeToggle');
-      const STORAGE_KEY = 'pref-theme';
-
-      const applyTheme = (mode) => {
-        document.body.dataset.theme = mode;
-        try { localStorage.setItem(STORAGE_KEY, mode); } catch {}
-      };
-
-      const initTheme = () => {
-        try {
-          const saved = localStorage.getItem(STORAGE_KEY);
-          if (saved) applyTheme(saved);
-        } catch {}
-      };
-
-      themeBtn?.addEventListener('click', () => {
-        const current = document.body.dataset.theme || 'auto';
-        const next = current === 'dark' ? 'light' : current === 'light' ? 'auto' : 'dark';
-        applyTheme(next);
-      });
-
-      initTheme();
-
-      // -----------------------
-      // Current year
-      // -----------------------
-      document.getElementById('year').textContent = new Date().getFullYear();
-
-      // -----------------------
-      // Respect reduced motion
-      // -----------------------
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.querySelectorAll('[data-animate]').forEach((el) => el.removeAttribute('data-animate'));
-      }
-    </script>
-  </body>
+</body>
 </html>

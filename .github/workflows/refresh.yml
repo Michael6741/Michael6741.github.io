@@ -1,0 +1,37 @@
+name: Refresh paper bot
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # every hour at :07 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Run the paper bot and write the dashboard snapshot
+        run: python3 bot/paper.py --dir paper --snapshot data/snapshot.json
+      - name: Commit updated data
+        run: |
+          git config user.name "twin-trend-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paper data
+          git diff --cached --quiet && exit 0
+          git commit -m "Hourly paper bot update"
+          git pull --rebase --autostash
+          git push
