@@ -38,7 +38,7 @@ tags: [research]
 | [[Active-address momentum]] | On-chain | 1/6 | rejected |
 | [[Hash-rate ribbon]] | On-chain | 0/6 | rejected |
 | [[Exchange net flows]] | On-chain | 1/6 | rejected |
-| [[ETH/BTC rotation]] | Cross-asset | 1/6 | rejected |
+| [[ETH-BTC rotation]] | Cross-asset | 1/6 | rejected |
 | [[Consensus Trend]] | New, combined | 6/6 | runner-up |
 
 ## Takeaways

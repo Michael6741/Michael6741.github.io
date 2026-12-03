@@ -12,7 +12,7 @@ tested: 2026-12-03
 source: "[[Strategy shootout (Dec 2026)]]"
 tags: [strategy, shootout]
 ---
-# ETH/BTC rotation
+# ETH-BTC rotation
 
 Method 20 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Cross-asset. Settings picked on 2011 to 2018 data: `{"lookback": 30}`.
 
