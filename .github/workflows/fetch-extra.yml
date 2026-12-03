@@ -1,0 +1,26 @@
+name: Fetch extra market data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["bot/fetch_extra.py", ".github/workflows/fetch-extra.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas requests
+      - run: python3 bot/fetch_extra.py out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extra-data
+          path: out/
