@@ -15,6 +15,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Controls]]: pause switch
 
 - [[Trade database]]: 1.24 million simulated trades from all 20 agents on 31 coins since 2010, and [[Smarter agents]]: what they learned from it
+- [[Team agents]]: team vote, market mood switch, conviction sizing, [[Funding rates]] and [[Fear and Greed index]] agents, and a daily vs 4-hour test. None beat [[Twin Trend]].
 - [[Agent leaderboard]]: all 20 tested methods running as paper-trading agents
 - [[Concepts]], [[Market events]], [[Lessons learned]]: the brain's building blocks
 

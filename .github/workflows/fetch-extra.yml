@@ -1,0 +1,33 @@
+name: Fetch extra market data
+
+# Downloads the full history of the newer agents' data (funding rates, Fear & Greed, on-chain,
+# 4-hour prices) into data/extra/ and commits it. The hourly run only adds the latest days.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["bot/fetch_extra.py", ".github/workflows/fetch-extra.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas requests
+      - run: python3 bot/fetch_extra.py data/extra
+      - name: Commit the data
+        run: |
+          git config user.name "twin-trend-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/extra
+          git diff --cached --quiet && exit 0
+          git commit -m "Download extra market data (funding rates, Fear & Greed, on-chain, 4-hour prices)"
+          git pull --rebase --autostash
+          git push

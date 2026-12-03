@@ -26,6 +26,11 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Run the paper bot and write the dashboard snapshot
         run: python3 bot/paper.py --dir paper --snapshot data/snapshot.json
+      - name: Copy the Alpaca paper bot's results (needs the TWIN_LIVE_TOKEN secret)
+        continue-on-error: true
+        env:
+          TWIN_LIVE_TOKEN: ${{ secrets.TWIN_LIVE_TOKEN }}
+        run: python3 bot/alpaca_sync.py
       - name: Commit updated data
         run: |
           git config user.name "twin-trend-bot"
