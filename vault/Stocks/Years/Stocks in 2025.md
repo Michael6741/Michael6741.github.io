@@ -1,0 +1,28 @@
+---
+type: "stock-year"
+year: 2025
+tags: ['stocks', 'year']
+---
+# Stocks in 2025
+
+- Learning system: +17.7%; champion(s): [[S&P 500 buy and hold (stock agent)|S&P 500 buy and hold]]
+- Reviews: [[Stock review 2025 Q1\|Q1]] · [[Stock review 2025 Q2\|Q2]] · [[Stock review 2025 Q3\|Q3]] · [[Stock review 2025 Q4\|Q4]]
+- Crypto that year: [[Crypto in 2025]]
+
+| Agent (self-tuned) | Return |
+|---|---|
+| [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +17.7% |
+| [[All-weather mix (stock agent)\|All-weather mix]] | +15.8% |
+| [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | +12.0% |
+| [[Dual momentum (stock agent)\|Dual momentum]] | +10.5% |
+| [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | +9.8% |
+| [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +9.4% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +9.1% |
+| [[Steady momentum (stock agent)\|Steady momentum]] | +9.0% |
+| [[Momentum leaders (stock agent)\|Momentum leaders]] | +8.2% |
+| [[Calm Compounder (stock agent)\|Calm Compounder]] | +7.7% |
+| [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | +6.9% |
+| [[Sector rotation (stock agent)\|Sector rotation]] | +1.7% |
+| [[Dip buyer (stock agent)\|Dip buyer]] | -8.8% |
+
+← [[Stocks in 2024]] · [[Stocks in 2026]] → · [[Stock years]]

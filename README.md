@@ -67,3 +67,10 @@ Cron (just after the 00:00 UTC daily close):  5 0 * * *  cd /path/cryptobot && p
 paper.py uses Coinbase public prices when reachable, else Yahoo Finance.
 Going live later: add an exchange client (e.g. ccxt) behind paper.py's fill step, with an API key that
 can trade but has withdrawals disabled. Not built on purpose.
+
+## Stocks (Dec 2026)
+`stocks.html` + `vault/Stocks/`. 13 stock agents (`bot/stocks_agents.py`) run on daily prices for every
+S&P 500 member since 2005 that free data has, plus ETFs (`data/stocks/`). `bot/stocks_learn.py` re-tunes
+each agent every quarter with past data only and runs a quarterly champion review with the same bar as the
+crypto bot; `bot/stocks_daily.py` does this once per US trading day from `refresh.yml` and publishes
+`data/stocks/target.json`, which the private twin-trend-live repo trades on Alpaca paper.

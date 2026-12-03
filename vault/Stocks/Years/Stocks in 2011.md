@@ -1,0 +1,28 @@
+---
+type: "stock-year"
+year: 2011
+tags: ['stocks', 'year']
+---
+# Stocks in 2011
+
+- Learning system: +16.3%; champion(s): [[All-weather mix (stock agent)|All-weather mix]]
+- Reviews: [[Stock review 2011 Q1\|Q1]] · [[Stock review 2011 Q2\|Q2]] · [[Stock review 2011 Q3\|Q3]] · [[Stock review 2011 Q4\|Q4]]
+- Crypto that year: [[Crypto in 2011]]
+
+| Agent (self-tuned) | Return |
+|---|---|
+| [[All-weather mix (stock agent)\|All-weather mix]] | +16.5% |
+| [[Calm Compounder (stock agent)\|Calm Compounder]] | +7.5% |
+| [[Sector rotation (stock agent)\|Sector rotation]] | +6.0% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +2.1% |
+| [[Dip buyer (stock agent)\|Dip buyer]] | +2.0% |
+| [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +1.9% |
+| [[Dual momentum (stock agent)\|Dual momentum]] | -1.2% |
+| [[Steady momentum (stock agent)\|Steady momentum]] | -1.5% |
+| [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | -2.3% |
+| [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | -4.0% |
+| [[Momentum leaders (stock agent)\|Momentum leaders]] | -4.1% |
+| [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | -17.5% |
+| [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | -25.7% |
+
+← [[Stocks in 2010]] · [[Stocks in 2012]] → · [[Stock years]]

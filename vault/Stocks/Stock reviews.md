@@ -1,0 +1,72 @@
+---
+type: "index"
+tags: ['stocks', 'review']
+---
+# Stock reviews
+
+Every quarterly champion review, replayed from 2011 and then run live. Changes in bold. Rules: [[How the stock side learns]].
+
+- [[Stock review 2026 Q4]]: S&P 500 buy and hold
+- [[Stock review 2026 Q3]]: S&P 500 buy and hold
+- [[Stock review 2026 Q2]]: S&P 500 buy and hold
+- [[Stock review 2026 Q1]]: S&P 500 buy and hold
+- [[Stock review 2025 Q4]]: S&P 500 buy and hold
+- [[Stock review 2025 Q3]]: S&P 500 buy and hold
+- [[Stock review 2025 Q2]]: S&P 500 buy and hold
+- [[Stock review 2025 Q1]]: S&P 500 buy and hold
+- [[Stock review 2024 Q4]]: S&P 500 buy and hold
+- [[Stock review 2024 Q3]]: S&P 500 buy and hold
+- [[Stock review 2024 Q2]]: S&P 500 buy and hold
+- [[Stock review 2024 Q1]]: S&P 500 buy and hold
+- [[Stock review 2023 Q4]]: S&P 500 buy and hold
+- [[Stock review 2023 Q3]]: S&P 500 buy and hold
+- [[Stock review 2023 Q2]]: S&P 500 buy and hold
+- [[Stock review 2023 Q1]]: S&P 500 buy and hold
+- [[Stock review 2022 Q4]]: S&P 500 buy and hold
+- [[Stock review 2022 Q3]]: S&P 500 buy and hold
+- [[Stock review 2022 Q2]]: S&P 500 buy and hold
+- [[Stock review 2022 Q1]]: S&P 500 buy and hold
+- [[Stock review 2021 Q4]]: **All-weather mix → S&P 500 buy and hold**
+- [[Stock review 2021 Q3]]: All-weather mix
+- [[Stock review 2021 Q2]]: All-weather mix
+- [[Stock review 2021 Q1]]: All-weather mix
+- [[Stock review 2020 Q4]]: All-weather mix
+- [[Stock review 2020 Q3]]: All-weather mix
+- [[Stock review 2020 Q2]]: All-weather mix
+- [[Stock review 2020 Q1]]: All-weather mix
+- [[Stock review 2019 Q4]]: All-weather mix
+- [[Stock review 2019 Q3]]: All-weather mix
+- [[Stock review 2019 Q2]]: All-weather mix
+- [[Stock review 2019 Q1]]: All-weather mix
+- [[Stock review 2018 Q4]]: All-weather mix
+- [[Stock review 2018 Q3]]: All-weather mix
+- [[Stock review 2018 Q2]]: All-weather mix
+- [[Stock review 2018 Q1]]: All-weather mix
+- [[Stock review 2017 Q4]]: All-weather mix
+- [[Stock review 2017 Q3]]: All-weather mix
+- [[Stock review 2017 Q2]]: All-weather mix
+- [[Stock review 2017 Q1]]: All-weather mix
+- [[Stock review 2016 Q4]]: All-weather mix
+- [[Stock review 2016 Q3]]: All-weather mix
+- [[Stock review 2016 Q2]]: All-weather mix
+- [[Stock review 2016 Q1]]: All-weather mix
+- [[Stock review 2015 Q4]]: All-weather mix
+- [[Stock review 2015 Q3]]: All-weather mix
+- [[Stock review 2015 Q2]]: All-weather mix
+- [[Stock review 2015 Q1]]: All-weather mix
+- [[Stock review 2014 Q4]]: All-weather mix
+- [[Stock review 2014 Q3]]: All-weather mix
+- [[Stock review 2014 Q2]]: All-weather mix
+- [[Stock review 2014 Q1]]: All-weather mix
+- [[Stock review 2013 Q4]]: All-weather mix
+- [[Stock review 2013 Q3]]: All-weather mix
+- [[Stock review 2013 Q2]]: All-weather mix
+- [[Stock review 2013 Q1]]: All-weather mix
+- [[Stock review 2012 Q4]]: All-weather mix
+- [[Stock review 2012 Q3]]: All-weather mix
+- [[Stock review 2012 Q2]]: All-weather mix
+- [[Stock review 2012 Q1]]: All-weather mix
+- [[Stock review 2011 Q4]]: All-weather mix
+- [[Stock review 2011 Q3]]: All-weather mix
+- [[Stock review 2011 Q2]]: All-weather mix
+- [[Stock review 2011 Q1]]: **S&P 500 buy and hold → All-weather mix**

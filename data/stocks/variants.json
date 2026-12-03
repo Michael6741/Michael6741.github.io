@@ -1,0 +1,54 @@
+{
+ "quarter": "2026Q4",
+ "since": "2011-01-01",
+ "rows": [
+  {
+   "rule": "First draft: 5-year window, drop vs champion",
+   "cagr": 0.05703684421050026,
+   "sharpe": 0.7086454230217945,
+   "maxdd": -0.20940470065730277,
+   "switches": 3,
+   "champion_now": "twin"
+  },
+  {
+   "rule": "5-year window, drop vs champion, most years",
+   "cagr": 0.04768933664169128,
+   "sharpe": 0.6324704359238414,
+   "maxdd": -0.24990246889126855,
+   "switches": 3,
+   "champion_now": "twin"
+  },
+  {
+   "rule": "5-year window, drop vs S&P 500, most years",
+   "cagr": 0.0794813154438696,
+   "sharpe": 0.5998533225030898,
+   "maxdd": -0.33717262170769147,
+   "switches": 14,
+   "champion_now": "spy"
+  },
+  {
+   "rule": "10-year window, drop vs champion, most years",
+   "cagr": 0.05064403148353325,
+   "sharpe": 0.7272367652081151,
+   "maxdd": -0.24021024719721584,
+   "switches": 2,
+   "champion_now": "twin"
+  },
+  {
+   "rule": "10-year window, drop vs S&P 500, most years (in use)",
+   "cagr": 0.08113229202557593,
+   "sharpe": 0.7587796524190855,
+   "maxdd": -0.24496392325498517,
+   "switches": 2,
+   "champion_now": "spy"
+  },
+  {
+   "rule": "All history, drop vs S&P 500, most years",
+   "cagr": 0.04078625371271172,
+   "sharpe": 0.6373397311066481,
+   "maxdd": -0.24021024719721584,
+   "switches": 1,
+   "champion_now": "allw"
+  }
+ ]
+}
