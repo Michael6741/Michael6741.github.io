@@ -20,13 +20,13 @@ Tested on 2019 onwards without peeking ([[Walk-forward test]], [[Out-of-sample t
 | Agent | Sharpe | Per year | Worst drop | Triple costs | A day late | Beats Twin Trend? |
 |---|---|---|---|---|---|---|
 | [[Twin Trend]] | 1.41 | +44% | -37% | 1.16 | 1.23 | |
-| [[Team vote agent|Team vote]] | 0.95 (Twin 1.41) | +30% | -45% | 0.76 | 0.87 | no |
+| [[Team vote agent\|Team vote]] | 0.95 (Twin 1.41) | +30% | -45% | 0.76 | 0.87 | no |
 | Team vote + Twin Trend | 1.02 (Twin 1.41) | +32% | -43% | 0.82 | 0.93 | no |
-| [[Market mood switch agent|Market mood switch]] | 1.03 (Twin 1.41) | +34% | -49% | 0.81 | 0.94 | no |
-| [[Conviction sizing agent|Conviction sizing]] | 1.19 (Twin 1.41) | +32% | -35% | 0.89 | 1.09 | no |
-| [[Funding-rate guard agent|Funding-rate guard]] (from 2020-04) | 1.14 (Twin 1.36) | +42% | -58% | 0.91 | 1.21 | no |
-| [[Fear & Greed contrarian agent|Fear & Greed contrarian]] | 0.43 (Twin 1.41) | +9% | -69% | 0.43 | 0.47 | no |
-| [[Fear & Greed trend agent|Fear & Greed trend]] | 1.09 (Twin 1.41) | +41% | -58% | 0.92 | 1.04 | no |
+| [[Market mood switch agent\|Market mood switch]] | 1.03 (Twin 1.41) | +34% | -49% | 0.81 | 0.94 | no |
+| [[Conviction sizing agent\|Conviction sizing]] | 1.19 (Twin 1.41) | +32% | -35% | 0.89 | 1.09 | no |
+| [[Funding-rate guard agent\|Funding-rate guard]] (from 2020-04) | 1.14 (Twin 1.36) | +42% | -58% | 0.91 | 1.21 | no |
+| [[Fear & Greed contrarian agent\|Fear & Greed contrarian]] | 0.43 (Twin 1.41) | +9% | -69% | 0.43 | 0.47 | no |
+| [[Fear & Greed trend agent\|Fear & Greed trend]] | 1.09 (Twin 1.41) | +41% | -58% | 0.92 | 1.04 | no |
 | Twin Trend + funding guard (from 2020-04) | 1.22 (Twin 1.36) | +33% | -37% | 0.88 | 1.06 | no |
 | Twin Trend + greed guard | 1.25 (Twin 1.41) | +36% | -37% | 0.98 | 1.08 | no |
 | Twin Trend + conviction | 1.44 (Twin 1.41) | +41% | -32% | 1.16 | 1.22 | no |

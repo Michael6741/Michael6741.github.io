@@ -42,3 +42,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Exchange net flo
 
 Concepts: [[On-chain data]] · [[Paid on-chain data for MVRV]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Exchange net flows]] · Indicators: [[Exchange net flow]]

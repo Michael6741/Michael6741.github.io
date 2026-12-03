@@ -42,3 +42,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[MVRV valuation b
 
 Concepts: [[On-chain data]] · [[Paid on-chain data for MVRV]] · [[Market sentiment]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - MVRV valuation bands]] · Indicators: [[MVRV ratio]]

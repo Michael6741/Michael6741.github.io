@@ -46,3 +46,6 @@ Concepts: [[Volatility]] · [[Drawdown]] · [[All-time high]] · [[50-day moving
 
 ---
 Built by `bot/market.py` from daily closes in `data/history/`. Context for reviews, not a trading rule. See [[How the bot learns]].
+
+<!-- web -->
+Profile: [[Bitcoin]] · All coins: [[Coins]] · [[Market cycles]] · [[Years]]

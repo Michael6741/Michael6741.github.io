@@ -43,3 +43,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Volatility targe
 
 Concepts: [[Volatility]] · [[Position sizing]] · [[Volatility history]] · [[Lesson - Calm markets were better to hold]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Volatility targeting]] · Indicators: [[Standard deviation]] · [[Realized volatility]] · [[Volatility target]]

@@ -21,3 +21,9 @@ What the research and the bot have taught so far. New lessons come from reviews 
 - [[Lesson - Combining agents did not beat Twin Trend]]
 
 See also: [[Concepts]] · [[Trade memory]]
+
+<!-- web -->
+- [[Lesson - Altcoins fall harder]]
+- [[Lesson - Everything is correlated in a crash]]
+- [[Lesson - Events are shocks, trends are the story]]
+- [[Lesson - Bear markets are where rules earn their keep]]

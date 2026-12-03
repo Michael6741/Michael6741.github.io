@@ -36,3 +36,12 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 Tip: open the Graph view (left sidebar) to see how strategies, trades and days link up.
 
 Dashboard: https://michael6741.github.io
+
+<!-- web -->
+## The big web
+- [[Coins]]: all 30 coins, their history and how every agent did on each
+- [[Years]] and their months: what happened, which coins and agents won
+- [[Market cycles]]: every BTC bull and bear market since 2010
+- [[Market events]]: hacks, crashes, bans, ETFs, halvings
+- [[Findings]]: what the trade database says per agent, mood and coin
+- [[Indicators]], [[Risks]], [[Who's who]], [[Data sources]]

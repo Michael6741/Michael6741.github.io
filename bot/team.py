@@ -350,7 +350,7 @@ def write_vault(res, vault=ROOT / "vault"):
             "Fear & Greed trend": "Fear & Greed trend agent"}
     rows = []
     for n, a in res["agents"].items():
-        nm = f"[[{link[n]}|{n}]]" if n in link else n
+        nm = f"[[{link[n]}\\|{n}]]" if n in link else n
         if not a.get("online"):
             rows.append(f"| {nm} | no data | | | | | |")
             continue

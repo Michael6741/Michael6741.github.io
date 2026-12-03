@@ -42,3 +42,6 @@ Compared with: [[Twin Trend]] (what the bot trades) · Agent: [[Active-address m
 
 Concepts: [[On-chain data]] · [[Paid on-chain data for MVRV]]
 Tests: [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Drawdown]] · [[Monte Carlo test]] · [[Sharpe ratio]] · [[Yearly return (CAGR)]]
+
+<!-- web -->
+Database: [[Findings - Active-address momentum]] · Indicators: [[Active addresses]]

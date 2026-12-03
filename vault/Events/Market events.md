@@ -1,22 +1,53 @@
 ---
-type: event
+type: "event"
 tags: [hub, event]
 ---
-
 # Market events
 
-Big moments in crypto history, oldest first.
+Big moments in crypto history, oldest first. Each note gives the background and, where there is price data, what [[BTC]] did over the next 7, 30 and 90 days.
 
-- [[2011 bubble burst]] (2011-06 to 2011-11)
-- [[Mt. Gox collapse (2014)]] (2013-12 to 2015-01)
-- [[2017 bubble]] (2017-01 to 2017-12)
-- [[2018 crypto winter]] (2017-12 to 2018-12)
-- [[Covid crash (March 2020)]] (2020-02 to 2020-03)
-- [[2021 bull run]] (2020-10 to 2021-11)
-- [[2022 Terra-Luna collapse]] (2022-04 to 2022-06)
-- [[The Merge (2022)]] (2022-09-15)
-- [[FTX collapse (2022)]] (2022-11)
-- [[Spot Bitcoin ETFs approved (2024)]] (2024-01-10)
-- [[2025-26 bear market]] (2025-10 to now)
+- 2009-01-03: [[Bitcoin genesis block (2009)]]
+- 2010-05-22: [[Bitcoin Pizza Day (2010)]]
+- 2011-06-01: [[2011 bubble burst]]
+- 2012-11-28: [[First halving (2012)]]
+- 2013-10-02: [[Silk Road shutdown (2013)]]
+- 2013-11-01: [[Mt. Gox collapse (2014)]]
+- 2013-11-30: [[2013 bubble]]
+- 2015-07-30: [[Ethereum launch (2015)]]
+- 2016-06-17: [[The DAO hack (2016)]]
+- 2016-07-09: [[Second halving (2016)]]
+- 2016-08-02: [[Bitfinex hack (2016)]]
+- 2017-01-01: [[2017 bubble]]
+- 2017-06-01: [[ICO boom (2017)]]
+- 2017-08-01: [[Bitcoin Cash fork (2017)]]
+- 2017-09-04: [[China bans ICOs (2017)]]
+- 2017-12-16: [[2018 crypto winter]]
+- 2017-12-17: [[Bitcoin futures launch (2017)]]
+- 2020-02-01: [[Covid crash (March 2020)]]
+- 2020-05-11: [[Third halving (2020)]]
+- 2020-10-01: [[2021 bull run]]
+- 2021-02-08: [[Tesla buys bitcoin (2021)]]
+- 2021-04-14: [[Coinbase goes public (2021)]]
+- 2021-05-19: [[May 2021 crash]]
+- 2021-06-01: [[China mining ban (2021)]]
+- 2021-09-07: [[El Salvador adopts bitcoin (2021)]]
+- 2021-10-19: [[First bitcoin futures ETF (2021)]]
+- 2022-04-01: [[2022 Terra-Luna collapse]]
+- 2022-06-12: [[Celsius and 3AC collapse (2022)]]
+- 2022-09-10: [[The Merge (2022)]]
+- 2022-11-01: [[FTX collapse (2022)]]
+- 2023-03-11: [[USDC depeg (2023)]]
+- 2023-04-12: [[Shanghai upgrade (2023)]]
+- 2023-06-05: [[SEC sues Binance and Coinbase (2023)]]
+- 2023-06-15: [[BlackRock files for a bitcoin ETF (2023)]]
+- 2023-11-21: [[Binance settlement (2023)]]
+- 2024-01-01: [[Spot Bitcoin ETFs approved (2024)]]
+- 2024-04-20: [[Fourth halving (2024)]]
+- 2024-07-23: [[Spot ether ETFs launch (2024)]]
+- 2024-12-05: [[Bitcoin passes $100,000 (2024)]]
+- 2025-02-21: [[Bybit hack (2025)]]
+- 2025-03-06: [[US strategic bitcoin reserve (2025)]]
+- 2025-10-01: [[2025-26 bear market]]
+- 2025-10-10: [[October 2025 liquidation crash]]
 
-See also: [[Bull and bear markets]] · [[Crashes and recoveries]] · [[Market regime]]
+See also: [[Market cycles]] · [[Years]] · [[Crashes and recoveries]] · [[Lesson - Events are shocks, trends are the story]]

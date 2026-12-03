@@ -7,16 +7,125 @@
   "showOrphans": false,
   "collapse-color-groups": false,
   "colorGroups": [
-    {"query": "path:Strategies", "color": {"a": 1, "rgb": 16733986}},
-    {"query": "path:Agents", "color": {"a": 1, "rgb": 16750848}},
-    {"query": "path:Concepts", "color": {"a": 1, "rgb": 5025616}},
-    {"query": "path:Events", "color": {"a": 1, "rgb": 15277667}},
-    {"query": "path:Lessons", "color": {"a": 1, "rgb": 16761095}},
-    {"query": "path:Market", "color": {"a": 1, "rgb": 2201331}},
-    {"query": "path:Trades", "color": {"a": 1, "rgb": 10233776}},
-    {"query": "path:Journal", "color": {"a": 1, "rgb": 9807270}},
-    {"query": "path:Research OR path:Reviews", "color": {"a": 1, "rgb": 48340}},
-    {"query": "path:Ideas OR path:Rules", "color": {"a": 1, "rgb": 16777215}}
+    {
+      "query": "path:Risks",
+      "color": {
+        "a": 1,
+        "rgb": 14423100
+      }
+    },
+    {
+      "query": "path:Who",
+      "color": {
+        "a": 1,
+        "rgb": 16737095
+      }
+    },
+    {
+      "query": "path:Indicators",
+      "color": {
+        "a": 1,
+        "rgb": 11393254
+      }
+    },
+    {
+      "query": "path:Findings",
+      "color": {
+        "a": 1,
+        "rgb": 3329330
+      }
+    },
+    {
+      "query": "path:Cycles",
+      "color": {
+        "a": 1,
+        "rgb": 13382451
+      }
+    },
+    {
+      "query": "path:Years OR path:Months",
+      "color": {
+        "a": 1,
+        "rgb": 7829503
+      }
+    },
+    {
+      "query": "path:Coins",
+      "color": {
+        "a": 1,
+        "rgb": 16766720
+      }
+    },
+    {
+      "query": "path:Strategies",
+      "color": {
+        "a": 1,
+        "rgb": 16733986
+      }
+    },
+    {
+      "query": "path:Agents",
+      "color": {
+        "a": 1,
+        "rgb": 16750848
+      }
+    },
+    {
+      "query": "path:Concepts",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "path:Events",
+      "color": {
+        "a": 1,
+        "rgb": 15277667
+      }
+    },
+    {
+      "query": "path:Lessons",
+      "color": {
+        "a": 1,
+        "rgb": 16761095
+      }
+    },
+    {
+      "query": "path:Market",
+      "color": {
+        "a": 1,
+        "rgb": 2201331
+      }
+    },
+    {
+      "query": "path:Trades",
+      "color": {
+        "a": 1,
+        "rgb": 10233776
+      }
+    },
+    {
+      "query": "path:Journal",
+      "color": {
+        "a": 1,
+        "rgb": 9807270
+      }
+    },
+    {
+      "query": "path:Research OR path:Reviews",
+      "color": {
+        "a": 1,
+        "rgb": 48340
+      }
+    },
+    {
+      "query": "path:Ideas OR path:Rules",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    }
   ],
   "collapse-display": false,
   "showArrow": false,
