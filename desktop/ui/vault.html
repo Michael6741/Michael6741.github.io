@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vault</title>
+<link rel="stylesheet" href="/theme.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+<style>
+html,body{height:100%;margin:0}
+body{display:grid;grid-template-columns:minmax(220px,300px) 1fr;overflow:hidden}
+body::after{display:none}
+aside{border-right:1px solid var(--rule);display:flex;flex-direction:column;min-height:0;background:rgba(3,6,11,.6)}
+aside .top{padding:12px;border-bottom:1px solid var(--rule);display:grid;gap:8px}
+input{font:14px var(--mono);color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:7px 9px;width:100%}
+input:focus{outline:none;border-color:var(--hot)}
+.tree{overflow:auto;padding:6px 0 30px;font-size:13px}
+details>summary{cursor:pointer;padding:4px 12px;color:var(--mut);font-weight:600;list-style:none}
+details>summary::before{content:"▸ ";color:var(--hot)}
+details[open]>summary::before{content:"▾ "}
+.tree a{display:block;padding:3px 12px 3px 26px;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tree a:hover{background:var(--hold)}
+.tree a.on{color:var(--bg);background:var(--hot)}
+.small{font-size:12px;color:var(--mut)}
+main{overflow:auto;padding:24px clamp(16px,4vw,56px) 60px;min-height:0}
+article{max-width:860px;line-height:1.6}
+article h1{font-size:28px;margin:0 0 6px}
+article h2{font-size:20px;margin:28px 0 8px;color:var(--hot)}
+article h3{font-size:16px;margin:22px 0 6px}
+article a{color:var(--hot)}
+article a.missing{color:var(--mut);text-decoration:line-through dotted}
+article code{background:var(--card);padding:1px 5px;border-radius:3px}
+article pre{background:var(--card);border:1px solid var(--rule);padding:12px;overflow:auto;border-radius:4px}
+article table{border-collapse:collapse;display:block;overflow:auto;font-size:13px}
+article th,article td{border:1px solid var(--rule);padding:5px 9px;text-align:left}
+article blockquote{border-left:3px solid var(--hot);margin:12px 0;padding:2px 14px;color:var(--mut)}
+.path{font-size:12px;color:var(--mut);margin-bottom:14px;display:flex;gap:12px;flex-wrap:wrap}
+.path button{font:600 12px var(--mono);color:var(--ink);background:none;border:1px solid var(--rule);border-radius:4px;padding:2px 8px;cursor:pointer}
+.fm{font-size:12px;color:var(--mut);border:1px solid var(--rule);border-radius:4px;padding:6px 10px;margin-bottom:16px}
+@media (max-width:700px){body{grid-template-columns:1fr;grid-template-rows:40vh 1fr}aside{border-right:0;border-bottom:1px solid var(--rule)}}
+</style>
+</head>
+<body>
+<aside>
+  <div class="top">
+    <input id="q" type="search" placeholder="Search note names…" aria-label="Search notes">
+    <span class="small" id="count">Loading notes…</span>
+  </div>
+  <div class="tree" id="tree"></div>
+</aside>
+<main><article id="note"><p class="small">Pick a note on the left. The vault is the bot's memory: journal, trades, agents, research and rules. It's read-only here; it updates itself from GitHub.</p></article></main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+let notes = [], byName = new Map();
+
+function resolve(target) {
+  const t = target.split('#')[0].trim().replace(/\.md$/i, '').toLowerCase();
+  if (!t) return null;
+  return byName.get(t) || notes.find(n => n.toLowerCase().replace(/\.md$/, '').endsWith('/' + t)) || null;
+}
+
+function tree(filter) {
+  const f = filter.trim().toLowerCase(), groups = new Map();
+  let shown = 0;
+  for (const n of notes) {
+    if (f && !n.toLowerCase().includes(f)) continue;
+    shown++;
+    const i = n.indexOf('/'), dir = i < 0 ? '' : n.slice(0, i);
+    if (!groups.has(dir)) groups.set(dir, []);
+    groups.get(dir).push(n);
+  }
+  const cur = decodeURIComponent(location.hash.slice(3));
+  const link = n => `<a href="#n=${encodeURIComponent(n)}" class="${n === cur ? 'on' : ''}" title="${esc(n)}">${esc(n.split('/').pop().replace(/\.md$/, ''))}</a>`;
+  let h = (groups.get('') || []).map(link).join('');
+  for (const [dir, list] of [...groups].filter(([d]) => d).sort((a, b) => a[0].localeCompare(b[0])))
+    h += `<details ${f || cur.startsWith(dir + '/') ? 'open' : ''}><summary>${esc(dir)} <span class="small">${list.length}</span></summary>${list.map(link).join('')}</details>`;
+  $('tree').innerHTML = h || '<p class="small" style="padding:0 12px">No notes match.</p>';
+  $('count').textContent = f ? `${shown} of ${notes.length} notes` : `${notes.length} notes`;
+}
+
+async function show(path) {
+  let text;
+  try { const r = await fetch('/vault/' + path.split('/').map(encodeURIComponent).join('/')); if (!r.ok) throw 0; text = await r.text(); }
+  catch (e) { $('note').innerHTML = `<p class="small">Couldn't open ${esc(path)}.</p>`; return; }
+  let fm = '';
+  const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+  if (m) { fm = m[1]; text = text.slice(m[0].length); }
+  // Obsidian [[links]] and ![[embeds]] -> normal links to other notes
+  text = text.replace(/!?\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (all, target, alias) => {
+    const p = resolve(target), label = (alias || target).replace(/[[\]]/g, '');
+    return p ? `[${label}](#n=${encodeURIComponent(p)})` : `<a class="missing">${esc(label)}</a>`;
+  });
+  const html = DOMPurify.sanitize(marked.parse(text));
+  $('note').innerHTML = `<div class="path"><span>vault/${esc(path)}</span><button id="gh">Open on GitHub</button></div>` +
+    (fm ? `<div class="fm">${esc(fm).replace(/\n/g, '<br>')}</div>` : '') + html;
+  $('note').querySelectorAll('a[href^="http"]').forEach(a => a.target = '_blank');
+  $('gh').onclick = () => fetch('/_app/api/open', {method: 'POST', headers: {'X-App': '1', 'Content-Type': 'application/json'},
+    body: JSON.stringify({url: 'https://github.com/Michael6741/michael6741.github.io/blob/main/vault/' + path.split('/').map(encodeURIComponent).join('/')})});
+  document.querySelector('main').scrollTop = 0;
+  tree($('q').value);
+}
+
+function route() {
+  const p = decodeURIComponent(location.hash.slice(3));
+  if (location.hash.startsWith('#n=') && p) show(p);
+}
+window.addEventListener('hashchange', route);
+$('q').addEventListener('input', () => tree($('q').value));
+
+fetch('/_app/api/vault').then(r => r.json()).then(list => {
+  notes = list;
+  for (const n of notes) {
+    const full = n.toLowerCase().replace(/\.md$/, '');
+    byName.set(full, n);
+    const base = full.split('/').pop();
+    if (!byName.has(base)) byName.set(base, n);
+  }
+  tree('');
+  if (location.hash.startsWith('#n=')) route(); else if (notes.includes('Home.md')) location.hash = '#n=Home.md';
+}).catch(() => { $('count').textContent = "Couldn't read the vault."; });
+</script>
+</body>
+</html>
