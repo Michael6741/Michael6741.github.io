@@ -9,7 +9,7 @@ tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, new-data, out]
 ---
 # Funding-rate guard agent

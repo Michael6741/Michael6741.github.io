@@ -263,7 +263,16 @@ RULES = {
     "Funding-rate guard": ("New data", "Holds BTC above its 50-day average, but steps aside when futures funding is in the top 10% of the past year."),
     "Fear & Greed contrarian": ("New data", "Buys BTC when the Fear & Greed index (7-day average) is below 25 and sells above 75."),
     "Fear & Greed trend": ("New data", "Holds BTC above its 50-day average unless the Fear & Greed index (7-day average) is 80 or higher."),
+    "Twin Trend + halving filter": ("Candidate", "Twin Trend's exact rules, but holds only half its position from 540 days after each halving until the next one. Cleared the bar in the Dec 2026 ideas review; running here as a live test before the owner decides."),
 }
+
+
+def halving_filter(tw, start=540, cut=0.5):
+    """Twin Trend weights, cut to `cut` from `start` days after each halving until the next (see bot/review_ideas.py)."""
+    since = pd.Series(np.nan, index=tw.index)
+    for h in A.HALVINGS:
+        since[tw.index >= h] = (tw.index[tw.index >= h] - h).days
+    return tw.mul(np.where(since >= start, cut, 1.0), axis=0)
 
 
 def _append(name, col, s):
@@ -312,7 +321,7 @@ def live(close, upgrades):
     def add(name, w, settings, extra):
         fam, rule = RULES[name]
         r = resr.get(name, {})
-        extra = dict(extra or {}, test=r.get("score"), twin=r.get("twin") or rj.get("_twin"), beats_twin=r.get("beats_twin"), oos_start=r.get("oos_start"))
+        extra = dict(dict(test=r.get("score"), twin=r.get("twin") or rj.get("_twin"), beats_twin=r.get("beats_twin"), oos_start=r.get("oos_start")), **(extra or {}))
         out.append((name, fam, rule, w, settings, None, {}, extra))
 
     w, share = team_vote(members, close)
@@ -334,6 +343,13 @@ def live(close, upgrades):
         {"fng_now": int(fng.iloc[-1]) if fng is not None else None, "data_last": str(fng.index[-1])[:10] if fng is not None else None})
     add("Fear & Greed trend", fng_trend(close, fng), {"n": 50, "greed": 80},
         {"fng_now": int(fng.iloc[-1]) if fng is not None else None, "data_last": str(fng.index[-1])[:10] if fng is not None else None})
+    # candidate from the ideas review: tested live before any change to the real bot
+    ir = ROOT / "results" / "idea_review.json"
+    ij = json.loads(ir.read_text()) if ir.exists() else {}
+    best = next((x for x in ij.get("ideas", {}).get("Halving cycle as a filter", []) if x["label"] == "50% of weights from day 540"), {})
+    add("Twin Trend + halving filter", halving_filter(twin(close)), {"start_day": 540, "cut": 0.5},
+        {"test": best.get("score"), "twin": ij.get("twin", {}).get("score"), "beats_twin": best.get("beats_twin"), "oos_start": "2019-01-01",
+         "review": "2026-12-03 Ideas inbox review"})
     return out
 
 

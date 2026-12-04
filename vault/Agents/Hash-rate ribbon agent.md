@@ -9,7 +9,7 @@ tests_passed: 0
 smart: "no"
 db_trades: 1506
 db_win_rate: 0.463
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, on-chain, out]
 ---
 # Hash-rate ribbon agent

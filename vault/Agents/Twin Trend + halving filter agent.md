@@ -1,0 +1,50 @@
+---
+type: agent
+family: "Candidate"
+signal: "out"
+paper_value: 10000.0
+paper_return: 0.0000
+last_365d_return: 0.1049
+tests_passed: n/a
+smart: "no"
+db_trades: 0
+db_win_rate: 0
+updated: "2026-12-04 00:03 UTC"
+tags: [agent, candidate, out]
+---
+# Twin Trend + halving filter agent
+
+> Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
+
+**Rule:** Twin Trend's exact rules, but holds only half its position from 540 days after each halving until the next one. Cleared the bar in the Dec 2026 ideas review; running here as a live test before the owner decides. Strategy note: [[Twin Trend + halving filter]]
+
+## Right now (2026-12-03 close)
+- Signal: **in cash** (all cash)
+- Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-04
+- Same rules over the last 365 days, after costs: +10.5%, worst drop -8.6%, invested 52% of days
+
+## Votes that made money
+Each vote is one stretch holding a position, from buying to selling, after costs.
+- Last 365 days: **7 of 20** made money (35%), average win +2.9%, average loss -1.2%
+- Since 2019: **66 of 196** made money (34%), average win +6.7%, average loss -1.3%
+- Live paper: 0 of 0 closed votes made money
+
+## Team details ([[Team agents]])
+
+### Tested from 2019-01-01 vs [[Twin Trend]] ([[Walk-forward test]])
+| | This agent | Twin Trend |
+|---|---|---|
+| Sharpe, normal costs | 1.52 | 1.41 |
+| Sharpe, triple costs | 1.28 | 1.16 |
+| Sharpe, a day late | 1.35 | 1.23 |
+| Worst drop | -21.5% | -36.5% |
+
+**Beat Twin Trend on every test.** It still needs a review before the bot would switch.
+
+
+## Signal changes (memory)
+| Close | Change | BTC price |
+|---|---|---|
+| 2026-12-03 | start → out | $52,753 |
+
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]

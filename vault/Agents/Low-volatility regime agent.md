@@ -2,14 +2,14 @@
 type: agent
 family: "Volatility"
 signal: "out"
-paper_value: 9656.91
-paper_return: -0.0343
+paper_value: 9712.72
+paper_return: -0.0287
 last_365d_return: -0.3813
 tests_passed: 1
 smart: "no"
 db_trades: 63288
 db_win_rate: 0.389
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, volatility, out]
 ---
 # Low-volatility regime agent
@@ -20,7 +20,7 @@ tags: [agent, volatility, out]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)
-- Paper account: $9,656.91 from $10,000 (-3.4%) since 2026-12-03
+- Paper account: $9,712.72 from $10,000 (-2.9%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -38.1%, worst drop -41.1%, invested 82% of days
 
 ## Smarter version ([[Smarter agents]])

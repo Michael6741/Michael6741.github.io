@@ -9,7 +9,7 @@ tests_passed: 5
 smart: "no"
 db_trades: 100596
 db_win_rate: 0.146
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, trend, out]
 ---
 # Multi-length trend vote agent

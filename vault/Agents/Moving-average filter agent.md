@@ -9,7 +9,7 @@ tests_passed: 1
 smart: "yes"
 db_trades: 179402
 db_win_rate: 0.231
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, trend, out]
 ---
 # Moving-average filter agent

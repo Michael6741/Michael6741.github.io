@@ -2,14 +2,14 @@
 type: agent
 family: "Mean reversion"
 signal: "out"
-paper_value: 9656.91
-paper_return: -0.0343
+paper_value: 9712.72
+paper_return: -0.0287
 last_365d_return: 0.0189
 tests_passed: 0
 smart: "yes"
 db_trades: 40898
 db_win_rate: 0.159
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, mean-reversion, out]
 ---
 # Buy after deep crashes agent
@@ -20,7 +20,7 @@ tags: [agent, mean-reversion, out]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)
-- Paper account: $9,656.91 from $10,000 (-3.4%) since 2026-12-03
+- Paper account: $9,712.72 from $10,000 (-2.9%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +1.9%, worst drop -17.6%, invested 23% of days
 
 ## Smarter version ([[Smarter agents]])

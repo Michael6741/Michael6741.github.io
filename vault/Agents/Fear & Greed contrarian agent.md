@@ -2,14 +2,14 @@
 type: agent
 family: "New data"
 signal: "in"
-paper_value: 9753.8
-paper_return: -0.0246
+paper_value: 9810.16
+paper_return: -0.0190
 last_365d_return: -0.4365
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, new-data, in]
 ---
 # Fear & Greed contrarian agent
@@ -20,7 +20,7 @@ tags: [agent, new-data, in]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,753.80 from $10,000 (-2.5%) since 2026-12-03
+- Paper account: $9,810.16 from $10,000 (-1.9%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -43.6%, worst drop -45.6%, invested 100% of days
 
 ## Votes that made money

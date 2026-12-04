@@ -65,7 +65,7 @@ details ul{margin:0;padding-left:18px}
 <section class="band"><div class="wrap">
  <div class="head">
   <div><h1>The agents</h1><p class="note" style="margin:6px 0 0">Every method from the strategy shootout runs as its own agent with a $10,000 paper account, making one decision a day at the 00:00 UTC close. Six newer agents combine the others (team vote, market mood, conviction) or read new data (futures funding rates, the Fear &amp; Greed index). The real bot still trades only Twin Trend; agents are a live experiment and a source of ideas.</p></div>
-  <p class="note" style="margin:0"><a href="index.html">← Back to Twin Trend</a></p>
+  <p class="note" style="margin:0"><a href="index.html">← Back to Twin Trend</a> · <a href="stocks.html">Stocks →</a></p>
  </div>
  <div class="figs" id="figs"></div>
  <p class="note" id="msg" hidden></p>
@@ -117,7 +117,8 @@ const ABOUT = {
  'On-chain': 'On-chain: reads data from the Bitcoin network itself. Needs a live data feed; sits in cash without one.',
  'Cross-asset': 'Cross-asset: switches between BTC and ETH, whichever has been stronger.',
  'Team': 'Team: does not read the market itself. It combines the other agents, choosing whom to follow using only their past results.',
- 'New data': 'New data: adds a signal the original agents never had (futures funding rates or the Fear & Greed index). Sits in cash when the data feed is unreachable.'};
+ 'New data': 'New data: adds a signal the original agents never had (futures funding rates or the Fear & Greed index). Sits in cash when the data feed is unreachable.',
+ 'Candidate': 'Candidate: a possible change to the real bot that passed testing, running live here first. The bot only changes if the owner switches it on.'};
 const sh = x => x ? num(x.sharpe).toFixed(2) : 'n/a';
 function teamBlock(a){
  const t = a.team; if (!t) return '';

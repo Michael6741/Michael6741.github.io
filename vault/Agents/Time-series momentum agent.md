@@ -9,7 +9,7 @@ tests_passed: 4
 smart: "no"
 db_trades: 110842
 db_win_rate: 0.292
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, trend, out]
 ---
 # Time-series momentum agent

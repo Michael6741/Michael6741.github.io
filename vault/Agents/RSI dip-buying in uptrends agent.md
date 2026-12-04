@@ -9,7 +9,7 @@ tests_passed: 1
 smart: "no"
 db_trades: 52668
 db_win_rate: 0.552
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, mean-reversion, out]
 ---
 # RSI dip-buying in uptrends agent

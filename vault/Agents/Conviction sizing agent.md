@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9979.26
-paper_return: -0.0021
+paper_value: 9985.02
+paper_return: -0.0015
 last_365d_return: -0.0014
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, team, in]
 ---
 # Conviction sizing agent
@@ -20,7 +20,7 @@ tags: [agent, team, in]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 5%, ETH 6%)
-- Paper account: $9,979.26 from $10,000 (-0.2%) since 2026-12-03
+- Paper account: $9,985.02 from $10,000 (-0.1%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -0.1%, worst drop -13.8%, invested 82% of days
 
 ## Votes that made money

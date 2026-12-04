@@ -1,0 +1,28 @@
+---
+type: "stock-year"
+year: 2017
+tags: ['stocks', 'year']
+---
+# Stocks in 2017
+
+- Learning system: +9.9%; champion(s): [[All-weather mix (stock agent)|All-weather mix]]
+- Reviews: [[Stock review 2017 Q1\|Q1]] · [[Stock review 2017 Q2\|Q2]] · [[Stock review 2017 Q3\|Q3]] · [[Stock review 2017 Q4\|Q4]]
+- Crypto that year: [[Crypto in 2017]]
+
+| Agent (self-tuned) | Return |
+|---|---|
+| [[Dip buyer (stock agent)\|Dip buyer]] | +34.9% |
+| [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | +32.7% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +23.2% |
+| [[Steady momentum (stock agent)\|Steady momentum]] | +23.1% |
+| [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | +22.1% |
+| [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +21.7% |
+| [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | +21.7% |
+| [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +20.6% |
+| [[Momentum leaders (stock agent)\|Momentum leaders]] | +19.7% |
+| [[Dual momentum (stock agent)\|Dual momentum]] | +17.9% |
+| [[Sector rotation (stock agent)\|Sector rotation]] | +14.1% |
+| [[Calm Compounder (stock agent)\|Calm Compounder]] | +12.5% |
+| [[All-weather mix (stock agent)\|All-weather mix]] | +9.9% |
+
+← [[Stocks in 2016]] · [[Stocks in 2018]] → · [[Stock years]]

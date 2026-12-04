@@ -2,14 +2,14 @@
 type: agent
 family: "Trend"
 signal: "in"
-paper_value: 9671.44
-paper_return: -0.0329
+paper_value: 9727.33
+paper_return: -0.0273
 last_365d_return: -0.1122
 tests_passed: 3
 smart: "no"
 db_trades: 53130
 db_win_rate: 0.335
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, trend, in]
 ---
 # MACD agent
@@ -20,7 +20,7 @@ tags: [agent, trend, in]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,671.44 from $10,000 (-3.3%) since 2026-12-03
+- Paper account: $9,727.33 from $10,000 (-2.7%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -11.2%, worst drop -20.4%, invested 51% of days
 
 ## Smarter version ([[Smarter agents]])

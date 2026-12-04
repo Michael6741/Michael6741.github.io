@@ -9,7 +9,7 @@ tests_passed: 2
 smart: "no"
 db_trades: 128928
 db_win_rate: 0.223
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, trend, out]
 ---
 # Adaptive moving average (KAMA) agent

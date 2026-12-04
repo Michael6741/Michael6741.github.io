@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9962.28
-paper_return: -0.0038
+paper_value: 9970.91
+paper_return: -0.0029
 last_365d_return: -0.1111
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, team, in]
 ---
 # Team vote agent
@@ -20,7 +20,7 @@ tags: [agent, team, in]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 15%)
-- Paper account: $9,962.28 from $10,000 (-0.4%) since 2026-12-03
+- Paper account: $9,970.91 from $10,000 (-0.3%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -11.1%, worst drop -12.2%, invested 76% of days
 
 ## Votes that made money

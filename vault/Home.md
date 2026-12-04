@@ -11,6 +11,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Market now]]: BTC and ETH today against 16 years of history, and what happened after similar markets
 - [[Market data]]: bull and bear markets, crashes, volatility, signal stats, halvings
 - [[Ideas inbox]]: things to test next
+- [[Feed]]: news headlines, new research papers and whole-market numbers, gathered every 6 hours
 - [[How the bot learns]] and [[Limits]]: the rules
 - [[Controls]]: pause switch
 
@@ -25,7 +26,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Memory/` the bot's running summary
 - `Strategies/` every method tested, with results and why it passed or failed (`Shootout/` has the 20)
 - `Market/` market history and today's context, rebuilt by the bot
-- `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]]
+- `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]], [[Ideas inbox review (Dec 2026)]], [[Short-term trading test (Dec 2026)]]
 - `Reviews/` decisions, newest last
 - `Ideas/` your inbox
 - `Database/` the trade database summary, the smarter-agents results and a sortable agents table (Agents.base)
@@ -45,3 +46,9 @@ Dashboard: https://michael6741.github.io
 - [[Market events]]: hacks, crashes, bans, ETFs, halvings
 - [[Findings]]: what the trade database says per agent, mood and coin
 - [[Indicators]], [[Risks]], [[Who's who]], [[Data sources]]
+
+<!-- stocks -->
+## Stocks
+- [[Stock brain]]: 13 stock agents on 20 years of S&P 500 data, the quarterly champion review, and what the Alpaca paper account holds
+- [[How the stock side learns]] · [[Stock leaderboard]] · [[Stock reviews]] · [[Stock years]] · [[Testing the learning rule]]
+<!-- /stocks -->

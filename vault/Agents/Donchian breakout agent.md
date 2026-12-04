@@ -9,7 +9,7 @@ tests_passed: 3
 smart: "no"
 db_trades: 79196
 db_win_rate: 0.391
-updated: "2026-12-04 00:14 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, trend, out]
 ---
 # Donchian breakout agent

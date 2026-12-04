@@ -1,0 +1,28 @@
+---
+type: "stock-year"
+year: 2019
+tags: ['stocks', 'year']
+---
+# Stocks in 2019
+
+- Learning system: +14.1%; champion(s): [[All-weather mix (stock agent)|All-weather mix]]
+- Reviews: [[Stock review 2019 Q1\|Q1]] · [[Stock review 2019 Q2\|Q2]] · [[Stock review 2019 Q3\|Q3]] · [[Stock review 2019 Q4\|Q4]]
+- Crypto that year: [[Crypto in 2019]]
+
+| Agent (self-tuned) | Return |
+|---|---|
+| [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +31.2% |
+| [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | +21.7% |
+| [[Sector rotation (stock agent)\|Sector rotation]] | +17.3% |
+| [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | +17.2% |
+| [[Dip buyer (stock agent)\|Dip buyer]] | +14.6% |
+| [[Dual momentum (stock agent)\|Dual momentum]] | +14.6% |
+| [[All-weather mix (stock agent)\|All-weather mix]] | +14.1% |
+| [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | +12.3% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +8.3% |
+| [[Calm Compounder (stock agent)\|Calm Compounder]] | +7.0% |
+| [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +6.2% |
+| [[Steady momentum (stock agent)\|Steady momentum]] | +2.3% |
+| [[Momentum leaders (stock agent)\|Momentum leaders]] | -1.7% |
+
+← [[Stocks in 2018]] · [[Stocks in 2020]] → · [[Stock years]]

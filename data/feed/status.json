@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-03T23:55:41+00:00",
+ "CoinDesk": {
+  "ok": true,
+  "items": 25
+ },
+ "Cointelegraph": {
+  "ok": true,
+  "items": 30
+ },
+ "Decrypt": {
+  "ok": true,
+  "items": 37
+ },
+ "Bitcoin Magazine": {
+  "ok": true,
+  "items": 10
+ },
+ "arXiv": {
+  "ok": true,
+  "items": 60
+ },
+ "CoinGecko": {
+  "ok": true
+ }
+}
