@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-04 12:33 UTC
+updated: 2026-12-04 13:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.8% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-04 · SEC: [SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
 - 2026-12-02 · SEC: [SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers](https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)
 - 2026-12-01 · Federal Reserve: [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
 - 2026-12-01 · SEC: [SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations](https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-11-25 · Fed speeches: [Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas](https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm)
 - 2026-11-24 · Federal Reserve: [Minutes of the Board's discount rate meetings on October 19 and October 28, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm)
 - 2026-11-20 · Federal Reserve: [Federal Reserve announces College Fed Challenge winners](https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm)
-- 2026-11-20 · SEC: [SEC Issues Proposal to Restructure the Consolidated Audit Trail](https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -41,11 +41,12 @@ None yet.
 | [[Nvidia]] | 1 | 2 |
 | [[Costco]] | 1 | 0 |
 | [[Morgan Stanley]] | 1 | 0 |
+| [[Amazon]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 52 | 0 |
+| [[BTC]] | 56 | 0 |
 | [[ETH]] | 2 | 0 |
 | [[ZEC]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -95,17 +96,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-04 12:33 | 10 |
-| CNBC Economy | ok | 2026-12-04 12:33 | 30 |
-| CNBC Markets | ok | 2026-12-04 12:33 | 30 |
-| CoinDesk | ok | 2026-12-04 12:33 | 25 |
+| Bitcoin Magazine | ok | 2026-12-04 13:33 | 10 |
+| CNBC Economy | ok | 2026-12-04 13:33 | 30 |
+| CNBC Markets | ok | 2026-12-04 13:33 | 30 |
+| CoinDesk | ok | 2026-12-04 13:33 | 25 |
 | CoinGecko | ok | 2026-12-04 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-04 12:33 | 30 |
-| Decrypt | ok | 2026-12-04 12:33 | 38 |
+| Cointelegraph | ok | 2026-12-04 13:33 | 30 |
+| Decrypt | ok | 2026-12-04 13:33 | 39 |
 | FRED economy numbers | ok | 2026-12-04 02:35 | 7 |
-| Fed speeches | ok | 2026-12-04 12:33 | 15 |
-| Federal Reserve | ok | 2026-12-04 12:33 | 20 |
-| SEC | ok | 2026-12-04 12:33 | 25 |
+| Fed speeches | ok | 2026-12-04 13:33 | 15 |
+| Federal Reserve | ok | 2026-12-04 13:33 | 20 |
+| SEC | ok | 2026-12-04 13:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-04 02:35 | 49 |
 
