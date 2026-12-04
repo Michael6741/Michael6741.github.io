@@ -10,7 +10,7 @@ survey of options, and ask before anything hard to undo. Paper money only: there
 
 ## Before and after any work
 - **Pull first** (`git pull --rebase --autostash`). Bots commit to `main` all day: the hourly paper bot
-  ("Hourly paper bot update") and the 6-hourly research feed ("Research feed update").
+  ("Hourly paper bot update", which also runs the research crawler) and manual "Research feed update" runs.
 - **Push when done**, so other sessions see the work. Pull again right before pushing.
 - **When merging, check workflow files line by line.** A merge on 2026-12-03 dropped the `outputs:` block
   from the `pick` job in `.github/workflows/refresh.yml` and every hourly run failed until it was restored.
@@ -21,7 +21,8 @@ survey of options, and ask before anything hard to undo. Paper money only: there
 - The hourly bot (`refresh.yml`) runs on the Windows PC when it's on (self-hosted runner "home-pc"),
   otherwise on GitHub. Workflow steps call `python`, not `python3`, so the PC finds its Python.
   `PYTHONUTF8=1` is set; still pass `encoding="utf-8"` when new code reads or writes notes.
-- The research feed (`crawl.yml`, `bot/crawl.py`) and `fetch-extra.yml` use the same pick: PC first, GitHub if the PC is off.
+- The research crawler (`bot/crawl.py`) runs as a step of the hourly bot; each source has its own interval and robots.txt
+  is obeyed. `crawl.yml` runs it by hand (all sources). It and `fetch-extra.yml` use the same pick: PC first, GitHub if the PC is off.
   Only the tiny "pick" job always runs on GitHub (it has to check whether the PC is online).
 - The desktop app (`desktop/`, installed by `setup/desktop-app.ps1`) only displays the repo and dispatches workflows;
   never give it its own bot loop. It hard-resets its own copy in `%LOCALAPPDATA%\TwinTrendDesktop`, so don't edit there.

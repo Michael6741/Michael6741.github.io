@@ -117,6 +117,12 @@ jobs:
         env:
           TWIN_LIVE_TOKEN: ${{ secrets.TWIN_LIVE_TOKEN }}
         run: python bot/alpaca_sync.py
+      - name: Research crawler (news, Fed and SEC releases, company filings, economy numbers, papers)
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python bot/crawl.py
       - name: Commit updated data
         run: |
           git config user.name "twin-trend-bot"
