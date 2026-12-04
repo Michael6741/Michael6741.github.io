@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot control</title>
+<link rel="stylesheet" href="/theme.css">
+<style>
+body{margin:0}
+body::after{display:none}
+.wrap{max-width:1100px;margin:0 auto;padding:24px clamp(16px,4vw,40px) 60px}
+h1{font-size:28px;margin:0 0 4px}
+.lede{color:var(--mut);margin:0 0 24px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px}
+.card h2{font-size:17px;margin:0 0 10px;color:var(--hot)}
+.row{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--rule);font-size:13px}
+.row:first-of-type{border-top:0}
+.row .grow{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--mut)}
+.ok{background:var(--good);box-shadow:0 0 8px var(--good)}.bad{background:var(--bad);box-shadow:0 0 8px var(--bad)}.run{background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.muted{color:var(--mut);font-size:13px}
+button{font:600 13px var(--mono);color:var(--bg);background:var(--hot);border:0;border-radius:4px;padding:8px 13px;cursor:pointer;box-shadow:var(--glow)}
+button.ghost{color:var(--ink);background:none;border:1px solid var(--rule);box-shadow:none}
+button.ghost:hover{border-color:var(--hot)}
+button:disabled{opacity:.5;cursor:wait}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.msg{font-size:13px;margin-top:8px;min-height:1.2em}
+a{color:var(--hot)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Bot control</h1>
+  <p class="lede">The bots run on GitHub's schedule: on this PC when it's on, on GitHub's servers when it's off. This app only shows what they did and can ask GitHub for an extra run. It never trades by itself. Paper money only.</p>
+  <div class="grid">
+    <section class="card">
+      <h2>Website + research bot</h2>
+      <p class="muted">Crypto and stock agents, the vault and the dashboard. Runs every hour.</p>
+      <div id="runs-site" class="muted">Loading…</div>
+      <div class="btns"><button data-run="site">Run it now</button></div>
+      <div class="msg" id="msg-site"></div>
+    </section>
+    <section class="card">
+      <h2>Alpaca paper trader</h2>
+      <p class="muted">Places the paper orders on Alpaca. Runs every hour, trades at most once a day.</p>
+      <div id="runs-trader" class="muted">Loading…</div>
+      <div class="btns"><button data-run="trader">Run it now</button></div>
+      <div class="msg" id="msg-trader"></div>
+    </section>
+    <section class="card">
+      <h2>Runners on this PC</h2>
+      <p class="muted">The two Windows services that let GitHub run the bots here. "Running" means this PC takes the hourly runs.</p>
+      <div id="runners" class="muted">Loading…</div>
+    </section>
+    <section class="card">
+      <h2>This app</h2>
+      <div id="copy" class="muted">Loading…</div>
+      <div class="btns">
+        <button class="ghost" id="pull">Update now</button>
+        <button class="ghost" data-open="vault">Open vault folder</button>
+        <button class="ghost" data-open="web">Open the website</button>
+      </div>
+      <div class="msg" id="msg-copy"></div>
+    </section>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const post = (path, body) => fetch('/_app/api/' + path, {method: 'POST', headers: {'X-App': '1', 'Content-Type': 'application/json'}, body: JSON.stringify(body || {})}).then(r => r.json());
+const when = iso => { if (!iso) return ''; const d = new Date(iso), m = Math.round((Date.now() - d) / 60000); return m < 60 ? `${Math.max(m, 0)} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : d.toLocaleString(); };
+let WEB = 'https://michael6741.github.io';
+
+function runRows(r) {
+  if (r.error) return `<span class="muted">${esc(r.error)}</span>`;
+  if (!r.runs.length) return 'No runs yet.';
+  return r.runs.map(x => {
+    const done = x.status === 'completed', ok = x.conclusion === 'success';
+    const cls = !done ? 'run' : ok ? 'ok' : x.conclusion === 'skipped' || x.conclusion === 'cancelled' ? '' : 'bad';
+    const word = !done ? (x.status === 'queued' ? 'Waiting' : 'Running') : ok ? 'Done' : x.conclusion === 'cancelled' ? 'Cancelled' : x.conclusion === 'skipped' ? 'Skipped' : 'Failed';
+    const how = x.event === 'workflow_dispatch' ? 'on request' : x.event === 'schedule' ? 'GitHub schedule' : esc(x.event);
+    return `<div class="row"><span class="dot ${cls}"></span><span class="grow">${word} · ${when(x.started)} <span class="muted">(${how})</span></span><a href="${esc(x.url)}">details</a></div>`;
+  }).join('');
+}
+
+async function loadRuns() {
+  try { const r = await (await fetch('/_app/api/runs')).json(); $('runs-site').innerHTML = runRows(r.site); $('runs-trader').innerHTML = runRows(r.trader); }
+  catch (e) { $('runs-site').textContent = $('runs-trader').textContent = "Couldn't reach the app."; }
+}
+async function loadRunners() {
+  try {
+    const r = await (await fetch('/_app/api/runners')).json();
+    if (r.error) { $('runners').textContent = r.error; return; }
+    if (!r.services.length) { $('runners').innerHTML = 'No runner services found on this PC, so every run happens on GitHub. To add them, run <code>setup/windows-pc.ps1</code> (see README).'; return; }
+    $('runners').innerHTML = r.services.map(s => `<div class="row"><span class="dot ${s.status === 'Running' ? 'ok' : 'bad'}"></span><span class="grow">${esc(s.label)}: ${esc(s.status)}</span><span class="muted">${esc(s.start)}</span></div>`).join('');
+  } catch (e) { $('runners').textContent = "Couldn't reach the app."; }
+}
+async function loadCopy() {
+  try {
+    const s = await (await fetch('/_app/api/status')).json(); WEB = s.web || WEB;
+    const c = s.commit;
+    $('copy').innerHTML = `<div class="row"><span class="dot ${s.pull_error ? 'bad' : 'ok'}"></span><span class="grow">${s.pull_error ? 'Update failed: ' + esc(s.pull_error) : 'Synced ' + (s.pulled_at ? when(new Date(s.pulled_at * 1000).toISOString()) : '…') + `, checks every ${Math.round(s.every / 60)} min`}</span></div>` +
+      (c ? `<div class="row"><span class="grow">Latest: ${esc(c.subject)} <span class="muted">(${when(c.time)})</span></span></div>` : '') +
+      `<div class="row"><span class="grow muted" title="${esc(s.copy)}">Copy kept at ${esc(s.copy)}</span></div>` +
+      (s.has_gh ? '' : '<div class="row"><span class="grow">The GitHub tool isn\'t installed, so run buttons and run history are off.</span></div>');
+  } catch (e) { $('copy').textContent = "Couldn't reach the app."; }
+}
+
+document.querySelectorAll('[data-run]').forEach(b => b.onclick = async () => {
+  const k = b.dataset.run; b.disabled = true; $('msg-' + k).textContent = 'Asking GitHub…';
+  try { const r = await post('run', {bot: k}); $('msg-' + k).textContent = r.msg; } catch (e) { $('msg-' + k).textContent = 'Failed.'; }
+  b.disabled = false; setTimeout(loadRuns, 4000); setTimeout(loadRuns, 15000);
+});
+$('pull').onclick = async () => { $('pull').disabled = true; $('msg-copy').textContent = 'Updating…'; const r = await post('pull'); $('msg-copy').textContent = r.msg; $('pull').disabled = false; loadCopy(); };
+document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => post('open', {url: b.dataset.open === 'web' ? WEB : b.dataset.open}));
+
+loadRuns(); loadRunners(); loadCopy();
+setInterval(loadRuns, 30000); setInterval(loadRunners, 60000); setInterval(loadCopy, 30000);
+</script>
+</body>
+</html>

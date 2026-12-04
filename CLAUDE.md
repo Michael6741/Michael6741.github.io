@@ -23,6 +23,8 @@ survey of options, and ask before anything hard to undo. Paper money only: there
   `PYTHONUTF8=1` is set; still pass `encoding="utf-8"` when new code reads or writes notes.
 - The research feed (`crawl.yml`, `bot/crawl.py`) and `fetch-extra.yml` use the same pick: PC first, GitHub if the PC is off.
   Only the tiny "pick" job always runs on GitHub (it has to check whether the PC is online).
+- The desktop app (`desktop/`, installed by `setup/desktop-app.ps1`) only displays the repo and dispatches workflows;
+  never give it its own bot loop. It hard-resets its own copy in `%LOCALAPPDATA%\TwinTrendDesktop`, so don't edit there.
 - On the Mac, the GitHub CLI is at `~/.local/bin/gh` and system Python has no pandas: use a virtualenv.
 
 ## Changing the real bot

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Trend Desktop</title>
+<link rel="icon" href="/_app/icon.svg">
+<link rel="stylesheet" href="/theme.css">
+<style>
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;overflow:hidden}
+body::after{display:none}
+.bar{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:8px 16px;border-bottom:1px solid var(--rule);background:rgba(3,6,11,.92);position:relative;z-index:60}
+.brand{font:700 15px "Space Grotesk",var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--hot);text-shadow:var(--glow);white-space:nowrap}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{font:600 13px var(--mono);color:var(--mut);background:none;border:1px solid transparent;border-radius:4px;padding:6px 11px;cursor:pointer}
+nav button:hover{color:var(--ink);border-color:var(--rule)}
+nav button[aria-current=page]{color:var(--bg);background:var(--hot);box-shadow:var(--glow)}
+.st{margin-left:auto;font-size:12px;color:var(--mut);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 8px var(--good)}
+.dot.warn{background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.dot.bad{background:var(--bad);box-shadow:0 0 8px var(--bad)}
+.st button{font:600 12px var(--mono);color:var(--ink);background:none;border:1px solid var(--rule);border-radius:4px;padding:4px 9px;cursor:pointer}
+.st button:hover{border-color:var(--hot)}
+iframe{flex:1;border:0;width:100%;background:var(--bg)}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="brand">Twin Trend</span>
+  <nav id="nav">
+    <button data-src="/index.html">Dashboard</button>
+    <button data-src="/agents.html">Agents</button>
+    <button data-src="/stocks.html">Stocks</button>
+    <button data-src="/report.html">Backtest</button>
+    <button data-src="/_app/vault.html">Vault</button>
+    <button data-src="/_app/control.html">Bot control</button>
+  </nav>
+  <span class="st"><span class="dot" id="dot"></span><span id="st">Starting…</span><button id="upd" title="Get the bots' latest output from GitHub now">Update</button></span>
+</div>
+<iframe id="view" title="Page"></iframe>
+<script>
+const view = document.getElementById('view'), nav = document.getElementById('nav');
+const btns = [...nav.querySelectorAll('button')];
+function mark(path) { btns.forEach(b => b.dataset.src === path ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')); }
+function go(src) { view.src = src; mark(src); try { localStorage.setItem('tt-tab', src); } catch (e) {} }
+btns.forEach(b => b.onclick = () => go(b.dataset.src));
+view.addEventListener('load', () => { try { const p = view.contentWindow.location.pathname; mark(p); document.title = 'Twin Trend Desktop · ' + (view.contentDocument.title || ''); } catch (e) {} });
+let start = '/index.html'; try { start = localStorage.getItem('tt-tab') || start; } catch (e) {}
+go(start);
+
+function ago(t) { const m = Math.round((Date.now() / 1000 - t) / 60); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.round(m / 60) + ' h ago'; }
+let lastSha = null;
+async function status() {
+  try {
+    const s = await (await fetch('/_app/api/status')).json();
+    const dot = document.getElementById('dot'), st = document.getElementById('st');
+    if (s.pull_error) { dot.className = 'dot bad'; st.textContent = 'Update failed: ' + s.pull_error; st.title = s.pull_error; }
+    else if (s.pulling) { dot.className = 'dot warn'; st.textContent = 'Updating…'; }
+    else if (s.pulled_at) { dot.className = 'dot'; st.textContent = 'Synced with GitHub ' + ago(s.pulled_at); st.title = s.commit ? s.commit.subject : ''; }
+    // New bot output arrived: reload the page being shown so it isn't stale.
+    const sha = s.commit && s.commit.sha;
+    if (lastSha && sha && sha !== lastSha) { try { view.contentWindow.location.reload(); } catch (e) {} }
+    lastSha = sha || lastSha;
+  } catch (e) { document.getElementById('dot').className = 'dot bad'; document.getElementById('st').textContent = 'App stopped. Close this window and open it again.'; }
+}
+document.getElementById('upd').onclick = async () => {
+  document.getElementById('st').textContent = 'Updating…';
+  await fetch('/_app/api/pull', {method: 'POST', headers: {'X-App': '1'}});
+  status();
+};
+status(); setInterval(status, 20000);
+</script>
+</body>
+</html>
