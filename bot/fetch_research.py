@@ -24,7 +24,12 @@ UA = {"User-Agent": "Mozilla/5.0 (research bot)"}
 FRENCH = "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/{}_CSV.zip"
 FRENCH_SETS = {"ff3_daily": "F-F_Research_Data_Factors_daily",
                "ff5_daily": "F-F_Research_Data_5_Factors_2x3_daily",
-               "mom_daily": "F-F_Momentum_Factor_daily"}
+               "mom_daily": "F-F_Momentum_Factor_daily",
+               # long-only portfolios a fund could actually hold (value-weighted, first table in each file)
+               "mom10_daily": "10_Portfolios_Prior_12_2_Daily",
+               "op_daily": "Portfolios_Formed_on_OP_Daily",
+               "size_daily": "Portfolios_Formed_on_ME_Daily",
+               "ind10_daily": "10_Industry_Portfolios_Daily"}
 SHILLER = "https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv"
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={}"
 FRED_SERIES = ["UNRATE", "ICSA", "T10Y3M", "T10Y2Y", "BAA10Y", "BAA", "AAA", "VIXCLS", "NFCI", "WALCL",
