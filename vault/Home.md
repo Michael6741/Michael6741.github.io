@@ -11,7 +11,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Market now]]: [[Bitcoin|BTC]] and ETH today against 16 years of history, and what happened after similar markets
 - [[Market data]]: bull and bear markets, crashes, volatility, signal stats, halvings
 - [[Ideas inbox]]: things to test next
-- [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed, SEC, BLS and BEA releases, [[Company filings]], [[Economy now]] and new [[Research papers]]
+- [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed and SEC releases, [[Company filings]], [[Economy now]] and new [[Research papers]]
 - [[How the bot learns]] and [[Limits]]: the rules
 - [[Controls]]: pause switch
 

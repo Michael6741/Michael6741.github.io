@@ -54,7 +54,7 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
 <body>
 <section class="band"><div class="wrap">
  <div class="head">
-  <div><h1>Research feed</h1><p class="note" style="margin:6px 0 0">Every hour a crawler reads public news feeds and official sources (the Fed, the SEC, US statistics agencies, arXiv) and files what it finds in the bot's Obsidian vault. It's context for you and for idea reviews, never a trading signal: the bots only change after a tested review.</p></div>
+  <div><h1>Research feed</h1><p class="note" style="margin:6px 0 0">Every hour a crawler reads public news feeds and official sources (the Fed, the SEC, arXiv, FRED) and files what it finds in the bot's Obsidian vault. It's context for you and for idea reviews, never a trading signal: the bots only change after a tested review.</p></div>
   <p class="note" style="margin:0"><a href="index.html">← Crypto bot</a> · <a href="stocks.html">Stocks</a> · <a href="https://github.com/Michael6741/michael6741.github.io/blob/main/vault/Feed/Feed.md">Feed in the vault</a></p>
  </div>
  <div class="figs" id="figs"><div class="fg"><span>Loading the feed…</span></div></div>
@@ -106,7 +106,7 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe = u => /^https?:\/\//.test(u || '') ? u : '#';
-const MK = {all: 'All', stocks: 'Stocks', economy: 'Economy', official: 'Fed, SEC & stats', crypto: 'Crypto'};
+const MK = {all: 'All', stocks: 'Stocks', economy: 'Economy', official: 'Fed & SEC', crypto: 'Crypto'};
 const local = t => { const d = new Date(t.replace(' ', 'T') + 'Z'); return isNaN(d) ? t : d.toLocaleString([], {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}); };
 let D, market = 'all', shown = 30, pm = 'all';
 try { market = localStorage.getItem('rf-market') || 'all'; } catch (e) {}

@@ -122,6 +122,7 @@ jobs:
         timeout-minutes: 10
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python bot/crawl.py
       - name: Commit updated data
         run: |

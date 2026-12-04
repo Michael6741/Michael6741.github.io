@@ -6,16 +6,19 @@ What it reads (all public, through official feeds or APIs; headlines, links and 
 article text, never anything behind a login or paywall):
   crypto news       CoinDesk, Cointelegraph, Decrypt, Bitcoin Magazine (RSS)                     every hour
   stock news        CNBC (markets, economy) (RSS)                   every hour
-  official news     Federal Reserve (press releases, speeches), SEC, BLS, BEA (RSS)            every hour
+  official news     Federal Reserve (press releases, speeches), SEC (RSS)            every hour
   company filings   SEC EDGAR: 8-K, 10-Q and 10-K filings of the companies in the stock brain  every 3 hours
   economy numbers   FRED (St. Louis Fed): fed funds rate, Treasury yields, VIX, jobs, inflation every 12 hours
   research papers   arXiv quantitative finance: crypto and stock trading papers                every 12 hours
   crypto market     CoinGecko: total market cap, volume, BTC and ETH dominance                  every 6 hours
 
-Being polite: every site's robots.txt is checked first and obeyed, there is at least a couple of seconds between
+Being polite: every news site's robots.txt is checked first and obeyed (the three data APIs, arXiv, SEC EDGAR
+and CoinGecko, are services published for programs to use; for them we follow their API rules instead), there is at least a couple of seconds between
 two requests to the same site, each source is only asked again once its interval has passed, and the
-User-Agent names the crawler without any personal details. SEC asks automated tools to give a contact in the
-User-Agent: set the repository variable SEC_USER_AGENT (e.g. "Research feed admin@example.com") to add one.
+User-Agent names the crawler without any personal details. SEC EDGAR only answers programs that give a contact
+in the User-Agent: set the repository variable SEC_USER_AGENT (e.g. "Twin Trend research feed you@example.com")
+to switch company filings on. FRED often doesn't answer cloud servers; a free FRED API key in the secret
+FRED_API_KEY makes it reliable.
 
 It's context, not signals: nothing here changes Twin Trend or the stock champion (vault/Rules/How the bot learns.md).
 
@@ -70,8 +73,6 @@ FEEDS = {  # name: (market, url)
     "Federal Reserve": ("official", "https://www.federalreserve.gov/feeds/press_all.xml"),
     "Fed speeches": ("official", "https://www.federalreserve.gov/feeds/speeches.xml"),
     "SEC": ("official", "https://www.sec.gov/news/pressreleases.rss"),
-    "BLS": ("official", "https://www.bls.gov/feed/bls_latest.rss"),
-    "BEA": ("official", "https://apps.bea.gov/rss/rss.xml"),
 }
 MARKETS = {"crypto": "Crypto", "stocks": "Stocks", "economy": "Economy", "official": "Official releases"}
 EVERY = {"feeds": 1, "EDGAR": 3, "FRED": 12, "arXiv": 12, "CoinGecko": 6}   # hours between visits
@@ -87,6 +88,7 @@ GECKO = "https://api.coingecko.com/api/v3/global"
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers.json"
 SEC_SUBMISSIONS = "https://data.sec.gov/submissions/CIK{:010d}.json"
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={}&cosd={}"
+FRED_API = "https://api.stlouisfed.org/fred/series/observations?series_id={}&api_key={}&file_type=json&observation_start={}"
 # FRED series: (label, unit, vault note, how to read it)
 SERIES = {
     "DFF": ("Fed funds rate", "%", "Fed funds rate", "the overnight rate the Fed sets"),
@@ -238,9 +240,9 @@ def allowed(url, ua=UA):
     return _robots[host].can_fetch(BOT, url)
 
 
-def fetch(url, ua=UA, check=True, timeout=30):
+def fetch(url, ua=UA, check=True, timeout=30, api=False):
     host = urlsplit(url).netloc
-    if check and not allowed(url, ua):
+    if check and not api and not allowed(url, ua):
         raise PermissionError(f"robots.txt asks crawlers not to fetch {urlsplit(url).path}")
     wait = GAP - (time.monotonic() - _last.get(host, -99))
     if wait > 0:
@@ -319,7 +321,7 @@ def read_feed(name, market, url):
 def fetch_papers(which):
     ns = {"a": "http://www.w3.org/2005/Atom"}
     q = requests.utils.quote(ARXIV_Q[which], safe="():")
-    root = ET.fromstring(fetch(ARXIV + q, timeout=60).content)
+    root = ET.fromstring(fetch(ARXIV + q, timeout=60, api=True).content)
     out = []
     for e in root.findall("a:entry", ns):
         pid = e.findtext("a:id", "", ns).rsplit("/abs/", 1)[-1]
@@ -334,7 +336,7 @@ def fetch_papers(which):
 
 
 def fetch_global():
-    d = fetch(GECKO).json()["data"]
+    d = fetch(GECKO, api=True).json()["data"]
     return {"date": NOW.strftime("%Y-%m-%d"), "total_mcap_usd": round(d["total_market_cap"]["usd"]),
             "total_volume_usd": round(d["total_volume"]["usd"]),
             "btc_dominance": round(d["market_cap_percentage"]["btc"], 2),
@@ -349,7 +351,7 @@ def sec_ciks():
         c = json.loads(p.read_text(encoding=ENC))
         if c.get("updated", "") >= (NOW - timedelta(days=30)).strftime("%Y-%m-%d"):
             return c["ciks"]
-    allc = fetch(SEC_TICKERS, ua=SEC_UA).json().values()
+    allc = fetch(SEC_TICKERS, ua=SEC_UA, api=True).json().values()
     by = {r["ticker"].upper(): int(r["cik_str"]) for r in allc}
     ciks = {tk: by[tk.replace(".", "-")] for tk in SK.COMPANIES if tk.replace(".", "-") in by}
     p.write_text(json.dumps({"updated": NOW.strftime("%Y-%m-%d"), "ciks": ciks}, indent=0), encoding=ENC)
@@ -357,13 +359,15 @@ def sec_ciks():
 
 
 def fetch_filings(since):
+    if SEC_UA == UA:
+        raise RuntimeError("off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)")
     out, missing = [], []
     global GAP
     old_gap, GAP = GAP, 0.5          # SEC allows 10 requests a second; 2 a second is plenty
     try:
         for tk, cik in sec_ciks().items():
             try:
-                rec = fetch(SEC_SUBMISSIONS.format(cik), ua=SEC_UA).json()["filings"]["recent"]
+                rec = fetch(SEC_SUBMISSIONS.format(cik), ua=SEC_UA, api=True).json()["filings"]["recent"]
             except (requests.RequestException, ValueError, KeyError):
                 missing.append(tk)
                 continue
@@ -386,6 +390,12 @@ def fetch_filings(since):
 def fetch_economy():
     start = (NOW - timedelta(days=800)).strftime("%Y-%m-%d")
     rows = []
+    key = (os.environ.get("FRED_API_KEY") or "").strip()
+    if key:   # the official API (free key): reliable from GitHub's servers too
+        for sid in SERIES:
+            obs = fetch(FRED_API.format(sid, key, start), timeout=60, api=True).json()["observations"]
+            rows += [{"series": sid, "date": o["date"], "value": o["value"]} for o in obs if o["value"] not in ("", ".")]
+        return rows
     for sid in SERIES:
         r = fetch(FRED.format(sid, start), timeout=90)
         rd = csv.reader(r.text.splitlines())
@@ -419,7 +429,8 @@ def record(st, name, ok, items=None, error=None):
         e["items"] = items
         e.pop("error", None)
     else:
-        e["error"] = str(error)[:200]
+        msg = re.sub(r"api_key=[^&\s]+", "api_key=***", str(error))      # never write a key into the public repo
+        e["error"] = msg[:200]
 
 
 # ---------- vault notes ----------
@@ -460,7 +471,7 @@ tags: [news]
 ---
 # News {day}
 
-{len(rows)} headlines gathered automatically by the research crawler (times UTC): crypto and stock news, and releases from the Fed, SEC and US statistics agencies. Headlines and links only: open a link to read the story.
+{len(rows)} headlines gathered automatically by the research crawler (times UTC): crypto and stock news, and releases from the Fed and the SEC. Headlines and links only: open a link to read the story.
 
 **Coins in the news:** {", ".join(f"[[{c}]] ({n})" for c, n in coins.most_common(10)) or "none"}
 **Companies in the news:** {", ".join(f"[[{CO_NOTE[c]}]] ({n})" for c, n in cos.most_common(10)) or "none"}
@@ -620,7 +631,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 ## The whole crypto market (CoinGecko)
 {gtxt}
 
-## Latest official releases (Fed, SEC, BLS, BEA)
+## Latest official releases (Fed, SEC)
 {otxt}
 
 ## Latest company filings ([[Company filings|all]])
@@ -680,6 +691,8 @@ def main(force=False):
     VAULT.mkdir(parents=True, exist_ok=True)
     DATA.mkdir(parents=True, exist_ok=True)
     st = load_status()
+    known = set(FEEDS) | {"_feeds", "SEC EDGAR filings", "FRED economy numbers", "arXiv papers", "CoinGecko"}
+    st = {k: v for k, v in st.items() if k in known}
     log = []
 
     old = read_csv("headlines.csv")
