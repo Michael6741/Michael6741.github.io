@@ -5,7 +5,7 @@ It can also be run on its own with .github/workflows/crawl.yml ("Research feed")
 What it reads (all public, through official feeds or APIs; headlines, links and short abstracts only, never
 article text, never anything behind a login or paywall):
   crypto news       CoinDesk, Cointelegraph, Decrypt, Bitcoin Magazine (RSS)                     every hour
-  stock news        CNBC (markets, economy), MarketWatch, Yahoo Finance (RSS)                   every hour
+  stock news        CNBC (markets, economy) (RSS)                   every hour
   official news     Federal Reserve (press releases, speeches), SEC, BLS, BEA (RSS)            every hour
   company filings   SEC EDGAR: 8-K, 10-Q and 10-K filings of the companies in the stock brain  every 3 hours
   economy numbers   FRED (St. Louis Fed): fed funds rate, Treasury yields, VIX, jobs, inflation every 12 hours
@@ -67,8 +67,6 @@ FEEDS = {  # name: (market, url)
     "Bitcoin Magazine": ("crypto", "https://bitcoinmagazine.com/.rss/full/"),
     "CNBC Markets": ("stocks", "https://www.cnbc.com/id/15839069/device/rss/rss.html"),
     "CNBC Economy": ("economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
-    "MarketWatch": ("stocks", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-    "Yahoo Finance": ("stocks", "https://finance.yahoo.com/news/rssindex"),
     "Federal Reserve": ("official", "https://www.federalreserve.gov/feeds/press_all.xml"),
     "Fed speeches": ("official", "https://www.federalreserve.gov/feeds/speeches.xml"),
     "SEC": ("official", "https://www.sec.gov/news/pressreleases.rss"),
@@ -220,17 +218,18 @@ session = requests.Session()
 
 
 def allowed(url, ua=UA):
-    """robots.txt says we may fetch this URL. Missing robots.txt = allowed; 401/403 on robots.txt = not allowed."""
+    """robots.txt says we may fetch this URL. As in the robots.txt standard (RFC 9309), a robots.txt that can't be
+    read (any 4xx answer) means no rules; the page itself then answers for the site."""
     p = urlsplit(url)
     host = f"{p.scheme}://{p.netloc}"
     if host not in _robots:
         rp = RobotFileParser()
         try:
             r = fetch(host + "/robots.txt", ua=ua, check=False, timeout=20)
-            if r.status_code in (401, 403):
-                rp.disallow_all = True
-            elif r.status_code >= 400:
+            if 400 <= r.status_code < 500:
                 rp.allow_all = True
+            elif r.status_code >= 500:
+                rp.disallow_all = True        # server trouble: the standard says assume everything is off-limits
             else:
                 rp.parse(r.text.splitlines())
         except requests.RequestException:
@@ -388,10 +387,11 @@ def fetch_economy():
     start = (NOW - timedelta(days=800)).strftime("%Y-%m-%d")
     rows = []
     for sid in SERIES:
-        r = fetch(FRED.format(sid, start), timeout=60)
+        r = fetch(FRED.format(sid, start), timeout=90)
         rd = csv.reader(r.text.splitlines())
         next(rd, None)
         rows += [{"series": sid, "date": d, "value": v} for d, v in rd if v not in ("", ".")]
+        time.sleep(1)
     return rows
 
 
