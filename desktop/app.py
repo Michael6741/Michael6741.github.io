@@ -8,7 +8,7 @@ Started by the Desktop shortcut that setup/desktop-app.ps1 makes. It:
 
 It does NOT run the bots itself: they run as GitHub workflows (on this PC's runners when it's on).
 "Run now" only asks GitHub to start a run, the same as the hourly schedule, so nothing ever trades twice.
-Standard-library Python only, so there is nothing to install.
+Standard-library Python only, so there is nothing to install. Change it with the "Edit app" button.
 """
 import json
 import os
