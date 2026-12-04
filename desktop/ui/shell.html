@@ -23,6 +23,20 @@ nav button[aria-current=page]{color:var(--bg);background:var(--hot);box-shadow:v
 .st button{font:600 12px var(--mono);color:var(--ink);background:none;border:1px solid var(--rule);border-radius:4px;padding:4px 9px;cursor:pointer}
 .st button:hover{border-color:var(--hot)}
 iframe{flex:1;border:0;width:100%;background:var(--bg)}
+/* --- High-tech look: decoration only --- */
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--hot),var(--mag),transparent) 0 0/30% 100% no-repeat;animation:stream 3s linear infinite}
+@keyframes stream{from{background-position:-30% 0}to{background-position:130% 0}}
+.brand{background:linear-gradient(90deg,var(--hot) 40%,#fff 50%,var(--hot) 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gleam 4s ease-in-out infinite}
+@keyframes gleam{from{background-position:100% 0}to{background-position:-150% 0}}
+nav button{transition:color .2s,border-color .2s,box-shadow .2s}
+nav button[aria-current=page]{animation:hum 2.5s ease-in-out infinite}
+@keyframes hum{50%{box-shadow:0 0 28px rgba(33,230,255,.6)}}
+.dot{position:relative}.dot::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--good);animation:ping 2s ease-out infinite}
+.dot.warn::after{border-color:var(--amber);animation-duration:.9s}.dot.bad::after{border-color:var(--bad)}
+@keyframes ping{to{transform:scale(3);opacity:0}}
+iframe.in{animation:fadein .45s ease}
+@keyframes fadein{from{opacity:0;filter:blur(3px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
 </style>
 </head>
 <body>
@@ -45,7 +59,7 @@ const btns = [...nav.querySelectorAll('button')];
 function mark(path) { btns.forEach(b => b.dataset.src === path ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')); }
 function go(src) { view.src = src; mark(src); try { localStorage.setItem('tt-tab', src); } catch (e) {} }
 btns.forEach(b => b.onclick = () => go(b.dataset.src));
-view.addEventListener('load', () => { try { const p = view.contentWindow.location.pathname; mark(p); document.title = 'Twin Trend Desktop · ' + (view.contentDocument.title || ''); } catch (e) {} });
+view.addEventListener('load', () => { view.classList.remove('in'); void view.offsetWidth; view.classList.add('in'); try { const p = view.contentWindow.location.pathname; mark(p); document.title = 'Twin Trend Desktop · ' + (view.contentDocument.title || ''); } catch (e) {} });
 let start = '/index.html'; try { start = localStorage.getItem('tt-tab') || start; } catch (e) {}
 go(start);
 
@@ -55,7 +69,8 @@ async function status() {
   try {
     const s = await (await fetch('/_app/api/status')).json();
     const dot = document.getElementById('dot'), st = document.getElementById('st');
-    if (s.pull_error) { dot.className = 'dot bad'; st.textContent = 'Update failed: ' + s.pull_error; st.title = s.pull_error; }
+    if (s.pull_error && s.pull_error.startsWith('Not the app')) { dot.className = 'dot warn'; st.textContent = "Preview: shows this folder, doesn't auto-update"; st.title = s.copy; }
+    else if (s.pull_error) { dot.className = 'dot bad'; st.textContent = 'Update failed: ' + s.pull_error; st.title = s.pull_error; }
     else if (s.pulling) { dot.className = 'dot warn'; st.textContent = 'Updating…'; }
     else if (s.pulled_at) { dot.className = 'dot'; st.textContent = 'Synced with GitHub ' + ago(s.pulled_at); st.title = s.commit ? s.commit.subject : ''; }
     const sha = s.commit && s.commit.sha;

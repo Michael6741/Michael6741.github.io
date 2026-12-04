@@ -27,9 +27,41 @@ button:disabled{opacity:.5;cursor:wait}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .msg{font-size:13px;margin-top:8px;min-height:1.2em}
 a{color:var(--hot)}
+/* --- High-tech look: decoration only, no data is changed or invented --- */
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1}
+h1{background:linear-gradient(90deg,var(--ink),var(--hot),var(--mag),var(--ink));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+h1::after{content:"_";color:var(--hot);-webkit-text-fill-color:var(--hot);animation:blink 1s steps(1) infinite;margin-left:4px}
+@keyframes shine{to{background-position:300% 0}}
+@keyframes blink{50%{opacity:0}}
+.card{position:relative;overflow:hidden;backdrop-filter:blur(4px);opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+.card:nth-child(2){animation-delay:.12s}.card:nth-child(3){animation-delay:.24s}.card:nth-child(4){animation-delay:.36s}
+@keyframes rise{to{opacity:1;transform:none}}
+.card::before{content:"";position:absolute;inset:0;border-radius:6px;padding:1px;background:conic-gradient(from var(--a),transparent 0 70%,var(--hot) 85%,var(--mag) 92%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite;pointer-events:none}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.card::after{content:"";position:absolute;left:0;right:0;top:-40%;height:40%;background:linear-gradient(transparent,rgba(33,230,255,.06),transparent);animation:scan 5s linear infinite;pointer-events:none}
+.card:nth-child(2)::after{animation-delay:-1.2s}.card:nth-child(3)::after{animation-delay:-2.5s}.card:nth-child(4)::after{animation-delay:-3.7s}
+@keyframes scan{to{top:120%}}
+.card h2{position:relative;padding-left:16px}
+.card h2::before{content:"";position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border:1px solid var(--hot);transform:rotate(45deg);animation:turn 4s linear infinite}
+@keyframes turn{to{transform:rotate(405deg)}}
+.dot.ok,.dot.bad,.dot.run{position:relative}
+.dot.ok::after,.dot.bad::after,.dot.run::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid currentColor;animation:ping 2s ease-out infinite}
+.dot.ok{color:var(--good)}.dot.bad{color:var(--bad)}.dot.run{color:var(--amber)}
+.dot.run::after{animation-duration:.9s}
+@keyframes ping{to{transform:scale(3.2);opacity:0}}
+.row{animation:rowin .5s ease both}
+@keyframes rowin{from{opacity:0;transform:translateX(-8px)}}
+.row:has(.dot.run){background:linear-gradient(90deg,transparent,rgba(255,182,39,.12),transparent) 0 0/40% 100% no-repeat;animation:sweep 1.6s linear infinite}
+@keyframes sweep{from{background-position:-40% 0}to{background-position:140% 0}}
+button{transition:transform .15s,box-shadow .15s}
+button:not(.ghost):hover{transform:translateY(-1px);box-shadow:0 0 26px rgba(33,230,255,.6)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.card{opacity:1;transform:none}#fx{display:none}}
 </style>
 </head>
 <body>
+<canvas id="fx" aria-hidden="true"></canvas>
 <div class="wrap">
   <h1>Bot control</h1>
   <p class="lede">The bots run on GitHub's schedule: on this PC when it's on, on GitHub's servers when it's off. This app only shows what they did and can ask GitHub for an extra run. It never trades by itself. Paper money only.</p>
@@ -119,6 +151,31 @@ document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => post('op
 
 loadRuns(); loadRunners(); loadCopy();
 setInterval(loadRuns, 30000); setInterval(loadRunners, 60000); setInterval(loadCopy, 30000);
+
+// Background animation: a moving perspective grid and a drifting node network. Purely decorative.
+(() => {
+  const c = $('fx'), g = c.getContext('2d'); let W, H, pts;
+  const size = () => { W = c.width = innerWidth; H = c.height = innerHeight;
+    pts = Array.from({length: Math.round(W * H / 22000)}, () => ({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35})); };
+  size(); addEventListener('resize', size);
+  function frame(t) {
+    g.clearRect(0, 0, W, H);
+    const hz = H * .55, off = (t / 40) % 40;
+    g.strokeStyle = 'rgba(33,230,255,.07)'; g.lineWidth = 1; g.beginPath();
+    for (let i = 0; i < 30; i++) { const y = hz + Math.pow((i * 40 + off) / 1200, 2) * (H - hz) * 3; if (y > H) break; g.moveTo(0, y); g.lineTo(W, y); }
+    for (let i = -20; i <= 20; i++) { g.moveTo(W / 2 + i * 30, hz); g.lineTo(W / 2 + i * 260, H); }
+    g.stroke();
+    for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 130) { g.strokeStyle = `rgba(33,230,255,${(1 - d / 130) * .22})`; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke(); }
+    }
+    g.fillStyle = 'rgba(33,230,255,.7)';
+    for (const p of pts) { g.beginPath(); g.arc(p.x, p.y, 1.4, 0, 7); g.fill(); }
+    requestAnimationFrame(frame);
+  }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) requestAnimationFrame(frame);
+})();
 </script>
 </body>
 </html>

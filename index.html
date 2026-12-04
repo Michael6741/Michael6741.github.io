@@ -78,6 +78,56 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <link rel="stylesheet" href="theme.css">
+<style>
+/* Agent ops window (deck.js). Every blip and number is real; motion is decoration. */
+.deck{position:relative;margin-top:16px;border:1px solid var(--hot);background:rgba(3,10,18,.82);box-shadow:0 0 40px -10px rgba(33,230,255,.55),inset 0 0 60px -30px rgba(33,230,255,.6);overflow:hidden;font-family:var(--mono)}
+.deck::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(transparent 50%,rgba(33,230,255,.025) 50%) 0 0/100% 4px}
+.deck::after{content:"";position:absolute;left:0;right:0;top:-20%;height:20%;pointer-events:none;background:linear-gradient(transparent,rgba(33,230,255,.07),transparent);animation:dkscan 7s linear infinite}
+@keyframes dkscan{to{top:120%}}
+.dk-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 12px;border-bottom:1px solid var(--rule);background:linear-gradient(90deg,rgba(33,230,255,.12),transparent 60%);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.dk-lights{display:flex;gap:6px}.dk-lights i{width:9px;height:9px;border-radius:50%;background:var(--bad)}.dk-lights i:nth-child(2){background:var(--amber)}.dk-lights i:nth-child(3){background:var(--good);box-shadow:0 0 8px var(--good);animation:dkblink 1.4s steps(1) infinite}
+@keyframes dkblink{50%{opacity:.25}}
+.dk-title{color:var(--hot)}.dk-title b{color:var(--ink)}
+.dk-clock{margin-left:auto}.dk-clock b{color:var(--hot);text-shadow:var(--glow)}
+.dk-body{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0}
+.dk-radar{position:relative;padding:12px;border-right:1px solid var(--rule)}
+.dk-radar canvas{display:block;width:100%;aspect-ratio:1;max-height:520px}
+.dk-tip[hidden]{display:none}
+.dk-tip{position:absolute;z-index:3;min-width:170px;padding:8px 10px;font-size:12px;background:rgba(3,10,18,.95);border:1px solid var(--hot);box-shadow:var(--glow);pointer-events:none;display:flex;flex-direction:column;gap:2px}
+.dk-tip span{color:var(--mut)}
+.dk-key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;color:var(--mut);margin-top:6px}
+.dk-key i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.dk-key i.ring{background:none;border:1px dashed var(--hot);width:12px;height:12px}.dk-key i.ring.z{border-color:var(--mut)}
+.dk-side{display:flex;flex-direction:column}
+.dk-pane{padding:12px 14px;border-bottom:1px solid var(--rule);opacity:0;animation:dkin .7s cubic-bezier(.2,.8,.2,1) forwards}
+.dk-pane:nth-child(2){animation-delay:.15s}.dk-pane:nth-child(3){animation-delay:.3s;border-bottom:0}
+@keyframes dkin{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+.dk-pane h3{font:600 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--hot);display:flex;justify-content:space-between;gap:8px;margin:0 0 8px}
+.dk-pane h3 b{color:var(--mut);font-weight:600;letter-spacing:.04em;text-transform:none}
+.dk-big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.dk-big b{font:700 38px/1 var(--mono);color:var(--ink);text-shadow:var(--glow)}.dk-big span{font-size:12px;color:var(--mut)}
+.dk-gauge{height:6px;margin:10px 0 8px;background:var(--rule);position:relative;overflow:hidden}
+.dk-gauge i{position:absolute;inset:0;transform-origin:left;transform:scaleX(var(--p));background:linear-gradient(90deg,var(--hot),var(--good));box-shadow:0 0 12px var(--good);animation:dkgrow 1.4s cubic-bezier(.2,.8,.2,1)}
+@keyframes dkgrow{from{transform:scaleX(0)}}
+.dk-split{display:flex;height:10px;background:rgba(109,139,160,.25)}.dk-split i{display:block;height:100%;transition:width 1s}
+.dk-leg{display:flex;gap:14px;font-size:11.5px;color:var(--mut);margin-top:6px}.dk-leg i{display:inline-block;width:8px;height:8px;margin-right:5px;background:rgba(109,139,160,.5)}
+.dk-bot{font-size:12px;color:var(--mut);margin:10px 0 0}.dk-bot b{color:var(--ink)}
+.dk-fr{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.6em;gap:8px;align-items:center;font-size:12px;height:20px;animation:dkin .5s ease both;animation-delay:calc(.4s + var(--k) * 60ms)}
+.dk-fr .nm{color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dk-fr > span:last-child{text-align:right}
+.dk-fr .cells{display:flex;gap:3px;flex-wrap:wrap}.dk-fr .cells i{width:10px;height:10px;border:1px solid var(--amber);opacity:.7}
+.dk-fr .cells i.in{background:var(--good);border-color:var(--good);box-shadow:0 0 6px var(--good);opacity:1}.dk-fr .cells i.off{border-color:var(--mut);border-style:dashed}
+.dk-tr{display:grid;grid-template-columns:2em minmax(0,1fr) 70px 5em;gap:8px;align-items:center;padding:4px 0;text-decoration:none;color:var(--ink);font-size:12.5px;border-bottom:1px dashed var(--rule);animation:dkin .5s ease both;animation-delay:calc(.6s + var(--k) * 80ms)}
+.dk-tr:last-child{border-bottom:0}.dk-tr:hover{background:rgba(33,230,255,.07)}
+.dk-tr .rk{color:var(--hot);font-weight:700}.dk-tr .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dk-tr small{display:block;color:var(--mut);font-size:10.5px}
+.dk-tr svg{width:70px;height:24px}.dk-tr b{text-align:right}
+.dk-tick{border-top:1px solid var(--rule);overflow:hidden;white-space:nowrap;padding:7px 0;font-size:12px;background:rgba(33,230,255,.04)}
+.dk-tick .track{display:inline-block;animation:dkmarq 90s linear infinite}
+.dk-tick span{margin-right:28px}.dk-tick i{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:7px;vertical-align:middle;background:var(--amber)}.dk-tick i.in{background:var(--good);box-shadow:0 0 6px var(--good)}.dk-tick i.offline{background:var(--mut)}
+.dk-tick:hover .track{animation-play-state:paused}
+@keyframes dkmarq{to{transform:translateX(-50%)}}
+.dk-table{margin-top:14px}.dk-table summary{cursor:pointer;color:var(--hot);font:600 12.5px var(--mono);text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:860px){.dk-body{grid-template-columns:1fr}.dk-radar{border-right:0;border-bottom:1px solid var(--rule)}.dk-clock{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.deck *,.deck::after,.dk-lights i{animation:none!important;opacity:1}}
+</style>
 </head>
 <body>
 <div class="tape" aria-label="Live ticker"><div class="track" id="tapeTrack"><span>Connecting to market feed…</span></div></div>
@@ -126,7 +176,22 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 <section class="band" style="padding-top:0" id="agents"><div class="wrap">
  <div class="head"><div><h2>The agents</h2><p class="note" style="margin:6px 0 0">Every method from the strategy research, plus six team agents (team vote, market mood, conviction, funding rates, Fear &amp; Greed), trades its own paper account next to the bot. A vote is one stretch holding a position, buy to sell, after costs. Counts are for the last 365 days, replaying each agent's exact rules.</p></div>
  <p class="note" style="margin:0"><a href="agents.html" style="color:var(--hot)">Every agent in detail →</a></p></div>
+ <div class="deck" id="deck">
+  <div class="dk-bar"><span class="dk-lights"><i></i><i></i><i></i></span><span class="dk-title">AGENT OPS // <b>connecting…</b></span><span class="dk-clock"></span></div>
+  <div class="dk-body">
+   <div class="dk-radar"><canvas aria-label="Radar of every agent: further out means a better last 365 days; green invested, amber in cash, grey offline"></canvas><div class="dk-tip" hidden></div>
+    <div class="dk-key"><span><i style="background:var(--good)"></i>invested</span><span><i style="background:var(--amber)"></i>in cash</span><span><i style="background:var(--mut)"></i>offline</span><span><i class="ring"></i>Twin Trend's year</span><span><i class="ring z"></i>break-even</span><span>Further out = better last 365 days</span></div></div>
+   <div class="dk-side">
+    <div class="dk-pane"><h3>Consensus</h3><div class="dk-cons"></div></div>
+    <div class="dk-pane"><h3>Families <b>invested / total · avg year</b></h3><div class="dk-fam"></div></div>
+    <div class="dk-pane"><h3>Top five, last 365 days</h3><div class="dk-top"></div></div>
+   </div>
+  </div>
+  <div class="dk-tick" aria-hidden="true"><div class="track"></div></div>
+ </div>
+ <details class="dk-table"><summary>Full table of every agent</summary>
  <div class="scroll" id="agTable"><div class="empty">The agents report on the bot's next hourly run.</div></div>
+ </details>
  <p class="note" id="alpacaLine" hidden></p>
 </div></section>
 
@@ -301,6 +366,7 @@ load(); setInterval(load, 5*60e3);
 
 <script src="fx.js"></script>
 <script src="net.js"></script>
+<script src="deck.js"></script>
 <script>
 {
  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
