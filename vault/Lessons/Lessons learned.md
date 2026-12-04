@@ -19,6 +19,10 @@ What the research and the bot have taught so far. New lessons come from reviews 
 - [[Lesson - Volatility sizing was the most useful add-on]]
 - [[Lesson - Self-tuning rarely beats good fixed settings]]
 - [[Lesson - Combining agents did not beat Twin Trend]]
+- [[Lesson - Jobs data tells a dip from a recession]]
+- [[Lesson - Picking last year's best agents backfired]]
+- [[Lesson - Factor funds didn't beat the index lately]]
+- [[Lesson - Bitcoin's edge for stocks is a bet, not a proof]]
 
 See also: [[Concepts]] · [[Trade memory]]
 

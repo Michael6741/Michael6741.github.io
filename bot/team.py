@@ -5,6 +5,8 @@
                        weighted by that Sharpe (only agents with a positive record get a say)
   - Market mood switch each January, learn which agents did best in bull, bear and sideways
                        markets (earlier years only); each day, follow the agents that suit today's mood
+  - Majority vote      one agent, one vote: hold a coin only while 70%+ of the trend/volatility agents do
+  - Stablecoin trend   trend-following, only while stablecoin supply is growing (DefiLlama)
   - Conviction sizing  hold BTC and ETH in proportion to how many of the 7 trend agents agree,
                        sized to ~40% yearly volatility (more agreement = bigger position)
   - Funding-rate guard trend-following, but step aside when perpetual-futures funding is in the top
@@ -143,6 +145,42 @@ def mood_switch(members, close, top=3, start_year=2016, min_days=120):
     return _blend(members, share), {str(k): v for k, v in picks.items()}
 
 
+def majority_vote(members, close, share=0.7, tv=0.4, families=("Trend", "Volatility")):
+    """One agent, one vote, no chasing last year's winners: hold a coin (half the account each, sized to
+    about 40% yearly volatility) only while at least 70% of the trend and volatility agents hold it.
+    Settings picked on 2015-2018; on 2019 onward it beat the old Team vote on risk (Sharpe 1.11 vs 0.95,
+    worst drop -23% vs -45%) but made less (16%/yr vs 30%) and did not beat Twin Trend."""
+    voters = [n for n in members if A.AGENTS.get(n, (None, None, ""))[2] in families]
+    w = pd.DataFrame(0.0, index=close.index, columns=["BTC", "ETH"])
+    agree = {}
+    for coin in ("BTC", "ETH"):
+        yes = pd.DataFrame({n: members[n][coin].reindex(close.index).fillna(0.0).gt(1e-9) for n in voters}).mean(axis=1)
+        rv = close[coin].pct_change(fill_method=None).ewm(span=30).std() * np.sqrt(365)
+        w[coin] = (0.5 * (yes >= share) * (tv / rv).clip(upper=1)).fillna(0.0)
+        agree[coin] = yes
+    return w, agree, voters
+
+
+def stablecoins():
+    p = EXTRA / "research" / "stablecoins.csv"
+    if not p.exists():
+        return None
+    s = pd.read_csv(p, parse_dates=[0], index_col=0)["stablecoin_usd"]
+    s.index = s.index.normalize()
+    return s[s > 0].sort_index()
+
+
+def stablecoin_trend(close, st, n=50, g=60):
+    """Hold BTC above its n-day average, but only while the dollars parked in stablecoins grew over g days."""
+    if st is None:
+        return None
+    p = close["BTC"]
+    s = st.reindex(close.index).ffill(limit=3)
+    on = (p > p.rolling(n).mean()) & (s.pct_change(g, fill_method=None) > 0).fillna(False)
+    on[s.isna()] = False
+    return A._w(close, on)
+
+
 def _as_btc(close, coin):
     return pd.DataFrame({"BTC": close[coin], "ETH": np.nan}, index=close.index)
 
@@ -259,6 +297,8 @@ def four_hour():
 RULES = {
     "Team vote": ("Team", "Each month, follows the 8 agents with the best Sharpe over the past year, weighted by that Sharpe."),
     "Market mood switch": ("Team", "Each January, learns which 3 agents did best in bull, bear and sideways markets; each day follows the ones that suit today's mood."),
+    "Majority vote": ("Team", "Holds BTC and ETH (half each, sized to about 40% yearly volatility) only while at least 70% of the trend and volatility agents agree. One agent, one vote: no chasing last year's winners."),
+    "Stablecoin liquidity trend": ("New data", "Holds BTC above its 50-day average, but only while the money parked in stablecoins has grown over the last 60 days (DefiLlama)."),
     "Conviction sizing": ("Team", "Holds BTC and ETH in proportion to how many of the 7 trend agents agree, sized to about 40% yearly volatility."),
     "Funding-rate guard": ("New data", "Holds BTC above its 50-day average, but steps aside when futures funding is in the top 10% of the past year."),
     "Fear & Greed contrarian": ("New data", "Buys BTC when the Fear & Greed index (7-day average) is below 25 and sells above 75."),
@@ -333,6 +373,13 @@ def live(close, upgrades):
     y = str(close.index[-1].year)
     add("Market mood switch", w, {"top": 3}, {"mood": md, "members": {n: 1 for n in picks.get(y, {}).get(md, [])},
                                               "picks": picks.get(y)})
+    w, agree, voters = majority_vote(members, close)
+    add("Majority vote", w, {"share": 0.7, "target_vol": 0.4},
+        {"agree": {c: round(float(a.iloc[-1]), 3) for c, a in agree.items()}, "voters": len(voters)})
+    stc = stablecoins()
+    add("Stablecoin liquidity trend", stablecoin_trend(close, stc), {"n": 50, "growth_days": 60},
+        {"stablecoins_now": float(stc.iloc[-1]) if stc is not None else None,
+         "data_last": str(stc.index[-1])[:10] if stc is not None else None})
     w, agree = conviction(close)
     add("Conviction sizing", w, {"target_vol": 0.4}, {"agree": {c: round(float(a.iloc[-1]), 3) for c, a in agree.items()}})
     fund, fng = funding("BTC"), fear_greed()
@@ -363,7 +410,8 @@ def write_vault(res, vault=ROOT / "vault"):
     tw = res["_twin"]
     link = {"Team vote": "Team vote agent", "Market mood switch": "Market mood switch agent", "Conviction sizing": "Conviction sizing agent",
             "Funding-rate guard": "Funding-rate guard agent", "Fear & Greed contrarian": "Fear & Greed contrarian agent",
-            "Fear & Greed trend": "Fear & Greed trend agent"}
+            "Fear & Greed trend": "Fear & Greed trend agent", "Majority vote": "Majority vote agent",
+            "Stablecoin liquidity trend": "Stablecoin liquidity trend agent"}
     rows = []
     for n, a in res["agents"].items():
         nm = f"[[{link[n]}\\|{n}]]" if n in link else n
@@ -398,10 +446,12 @@ tags: [research, agent, team]
 ---
 # Team agents
 
-Six newer agents (Dec 2026). Three combine the original 20 agents instead of reading the market themselves, and three use data the originals never had. Each runs its own $10,000 paper account like the others.
+Eight newer agents (Dec 2026). Four combine the original 20 agents instead of reading the market themselves, and four use data the originals never had. Each runs its own $10,000 paper account like the others.
 
 - **[[Team vote agent|Team vote]]**: each month follows the 8 agents with the best [[Sharpe ratio]] over the past year, weighted by that Sharpe.
 - **[[Market mood switch agent|Market mood switch]]**: labels each day bull, bear or sideways ([[Market regime]]: BTC above or below a rising or falling 200-day average). Each January it learns which 3 agents did best in each mood, using earlier years only.
+- **[[Majority vote agent|Majority vote]]**: one agent, one vote. Holds a coin only while at least 70% of the trend and volatility agents hold it, sized to 40% [[Volatility]]. Added after the [[Beat the S&P 500 study (Dec 2026)]] found that picking last year's best agents (the Team vote) did worse than counting everyone's vote equally.
+- **[[Stablecoin liquidity trend agent|Stablecoin liquidity trend]]**: trend following, but only while the dollars parked in stablecoins are growing (new money waiting to buy crypto).
 - **[[Conviction sizing agent|Conviction sizing]]**: the more of the 7 trend agents agree, the bigger the position ([[Position sizing]]), sized to 40% [[Volatility]].
 - **[[Funding-rate guard agent|Funding-rate guard]]**: trend following that steps aside when [[Funding rates]] are in the top 10% of the past year.
 - **[[Fear & Greed contrarian agent|Fear & Greed contrarian]]** and **[[Fear & Greed trend agent|Fear & Greed trend]]**: use the [[Fear and Greed index]].
@@ -494,6 +544,11 @@ def research():
     md = mood(close)
     add("Market mood switch", w, {"picks": picks, "mood_now": md.iloc[-1],
                                   "mood_days": md[OOS:].value_counts().to_dict()})
+    w, agree, voters = majority_vote(members, close)
+    add("Majority vote", w, {"agree_now": {c: round(float(a.iloc[-1]), 3) for c, a in agree.items()}, "voters": voters})
+    stc = stablecoins()
+    sts = None if stc is None else max(OOS, str(stc.index[0] + pd.Timedelta(days=90))[:10])
+    add("Stablecoin liquidity trend", stablecoin_trend(close, stc), {"data_from": str(stc.index[0])[:10] if stc is not None else None}, sts or OOS)
     w, agree = conviction(close)
     add("Conviction sizing", w, {"agree_now": {c: round(float(a.iloc[-1]), 3) for c, a in agree.items()}})
     fund = funding("BTC")
