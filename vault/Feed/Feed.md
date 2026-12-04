@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-04 10:33 UTC
+updated: 2026-12-04 11:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -45,7 +45,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 47 | 0 |
+| [[BTC]] | 50 | 0 |
 | [[ETH]] | 2 | 0 |
 | [[ZEC]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -54,7 +54,7 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Bear market]] | 12 | 1 |
+| [[Bear market]] | 14 | 1 |
 | [[Regulatory risk]] | 7 | 0 |
 | [[Exchange risk]] | 5 | 0 |
 | [[Rate hikes and cuts]] | 4 | 0 |
@@ -69,6 +69,7 @@ None yet.
 | [[Warren Buffett]] | 1 | 0 |
 | [[Smart contract risk]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
+| [[On-chain data]] | 1 | 0 |
 
 ## Daily news notes
 - [[News 2026-12-04]]
@@ -94,17 +95,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-04 10:33 | 10 |
-| CNBC Economy | ok | 2026-12-04 10:33 | 30 |
-| CNBC Markets | ok | 2026-12-04 10:33 | 30 |
-| CoinDesk | ok | 2026-12-04 10:33 | 25 |
+| Bitcoin Magazine | ok | 2026-12-04 11:33 | 10 |
+| CNBC Economy | ok | 2026-12-04 11:33 | 30 |
+| CNBC Markets | ok | 2026-12-04 11:33 | 30 |
+| CoinDesk | ok | 2026-12-04 11:33 | 25 |
 | CoinGecko | ok | 2026-12-04 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-04 10:33 | 30 |
-| Decrypt | ok | 2026-12-04 10:33 | 37 |
+| Cointelegraph | ok | 2026-12-04 11:33 | 30 |
+| Decrypt | ok | 2026-12-04 11:33 | 38 |
 | FRED economy numbers | ok | 2026-12-04 02:35 | 7 |
-| Fed speeches | ok | 2026-12-04 10:33 | 15 |
-| Federal Reserve | ok | 2026-12-04 10:33 | 20 |
-| SEC | ok | 2026-12-04 10:33 | 25 |
+| Fed speeches | ok | 2026-12-04 11:33 | 15 |
+| Federal Reserve | ok | 2026-12-04 11:33 | 20 |
+| SEC | ok | 2026-12-04 11:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-04 02:35 | 49 |
 
