@@ -303,8 +303,23 @@ RULES = {
     "Funding-rate guard": ("New data", "Holds BTC above its 50-day average, but steps aside when futures funding is in the top 10% of the past year."),
     "Fear & Greed contrarian": ("New data", "Buys BTC when the Fear & Greed index (7-day average) is below 25 and sells above 75."),
     "Fear & Greed trend": ("New data", "Holds BTC above its 50-day average unless the Fear & Greed index (7-day average) is 80 or higher."),
+    "Twin Trend, bigger risk budget": ("Simulation-tested", "Twin Trend's exact rules with a 100% volatility budget instead of 40%, so it holds full positions far more often. In 800 simulated crypto histories it beat holding BTC on risk in 99% of them and made about twice Twin Trend's return, but fell more than 60% at some point in about two out of three of them (Twin Trend: about 1 in 14). The aggressive option."),
+    "Twin Trend + bubble brake": ("Simulation-tested", "Twin Trend with a slower 100-day trend, holding only half its position while BTC is more than 3x its 200-day average (blow-off tops end in crashes). Smallest drops of any rule in the simulation lab and in 2019-2026."),
     "Twin Trend + halving filter": ("Candidate", "Twin Trend's exact rules, but holds only half its position from 540 days after each halving until the next one. Cleared the bar in the Dec 2026 ideas review; running here as a live test before the owner decides."),
 }
+
+
+def twin_like(close, n=50, tv=0.4):
+    """Twin Trend's machinery (strategies.ensemble with the 75/25 tilt and 10% trade band) at other settings."""
+    import strategies as S
+    return S.ensemble(close[["BTC", "ETH"]], None, syms=("BTC", "ETH"), lengths=(n,), target_vol=tv,
+                      rel_tilt=True, band=0.10)[["BTC", "ETH"]].fillna(0.0)
+
+
+def bubble_brake(close, n=100, stretch=3.0, cut=0.5):
+    """Twin-like weights, cut to `cut` while BTC is more than `stretch` times its 200-day average (bot/simlab.py)."""
+    p = close["BTC"]
+    return twin_like(close, n).mul(np.where(p > stretch * p.rolling(200).mean(), cut, 1.0), axis=0)
 
 
 def halving_filter(tw, start=540, cut=0.5):
@@ -390,6 +405,13 @@ def live(close, upgrades):
         {"fng_now": int(fng.iloc[-1]) if fng is not None else None, "data_last": str(fng.index[-1])[:10] if fng is not None else None})
     add("Fear & Greed trend", fng_trend(close, fng), {"n": 50, "greed": 80},
         {"fng_now": int(fng.iloc[-1]) if fng is not None else None, "data_last": str(fng.index[-1])[:10] if fng is not None else None})
+    # winners of the simulation lab (bot/simlab.py, results/simlab.json): paper agents only
+    sim = json.loads((ROOT / "results" / "simlab_agents.json").read_text()) if (ROOT / "results" / "simlab_agents.json").exists() else {}
+    for name, w, settings in (("Twin Trend, bigger risk budget", twin_like(close, 50, 1.0), {"n": 50, "target_vol": 1.0}),
+                              ("Twin Trend + bubble brake", bubble_brake(close), {"n": 100, "stretch": 3.0, "cut": 0.5})):
+        r = sim.get(name, {})
+        add(name, w, settings, {"test": r.get("score"), "twin": sim.get("_twin"), "beats_twin": r.get("beats_twin"),
+                                "oos_start": "2019-01-01", "review": "2026-12-04 Simulation lab review", "sims": r.get("sims")})
     # candidate from the ideas review: tested live before any change to the real bot
     ir = ROOT / "results" / "idea_review.json"
     ij = json.loads(ir.read_text()) if ir.exists() else {}

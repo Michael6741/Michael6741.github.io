@@ -23,6 +23,10 @@ What the research and the bot have taught so far. New lessons come from reviews 
 - [[Lesson - Picking last year's best agents backfired]]
 - [[Lesson - Factor funds didn't beat the index lately]]
 - [[Lesson - Bitcoin's edge for stocks is a bet, not a proof]]
+- [[Lesson - One history is one roll of the dice]]
+- [[Lesson - Slow trend rules survive more worlds]]
+- [[Lesson - Leverage breaks in bad economies]]
+- [[Lesson - Two coins and a risk budget beat any one signal]]
 
 See also: [[Concepts]] · [[Trade memory]]
 

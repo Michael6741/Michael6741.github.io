@@ -12,6 +12,9 @@ SECTORS = ["XLB", "XLE", "XLF", "XLI", "XLK", "XLP", "XLU", "XLV", "XLY"]
 NOT_STOCKS = {"SPY", "QQQ", "IWM", "EFA", "EEM", "AGG", "IEF", "TLT", "SHY", "GLD", "BIL", "VNQ", "DBC", "SSO", "BTC", *SECTORS}
 # agents the champion review skips: they hold something the Alpaca stock trader can't buy
 RESEARCH_ONLY = {"btc"}
+# agents found by the simulation lab (bot/simlab.py), on paper trial: also skipped by the champion review, so
+# the Alpaca stock trader can't switch to them until the owner says yes
+ON_TRIAL = {"brake", "alarms"}
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -180,6 +183,40 @@ def jobs_trend(m, ma, u, lev):
     return W
 
 
+def _latch(enter, exit_, start=1.0):
+    """1 after an enter signal, 0 after an exit signal, unchanged otherwise (enter wins a tie), as in simlab."""
+    mark = pd.Series(np.where(enter, 1.0, np.where(exit_, 0.0, np.nan)), index=enter.index)
+    return mark.ffill().fillna(start)
+
+
+def crash_brake(m, ma, u, drop, vol):
+    """Jobs + trend, plus a fast exit for crashes too quick for monthly jobs data (like March 2020): sell when
+    the S&P 500 fell more than `drop` in 20 trading days while its volatility is above `vol`; buy back once it
+    is above its 50-day average again. Found in the Dec 2026 simulation lab; decided every trading day."""
+    d = rebal_dates(m.dates, "D")
+    une = unemployment(m)
+    weak = une > une.rolling(u, min_periods=u // 2).mean()
+    px, r = m.ffpx["SPY"], m.ret["SPY"]
+    base = _above(m, "SPY", ma) | ~weak
+    panic = (px / px.shift(20) - 1 < -drop) & (r.rolling(20).std() * np.sqrt(252) > vol)
+    safe = _latch(_above(m, "SPY", 50), panic)
+    on = (base & (safe > 0)).astype(float)            # no jobs data -> base is "in" (as in jobs_trend)
+    W = _w(d, ["SPY"]); W["SPY"] = on.loc[d]
+    return W
+
+
+def two_alarms(m, ma, u, vol):
+    """Steps out of the S&P 500 only when at least two of three alarms ring: price below its moving average,
+    unemployment rising, 20-day volatility above `vol`. The most robust stock rule in the simulation lab."""
+    d = rebal_dates(m.dates, "D")
+    une = unemployment(m)
+    weak = (une > une.rolling(u, min_periods=u // 2).mean()).astype(int)
+    hot = (m.ret["SPY"].rolling(21).std() * np.sqrt(252) > vol).astype(int)
+    alarms = (~_above(m, "SPY", ma)).astype(int) + weak + hot
+    W = _w(d, ["SPY"]); W["SPY"] = (alarms < 2).astype(float).loc[d]
+    return W
+
+
 def btc_sleeve(m, sleeve, ma):
     """The S&P 500 with a small slice in Bitcoin, held only while Bitcoin is above its moving average
     (that slice sits in T-bills otherwise). Rebalanced monthly; the trend check runs weekly."""
@@ -226,6 +263,14 @@ AGENTS = {
     "btc": ("S&P 500 + Bitcoin trend slice", btc_sleeve, {"sleeve": [0.05, 0.10, 0.15], "ma": [100, 200]}, "Cross-asset",
             "Holds the S&P 500 with 5-15% in Bitcoin while Bitcoin is above its moving average (T-bills otherwise). "
             "Research only: never the champion, because the stock trader can't buy Bitcoin."),
+    "brake": ("Jobs + trend + crash brake", crash_brake, {"ma": [200, 250], "u": [126, 252], "drop": [0.08, 0.10], "vol": [0.30]}, "Simulation-tested",
+              "Jobs + trend, plus a fast exit when the S&P 500 drops 8-10% in four weeks with volatility above 30%; back in above "
+              "its 50-day average. Beat buying and holding on risk in 88% of reshuffled histories and 74% of made-up economies, "
+              "then beat both the market and Jobs + trend on risk in real 1990-2026 data it never saw. Paper trial only."),
+    "alarms": ("Two of three alarms", two_alarms, {"ma": [200, 250], "u": [126], "vol": [0.20, 0.25]}, "Simulation-tested",
+               "Holds the S&P 500 unless two of three alarms ring: price below its moving average, unemployment rising, "
+               "volatility above 20-25%. The steadiest rule across simulated economies (smallest drops); trails the market "
+               "on return. Paper trial only."),
     "allw": ("All-weather mix", all_weather, {"win": [63, 126], "trend": [0, 1]}, "Diversified",
              "Stocks, long bonds, gold and medium bonds sized so each carries equal risk; optional trend filter."),
 }

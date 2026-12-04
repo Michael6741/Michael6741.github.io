@@ -167,7 +167,7 @@ def eth_btc(c, o, lookback):
 AGENTS = {
     "Moving-average filter": (sma_filter, dict(n=20), "Trend", "Holds BTC while it is above its 20-day average."),
     "Moving-average crossover": (ma_cross, dict(fast=10, slow=50), "Trend", "Holds BTC while its 10-day average is above its 50-day average."),
-    "Donchian breakout": (donchian, dict(entry=20, exit=10), "Trend", "Buys BTC on a 20-day high, sells on a 10-day low."),
+    "Donchian breakout": (donchian, dict(entry=100, exit=20), "Trend", "Buys BTC on a 100-day high, sells on a 20-day low. (Was 20/10 until Dec 2026: the simulation lab found the fast version failed in made-up markets, and the slower one also did better on real 2019-2026 data.)"),
     "Time-series momentum": (ts_momentum, dict(lookback=14), "Trend", "Holds BTC while it is up over the last 14 days."),
     "Multi-length trend vote": (trend_vote, dict(lengths=(10, 20, 50)), "Trend", "Holds a third of the account in BTC for each of its 10, 20 and 50-day averages it is above."),
     "MACD": (macd, dict(fast=12, slow=26, signal=9), "Trend", "Holds BTC while the MACD line (12/26) is above its 9-day signal line."),
@@ -606,6 +606,7 @@ FAMILY_LESSONS = {
     "Team": ["Lesson - Combining agents did not beat Twin Trend", "Lesson - Simpler beat fancier"],
     "New data": ["Lesson - Combining agents did not beat Twin Trend", "Lesson - Similar past days were a coin flip"],
     "Candidate": ["Lesson - Cycle timing cut drawdowns but cost return", "Lesson - Few independent cases"],
+    "Simulation-tested": ["Lesson - One history is one roll of the dice", "Lesson - Slow trend rules survive more worlds"],
 }
 STRATEGY_NOTE = {"Twin Trend + halving filter": "Halving cycle as a filter"}
 
@@ -693,7 +694,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 {flips}
 
-Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents', 'Candidate': 'Halving cycle as a filter'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
+Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents', 'Candidate': 'Halving cycle as a filter', 'Simulation-tested': 'Simulation lab (Dec 2026)'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
 """)
     rows = sorted(ag.items(), key=lambda kv: -kv[1]["last365"]["return"])
     lines = "\n".join(f"| [[{n} agent\\|{n}]] | {a['family']} | {a['signal']} | {a['votes_365']['wins']}/{a['votes_365']['votes']} | {_p(a['return'])} | {_p(a['last365']['return'])} | "
