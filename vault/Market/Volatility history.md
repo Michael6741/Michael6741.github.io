@@ -9,7 +9,7 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 ### BTC
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
-| under 40% | 1,131 | +6% | 65% | +25% | -18% |
+| under 40% | 1,132 | +6% | 65% | +25% | -18% |
 | 40-60% | 1,807 | +2% | 55% | +10% | -18% |
 | 60-80% | 1,227 | +1% | 53% | +4% | -18% |
 | 80-120% | 1,068 | +8% | 63% | +22% | -17% |
@@ -18,16 +18,16 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 ### ETH
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
-| under 40% | 172 | -1% | 45% | +21% | -22% |
+| under 40% | 173 | -1% | 45% | +21% | -23% |
 | 40-60% | 766 | -0% | 49% | +11% | -25% |
-| 60-80% | 1,134 | +1% | 53% | -2% | -25% |
+| 60-80% | 1,134 | +1% | 53% | -3% | -25% |
 | 80-120% | 1,255 | +3% | 55% | +10% | -25% |
 | over 120% | 775 | +8% | 58% | +31% | -32% |
 
 ## Lessons
 - For BTC, calm markets (under 40%) were followed by a higher month 65% of the time (median +6%); very wild ones (over 120%) only 44% of the time, with a bad case of -35% in 30 days.
 - That supports how [[Twin Trend]] uses volatility: it holds more when calm and shrinks its position when markets get wild (40% risk budget), rather than trying to predict direction from it.
-- BTC volatility now: 37% a year, higher than 16% of past days.
+- BTC volatility now: 59% a year, higher than 48% of past days.
 
 Concepts: [[Volatility]] · [[Volatility targeting]] · [[Position sizing]] · [[Lesson - Calm markets were better to hold]]
 
