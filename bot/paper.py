@@ -40,7 +40,10 @@ def fetch_daily(sym, days=500):
         r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}-USD", headers=UA, timeout=20,
                          params={"range": "2y", "interval": "1d"})
         r.raise_for_status(); res = r.json()["chart"]["result"][0]
-        s = pd.Series(res["indicators"]["quote"][0]["close"], index=pd.to_datetime(res["timestamp"], unit="s").normalize())
+        q = res["indicators"]["quote"][0]
+        idx = pd.to_datetime(res["timestamp"], unit="s").normalize()
+        # Yahoo sometimes leaves a finished day's close empty; for 24/7 crypto the next day's open is that close.
+        s = pd.Series(q["close"], index=idx, dtype=float).fillna(pd.Series(q["open"], index=idx, dtype=float).shift(-1))
         return s.dropna().groupby(level=0).last(), "yahoo"
 
 
