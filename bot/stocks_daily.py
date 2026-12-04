@@ -171,6 +171,11 @@ def main(force=False):
         "agents": {a["key"]: a["paper_value"] for a in agents}}, indent=1))
 
     write_vault(site, hist, T, m)
+    try:  # the stock half of the brain: sectors, companies, events, findings (bot/stocks_web.py)
+        import stocks_web
+        stocks_web.main()
+    except Exception as e:  # never let background notes stop the trading bot
+        print("stocks_web failed:", e)
     state["last_close"] = as_of
     STATE.write_text(json.dumps(state, indent=1))
     print(f"stocks: {as_of} champion={champ} follow={follow} in {time.time() - t0:.0f}s")

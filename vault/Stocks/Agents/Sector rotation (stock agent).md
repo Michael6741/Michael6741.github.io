@@ -45,3 +45,8 @@ Did not pass: Sharpe not high enough, lost most single years, fails with triple 
 [[Stocks in 2008\|2008]] -20% · [[Stocks in 2009\|2009]] +25% · [[Stocks in 2010\|2010]] -6% · [[Stocks in 2011\|2011]] +6% · [[Stocks in 2012\|2012]] +8% · [[Stocks in 2013\|2013]] +30% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -12% · [[Stocks in 2016\|2016]] +3% · [[Stocks in 2017\|2017]] +14% · [[Stocks in 2018\|2018]] -7% · [[Stocks in 2019\|2019]] +17% · [[Stocks in 2020\|2020]] +13% · [[Stocks in 2021\|2021]] +21% · [[Stocks in 2022\|2022]] -11% · [[Stocks in 2023\|2023]] +10% · [[Stocks in 2024\|2024]] +11% · [[Stocks in 2025\|2025]] +2% · [[Stocks in 2026\|2026]] +23%
 
 [[Stock brain]] · [[Stock leaderboard]]
+
+<!-- stockweb -->
+## Background
+[[Stock sectors]] · [[Relative strength]] · [[Stock findings - Sector leadership]]
+<!-- /stockweb -->

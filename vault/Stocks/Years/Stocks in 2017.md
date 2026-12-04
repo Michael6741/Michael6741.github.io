@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[All-weather mix (stock agent)\|All-weather mix]] | +9.9% |
 
 ← [[Stocks in 2016]] · [[Stocks in 2018]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +21.7%
+- Events: [[Tax cuts (December 2017)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Technology]] +34%, worst [[Energy]] -1%
+- Best big companies: [[Boeing]] +95%, [[Nvidia]] +82%, [[Caterpillar]] +75%; worst: [[General Electric]] -43%, [[Advanced Micro Devices]] -9%, [[AIG]] -7%
+- [[Federal Reserve|Fed]]: hiking (raised nine times to 2.25-2.50%)
+<!-- /stockweb -->

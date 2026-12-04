@@ -38,3 +38,8 @@ Did not pass: Sharpe not high enough, lost most single years, fails with triple 
 [[Stocks in 2008\|2008]] +12% · [[Stocks in 2009\|2009]] +1% · [[Stocks in 2010\|2010]] +15% · [[Stocks in 2011\|2011]] +17% · [[Stocks in 2012\|2012]] +6% · [[Stocks in 2013\|2013]] -4% · [[Stocks in 2014\|2014]] +12% · [[Stocks in 2015\|2015]] -2% · [[Stocks in 2016\|2016]] +5% · [[Stocks in 2017\|2017]] +10% · [[Stocks in 2018\|2018]] -0% · [[Stocks in 2019\|2019]] +14% · [[Stocks in 2020\|2020]] +13% · [[Stocks in 2021\|2021]] +2% · [[Stocks in 2022\|2022]] -19% · [[Stocks in 2023\|2023]] -3% · [[Stocks in 2024\|2024]] +9% · [[Stocks in 2025\|2025]] +16% · [[Stocks in 2026\|2026]] -2%
 
 [[Stock brain]] · [[Stock leaderboard]]
+
+<!-- stockweb -->
+## Background
+[[Risk parity]] · [[Gold]] · [[Treasury bonds]] · [[60-40 portfolio]] · [[Stock findings - Stocks and bonds together]]
+<!-- /stockweb -->

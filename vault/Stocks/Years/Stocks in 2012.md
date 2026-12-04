@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | +3.4% |
 
 ← [[Stocks in 2011]] · [[Stocks in 2013]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +16.0%
+- Events: [[European debt crisis (2010-2012)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Financials]] +28%, worst [[Utilities]] +1%
+- Best big companies: [[Bank of America]] +110%, [[AIG]] +52%, [[Citigroup]] +51%; worst: [[Advanced Micro Devices]] -56%, [[Intel]] -12%, [[Nvidia]] -11%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% for seven years, with three rounds of QE)
+<!-- /stockweb -->

@@ -26,3 +26,14 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | +0.6% |
 
 ← [[Stocks in 2008]] · [[Stocks in 2010]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +26.4%
+- Events: [[S&P 500 peak (October 2007)]] · [[Market bottom (March 2009)]]
+- Market: [[S&P 500 bear market 2007-2009]] · [[S&P 500 bull market 2009-2020]]
+- Best sector [[Technology]] +51%, worst [[Utilities]] +12%
+- Best big companies: [[Advanced Micro Devices]] +348%, [[Amazon]] +162%, [[Apple]] +147%; worst: [[Citigroup]] -51%, [[ExxonMobil]] -13%, [[Eli Lilly]] -6%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% for seven years, with three rounds of QE)
+- [[Recession]] year
+<!-- /stockweb -->

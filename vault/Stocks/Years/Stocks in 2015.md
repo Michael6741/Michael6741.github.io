@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Sector rotation (stock agent)\|Sector rotation]] | -12.3% |
 
 ← [[Stocks in 2014]] · [[Stocks in 2016]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +1.2%
+- Events: [[Oil price crash (2014-2016)]] · [[China devaluation selloff (August 2015)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Consumer discretionary]] +10%, worst [[Energy]] -21%
+- Best big companies: [[Netflix]] +134%, [[Amazon]] +118%, [[Nvidia]] +67%; worst: [[Walmart]] -27%, [[Caterpillar]] -23%, [[Linde]] -19%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% for seven years, with three rounds of QE); hiking (raised nine times to 2.25-2.50%)
+<!-- /stockweb -->

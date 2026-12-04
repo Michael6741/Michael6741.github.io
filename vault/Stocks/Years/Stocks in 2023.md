@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | -3.9% |
 
 ← [[Stocks in 2022]] · [[Stocks in 2024]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +26.2%
+- Events: [[Regional bank crisis (2023)]] · [[Nvidia's AI forecast (May 2023)]]
+- Market: [[S&P 500 bull market since 2022]]
+- Best sector [[Technology]] +56%, worst [[Utilities]] -7%
+- Best big companies: [[Nvidia]] +239%, [[Meta Platforms (Facebook)|Meta Platforms]] +194%, [[Advanced Micro Devices]] +128%; worst: [[Pfizer]] -41%, [[NextEra Energy]] -25%, [[Chevron]] -14%
+- [[Federal Reserve|Fed]]: hiking (raised 11 times to 5.25-5.50%, including four 0.75-point hikes in a row); holding (held at 5.25-5.50%)
+<!-- /stockweb -->

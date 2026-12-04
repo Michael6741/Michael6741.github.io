@@ -26,3 +26,11 @@ tags: ['stocks', 'year']
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | -10.1% |
 
 ← [[Stocks in 2025]] · [[Stocks in 2027]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +9.2% so far
+- Market: [[S&P 500 bull market since 2022]]
+- Best sector [[Energy]] +43%, worst [[Consumer discretionary]] +2%
+- Best big companies: [[Advanced Micro Devices]] +129%, [[Intel]] +71%, [[Chevron]] +44%; worst: [[Oracle]] -44%, [[Nike]] -41%, [[Netflix]] -36%
+<!-- /stockweb -->

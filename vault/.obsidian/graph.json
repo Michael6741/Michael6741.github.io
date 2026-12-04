@@ -8,6 +8,13 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
+      "query": "path:Stocks",
+      "color": {
+        "a": 1,
+        "rgb": 3381759
+      }
+    },
+    {
       "query": "path:Risks",
       "color": {
         "a": 1,

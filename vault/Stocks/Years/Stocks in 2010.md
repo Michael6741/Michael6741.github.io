@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Sector rotation (stock agent)\|Sector rotation]] | -6.4% |
 
 ← [[Stocks in 2009]] · [[Stocks in 2011]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +15.1%
+- Events: [[Market bottom (March 2009)]] · [[Flash Crash (May 2010)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Real estate]] +28%, worst [[Health care]] +3%
+- Best big companies: [[Netflix]] +219%, [[AIG]] +92%, [[Caterpillar]] +69%; worst: [[Visa]] -19%, [[Nvidia]] -18%, [[Cisco]] -15%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% for seven years, with three rounds of QE)
+<!-- /stockweb -->

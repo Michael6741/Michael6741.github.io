@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | -8.8% |
 
 ← [[Stocks in 2024]] · [[Stocks in 2026]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +17.7%
+- Events: [[DeepSeek shock (January 2025)]] · [[Liberation Day tariffs (April 2025)]]
+- Market: [[S&P 500 bull market since 2022]]
+- Best sector [[Technology]] +25%, worst [[Consumer staples]] +2%
+- Best big companies: [[General Electric]] +86%, [[Intel]] +84%, [[Advanced Micro Devices]] +77%; worst: [[UnitedHealth]] -33%, [[Nike]] -14%, [[Procter & Gamble]] -12%
+- [[Federal Reserve|Fed]]: holding (held at 4.25-4.50%); cutting (cut three times to 3.50-3.75% (later moves are not recorded here))
+<!-- /stockweb -->

@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | -9.9% |
 
 ← [[Stocks in 2017]] · [[Stocks in 2019]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): -4.6%
+- Events: [[Tax cuts (December 2017)]] · [[Volmageddon (February 2018)]] · [[Fourth-quarter selloff (2018)]] · [[Trade war (2018-2019)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Health care]] +6%, worst [[Energy]] -18%
+- Best big companies: [[Advanced Micro Devices]] +80%, [[Eli Lilly]] +40%, [[Merck]] +40%; worst: [[General Electric]] -55%, [[Goldman Sachs]] -34%, [[AIG]] -32%
+- [[Federal Reserve|Fed]]: hiking (raised nine times to 2.25-2.50%); holding (paused at 2.25-2.50%)
+<!-- /stockweb -->

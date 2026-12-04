@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[All-weather mix (stock agent)\|All-weather mix]] | -4.2% |
 
 ← [[Stocks in 2012]] · [[Stocks in 2014]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +32.3%
+- Events: [[Taper tantrum (2013)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Consumer discretionary]] +43%, worst [[Real estate]] +2%
+- Best big companies: [[Tesla]] +344%, [[Netflix]] +298%, [[Meta Platforms (Facebook)|Meta Platforms]] +105%; worst: [[IBM]] -0%, [[Caterpillar]] +3%, [[American Tower]] +5%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% for seven years, with three rounds of QE)
+<!-- /stockweb -->

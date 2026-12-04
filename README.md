@@ -75,6 +75,12 @@ each agent every quarter with past data only and runs a quarterly champion revie
 crypto bot; `bot/stocks_daily.py` does this once per US trading day from `refresh.yml` and publishes
 `data/stocks/target.json`, which the private twin-trend-live repo trades on Alpaca paper.
 
+After each new close it also runs `bot/stocks_web.py` (facts in `bot/stocks_knowledge.py`), which rebuilds
+the stock half of the vault from the price data: `Stocks/Sectors`, `Companies` (50 big US companies),
+`Events` (US market events since 2006), `Cycles` (S&P 500 bull and bear markets), `Macro` (the Fed, rates,
+recessions, bonds, gold), `Who`, `Findings` (measured stock findings), plus strategy concepts in `Concepts/`
+and cross-agent trade patterns from the crypto trade database in `Findings/`. Hub: `vault/Stocks/Stock market web.md`.
+
 ## Desktop app (Windows)
 `desktop/` is "Twin Trend Desktop": the dashboard, agents, stocks, backtest report, a vault reader and a
 Bot control page (recent runs of both bots, the PC's runner services, "Run it now" buttons) in its own window.

@@ -46,3 +46,8 @@ More: [[Stock leaderboard]] · [[Stock reviews]] · [[Stock years]] · [[Testing
 
 Data: daily prices for 697 stocks and funds since 2005 (every S&P 500 member since 2005 that free
 data still has, plus ETFs). Missing delisted stocks flatter stock-picking results a little ([[Survivorship bias]]).
+
+<!-- stockweb -->
+## Background
+[[Stock market web]] · [[Stock sectors]] · [[Major companies]] · [[US market events]] · [[Stock market cycles]] · [[Markets and the economy]] · [[Stock findings]]
+<!-- /stockweb -->

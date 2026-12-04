@@ -31,3 +31,10 @@ See also: [[Concepts]] · [[Trade memory]]
 - [[Lesson - Similar past days were a coin flip]]
 - [[Lesson - Cycle timing cut drawdowns but cost return]]
 - [[Lesson - Fees eat fast trading]]
+
+<!-- stockweb -->
+## From the stock data
+- [[Lesson - Bonds stopped hedging stocks in 2022]]
+- [[Lesson - Calm stocks paid best per unit of risk]]
+- [[Lesson - Trend rules buy smaller drops, not more return]]
+<!-- /stockweb -->
