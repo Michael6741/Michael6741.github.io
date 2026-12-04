@@ -57,6 +57,7 @@ a{color:var(--hot)}
       <h2>This app</h2>
       <div id="copy" class="muted">Loading…</div>
       <div class="btns">
+        <button id="edit">Edit app</button>
         <button class="ghost" id="pull">Update now</button>
         <button class="ghost" data-open="vault">Open vault folder</button>
         <button class="ghost" data-open="web">Open the website</button>
@@ -113,6 +114,7 @@ document.querySelectorAll('[data-run]').forEach(b => b.onclick = async () => {
   b.disabled = false; setTimeout(loadRuns, 4000); setTimeout(loadRuns, 15000);
 });
 $('pull').onclick = async () => { $('pull').disabled = true; $('msg-copy').textContent = 'Updating…'; const r = await post('pull'); $('msg-copy').textContent = r.msg; $('pull').disabled = false; loadCopy(); };
+$('edit').onclick = async () => { const r = await post('edit'); $('msg-copy').textContent = r.ok ? 'Claude Code is opening in a new window. Tell it what you want changed; when you say it looks good it publishes the change and this app updates itself.' : r.msg; };
 document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => post('open', {url: b.dataset.open === 'web' ? WEB : b.dataset.open}));
 
 loadRuns(); loadRunners(); loadCopy();

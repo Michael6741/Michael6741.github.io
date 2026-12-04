@@ -84,4 +84,6 @@ Install on Windows with one line in PowerShell (no administrator needed), which 
 
 It's standard-library Python (`desktop/app.py`) serving a read-only copy of this repo kept in
 `%LOCALAPPDATA%\TwinTrendDesktop\site` (refreshed from GitHub every 5 minutes) on 127.0.0.1:8765, shown in an
-Edge app window. It never runs the bots: "Run it now" asks GitHub to start the normal workflow, so it can't double trade.
+Edge app window. **Edit app** (button, or the "Edit Twin Trend" icon) opens Claude Code in the Documents clone
+(`desktop/edit-app.ps1`); once the change is pushed to `main` the app pulls it and restarts itself if `app.py` changed.
+It never runs the bots: "Run it now" asks GitHub to start the normal workflow, so it can't double trade.
