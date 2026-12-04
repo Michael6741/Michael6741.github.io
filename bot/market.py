@@ -458,7 +458,7 @@ def market_now(vault, hist, fg=None):
 Similar days: {', '.join(a['dates'])}
 
 > [!warning] History, not a forecast
-> Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", BTC was higher only 51% of the time. See [[Lesson - Similar past days were a coin flip]].
+> Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", the price was higher only about half the time (BTC: 51%). See [[Lesson - Similar past days were a coin flip]].
 """)
     fgl = f"- Crypto [[Fear and Greed index]]: **{fg['value']} ({fg['label']})**. 0 is extreme fear, 100 extreme greed.\n" if fg else ""
     write(vault, "Market now", fm({"type": "market", "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
