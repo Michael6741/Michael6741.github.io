@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:55:41+00:00",
+ "updated": "2026-12-04T00:45:32+00:00",
  "CoinDesk": {
   "ok": true,
   "items": 25
@@ -17,8 +17,8 @@
   "items": 10
  },
  "arXiv": {
-  "ok": true,
-  "items": 60
+  "ok": false,
+  "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=(abs:bitcoin+OR+abs:cryptocurrency+OR+abs:crypto)+AND+(cat:q-fin.TR+OR+cat:q-fin.ST+OR+cat:q-fin.PM+OR+cat:q-fi"
  },
  "CoinGecko": {
   "ok": true

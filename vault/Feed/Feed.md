@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-03 23:55 UTC
+updated: 2026-12-04 00:45 UTC
 tags: [feed]
 ---
 # Feed
@@ -8,10 +8,10 @@ tags: [feed]
 Outside information gathered automatically every 6 hours on GitHub's servers, even when no computer is on. It's **context, not signals**: nothing here changes [[Twin Trend]]'s trades ([[How the bot learns]]). A pattern worth testing goes in the [[Ideas inbox]].
 
 ## The whole market (CoinGecko)
-- Total crypto market cap: $1.92 trillion (-9.5% in 24 hours)
-- 24-hour trading volume: $0 billion
+- Total crypto market cap: $1.92 trillion (-8.8% in 24 hours)
+- 24-hour trading volume: $223 billion
 - [[BTC]] dominance: 55.4% · [[ETH]] dominance: 10.3%
-- Daily history: `data/feed/global.csv` (1 day)
+- Daily history: `data/feed/global.csv` (2 days)
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
@@ -34,6 +34,7 @@ Outside information gathered automatically every 6 hours on GitHub's servers, ev
 | [[Smart contract risk]] | 1 | 0 |
 
 ## Daily news notes
+- [[News 2026-12-04]]
 - [[News 2026-12-03]]
 - [[News 2026-12-02]]
 - [[News 2026-12-01]]
@@ -43,12 +44,12 @@ Older days stay in this folder. Machine-readable copies: `data/feed/headlines.cs
 ## Research
 - [[Research papers]]: the newest crypto-trading papers from arXiv
 
-## Sources (last run 2026-12-03 23:55 UTC)
+## Sources (last run 2026-12-04 00:45 UTC)
 - CoinDesk: ok (25 items)
 - Cointelegraph: ok (30 items)
 - Decrypt: ok (37 items)
 - Bitcoin Magazine: ok (10 items)
-- arXiv: ok (60 items)
+- arXiv: failed (429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?sear)
 - CoinGecko: ok ( items)
 
 Back to [[Home]]
