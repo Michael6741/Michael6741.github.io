@@ -133,3 +133,16 @@ jobs:
           git commit -m "Hourly paper bot update ($RUNNER_NAME)"
           git pull --rebase --autostash
           git push
+
+  # If the PC switched off or lost its connection mid-run, start the same run again on GitHub.
+  # Safe to repeat: the bot skips a close it already decided and Alpaca refuses a repeated order id.
+  rerun-on-github:
+    needs: [pick, refresh]
+    if: always() && needs.pick.outputs.home == 'true' && needs.refresh.result == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: The PC run failed; run again on GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/refresh.yml/dispatches" -f ref="$GITHUB_REF_NAME" -f 'inputs[where]=cloud'
