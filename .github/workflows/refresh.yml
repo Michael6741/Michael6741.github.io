@@ -98,10 +98,10 @@ jobs:
           if [ -d "$venv/Scripts" ]; then cygpath -w "$venv/Scripts" >> "$GITHUB_PATH"; else echo "$venv/bin" >> "$GITHUB_PATH"; fi
       - run: python -m pip install -q --upgrade pip && python -m pip install -q -r requirements.txt
       - name: Run the paper bot and write the dashboard snapshot
-        run: python3 bot/paper.py --dir paper --snapshot data/snapshot.json
+        run: python bot/paper.py --dir paper --snapshot data/snapshot.json
       - name: Stock agents (real work once per US trading day, after the 4 PM New York close)
         continue-on-error: true
-        run: python3 bot/stocks_daily.py
+        run: python bot/stocks_daily.py
       - name: Refresh the Obsidian web (coins, years, months, cycles, findings)
         continue-on-error: true
         run: python bot/vault_web.py > /dev/null
