@@ -1,0 +1,46 @@
+# Instructions for every Claude session on this repo
+
+Read by Claude Code on the Mac, the Windows PC, the Claude app and cloud sessions alike. Several sessions
+and two bots work on this repo at once, so these rules keep them from breaking each other's work.
+`README.md` explains how the site and bot work; this file is how to work on them.
+
+## The owner
+Mikey is learning as he goes: explain results in plain language, give a recommendation rather than a
+survey of options, and ask before anything hard to undo. Paper money only: there are no exchange keys here.
+
+## Before and after any work
+- **Pull first** (`git pull --rebase --autostash`). Bots commit to `main` all day: the hourly paper bot
+  ("Hourly paper bot update") and the 6-hourly research feed ("Research feed update").
+- **Push when done**, so other sessions see the work. Pull again right before pushing.
+- **When merging, check workflow files line by line.** A merge on 2026-12-03 dropped the `outputs:` block
+  from the `pick` job in `.github/workflows/refresh.yml` and every hourly run failed until it was restored.
+  After changing a workflow, run it once (`gh workflow run refresh.yml`) and check it succeeds.
+- Don't commit `vault/.obsidian/` files other than `graph.json`, or `.DS_Store`.
+
+## Where things run
+- The hourly bot (`refresh.yml`) runs on the Windows PC when it's on (self-hosted runner "home-pc"),
+  otherwise on GitHub. Workflow steps call `python`, not `python3`, so the PC finds its Python.
+  `PYTHONUTF8=1` is set; still pass `encoding="utf-8"` when new code reads or writes notes.
+- The research feed (`crawl.yml`, `bot/crawl.py`) runs on GitHub only.
+- On the Mac, the GitHub CLI is at `~/.local/bin/gh` and system Python has no pandas: use a virtualenv.
+
+## Changing the real bot
+`bot/strategy.py` (Twin Trend) changes **only** if an idea clears the bar in `vault/Rules/How the bot learns.md`
+**and** the owner says yes. Candidates run first as paper agents next to Twin Trend: the
+"Twin Trend + halving filter" agent (family "Candidate", `bot/team.py`) has been on test since 2026-12-03.
+
+## The vault (`vault/`)
+- It's the shared memory: put findings there, not only in chat. Research loop: idea in `Ideas/` →
+  backtest with the six tests → `Research/` note + `Reviews/` decision → `Lessons/` → link from `Home.md`.
+  Keep the code in `bot/` and the numbers in `results/` so every result can be re-run.
+- **Many notes are rewritten by code, so hand edits to them are lost:** `Agents/`, `Market/`, `Memory/`,
+  `Journal/`, `Trades/`, `Feed/`, `Coins/`, `Years/`, `Months/`, `Cycles/`, `Findings/`, `Events/`, `Who/`,
+  `Indicators/`, `Risks/` and many `Concepts/`. Change their generator in `bot/` instead
+  (`agents.py`, `market.py`, `memory.py`, `crawl.py`, `vault_web.py`, `vault_knowledge.py`).
+- Safe to edit by hand: `Research/`, `Reviews/`, `Ideas/`, `Strategies/`, `Rules/`, `Home.md`, and lessons
+  you add yourself.
+- `bot/autolink.py` runs hourly and links the first plain mention of Bitcoin in each note to `[[Bitcoin]]`
+  (`Coins/Bitcoin.md`; `[[BTC]]` is the market-data note `Market/BTC.md`).
+- Agent notes list every research, review, idea or lesson note that links to the agent, so linking a
+  new finding to `[[<agent name> agent]]` or its strategy note is enough for the agent to "recall" it.
+- Any backtest that looks too good is a bug until proven otherwise (check for look-ahead first).
