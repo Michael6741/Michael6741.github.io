@@ -13,7 +13,7 @@ tags: [strategy, live]
 
 What the paper bot trades, decided once a day at the 00:00 UTC close.
 
-1. **Trend filter.** Hold BTC or ETH only while its price is above its 50-day average.
+1. **Trend filter.** Hold [[Bitcoin|BTC]] or ETH only while its price is above its 50-day average.
 2. **Risk budget.** Size each coin to about 40%/yr volatility. Calm market, up to fully invested; wild market, smaller. No leverage.
 3. **Strength tilt.** If ETH/BTC is above its 50-day average, split 75/25 toward ETH, otherwise 75/25 toward BTC.
 4. **Fee guard.** Trade only when the target moved more than 10% in total. The rest sits in cash.

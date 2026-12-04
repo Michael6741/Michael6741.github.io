@@ -593,6 +593,46 @@ def _team_section(a):
     return out + "\n"
 
 
+FAMILY_LESSONS = {
+    "Trend": ["Lesson - Trend following works in crypto", "Lesson - Extra stops added little to a trend filter", "Lesson - Self-tuning rarely beats good fixed settings"],
+    "Mean reversion": ["Lesson - Buying dips failed", "Lesson - Fees eat fast trading"],
+    "Volatility": ["Lesson - Volatility sizing was the most useful add-on", "Lesson - Calm markets were better to hold"],
+    "Calendar": ["Lesson - Calendar effects are noise", "Lesson - Few independent cases"],
+    "On-chain": ["Lesson - Great backtests can be fake", "Lesson - Few independent cases"],
+    "Cross-asset": ["Lesson - Everything is correlated in a crash", "Lesson - Altcoins fall harder"],
+    "Team": ["Lesson - Combining agents did not beat Twin Trend", "Lesson - Simpler beat fancier"],
+    "New data": ["Lesson - Combining agents did not beat Twin Trend", "Lesson - Similar past days were a coin flip"],
+    "Candidate": ["Lesson - Cycle timing cut drawdowns but cost return", "Lesson - Few independent cases"],
+}
+STRATEGY_NOTE = {"Twin Trend + halving filter": "Halving cycle as a filter"}
+
+
+def _research_section(vault, name, family):
+    """What the vault's research says about this agent: every research, review, idea or lesson note that links to
+    it (found fresh each time, so new research shows up by itself), plus the core lessons for its family."""
+    v = Path(vault)
+    targets = {name, f"{name} agent", STRATEGY_NOTE.get(name, name)}
+    found = []
+    for folder in ("Research", "Reviews", "Ideas", "Lessons", "Database"):
+        for f in sorted((v / folder).glob("*.md")):
+            text = f.read_text(errors="ignore")
+            if any(f"[[{t}]]" in text or f"[[{t}|" in text or f"[[{t}\\|" in text for t in targets):
+                found.append(f.stem)
+    fam = [n for n in FAMILY_LESSONS.get(family, []) if (v / "Lessons" / f"{n}.md").exists() and n not in found]
+    fnd = f"Findings - {name}"
+    db = [fnd] if (v / "Findings" / f"{fnd}.md").exists() else []
+    if not (found or fam or db):
+        return ""
+    out = "## What the research says\n"
+    if found:
+        out += "Notes about this agent: " + " · ".join(f"[[{n}]]" for n in found) + "\n"
+    if db:
+        out += f"Trade database: [[{fnd}]]\n"
+    if fam:
+        out += f"Lessons for {family.lower()} methods: " + " · ".join(f"[[{n}]]" for n in fam) + "\n"
+    return out + "\n"
+
+
 def write_vault(vault, data, bot):
     """One memory note per agent + a leaderboard. Called once per daily close."""
     d = Path(vault) / "Agents"
@@ -629,14 +669,14 @@ tags: [{', '.join(tags)}]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 {offline}
-**Rule:** {a['rule']} Strategy note: [[{name}]]
+**Rule:** {a['rule']} Strategy note: [[{STRATEGY_NOTE.get(name, name)}]]
 
 ## Right now ({data['close']} close)
 - Signal: **{sig}** ({tgt})
 - Paper account: ${a['value']:,.2f} from ${START_CAPITAL:,} ({_p(a['return'])}) since {a['started'][:10]}
 - Same rules over the last 365 days, after costs: {_p(a['last365']['return'])}, worst drop {_p(a['last365']['max_dd'])}, invested {_p(a['last365']['time_in'], False)} of days
 
-{_smart_section(a)}{_db_section(a)}## Votes that made money
+{_research_section(vault, name, a['family'])}{_smart_section(a)}{_db_section(a)}## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: {_votes(a['votes_365'])}
 - Since 2019: {_votes(a['votes_2019'])}
@@ -650,7 +690,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 {flips}
 
-Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
+Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents', 'Candidate': 'Halving cycle as a filter'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
 """)
     rows = sorted(ag.items(), key=lambda kv: -kv[1]["last365"]["return"])
     lines = "\n".join(f"| [[{n} agent\\|{n}]] | {a['family']} | {a['signal']} | {a['votes_365']['wins']}/{a['votes_365']['votes']} | {_p(a['return'])} | {_p(a['last365']['return'])} | "

@@ -14,7 +14,7 @@ tags: [strategy]
 ---
 # Consensus Trend
 
-Built from the strongest survivors of the [[Strategy shootout (Dec 2026)]]. For BTC and ETH it averages four trend votes ([[Time-series momentum]] over about 3 months, a 20/100-day [[Moving-average crossover]], a 50-day [[Donchian breakout]] and a [[Multi-length trend vote]]), sizes to a 40% yearly volatility budget, tilts toward the stronger coin, and uses the same 10% fee guard as [[Twin Trend]].
+Built from the strongest survivors of the [[Strategy shootout (Dec 2026)]]. For [[Bitcoin|BTC]] and ETH it averages four trend votes ([[Time-series momentum]] over about 3 months, a 20/100-day [[Moving-average crossover]], a 50-day [[Donchian breakout]] and a [[Multi-length trend vote]]), sizes to a 40% yearly volatility budget, tilts toward the stronger coin, and uses the same 10% fee guard as [[Twin Trend]].
 
 **Verdict: runner-up. Passed all 6 tests, but lost to Twin Trend, so the bot did not switch.**
 

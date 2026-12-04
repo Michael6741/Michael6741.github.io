@@ -16,7 +16,7 @@ tags: [agent, new-data, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC above its 50-day average, but steps aside when futures funding is in the top 10% of the past year. Strategy note: [[Funding-rate guard]]
+**Rule:** Holds [[Bitcoin|BTC]] above its 50-day average, but steps aside when futures funding is in the top 10% of the past year. Strategy note: [[Funding-rate guard]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

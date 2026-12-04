@@ -105,6 +105,9 @@ jobs:
       - name: Refresh the Obsidian web (coins, years, months, cycles, findings)
         continue-on-error: true
         run: python bot/vault_web.py > /dev/null
+      - name: Link Bitcoin mentions to the coin's note (after all notes are rebuilt)
+        continue-on-error: true
+        run: python bot/autolink.py
       - name: Copy the Alpaca paper bot's results (needs the TWIN_LIVE_TOKEN secret)
         continue-on-error: true
         env:

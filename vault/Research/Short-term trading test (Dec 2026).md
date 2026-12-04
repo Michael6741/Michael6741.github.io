@@ -9,7 +9,7 @@ tags: [research]
 **Answer: no.** After normal costs, none of 10 classic short-term rules came close to Twin Trend, and none made money on most of the days it traded.
 
 ## How it was tested
-- 4-hour BTC and ETH bars from Coinbase (2017 to 2026-12-03), scored from 2019 on.
+- 4-hour [[Bitcoin|BTC]] and ETH bars from Coinbase (2017 to 2026-12-03), scored from 2019 on.
 - Three cost levels per side: none, 0.05% (best-case low fees) and **0.15% (the bot's normal [[Trading costs|fees and slippage]])**.
 - "Days up" is the share of days with a position that ended in profit, at 0.15%.
 - Code: `bot/short_term.py`, numbers in `results/short_term.json`.

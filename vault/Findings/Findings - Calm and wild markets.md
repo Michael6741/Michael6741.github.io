@@ -4,7 +4,7 @@ tags: [finding, volatility]
 ---
 # Findings - Calm and wild markets
 
-Share of each agent's trades that made money, by how wild the market was when the trade started (BTC 30-day [[Realized volatility]]: calm, normal or wild).
+Share of each agent's trades that made money, by how wild the market was when the trade started ([[Bitcoin|BTC]] 30-day [[Realized volatility]]: calm, normal or wild).
 
 | Agent | Calm | Normal | Wild |
 |---|---|---|---|

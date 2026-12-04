@@ -16,7 +16,7 @@ tags: [agent, trend, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys BTC on a 20-day high, sells on a 10-day low. Strategy note: [[Donchian breakout]]
+**Rule:** Buys [[Bitcoin|BTC]] on a 20-day high, sells on a 10-day low. Strategy note: [[Donchian breakout]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

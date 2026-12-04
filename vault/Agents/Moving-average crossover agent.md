@@ -16,7 +16,7 @@ tags: [agent, trend, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while its 10-day average is above its 50-day average. Strategy note: [[Moving-average crossover]]
+**Rule:** Holds [[Bitcoin|BTC]] while its 10-day average is above its 50-day average. Strategy note: [[Moving-average crossover]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

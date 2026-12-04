@@ -16,7 +16,7 @@ tags: [agent, on-chain, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while 30-day active addresses are above their 90-day average. Strategy note: [[Active-address momentum]]
+**Rule:** Holds [[Bitcoin|BTC]] while 30-day active addresses are above their 90-day average. Strategy note: [[Active-address momentum]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

@@ -16,7 +16,7 @@ tags: [agent, trend, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds a third of the account in BTC for each of its 10, 20 and 50-day averages it is above. Strategy note: [[Multi-length trend vote]]
+**Rule:** Holds a third of the account in [[Bitcoin|BTC]] for each of its 10, 20 and 50-day averages it is above. Strategy note: [[Multi-length trend vote]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

@@ -43,7 +43,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 
 
 ## Signal changes (memory)
-| Close | Change | BTC price |
+| Close | Change | [[Bitcoin\|BTC]] price |
 |---|---|---|
 | 2026-12-03 | start → out | $52,753 |
 

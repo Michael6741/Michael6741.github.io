@@ -16,7 +16,7 @@ tags: [agent, volatility, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Always in BTC, sized to about 30% yearly volatility. Strategy note: [[Volatility targeting]]
+**Rule:** Always in [[Bitcoin|BTC]], sized to about 30% yearly volatility. Strategy note: [[Volatility targeting]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 51%)

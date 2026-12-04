@@ -7,7 +7,7 @@ tags: [event, eth]
 
 **When:** 2024-07-23
 
-Spot Ethereum ETFs started trading in the US. Inflows were much smaller than for the bitcoin ETFs.
+Spot Ethereum ETFs started trading in the US. Inflows were much smaller than for the [[Bitcoin|bitcoin]] ETFs.
 
 ## What BTC did next
 BTC closed at $65,916 that day. 7 days later: +0%, 30 days later: -8%, 90 days later: +2%. Market mood that day: bull.

@@ -16,7 +16,7 @@ tags: [agent, new-data, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys BTC when the Fear & Greed index (7-day average) is below 25 and sells above 75. Strategy note: [[Fear & Greed contrarian]]
+**Rule:** Buys [[Bitcoin|BTC]] when the Fear & Greed index (7-day average) is below 25 and sells above 75. Strategy note: [[Fear & Greed contrarian]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

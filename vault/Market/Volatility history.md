@@ -25,7 +25,7 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 | over 120% | 775 | +8% | 58% | +31% | -32% |
 
 ## Lessons
-- For BTC, calm markets (under 40%) were followed by a higher month 65% of the time (median +6%); very wild ones (over 120%) only 44% of the time, with a bad case of -35% in 30 days.
+- For [[Bitcoin|BTC]], calm markets (under 40%) were followed by a higher month 65% of the time (median +6%); very wild ones (over 120%) only 44% of the time, with a bad case of -35% in 30 days.
 - That supports how [[Twin Trend]] uses volatility: it holds more when calm and shrinks its position when markets get wild (40% risk budget), rather than trying to predict direction from it.
 - BTC volatility now: 59% a year, higher than 48% of past days.
 

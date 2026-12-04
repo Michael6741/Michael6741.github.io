@@ -16,7 +16,7 @@ tags: [agent, volatility, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC only when 30-day volatility is below 1.2x its 1-year median. Strategy note: [[Low-volatility regime]]
+**Rule:** Holds [[Bitcoin|BTC]] only when 30-day volatility is below 1.2x its 1-year median. Strategy note: [[Low-volatility regime]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

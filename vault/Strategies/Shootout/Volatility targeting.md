@@ -22,7 +22,7 @@ Method 11 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Volatility. Set
 
 ## Numbers, 2019 to May 2026 (not used for tuning)
 - Yearly return 31% · Sharpe 0.97 · worst drop -52%
-- Holding Bitcoin over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
+- Holding [[Bitcoin]] over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
 - Walk-forward Sharpe 0.97 · triple-cost Sharpe 0.91 · one-day-late return 31%/yr
 - Luck test p = 0.26 (lower is better, under 0.10 passes) · in the market 58% of the time · 350.9 trades a year
 

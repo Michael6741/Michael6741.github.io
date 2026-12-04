@@ -45,7 +45,7 @@ Did not beat Twin Trend, so the bot does not use it.
 
 
 ## Signal changes (memory)
-| Close | Change | BTC price |
+| Close | Change | [[Bitcoin\|BTC]] price |
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 

@@ -22,7 +22,7 @@ Method 9 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Mean reversion. 
 
 ## Numbers, 2019 to May 2026 (not used for tuning)
 - Yearly return 7% · Sharpe 0.38 · worst drop -46%
-- Holding Bitcoin over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
+- Holding [[Bitcoin]] over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
 - Walk-forward Sharpe 0.38 · triple-cost Sharpe 0.32 · one-day-late return 8%/yr
 - Luck test p = 0.39 (lower is better, under 0.10 passes) · in the market 11% of the time · 5.7 trades a year
 

@@ -22,7 +22,7 @@ Method 4 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Trend. Settings 
 
 ## Numbers, 2019 to May 2026 (not used for tuning)
 - Yearly return 56% · Sharpe 1.24 · worst drop -50%
-- Holding Bitcoin over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
+- Holding [[Bitcoin]] over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
 - Walk-forward Sharpe 1.03 · triple-cost Sharpe 0.92 · one-day-late return 41%/yr
 - Luck test p = 0.01 (lower is better, under 0.10 passes) · in the market 55% of the time · 44.5 trades a year
 

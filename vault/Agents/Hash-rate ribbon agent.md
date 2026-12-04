@@ -16,7 +16,7 @@ tags: [agent, on-chain, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while 14-day hash rate is above its 60-day average. Strategy note: [[Hash-rate ribbon]]
+**Rule:** Holds [[Bitcoin|BTC]] while 14-day hash rate is above its 60-day average. Strategy note: [[Hash-rate ribbon]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

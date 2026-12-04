@@ -10,7 +10,7 @@ tags: [event, eth, eos, bnb, xtz]
 Thousands of projects raised money by selling tokens for ETH, which pushed ETH demand up. Most of those tokens later went to almost zero. See [[Survivorship bias]].
 
 ## What BTC did next
-BTC closed at $2,400 that day. 7 days later: +17%, 30 days later: +1%, 90 days later: +91%. Market mood that day: bull.
+[[Bitcoin|BTC]] closed at $2,400 that day. 7 days later: +17%, 30 days later: +1%, 90 days later: +91%. Market mood that day: bull.
 
 Coins: [[ETH]] · [[EOS]] · [[BNB]] · [[XTZ]]
 Time: [[Crypto in 2017]] · [[Crypto in June 2017]] · Cycle: [[BTC bull market 2015-2017]]

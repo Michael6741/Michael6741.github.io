@@ -8,7 +8,7 @@ tags: [research]
 The four ideas in the [[Ideas inbox]], each tested as an add-on to [[Twin Trend]] at several nearby settings. Decision: [[2026-12-03 Ideas inbox review]].
 
 ## How they were judged
-- Period: 2019 onward ([[Out-of-sample test]]), BTC and ETH, with each era's fees and slippage.
+- Period: 2019 onward ([[Out-of-sample test]]), [[Bitcoin|BTC]] and ETH, with each era's fees and slippage.
 - The bar to change the bot ([[How the bot learns]]): [[Sharpe ratio|Sharpe]] at least 0.10 higher, worst drop no more than 5 points deeper, and still better with triple costs and when trading a day late ([[Stress test]], [[Execution delay]]).
 - Extra checks: several nearby settings, and the 2019-22 and 2023-26 halves scored separately so one lucky stretch can't carry a result.
 - Code: `bot/review_ideas.py`, full numbers in `results/idea_review.json`. Prices to 2026-12-02.
