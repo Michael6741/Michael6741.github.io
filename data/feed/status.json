@@ -1,102 +1,85 @@
 {
- "updated": "2026-12-04T02:30:52+00:00",
+ "updated": "2026-12-04T02:35:12+00:00",
  "sources": {
   "_feeds": {
-   "tried": "2026-12-04T02:30:52+00:00"
+   "tried": "2026-12-04T02:35:12+00:00"
   },
   "CoinDesk": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 25
   },
   "Cointelegraph": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 30
   },
   "Decrypt": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 37
   },
   "Bitcoin Magazine": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 10
   },
   "CNBC Markets": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 30
   },
   "CNBC Economy": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 30
   },
-  "MarketWatch": {
-   "tried": "2026-12-04T02:28:05+00:00",
-   "ok": false,
-   "error": "robots.txt asks crawlers not to fetch /public/rss/mw_topstories"
-  },
-  "Yahoo Finance": {
-   "tried": "2026-12-04T02:28:05+00:00",
-   "ok": false,
-   "error": "404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex"
-  },
   "Federal Reserve": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 20
   },
   "Fed speeches": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 15
   },
   "SEC": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": true,
-   "last_ok": "2026-12-04T02:30:52+00:00",
+   "last_ok": "2026-12-04T02:35:12+00:00",
    "items": 25
   },
-  "BLS": {
-   "tried": "2026-12-04T02:30:52+00:00",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
-  },
-  "BEA": {
-   "tried": "2026-12-04T02:30:52+00:00",
-   "ok": false,
-   "error": "robots.txt asks crawlers not to fetch /rss/rss.xml"
-  },
   "SEC EDGAR filings": {
-   "tried": "2026-12-04T02:30:52+00:00",
+   "tried": "2026-12-04T02:35:12+00:00",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json"
+   "error": "off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)"
   },
   "FRED economy numbers": {
-   "tried": "2026-12-04T02:30:52+00:00",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)"
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 7
   },
   "arXiv papers": {
-   "tried": "2026-12-04T02:30:52+00:00",
-   "ok": false,
-   "error": "robots.txt asks crawlers not to fetch /api/query"
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 49
   },
   "CoinGecko": {
-   "tried": "2026-12-04T02:30:52+00:00",
-   "ok": false,
-   "error": "robots.txt asks crawlers not to fetch /api/v3/global"
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 1
   }
  }
 }
