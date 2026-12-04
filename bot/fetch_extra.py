@@ -140,3 +140,11 @@ for name, fn in [("fear_greed", fear_greed), ("deribit_BTC", lambda: deribit("BT
     except Exception as e:
         fail(name, e)
 (OUT / "sources.json").write_text(json.dumps(report, indent=1))
+
+# Long-history data for the "beat the S&P 500" research (Ken French, Shiller, FRED, Yahoo, DefiLlama)
+try:
+    import fetch_research
+    fetch_research.main(OUT / "research")
+except Exception as e:
+    fail("research", e)
+(OUT / "sources.json").write_text(json.dumps(report, indent=1))
