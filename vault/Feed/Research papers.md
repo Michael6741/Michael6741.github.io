@@ -4,10 +4,172 @@ tags: [feed, research]
 ---
 # Research papers
 
-The newest papers on crypto trading and markets from [arXiv](https://arxiv.org) (quantitative finance), gathered automatically. Worth a look when an idea could be tested: add it to the [[Ideas inbox]].
+The newest papers on trading and markets from [arXiv](https://arxiv.org) (quantitative finance), gathered automatically twice a day. Each one links to the idea it studies, so the concept notes (and the agents that use them) can find it. Worth a look when an idea could be tested: add it to the [[Ideas inbox]].
 
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
+## Stocks
+### [Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors](https://arxiv.org/abs/2612.04096v1)
+2026-12-02 · Sebastien Valeyre · about [[Volatility]]
+> Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the grow...
+
+### [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021v1)
+2026-12-01 · Christian Abou Hamad, Dorian Delacour, Theodore Gourgues-Nassans, Carl Handouka
+> End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to train with the same long-only optimizer used in practice. We test whether this alignment actually helps or whether forbidding short sales instead blocks the learning signal. Because a long-only minimum-variance portfolio holds o...
+
+### [Two Faces of Financial Chaos](https://arxiv.org/abs/2611.41833v1)
+2026-11-30 · Masoud Ataei, Shengyuan Chen, Zijiang Yang, Sepideh Forouzi · about [[Volatility]] · [[Market regime]]
+> The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact r...
+
+### [The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets](https://arxiv.org/abs/2611.41622v1)
+2026-11-30 · Weilin Li, Jiahua Xu · about [[Volatility]] · [[On-chain data]]
+> Unlike stock markets, where every asset is quoted in the local currency, on-chain AMM markets are graph-structured. A token can be paired with any other token, and its USD price is derived through intermediate tokens (its hubs, such as ETH). Market-data platforms and traders still rely on standard metrics such as market cap, which ignore how tokens are paired and thus distort measured value and ri...
+
+### [Anchored Identification of Market Regimes for Dynamic Asset Allocation](https://arxiv.org/abs/2611.41189v1)
+2026-11-30 · Antoine Allain, Florian Kogelbauer · about [[Drawdown]] · [[Sharpe ratio]] · [[Market regime]]
+> A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes. Usi...
+
+### [When the Benchmark Is the Decision: A Construction Audit for Matched-Benchmark Evaluation of Regularised Allocation Rules](https://arxiv.org/abs/2611.40781v1)
+2026-11-30 · Jiahao Chen
+> A common way to argue that an allocation rule performs well is to compare it with a benchmark that has been matched to it on some measure of concentration or dispersion. We show that when the benchmark optimises the same objective over the same feasible set using the same inputs, and its matched measure is set to the rule's own realised value, the benchmark is the rule itself. The argument uses on...
+
+### [Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels](https://arxiv.org/abs/2611.40394v1)
+2026-11-30 · Sohom Mandal · about [[Market sentiment]]
+> Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero when there is no news and otherwise carried forward with exponential decay after a one-day publication lag, so it neve...
+
+### [Portfolio Optimisation with Causal Networks](https://arxiv.org/abs/2611.39911v1)
+2026-11-29 · Joshua Muthu · about [[Risk parity]] · [[Sharpe ratio]]
+> Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation ma...
+
+### [When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?](https://arxiv.org/abs/2611.39301v1)
+2026-11-29 · Yifan He, Svetlozar T. Rachev
+> Does learning the weights of two correlation estimators improve one-day Value-at-Risk and Expected Shortfall forecasts over equal mixing? Using a retrospective evaluation of four portfolios of exchange-traded funds over 3,772 dates, we find that the incremental improvement from learning mixture weights over equal mixing is statistically inconclusive, even for the stock--bond portfolio, where the l...
+
+### [Conditional Extreme Market Risk Forecasting from Intraday Return Curves](https://arxiv.org/abs/2611.38974v1)
+2026-11-28 · Mohamed Chaouch, Amina Angelika Bouchentouf · about [[Volatility]]
+> We develop a semiparametric framework for forecasting extreme conditional Value-at-Risk (VaR) and Expected Shortfall (ES) using intraday return curves rather than daily summary statistics. Under a functional location-scale model, the conditional mean and volatility of next-day returns are estimated by local linear regression, while extreme tail risk is estimated through the Hill estimator and Weis...
+
+### [Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree](https://arxiv.org/abs/2611.38503v1)
+2026-11-28 · Qiyu Zhang
+> Trading systems that combine several large language models assume the models err independently. We test this on a live ledger of daily calls from Claude, Gemini and DeepSeek on large US-listed stocks. When all three call the same stock, 97.0 % of calls in calm markets and 95.6 % after a fall are unanimous Buys. Their errors are highly correlated (rho = 0.96), so they act as 1.03 effective voters, ...
+
+### [Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation](https://arxiv.org/abs/2611.37390v1)
+2026-11-27 · Kelvin J. L. Koa, Ziling Liu, Yuncong Liu, Zhengxi Qian
+> To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio acti...
+
+### [Graph-Informed Deep Factor Model for Statistical Arbitrage](https://arxiv.org/abs/2611.34209v2)
+2026-11-25 · Evelyn Zhu, Mucheng Zhu, Brendan Martin, Mihai Cucuringu · about [[Mean reversion]] · [[Factor investing]] · [[Sharpe ratio]]
+> Statistical arbitrage exploits temporary mispricings between similar assets in the cross-section of daily equity returns. We propose a nonlinear single-factor model, called a Graph-Informed Deep Factor (GIDF) model, whose per-stock loadings have cross-sectional dependence conditional on a latent network. The network captures cross-sectional return dependencies that remain after removing the domina...
+
+### [Rank-size analysis of optimal portfolio weights with a reverse-engineering application](https://arxiv.org/abs/2611.34171v1)
+2026-11-25 · Roy Cerqueti, Francesco Cesarone, Alessio Di Paolo, Valerio Ficcadenti · about [[Risk parity]]
+> This paper investigates the shape of optimal portfolio weights using rank-size analysis. We consider four portfolio selection models: Global Minimum-Variance (GMV), minimum-CVaR, Risk Parity (RP), and the Most Diversified Portfolio (MDP). For each model, we fit seven rank-size specifications to the sorted portfolio weights generated over rolling windows. To compare the fitted specifications, we co...
+
+### [Cleaning correlation matrices with external information: a review and the Maximum Variance estimator](https://arxiv.org/abs/2611.30843v4)
+2026-11-23 · Sébastien Valeyre · about [[Factor investing]] · [[Risk parity]] · [[Sharpe ratio]]
+> Rotationally invariant estimators clean the eigenvalues of an empirical correlation matrix but keep its noisy eigenvectors. The Maximum Variance (MaxVar) estimator corrects the eigenvectors with external information: the leading eigenvectors are restricted to linear combinations of the maximum variance portfolios of predefined groups of assets, and the rest of the spectrum is replaced by a single ...
+
+### [Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction](https://arxiv.org/abs/2611.30584v1)
+2026-11-23 · Peng Liu, Yanyan Zheng · about [[Sharpe ratio]]
+> Although technical analysis remains widely used in practice, the need for manually constructed indicators is increasingly questioned as deep learning models can extract features directly from OHLC price data. This paper examines the standalone economic value of trading volume and manually constructed technical-indicator groups and whether adding these groups to OHLC candlestick charts provides inc...
+
+### [Trust and Lottery-Related Anomalies](https://arxiv.org/abs/2611.27020v1)
+2026-11-20 · Reza Bradrania, Ya Gao
+> We examine whether social trust shapes the pricing of lottery-like stocks by influencing investors' beliefs regarding optimistic information associated with extreme future payoffs. We argue that higher social trust reduces investors' skepticism toward optimistic information associated with extreme future payoffs, increasing demand for lottery-type stocks and leading to overpricing and lower subseq...
+
+### [Neckpinches in a Positively Curved Market: Ricci Flow with Surgery on the Nikkei-225](https://arxiv.org/abs/2611.25860v1)
+2026-11-19 · Siddharta Laloux, Bhargavi Srinivasan
+> We study the intrinsic geometry of the Nikkei-225 through the discrete Ollivier-Ricci curvature (ORC) of its empirical correlation graph, using the graph Ricci flow and surgery methodology of arXiv:2510.15942. The 226-node correlation graph, built from daily returns between January 2020 and June 2026, is ORC-spherical: every edge has strictly positive curvature before any flow, close to the equal-...
+
+### [Stock bubbles in limited participation models with power utilities](https://arxiv.org/abs/2611.24912v1)
+2026-11-18 · Kasper Larsen
+> We prove that the equilibrium state-price deflated cum-dividend stock-price process in Guasoni, Larsen, and Leoni (2025) is a strict local martingale. Our result is based on proving that the unrestricted trader faces an endogenously complete model.
+
+### [When Price Charts Rhyme: Historical Visual Retrieval for Stock Return Prediction](https://arxiv.org/abs/2611.23723v1)
+2026-11-18 · Hui Chen, Haoyu Liu, Ke Wu, Dexin Zhou · about [[Sharpe ratio]]
+> We study whether visually similar price histories predict similar future returns, using a vision model to retrieve each stock's most similar charts from three decades of U.S. price histories. A representation pretrained only on natural images already retrieves neighbors whose realized returns predict the cross-section of stock returns. Aligning the representation with subsequent returns more than ...
+
+### [Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers](https://arxiv.org/abs/2611.23126v1)
+2026-11-17 · Chariton Chalvatzis
+> More historical data can improve estimation while introducing relationships that transfer poorly to current market conditions. We therefore examine how training quantity and historical selection interact with forecast horizon in intraday equity prediction. We deploy twelve configurations which combine four sampling and validation policies with 6, 12 and 24 month training quantities under a fixed c...
+
+### [Covariate-Indexed Inclusion Probabilities on Unbalanced Panels](https://arxiv.org/abs/2611.22730v1)
+2026-11-17 · Paul Schneider
+> We estimate the probability that an item with given covariates belongs to a set when the cross-section changes over time and items and periods are dependent. We propose two convex models whose fitted probabilities are nonnegative by construction and remain valid whatever the dependence between items, for which we establish consistency, finite-sample bounds and limit distributions for serially depe...
+
+### [Revisiting Equity-Bond Diversification under Tail Risk and Structural Market Change: Evidence from Global ETFs and Model-Implied Option Prices](https://arxiv.org/abs/2611.21897v1)
+2026-11-16 · Farzana Afroz, Abootaleb Shirvani, Nicholas Appiah, Svetlozar T. Rachev · about [[Volatility]] · [[Sharpe ratio]]
+> This study examines thirty equity--bond and multi-asset exchange-traded funds (ETFs) listed in the United States, Canada, and Australia using daily U.S.-dollar returns over 2020--2024. A rolling-window framework compares minimum-variance and Conditional Value-at-Risk (CVaR) portfolio optimization under long-only and long--short constraints against an equally weighted benchmark. Performance is asse...
+
+### [EWMA Principal Eigenportfolios of Equity Returns: Market Representation and Beta-Hedging Performance](https://arxiv.org/abs/2611.20363v1)
+2026-11-16 · Andrew Kangmin Kim, Aurora Neyan Zhou · about [[Volatility]]
+> This study examines whether an adaptively estimated principal eigenportfolio improves equity beta hedging relative to capitalisation-weighted and equal-weighted market benchmarks. Using stock returns from a historically changing S&P 500 universe, it constructs a portfolio from the leading principal component of an exponentially weighted second-moment matrix of volatility-standardised returns. The ...
+
+### [Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization for Multi-Asset Portfolios](https://arxiv.org/abs/2611.19903v1)
+2026-11-15 ·  Supriadi · about [[Momentum]] · [[Risk parity]] · [[Drawdown]] · [[Sharpe ratio]] · [[Market regime]]
+> Nested Clustered Optimization (NCO) insulates asset allocation from Markowitz covariance ill-conditioning. However, classical tree clustering relies on static pairwise Pearson correlation, failing to capture time-varying, asymmetric downside risk contagion across multi-asset markets. We propose a unified deep graph machine learning architecture: Dynamic Spatio-Temporal Graph Attention Networks wit...
+
+### [Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents](https://arxiv.org/abs/2611.18150v1)
+2026-11-13 · Boming Yang, Yuquan Wang, Jiaxian Guo, Yusuke Iwasawa · about [[Drawdown]]
+> Multi-agent LLM systems are built by fixing a cast of roles and then designing how the cast coordinates. Which agents should make up the group for a given task is left to the designer, and the same cast is reused for every task. Financial trading makes the cost of that choice visible: stocks trade differently, and the trading styles suited to one need not suit another. We study task-conditioned pe...
+
+### [Global Seasonality Factor Investing](https://arxiv.org/abs/2611.15657v1)
+2026-11-11 · Andrew Butler, Adam Butler, Maciej Zawadzki · about [[Momentum]] · [[Sharpe ratio]] · [[Trading costs]]
+> We study seasonality as a factor for predicting risk-adjusted returns across global futures markets. We document five seasonality anomalies that, in aggregate, are pervasive across bond, commodity and equity markets. We demonstrate that each seasonality factor produces excess returns that are not reasonably explained by established global time series carry, momentum and skewness factors. We apply ...
+
+### [Idiosyncratic Market Effects in Global Time Series Momentum](https://arxiv.org/abs/2611.15646v1)
+2026-11-11 · Andrew Butler, Maciej Zawadzki, Adam Butler · about [[Momentum]] · [[Factor investing]]
+> Time series momentum is a pervasive explanatory factor in financial markets whereby a market's recent historical average return positively predicts future returns. Recent applications of statistical learning augment the traditional linear model definition with a more descriptive global nonlinear factor model. We extend the work of \citet{MoskowitzNonlinear} and demonstrate that models fit at the i...
+
+### [Making sense of rule 605](https://arxiv.org/abs/2611.13365v1)
+2026-11-09 · Peter B. Lerner
+> The paper analyzes monthly reports of two companies: one market maker, Virtu, and one broker-dealer, SoHo, in the period between January 2021 and March 2024. The predictive power of standard methods for the probability laws of stock orders- linear regression and LSTM- is poor, despite their probability laws being relatively stable. However, the month-to-month correlations are highly stable and pre...
+
+### [Retrospective Analysis of Team-Following Trading Profitability in Pumpfun Meme Coins Using Funding Networks](https://arxiv.org/abs/2611.11436v1)
+2026-11-08 · Fail Gafarov
+> If the right token-creation teams had been known, how much could following them have returned, and what is left when only information available before each launch is used? We study ten separately recorded Pumpfun windows (April 2024 to September 2026), each reconstructed independently from real-SOL reserve states and finite-capital accounts that start with one SOL. Teams are directed funding group...
+
+### [Objective Diversification of Dynamic Hedging](https://arxiv.org/abs/2611.10333v1)
+2026-11-07 · Brian Sing Fan Chan, Carlin Chun Fai Chu
+> A hedging objective reflects the risk preference of the hedger, so the conventional approach is to estimate the hedge ratio directly under the chosen objective. This paper asks whether that estimate should be used alone. We construct five objective-specific rolling hedge-ratio estimators---minimum variance, least absolute deviation (LAD), downside semivariance, lower-tail quantile, and Expected Sh...
+
+### [The Logic of Factor Portfolios: Boolean Rules, Interactions, and Trading Costs](https://arxiv.org/abs/2611.09834v1)
+2026-11-06 · Ziyao Wang, Svetlozar T. Rachev, Frank J. Fabozzi · about [[Momentum]] · [[Volatility]] · [[Factor investing]] · [[Sharpe ratio]] · [[Trading costs]]
+> Investors turn signals into holdings through decision rules: buy the top decile, hold stocks with high momentum and low volatility, exclude stocks that fail a screen. Many such rules are Boolean functions of threshold statements about signal ranks, and writing them this way shows both what a rule holds and how often it trades. A Walsh decomposition splits the return of any rule into exposures to i...
+
+### [The End-of-Day Reversal After 2019: A Pre-Registered Test on S&P 500 Stocks Excluding Heavily Traded Names](https://arxiv.org/abs/2611.09286v1)
+2026-11-06 · Alex Vidovich, Zivana Zerjal
+> Baltussen, Da and Soebhag (2025) document an end-of-day reversal in U.S. stocks through December 2019: intraday losers outperform intraday winners over the last half hour of trading. We test it on later data, on point-in-time S&P 500 members excluding about 80 heavily traded stocks we had examined in earlier, unpublished work. Under a private pre-registration, the 2016-2019 data had to reproduce t...
+
+### [Constrained defined-contribution pension management: A reparameterized neural network approach](https://arxiv.org/abs/2611.06495v1)
+2026-11-04 · Yueman Feng, Wenyuan Li
+> This paper studies constrained defined contribution (DC) pension management under a two-factor financial market model. The pension participant is allowed to invest in cash, two nominal bonds, an inflation-linked bond, and a stock index. Moreover, they can also purchase term life insurance to manage pre-retirement death risk. Unlike traditional literature, we consider a pension member restricted to...
+
+### [Mitigating Return Drag and Regime Whipsaws in Sector Rotation: An Asymmetric Downside-Aware Nested Clustered Optimization Framework](https://arxiv.org/abs/2611.05310v1)
+2026-11-03 ·  Supriadi · about [[Momentum]] · [[Drawdown]] · [[Market regime]] · [[Backtesting]]
+> Hierarchical clustering and Nested Clustered Optimization (NCO) mitigate the mathematical ill-conditioning of classical Markowitz covariance matrices. However, two structural vulnerabilities persist in equity markets: (1) symmetric variance penalizes upside and downside return dispersion identically, inducing acute return drag against soaring momentum sectors; and (2) unconstrained Hidden Markov M...
+
+### [Safe Portfolio Learning from Untrusted Predictions: Signed Trust, Abstention, and Cross-Universe Polarity Failure](https://arxiv.org/abs/2611.04826v1)
+2026-11-03 · Amirhossein MohammadpourAzari, Mohammad Zarei, MohammadAmin Fazli
+> Portfolio use of machine predictions must often proceed while the predictions' economic direction, reliability, and timing remain untrusted, and while feedback from overlapping multi-period positions arrives with delay. A controller chooses among Safe, Follow, and Reverse portfolio actions, so signal orientation is learned rather than assumed. A share-adaptive master updates action probabilities f...
+
+### [Aggregate Calibration Can Mask Stress-State Undercoverage: Bounded-Memory Forecast Intervals under Recurrent Financial Stress](https://arxiv.org/abs/2611.04223v1)
+2026-11-03 · Ruihang Han, Li-Hsiang Lin · about [[Volatility]]
+> Sequential forecast intervals are often evaluated by aggregate coverage even when calibration memory is bounded. This can be misleading when economically important states recur after long absences: a recent-only buffer may satisfy its overall coverage target while no longer containing errors from earlier episodes of the returning state. We study this problem in next-day financial range forecasting...
+
+### [PanelGP: A Probabilistic Factor Model for Asset-Return Panels](https://arxiv.org/abs/2611.04040v1)
+2026-11-02 · Andrea Ruglioni, Damir Filipovic · about [[Volatility]] · [[Factor investing]] · [[Sharpe ratio]] · [[Trading costs]]
+> We develop PanelGP, a conditional factor model for large panels of stock returns in which firm characteristics determine the factor loadings and economic conditions determine the expected factors. Both relations are estimated nonparametrically with Gaussian-process priors. The kernel choice nests instrumented principal component analysis (IPCA) as well as smooth nonlinear maps. Asset-specific load...
+
+### [Thinking Fast, Trading Late: System One Decision Models vs the Market](https://arxiv.org/abs/2611.03985v1)
+2026-11-02 · Amir Dehkordi, Alireza Kargarzadeh, Nariman Khaledian, Navid Parvini · about [[Sharpe ratio]] · [[Backtesting]]
+> Large language models (LLMs) read company news at scale, and backtests suggest that their readings predict stock returns. We ask how much of that predictability survives a test that rules out look-ahead, memorization and selection. We propose OLIVIA, a protocol for such tests: point-in-time inputs with company identities masked, selection on validation data only, an analysis plan frozen by cryptog...
+
+### [Penalize the Common Trade: A Collision-Aware Layer for Learned Portfolios](https://arxiv.org/abs/2611.03453v1)
+2026-11-02 · Eric Benhamou, Jean-Jacques Ohana, Beatrice Guez, Ethan Setrouk · about [[Momentum]] · [[Volatility]] · [[Drawdown]] · [[Sharpe ratio]]
+> Different learning systems can make nearly the same trade when they share data, objectives, or representations. The market then sees decision concentration even if the models look diverse. We call exposure to this shared direction a signal collision. A linear-impact game shows the basic externality: each allocator chooses too much common exposure because it does not bear the full price effect impo...
+
+## Crypto
 ### [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319v1)
 2026-12-01 · Henry Zhang
 > Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type...
@@ -167,85 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Bootstrapping autoregressive duration models](https://arxiv.org/abs/2607.28294v2)
 2026-07-30 · Giuseppe Cavaliere, Anders Rahbek, Frederik Vilandt
 > This paper develops bootstrap methods for likelihood-based inference in autoregressive conditional duration (ACD) models, where the sample size is endogenously determined by durations observed over a fixed time span. This feature fundamentally shapes the asymptotic framework, particularly so when the durations do not have finite expectation. Building on recent limit theory for heavy-tailed and int...
-
-### [Where does the criticality live? Early-warning signals are event-heterogeneous across seven crypto-perpetual liquidation cascades](https://arxiv.org/abs/2607.27070v1)
-2026-07-29 · Ramon Marc Garcia Seuma
-> Do crypto perpetual-futures crashes carry a reproducible early-warning fingerprint of a critical transition, and in which state variable? We study seven major BTC liquidation cascades (2022-2025, including the record 19B USD event of 10 October 2025) using minute-level price and 5-minute leverage/order-flow data. On detrended residuals we compute rolling variance and lag-1 autocorrelation and test...
-
-### [Bitcoin Runs on a Clock: Why Every Price Indicator Dies and the Halving Clock Doesn't](https://arxiv.org/abs/2607.26188v1)
-2026-07-28 · Josh Molnar
-> Every widely followed Bitcoin cycle indicator (Pi Cycle, MVRV, Mayer, Puell) called turns precisely for a decade, then degraded in one sequence: precise, then early, then silent. This is one structural phenomenon. Across the four halving epochs (2011-2026), the per-cycle maxima of five top-calling oscillators decline monotonically while minima end higher, so any threshold calibrated on past cycles...
-
-### [Forecasting Economically Significant Bitcoin Moves: A Multi-Scale TCN with Profit-Optimized Thresholds](https://arxiv.org/abs/2608.26174v1)
-2026-07-25 · Parsa Yousefnezhad, Gholamreza Mansourfar, Mohammadreza Feizi Derakhshi
-> Bitcoin's future fluctuations are a substantial concern for investments and risk management. Investors and financial institutions require accurate forecasts of these price movements to hedge and optimize portfolios. This study aims to answer the question of whether Bitcoin's price will rise beyond 5% within the next 7 days by utilizing on-chain, market, and sentiment data from February 2018 to Dec...
-
-### [Are cryptocurrencies real financial bubbles? Evidence from quantitative analyses](https://arxiv.org/abs/2607.21826v1)
-2026-07-23 · Marco Bianchetti, Camilla Ricci, Marco Scaringi
-> The growth of peer-to-peer exchanges and the blockchain technology has led to a proliferation of cryptocurrencies and to a massive increase in the number of investors who actually negotiate digital money. Cryptocurrencies trade at prices mainly driven by investor sentiment, becoming a potential source of financial bubbles and instabilities. In this work, we apply quantitative models to the study o...
-
-### [Predictive Extrema, Unprofitable Policies: An AI-Assisted Audit of Candle-Based Binance Spot Timing Models](https://arxiv.org/abs/2607.19453v1)
-2026-07-21 · Ayoub Jadouli
-> We audit whether candle-based machine-learning models can turn predictions of cryptocurrency extrema or short-horizon outcomes into positive Binance Spot paper policies after assumed costs. Numerical results come from scripted fixed-seed model runs and deterministic simulators; human-supervised AI agents supported the July 20 evidence-integrity revision through literature retrieval, separately tas...
-
-### [Detecting unusual trading patterns on cryptocurrency exchanges by means of complexity measures](https://arxiv.org/abs/2607.13916v1)
-2026-07-15 · Jakub Zwydak, Marcin Wątorek, Jarosław Kwapień, Stanisław Drożdż
-> Artificial transaction generation remains an important source of potential market manipulation on cryptocurrency exchanges, as it may distort reported liquidity and reduce market transparency. This study proposes a diagnostic framework for detecting unusual trading patterns based on complexity and statistical-structure measures derived from high-frequency trade-level data. The analysis considers l...
-
-### [Does Regulation Bite at Gateways? Evidence from MiCA and Stablecoins](https://arxiv.org/abs/2607.09514v1)
-2026-07-10 · Nicola Borri, Kirill Shakhnov
-> Gateways are trading venues where regulation can change the assets investors can trade. We study this margin using MiCA-EU's Markets in Crypto-Assets Regulation-which led several exchanges to delist USDT pairs for European Economic Area users, while USDC obtained MiCA authorization. First, aggregate market shares and trading volumes barely move. Second, comparing Regulated-facing exchanges with gl...
-
-### [The Quarter-Hour Effect: Periodic Algorithmic Trading and Return Predictability in Cryptocurrency Futures](https://arxiv.org/abs/2607.09426v2)
-2026-07-10 · Chan Kim, Peter Reinhard Hansen
-> Cryptocurrency markets exhibit periodic bursts in volatility and volume at one-minute, five-minute, and quarter-hour marks. Using trade data for six Binance perpetual contracts, we link these bursts to algorithmic participation: trade-size roundness declines sharply during them. The Autocorrelation Map, a clock-phase-resolved display, reveals serial dependence in order flow and returns at quarter-...
-
-### [Stablecoin Integration and Stress Transmission Through Crypto-Asset Service Providers: Evidence from Austria](https://arxiv.org/abs/2607.08524v2)
-2026-07-09 · Pietro Saggese, Michael Sigmund, Burkhard Raunig, Esther Segalla
-> Stablecoins are increasingly entangled with traditional finance, making their response to stress a financial stability concern. However, blockchain pseudonymity and the lack of geographic identifiers force existing work to rely on indirect proxies to infer and locate market participants. In this paper, we exploit a regulatory registry that directly identifies the on-chain addresses of every crypto...
-
-### [Settlement Manipulation in Prediction Markets](https://arxiv.org/abs/2606.31675v2)
-2026-06-30 · David Dai, Ruizhe Jia, Shihao Yu
-> Prediction markets increasingly list contracts settling on an asset price that holders can move by trading the underlying. We build a model showing that such contracts transfer wealth from prediction-market liquidity traders to manipulators and the prediction-market maker and harm price discovery in the underlying, even as it becomes more liquid. After the launch of Polymarket's five-minute Bitcoi...
-
-### [The Bounce Has No Direction: Sign, Magnitude, and the Microstructure of Equity Return Predictability](https://arxiv.org/abs/2606.29591v1)
-2026-06-28 · Victoria Portnaya
-> SPY's lag-1 return autocorrelation ($\hatρ(1)=-0.081$, $z=-7.4$) is among the most significant regularities in empirical equity finance, yet the standard variance-ratio (VR) test cannot determine whether it reflects directional reversal or magnitude shrinkage - phenomena with entirely different trading implications. We develop the Fourier-Residue Identity (FRI), which decomposes return autocorrela...
-
-### [CryptoGAT: Are Time Series Models Effective for Cryptocurrency Forecasting?](https://arxiv.org/abs/2606.27670v1)
-2026-06-26 · Yu Peng, Matloob Khushi, Josiah Poon
-> Cryptocurrency price prediction is a significant challenge in quantitative investment. In recent years, time series models have made significant progress in financial forecasting tasks, especially in the stock market. Despite the growing performance over the past few years, we question the validity of this line of research in cryptocurrency prediction. Specifically, time series models (e.g., LSTM,...
-
-### [Time-dependent weighted directed networks of cryptocurrency interaction from high-frequency returns](https://arxiv.org/abs/2606.25466v3)
-2026-06-24 · Shubhangam Shukla, Mahesh Peyyala, Abhijit Chakraborty
-> We investigate the evolving structure of interactions in cryptocurrency markets using a network-based framework constructed from high-frequency price data spanning 2020-2025. Directed and weighted networks are constructed from statistically significant Granger causal relationships between cryptocurrency log-returns, enabling us to quantify the flow of influence across assets. We find that normaliz...
-
-### [Do Prediction Markets Match Option Prices? Bitcoin Threshold Evidence from Binance and Polymarket](https://arxiv.org/abs/2606.19517v1)
-2026-06-17 · Victoria Portnaya
-> The digitization of financial markets has produced two classes of platforms that price, in principle, the same state - contingent payoffs: centralized crypto-option exchanges and blockchain-based prediction markets. This paper provides the first option-implied benchmark test of prediction-market pricing for cryptocurrency threshold contracts. For each hour in a matched sample, we compare the Polym...
-
-### [Beyond the Smile: A Hybrid Convolutional VAE for Crypto Volatility Surfaces](https://arxiv.org/abs/2606.16961v1)
-2026-06-15 · Sadanand Singh, Allam Reddy, Manan Chopra
-> We present a convolutional variational autoencoder for cryptocurrency implied-volatility surfaces, together with a deployable predictor that combines it with a quadratic smile re-fit through a deterministic per-tenor routing rule. Trained on 6,034 fully-filled hourly Binance Options surfaces of BTC and ETH spanning May-October 2023 and parameterised on a common $6 \times 7$ tenor-delta grid, the m...
-
-### [Crashing Together, Rallying Apart: Dynamic Conditional Tail Dependence in Cryptocurrency Markets](https://arxiv.org/abs/2606.16840v1)
-2026-06-15 · Rama Siva Sarwari Mallela, Manuele Leonelli
-> Cryptocurrency markets are prone to violent, synchronised drawdowns, challenging the claim that a basket of crypto-assets offers genuine internal diversification. Because standard covariance-based metrics fail to capture asymptotic tail dependence, they systematically understate systemic risk and overstate diversification benefits precisely when markets crash. This study maps the conditional depen...
-
-### [Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid](https://arxiv.org/abs/2606.15715v2)
-2026-06-14 · Davide Barone, Fabrizio Lillo
-> Whether a market should let large traders disclose their intentions before they trade is a first-order question in market design. Theory is divided: preannouncement can separate uninformed liquidity demand from informed order flow and attract liquidity provision, lowering execution costs, or it can invite front-running and predation. Direct evidence is scarce because credible preannouncement of la...
-
-### [Proof of Stake economy under centralized exchanges--a mean field model](https://arxiv.org/abs/2606.09003v3)
-2026-06-08 · Wenpin Tang
-> We consider the interaction between centralized trading and decentralized Proof of Stake (PoS) blockchain ecosystems. Motivated by the increasing dominance of centralized exchanges and the institutionalization of crypto markets, we study how trading activities on centralized exchanges affect staking behavior, token allocation, and decentralization within a PoS blockchain. We formulate a continuous...
-
-### [Dynamic Multi-Pair Trading Strategy in Cryptocurrency Markets with Deep Reinforcement Learning](https://arxiv.org/abs/2606.04574v3)
-2026-06-03 · Damian Lebiedź, Robert Ślepaczuk
-> This study aims to determine whether the application of Deep Reinforcement Learning (DRL) as a specialized execution overlay can enhance pair trading in highly volatile cryptocurrency markets. Although classical implementations of the strategy have proven successful in traditional equities, they frequently exhibit rigidity and suffer from severe divergence risks when applied to high-variance envir...
-
-### [Hybrid News Sentiment Engine: Real-Time Market Analysis via Adaptive Ensemble Learning on News-Price Pairs](https://arxiv.org/abs/2606.03457v1)
-2026-06-02 · Andreas Aigner
-> We present a hybrid news sentiment engine that continuously learns market sentiment from paired news headlines and concurrent asset-price snapshots without requiring any neural network training or GPU compute. The system uses a three-way ensemble combining (1) a financial-domain lexicon (FinBERT-style keyword scoring), (2) an adaptive statistical TF-IDF cluster learner that organizes headlines int...
 
 Back to [[Feed]]

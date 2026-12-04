@@ -1,26 +1,85 @@
 {
- "updated": "2026-12-04T00:45:32+00:00",
- "CoinDesk": {
-  "ok": true,
-  "items": 25
- },
- "Cointelegraph": {
-  "ok": true,
-  "items": 30
- },
- "Decrypt": {
-  "ok": true,
-  "items": 37
- },
- "Bitcoin Magazine": {
-  "ok": true,
-  "items": 10
- },
- "arXiv": {
-  "ok": false,
-  "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=(abs:bitcoin+OR+abs:cryptocurrency+OR+abs:crypto)+AND+(cat:q-fin.TR+OR+cat:q-fin.ST+OR+cat:q-fin.PM+OR+cat:q-fi"
- },
- "CoinGecko": {
-  "ok": true
+ "updated": "2026-12-04T02:35:12+00:00",
+ "sources": {
+  "_feeds": {
+   "tried": "2026-12-04T02:35:12+00:00"
+  },
+  "CoinDesk": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 25
+  },
+  "Cointelegraph": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 30
+  },
+  "Decrypt": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 37
+  },
+  "Bitcoin Magazine": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 10
+  },
+  "CNBC Markets": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 30
+  },
+  "CNBC Economy": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 30
+  },
+  "Federal Reserve": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 20
+  },
+  "Fed speeches": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 15
+  },
+  "SEC": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 25
+  },
+  "SEC EDGAR filings": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": false,
+   "error": "off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)"
+  },
+  "FRED economy numbers": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 7
+  },
+  "arXiv papers": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 49
+  },
+  "CoinGecko": {
+   "tried": "2026-12-04T02:35:12+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:35:12+00:00",
+   "items": 1
+  }
  }
 }
