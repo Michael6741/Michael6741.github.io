@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-04 19:34 UTC
+updated: 2026-12-04 20:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.88 trillion (-3.3% in 24 hours)
-- [[BTC]] dominance: 55.2% · [[ETH]] dominance: 10.3%
+- Total crypto market cap: $1.77 trillion (-7.8% in 24 hours)
+- [[BTC]] dominance: 54.1% · [[ETH]] dominance: 10.4%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-04 · SEC: [SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications](https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications)
@@ -47,7 +47,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 71 | 0 |
+| [[BTC]] | 75 | 0 |
 | [[ETH]] | 3 | 0 |
 | [[ZEC]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -56,7 +56,7 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Bear market]] | 19 | 1 |
+| [[Bear market]] | 21 | 1 |
 | [[Regulatory risk]] | 9 | 0 |
 | [[Federal Reserve]] | 5 | 3 |
 | [[Exchange risk]] | 5 | 0 |
@@ -67,13 +67,14 @@ None yet.
 | [[Bull market]] | 3 | 0 |
 | [[Earnings]] | 2 | 0 |
 | [[Market sentiment]] | 2 | 0 |
+| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 2 | 0 |
 | [[On-chain data]] | 2 | 0 |
-| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 1 | 0 |
 | [[Warren Buffett]] | 1 | 0 |
 | [[Smart contract risk]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
 | [[Nasdaq-100]] | 1 | 1 |
 | [[Treasury bonds]] | 1 | 0 |
+| [[Liquidation]] | 1 | 0 |
 
 ## Daily news notes
 - [[News 2026-12-04]]
@@ -99,17 +100,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-04 19:34 | 10 |
-| CNBC Economy | ok | 2026-12-04 19:34 | 30 |
-| CNBC Markets | ok | 2026-12-04 19:34 | 30 |
-| CoinDesk | ok | 2026-12-04 19:34 | 25 |
-| CoinGecko | ok | 2026-12-04 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-04 19:34 | 30 |
-| Decrypt | ok | 2026-12-04 19:34 | 37 |
+| Bitcoin Magazine | ok | 2026-12-04 20:34 | 10 |
+| CNBC Economy | ok | 2026-12-04 20:34 | 30 |
+| CNBC Markets | ok | 2026-12-04 20:34 | 30 |
+| CoinDesk | ok | 2026-12-04 20:34 | 25 |
+| CoinGecko | ok | 2026-12-04 20:34 | 1 |
+| Cointelegraph | ok | 2026-12-04 20:34 | 30 |
+| Decrypt | ok | 2026-12-04 20:34 | 37 |
 | FRED economy numbers | failed | 2026-12-04 02:35 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-04 19:34 | 15 |
-| Federal Reserve | ok | 2026-12-04 19:34 | 20 |
-| SEC | ok | 2026-12-04 19:34 | 25 |
+| Fed speeches | ok | 2026-12-04 20:34 | 15 |
+| Federal Reserve | ok | 2026-12-04 20:34 | 20 |
+| SEC | ok | 2026-12-04 20:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-04 14:33 | 0 |
 
