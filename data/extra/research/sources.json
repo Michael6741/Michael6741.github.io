@@ -1,0 +1,252 @@
+{
+ "french_ff3_daily": {
+  "rows": 26338,
+  "first": "1926-07-01",
+  "last": "2026-09-30"
+ },
+ "french_ff5_daily": {
+  "rows": 15918,
+  "first": "1963-07-01",
+  "last": "2026-09-30"
+ },
+ "french_mom_daily": {
+  "rows": 26237,
+  "first": "1926-11-03",
+  "last": "2026-09-30"
+ },
+ "french_mom10_daily": {
+  "rows": 26237,
+  "first": "1926-11-03",
+  "last": "2026-09-30"
+ },
+ "french_op_daily": {
+  "rows": 15918,
+  "first": "1963-07-01",
+  "last": "2026-09-30"
+ },
+ "french_size_daily": {
+  "rows": 26338,
+  "first": "1926-07-01",
+  "last": "2026-09-30"
+ },
+ "french_ind10_daily": {
+  "rows": 26338,
+  "first": "1926-07-01",
+  "last": "2026-09-30"
+ },
+ "shiller_monthly": {
+  "rows": 1871,
+  "first": "1871-01-01",
+  "last": "2026-11-01"
+ },
+ "fred_UNRATE": {
+  "rows": 945,
+  "first": "1948-01-01",
+  "last": "2026-10-01"
+ },
+ "fred_ICSA": {
+  "rows": 3126,
+  "first": "1967-01-07",
+  "last": "2026-11-28"
+ },
+ "fred_T10Y3M": {
+  "rows": 11232,
+  "first": "1982-01-04",
+  "last": "2026-12-03"
+ },
+ "fred_T10Y2Y": {
+  "rows": 12623,
+  "first": "1976-06-01",
+  "last": "2026-12-03"
+ },
+ "fred_BAA10Y": {
+  "rows": 10229,
+  "first": "1986-01-02",
+  "last": "2026-12-02"
+ },
+ "fred_BAA": {
+  "rows": 1295,
+  "first": "1919-01-01",
+  "last": "2026-11-01"
+ },
+ "fred_AAA": {
+  "rows": 1295,
+  "first": "1919-01-01",
+  "last": "2026-11-01"
+ },
+ "fred_VIXCLS": {
+  "rows": 9330,
+  "first": "1990-01-02",
+  "last": "2026-12-02"
+ },
+ "fred_NFCI": {
+  "rows": 2917,
+  "first": "1971-01-08",
+  "last": "2026-11-27"
+ },
+ "fred_WALCL": {
+  "rows": 1251,
+  "first": "2002-12-18",
+  "last": "2026-12-02"
+ },
+ "fred_M2SL": {
+  "rows": 814,
+  "first": "1959-01-01",
+  "last": "2026-10-01"
+ },
+ "fred_DTB3": {
+  "rows": 18220,
+  "first": "1954-01-04",
+  "last": "2026-12-02"
+ },
+ "fred_DGS10": {
+  "rows": 16214,
+  "first": "1962-01-02",
+  "last": "2026-12-02"
+ },
+ "fred_INDPRO": {
+  "rows": 1294,
+  "first": "1919-01-01",
+  "last": "2026-10-01"
+ },
+ "fred_SAHMREALTIME": {
+  "rows": 802,
+  "first": "1959-12-01",
+  "last": "2026-10-01"
+ },
+ "fred_USREC": {
+  "rows": 2064,
+  "first": "1854-12-01",
+  "last": "2026-11-01"
+ },
+ "fred_CPIAUCSL": {
+  "rows": 957,
+  "first": "1947-01-01",
+  "last": "2026-10-01"
+ },
+ "fred_PERMIT": {
+  "rows": 802,
+  "first": "1960-01-01",
+  "last": "2026-10-01"
+ },
+ "yahoo_^GSPC": {
+  "rows": 24849,
+  "first": "1927-12-30",
+  "last": "2026-12-03"
+ },
+ "yahoo_^NDX": {
+  "rows": 10374,
+  "first": "1985-10-01",
+  "last": "2026-12-03"
+ },
+ "yahoo_^VIX": {
+  "rows": 9302,
+  "first": "1990-01-02",
+  "last": "2026-12-03"
+ },
+ "yahoo_^VIX3M": {
+  "rows": 5129,
+  "first": "2006-07-17",
+  "last": "2026-12-03"
+ },
+ "yahoo_SPY": {
+  "rows": 8520,
+  "first": "1993-01-29",
+  "last": "2026-12-03"
+ },
+ "yahoo_QQQ": {
+  "rows": 6978,
+  "first": "1999-03-10",
+  "last": "2026-12-03"
+ },
+ "yahoo_SSO": {
+  "rows": 5146,
+  "first": "2006-06-21",
+  "last": "2026-12-03"
+ },
+ "yahoo_UPRO": {
+  "rows": 4388,
+  "first": "2009-06-25",
+  "last": "2026-12-03"
+ },
+ "yahoo_QLD": {
+  "rows": 5146,
+  "first": "2006-06-21",
+  "last": "2026-12-03"
+ },
+ "yahoo_TQQQ": {
+  "rows": 4229,
+  "first": "2010-02-11",
+  "last": "2026-12-03"
+ },
+ "yahoo_RSP": {
+  "rows": 5937,
+  "first": "2003-05-01",
+  "last": "2026-12-03"
+ },
+ "yahoo_MTUM": {
+  "rows": 3429,
+  "first": "2013-04-18",
+  "last": "2026-12-03"
+ },
+ "yahoo_QUAL": {
+  "rows": 3366,
+  "first": "2013-07-18",
+  "last": "2026-12-03"
+ },
+ "yahoo_USMV": {
+  "rows": 3802,
+  "first": "2011-10-20",
+  "last": "2026-12-03"
+ },
+ "yahoo_VLUE": {
+  "rows": 3429,
+  "first": "2013-04-18",
+  "last": "2026-12-03"
+ },
+ "yahoo_SPLV": {
+  "rows": 3919,
+  "first": "2011-05-05",
+  "last": "2026-12-03"
+ },
+ "yahoo_SPHB": {
+  "rows": 3919,
+  "first": "2011-05-05",
+  "last": "2026-12-03"
+ },
+ "yahoo_BIL": {
+  "rows": 4911,
+  "first": "2007-05-30",
+  "last": "2026-12-03"
+ },
+ "yahoo_TLT": {
+  "rows": 6127,
+  "first": "2002-07-30",
+  "last": "2026-12-03"
+ },
+ "yahoo_GLD": {
+  "rows": 5545,
+  "first": "2004-11-18",
+  "last": "2026-12-03"
+ },
+ "yahoo_BTC-USD": {
+  "rows": 4461,
+  "first": "2014-09-17",
+  "last": "2026-12-04"
+ },
+ "yahoo_ETH-USD": {
+  "rows": 3312,
+  "first": "2017-11-09",
+  "last": "2026-12-04"
+ },
+ "yahoo_IBIT": {
+  "rows": 727,
+  "first": "2024-01-11",
+  "last": "2026-12-03"
+ },
+ "stablecoins": {
+  "rows": 3293,
+  "first": "2017-11-29",
+  "last": "2026-12-04"
+ }
+}
