@@ -36,7 +36,7 @@ iframe{flex:1;border:0;width:100%;background:var(--bg)}
     <button data-src="/_app/vault.html">Vault</button>
     <button data-src="/_app/control.html">Bot control</button>
   </nav>
-  <span class="st"><span class="dot" id="dot"></span><span id="st">Starting…</span><button id="upd" title="Get the bots' latest output from GitHub now">Update</button></span>
+  <span class="st"><span class="dot" id="dot"></span><span id="st">Starting…</span><button id="upd" title="Get the bots' latest output (and any app changes) from GitHub now">Update</button><button id="edit" title="Change this app in plain words with Claude Code">Edit app</button></span>
 </div>
 <iframe id="view" title="Page"></iframe>
 <script>
@@ -50,7 +50,7 @@ let start = '/index.html'; try { start = localStorage.getItem('tt-tab') || start
 go(start);
 
 function ago(t) { const m = Math.round((Date.now() / 1000 - t) / 60); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.round(m / 60) + ' h ago'; }
-let lastSha = null;
+let lastSha = null, started = null, fails = 0;
 async function status() {
   try {
     const s = await (await fetch('/_app/api/status')).json();
@@ -58,16 +58,28 @@ async function status() {
     if (s.pull_error) { dot.className = 'dot bad'; st.textContent = 'Update failed: ' + s.pull_error; st.title = s.pull_error; }
     else if (s.pulling) { dot.className = 'dot warn'; st.textContent = 'Updating…'; }
     else if (s.pulled_at) { dot.className = 'dot'; st.textContent = 'Synced with GitHub ' + ago(s.pulled_at); st.title = s.commit ? s.commit.subject : ''; }
-    // New bot output arrived: reload the page being shown so it isn't stale.
     const sha = s.commit && s.commit.sha;
-    if (lastSha && sha && sha !== lastSha) { try { view.contentWindow.location.reload(); } catch (e) {} }
-    lastSha = sha || lastSha;
-  } catch (e) { document.getElementById('dot').className = 'dot bad'; document.getElementById('st').textContent = 'App stopped. Close this window and open it again.'; }
+    // New bot output or a published app edit arrived, or the app restarted into new code: reload so nothing is stale.
+    if ((lastSha && sha && sha !== lastSha) || (started && s.started_at !== started)) { location.reload(); return; }
+    lastSha = sha || lastSha; started = s.started_at;
+  } catch (e) {
+    // Briefly expected while the app restarts into updated code; retry quickly.
+    fails = (fails || 0) + 1;
+    document.getElementById('dot').className = 'dot ' + (fails > 6 ? 'bad' : 'warn');
+    document.getElementById('st').textContent = fails > 6 ? 'App stopped. If you just changed the app, double-click "Edit Twin Trend" and ask Claude to undo it. Otherwise close this window and open it again.' : 'Reconnecting…';
+    if (fails <= 6) setTimeout(status, 3000);
+    return;
+  }
+  fails = 0;
 }
 document.getElementById('upd').onclick = async () => {
   document.getElementById('st').textContent = 'Updating…';
   await fetch('/_app/api/pull', {method: 'POST', headers: {'X-App': '1'}});
   status();
+};
+document.getElementById('edit').onclick = async () => {
+  const r = await (await fetch('/_app/api/edit', {method: 'POST', headers: {'X-App': '1'}})).json();
+  document.getElementById('st').textContent = r.ok ? 'Claude Code is opening in a new window. Tell it what to change.' : r.msg;
 };
 status(); setInterval(status, 20000);
 </script>

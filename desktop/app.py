@@ -22,7 +22,7 @@ import webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-PORT = 8765
+PORT = int(os.environ.get("TT_PORT", "8765"))   # a test copy can use another port
 HERE = Path(__file__).resolve().parent          # <copy>/desktop
 SITE = HERE.parent                               # <copy>, the repo root that gets served
 UI = HERE / "ui"
@@ -35,7 +35,8 @@ NO_WINDOW = 0x08000000 if os.name == "nt" else 0     # keep console windows from
 DATA = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "TwinTrendDesktop"
 LOG = DATA / "app.log"
 
-state = {"pulled_at": None, "pull_error": None, "commit": None, "pulling": False}
+state = {"pulled_at": None, "pull_error": None, "commit": None, "pulling": False,
+         "started_at": time.time(), "restart": False}
 lock = threading.Lock()
 
 
@@ -84,6 +85,11 @@ def read_commit():
     return {"sha": sha[:7], "subject": subject, "time": when}
 
 
+def code_stamp():
+    """Fingerprint of the app's own Python code, to know when an update needs a restart."""
+    return tuple((p.name, p.stat().st_mtime_ns, p.stat().st_size) for p in sorted(HERE.glob("*.py")))
+
+
 def pull():
     """Make the copy match GitHub exactly. It's a read-only mirror, so a hard reset is safe."""
     if not GIT:
@@ -97,6 +103,7 @@ def pull():
     if not lock.acquire(blocking=False):
         return
     state["pulling"] = True
+    before = code_stamp()
     try:
         ok, branch, _ = run([GIT, "rev-parse", "--abbrev-ref", "HEAD"], timeout=20)
         branch = branch if ok and branch and branch != "HEAD" else "main"
@@ -110,6 +117,8 @@ def pull():
         if ok:
             state["pulled_at"] = time.time()
             state["pull_error"] = None
+            if code_stamp() != before:
+                state["restart"] = True   # app.py changed (an edit was published): restart into the new code
         else:
             state["pull_error"] = (err.splitlines() or ["update failed"])[-1]
             log("pull failed: " + err)
@@ -207,6 +216,19 @@ def open_outside(target):
         webbrowser.open(target)
 
 
+def open_editor():
+    """Open Claude Code in a PowerShell window, in Mikey's own clone, to change the app in plain words."""
+    script = HERE / "edit-app.ps1"
+    if os.name != "nt":
+        return False, "Editing opens a PowerShell window, so it only works on Windows."
+    try:
+        subprocess.Popen(["powershell", "-NoExit", "-ExecutionPolicy", "Bypass", "-File", str(script)],
+                         creationflags=0x00000010)  # CREATE_NEW_CONSOLE: its own window
+        return True, "Opening Claude Code in a new window…"
+    except OSError as e:
+        return False, str(e)
+
+
 # ---------- web server ----------
 
 INJECT = b"""<script>/* Twin Trend Desktop: links to other websites open in the normal browser */
@@ -281,7 +303,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json({
                 "copy": str(SITE), "commit": state["commit"], "pulled_at": state["pulled_at"],
                 "pull_error": state["pull_error"], "pulling": state["pulling"], "every": PULL_EVERY,
-                "has_git": bool(GIT), "has_gh": bool(GH), "web": WEB,
+                "has_git": bool(GIT), "has_gh": bool(GH), "web": WEB, "started_at": state["started_at"],
             })
         if name == "runs":
             return self.send_json(recent_runs())
@@ -310,6 +332,9 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_error(400)
             ok, msg = dispatch(key)
             log(f"run {key}: {msg}")
+            return self.send_json({"ok": ok, "msg": msg})
+        if name == "edit":
+            ok, msg = open_editor()
             return self.send_json({"ok": ok, "msg": msg})
         if name == "open":
             url = str(body.get("url", ""))
@@ -355,32 +380,54 @@ def already_running():
         return False
 
 
+def start_server(tries=1):
+    for i in range(tries):
+        try:
+            return ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
+        except OSError as e:
+            if i == tries - 1:
+                log(f"can't start on port {PORT}: {e}")
+                return None
+            time.sleep(1)
+
+
 def main():
     url = f"http://127.0.0.1:{PORT}/"
-    if already_running():  # second double-click: just open another window
+    reattach = "--reattach" in sys.argv   # restarted after an update: the window is already open
+    if not reattach and already_running():  # second double-click: just open another window
         open_window(url)
         return
-    try:
-        server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    except OSError as e:
-        log(f"can't start on port {PORT}: {e}")
+    server = start_server(tries=15 if reattach else 1)
+    if not server:
         return
     state["commit"] = read_commit()
-    threading.Thread(target=puller, daemon=True).start()
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    log("started")
-    win = open_window(url)
-    if "--serve" in sys.argv or win is None:
-        while True:
-            time.sleep(3600)
-    # Edge with its own profile stays one process until its last window closes; quit with it.
-    win.wait()
-    time.sleep(2)
-    # A new window opened meanwhile (second double-click) keeps the app alive.
-    while any_window_open():
-        time.sleep(5)
-    server.shutdown()
-    log("closed")
+    # Fresh start: update right away (the page reloads when it lands). After a restart it's already fresh.
+    threading.Thread(target=lambda: (time.sleep(PULL_EVERY if reattach else 0), puller()), daemon=True).start()
+    log("restarted after an update" if reattach else "started")
+    win = None if reattach else open_window(url)
+    forever = "--serve" in sys.argv or (win is None and not reattach)
+    checked = time.time()
+    while True:
+        time.sleep(3)
+        if state["restart"]:
+            # The app's own code changed: hand over to a fresh copy of it. The open window reconnects.
+            server.shutdown()
+            server.server_close()
+            subprocess.Popen([sys.executable, str(HERE / "app.py"), "--reattach"], cwd=str(SITE), creationflags=NO_WINDOW)
+            log("restarting into updated code")
+            return
+        if forever:
+            continue
+        if win is not None and win.poll() is None:
+            continue
+        # Edge window gone (or we reattached to one): quit once no app window is left.
+        if time.time() - checked > 10:
+            checked = time.time()
+            if not any_window_open():
+                server.shutdown()
+                log("closed")
+                return
 
 
 def any_window_open():
