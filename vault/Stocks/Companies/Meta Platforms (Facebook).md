@@ -2,9 +2,9 @@
 type: "company"
 ticker: "META"
 sector: "Communication services"
-cagr: 0.2129
+cagr: 0.2127
 worst_drop: -0.767
-beta: 1.28
+beta: 1.27
 tags: [stocks, company]
 ---
 # Meta Platforms (Facebook)
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Facebook, Instagram, WhatsApp and a big bet on virtual reality. Listed in May 2012, fell about three quarters in 2022, then roughly tripled in 2023 after a cost-cutting 'year of efficiency'.
 
-## Measured (2012 to 2026-12-03, dividends reinvested)
-- $10,000 became $165,713: +21.3% a year vs +14.7% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.68 vs 0.90 · [[Volatility]] 40% · [[Beta]] 1.28 · [[Correlation]] with the market 0.53
+## Measured (2012 to 2026-12-04, dividends reinvested)
+- $10,000 became $165,235: +21.3% a year vs +14.5% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.68 vs 0.90 · [[Volatility]] 40% · [[Beta]] 1.27 · [[Correlation]] with the market 0.53
 - Worst drop -77% (Sep 7, 2021 to Nov 3, 2022), back to the old high on Jan 19, 2024
 - Best year [[Stocks in 2023|2023]] +194% · worst year [[Stocks in 2022|2022]] -64%
 - Up in 11 of 15 calendar years; beat the S&P 500 in 8

@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Mean reversion"
 champion: "no"
 setting: "n=10,lb=10"
-paper_value: 10000.0
-sharpe_since_2008: 0.1687
-updated: "2026-12-03T23:32+00:00"
+paper_value: 9950.85
+sharpe_since_2008: 0.1677
+updated: "2026-12-04T22:35+00:00"
 tags: ['agent', 'stocks', 'mean-reversion']
 ---
 # Dip buyer (stock agent)
 
 **Rule:** Each week buys S&P 500 stocks in an uptrend that fell the most over the last 1-2 weeks.
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-04 close)
 - Settings in use: `n=10,lb=10` (picked from 4 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,000.00 from $10,000 since 2026-12-03 (+0.0%)
-- Last 12 months: +2.8%, worst drop -31%
+- Paper account: $9,950.85 from $10,000 since 2026-12-03 (-0.5%)
+- Last 12 months: +2.1%, worst drop -31%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

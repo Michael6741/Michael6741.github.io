@@ -3,18 +3,18 @@ type: "stock-agent"
 family: "Rotation"
 champion: "no"
 setting: "lb=126"
-paper_value: 10000.0
-sharpe_since_2008: 0.449
-updated: "2026-12-03T23:32+00:00"
+paper_value: 10036.75
+sharpe_since_2008: 0.4503
+updated: "2026-12-04T22:35+00:00"
 tags: ['agent', 'stocks', 'rotation']
 ---
 # Dual momentum (stock agent)
 
 **Rule:** US stocks or international stocks, whichever is stronger, or bonds when neither beats T-bills.
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-04 close)
 - Settings in use: `lb=126` (picked from 3 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,000.00 from $10,000 since 2026-12-03 (+0.0%)
+- Paper account: $10,036.75 from $10,000 since 2026-12-03 (+0.4%)
 - Last 12 months: +5.7%, worst drop -11%
 - Quarters as champion since 2011: 0
 
@@ -22,7 +22,7 @@ tags: ['agent', 'stocks', 'rotation']
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
 | 2008 | +5.7% | 0.45 | -34% |
-| 2011 | +6.7% | 0.51 | -34% |
+| 2011 | +6.7% | 0.52 | -34% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker.
@@ -34,7 +34,7 @@ Did not pass: Sharpe not high enough, lost most single years, fails with triple 
 - 2009-10-01: `lb=126` (Sharpe 0.88 on the history before)
 
 ## By year
-[[Stocks in 2008\|2008]] -1% · [[Stocks in 2009\|2009]] +5% · [[Stocks in 2010\|2010]] -2% · [[Stocks in 2011\|2011]] -1% · [[Stocks in 2012\|2012]] +16% · [[Stocks in 2013\|2013]] +18% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -10% · [[Stocks in 2016\|2016]] +11% · [[Stocks in 2017\|2017]] +18% · [[Stocks in 2018\|2018]] -7% · [[Stocks in 2019\|2019]] +15% · [[Stocks in 2020\|2020]] -8% · [[Stocks in 2021\|2021]] +26% · [[Stocks in 2022\|2022]] -23% · [[Stocks in 2023\|2023]] +15% · [[Stocks in 2024\|2024]] +25% · [[Stocks in 2025\|2025]] +10% · [[Stocks in 2026\|2026]] +5%
+[[Stocks in 2008\|2008]] -1% · [[Stocks in 2009\|2009]] +5% · [[Stocks in 2010\|2010]] -2% · [[Stocks in 2011\|2011]] -1% · [[Stocks in 2012\|2012]] +16% · [[Stocks in 2013\|2013]] +18% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -10% · [[Stocks in 2016\|2016]] +11% · [[Stocks in 2017\|2017]] +18% · [[Stocks in 2018\|2018]] -7% · [[Stocks in 2019\|2019]] +15% · [[Stocks in 2020\|2020]] -8% · [[Stocks in 2021\|2021]] +26% · [[Stocks in 2022\|2022]] -23% · [[Stocks in 2023\|2023]] +15% · [[Stocks in 2024\|2024]] +25% · [[Stocks in 2025\|2025]] +10% · [[Stocks in 2026\|2026]] +6%
 
 [[Stock brain]] · [[Stock leaderboard]]
 

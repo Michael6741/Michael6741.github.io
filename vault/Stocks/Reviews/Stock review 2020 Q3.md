@@ -14,7 +14,9 @@ Run on 2020-07-01 with only the data before that day. No change: [[All-weather m
 | [[All-weather mix (stock agent)\|All-weather mix]] | 1.14 | 0% | -10% | 1.11 | 1.13 | 1.06 | champion |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | 0.84 | 55% | -34% | 0.84 | 0.84 | 0.84 | Sharpe not high enough, fails with triple costs, fails one day late, other settings weaker |
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.76 | 45% | -18% | 0.65 | 0.73 | 0.80 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.72 | 55% | -34% | 0.71 | 0.69 | 0.79 | Sharpe not high enough, fails with triple costs, fails one day late, other settings weaker |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.71 | 27% | -16% | 0.60 | 0.70 | 0.88 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.70 | 45% | -47% | 0.69 | 0.67 | 0.76 | Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | 0.66 | 27% | -21% | 0.63 | 0.63 | 0.66 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | 0.62 | 45% | -23% | 0.59 | 0.62 | 0.69 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | 0.62 | 45% | -32% | 0.57 | 0.81 | 0.71 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |

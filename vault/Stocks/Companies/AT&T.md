@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Phone and internet company. Expensive media deals (DirecTV 2015, Time Warner 2018) were later undone at large losses.
 
-## Measured (2005 to 2026-12-03, dividends reinvested)
-- $10,000 became $54,586: +8.1% a year vs +10.6% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-04, dividends reinvested)
+- $10,000 became $54,610: +8.1% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.45 vs 0.63 · [[Volatility]] 23% · [[Beta]] 0.66 · [[Correlation]] with the market 0.55
 - Worst drop -44% (Dec 28, 2007 to Mar 9, 2009), back to the old high on Mar 2, 2012
 - Best year 2006 +56% · worst year [[Stocks in 2008|2008]] -27%

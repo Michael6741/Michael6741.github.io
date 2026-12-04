@@ -14,7 +14,9 @@ Run on 2023-07-03 with only the data before that day. No change: [[S&P 500 buy a
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | 0.91 | 36% | -31% | 0.88 | 1.06 | 1.01 | lost most single years |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | 0.77 | 0% | -34% | 0.77 | 0.77 | 0.77 | champion |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | 0.67 | 9% | -27% | 0.64 | 0.67 | 0.76 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.67 | 18% | -34% | 0.65 | 0.64 | 0.74 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | 0.66 | 18% | -23% | 0.50 | 0.79 | 0.72 | Sharpe not high enough, lost most single years, fails with triple costs, other settings weaker |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.63 | 0% | -47% | 0.62 | 0.61 | 0.71 | Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.61 | 18% | -16% | 0.49 | 0.64 | 0.73 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.59 | 27% | -23% | 0.48 | 0.61 | 0.61 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | 0.58 | 18% | -25% | 0.55 | 0.63 | 0.65 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |

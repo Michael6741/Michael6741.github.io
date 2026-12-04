@@ -15,7 +15,7 @@ reviews run, each one seeing only the past. Here is every version of the bar tha
 | 10-year window, drop vs champion, most years | +5.1% | 0.73 | -24% | 2 | Stock Twin Trend |
 | 10-year window, drop vs S&P 500, most years (in use) | +8.1% | 0.76 | -24% | 2 | S&P 500 buy and hold |
 | All history, drop vs S&P 500, most years | +4.1% | 0.64 | -24% | 1 | All-weather mix |
-| *Just holding the S&P 500* | +13.8% | 0.84 | -34% | 0 | |
+| *Just holding the S&P 500* | +13.6% | 0.83 | -34% | 0 | |
 
 **What it means.** Every version lost to simply holding the S&P 500, on return and on return per unit of risk.
 The reviews in early 2011 judged agents on a window that contained the 2008 crash, so defensive mixes looked

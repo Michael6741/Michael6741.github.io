@@ -14,16 +14,21 @@ tags: ['stocks', 'year']
 | [[Sector rotation (stock agent)\|Sector rotation]] | -11.0% |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | -11.2% |
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | -13.7% |
+| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | -14.3% |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | -14.6% |
+| [[Two of three alarms (stock agent)\|Two of three alarms]] | -14.8% |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | -17.1% |
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | -17.4% |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | -18.2% |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | -18.6% |
 | [[All-weather mix (stock agent)\|All-weather mix]] | -18.9% |
 | [[Steady momentum (stock agent)\|Steady momentum]] | -19.1% |
+| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | -19.6% |
 | [[Dip buyer (stock agent)\|Dip buyer]] | -20.1% |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | -21.4% |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | -22.1% |
 | [[Dual momentum (stock agent)\|Dual momentum]] | -23.3% |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | -29.1% |
 
 ← [[Stocks in 2021]] · [[Stocks in 2023]] → · [[Stock years]]
 

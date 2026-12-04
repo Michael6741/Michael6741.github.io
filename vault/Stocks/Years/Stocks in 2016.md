@@ -11,9 +11,14 @@ tags: ['stocks', 'year']
 
 | Agent (self-tuned) | Return |
 |---|---|
+| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | +25.8% |
 | [[Dip buyer (stock agent)\|Dip buyer]] | +25.5% |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | +14.1% |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +12.0% |
+| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | +12.0% |
+| [[Two of three alarms (stock agent)\|Two of three alarms]] | +12.0% |
 | [[Dual momentum (stock agent)\|Dual momentum]] | +10.5% |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | +10.0% |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +9.6% |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | +7.9% |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | +7.1% |

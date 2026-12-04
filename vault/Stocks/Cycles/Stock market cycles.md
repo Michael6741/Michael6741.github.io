@@ -14,6 +14,6 @@ Every [[Bull market|bull]] and [[Bear market|bear]] market in the S&P 500 since 
 | [[S&P 500 bear market 2020]] | 2020-02-19 | 2020-03-23 | 33 | -34% |
 | [[S&P 500 bull market 2020-2022]] | 2020-03-23 | 2022-01-03 | 651 | +120% |
 | [[S&P 500 bear market 2022]] | 2022-01-03 | 2022-10-12 | 282 | -24% |
-| [[S&P 500 bull market since 2022]] | 2022-10-12 | now | 1513 | +118% |
+| [[S&P 500 bull market since 2022]] | 2022-10-12 | now | 1514 | +115% |
 
 Findings: [[Stock findings - Drops and recoveries]] · [[Stock findings - Above and below the 200-day average]] · [[Stock market web]]

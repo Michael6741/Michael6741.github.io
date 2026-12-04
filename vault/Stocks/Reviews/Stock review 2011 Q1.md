@@ -15,8 +15,10 @@ Run on 2011-01-03 with only the data before that day. **Changed:** [[S&P 500 buy
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | 0.63 | 67% | -13% | 0.61 | 0.71 | 0.56 | **passes** |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.60 | 33% | -11% | 0.54 | 0.68 | 0.55 | lost most single years |
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.57 | 67% | -10% | 0.48 | 0.62 | 0.40 | **passes** |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.54 | 33% | -20% | 0.48 | 0.46 | 0.74 | lost most single years |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | 0.54 | 33% | -14% | 0.50 | 0.65 | 0.55 | lost most single years |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | 0.54 | 67% | -20% | 0.48 | 0.59 | 0.19 | **passes** |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.53 | 33% | -29% | 0.49 | 0.44 | 0.71 | lost most single years |
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | 0.51 | 33% | -19% | 0.46 | 0.50 | 0.61 | lost most single years |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | 0.44 | 33% | -13% | 0.30 | 0.40 | 0.42 | lost most single years |
 | [[Steady momentum (stock agent)\|Steady momentum]] | 0.38 | 67% | -19% | 0.30 | 0.45 | 0.24 | **passes** |

@@ -13,7 +13,12 @@ tags: ['stocks', 'year']
 |---|---|
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | +43.9% |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | +33.7% |
+| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | +32.2% |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | +27.2% |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +26.2% |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | +20.0% |
+| [[Two of three alarms (stock agent)\|Two of three alarms]] | +18.4% |
+| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | +17.7% |
 | [[Dual momentum (stock agent)\|Dual momentum]] | +15.2% |
 | [[Sector rotation (stock agent)\|Sector rotation]] | +10.2% |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | +8.0% |
@@ -23,7 +28,7 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | -2.0% |
 | [[All-weather mix (stock agent)\|All-weather mix]] | -3.1% |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | -3.2% |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | -3.9% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | -3.3% |
 
 ← [[Stocks in 2022]] · [[Stocks in 2024]] → · [[Stock years]]
 

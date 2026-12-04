@@ -13,8 +13,10 @@ Run on 2014-01-02 with only the data before that day. No change: [[All-weather m
 |---|---|---|---|---|---|---|---|
 | [[All-weather mix (stock agent)\|All-weather mix]] | 0.99 | 0% | -9% | 0.97 | 0.99 | 1.10 | champion |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.96 | 33% | -11% | 0.88 | 0.98 | 0.80 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.92 | 50% | -16% | 0.84 | 0.92 | 0.66 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.93 | 50% | -16% | 0.84 | 0.93 | 0.66 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | 0.83 | 50% | -20% | 0.81 | 0.84 | 0.69 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.79 | 50% | -20% | 0.76 | 0.75 | 0.83 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.78 | 50% | -29% | 0.75 | 0.74 | 0.80 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | 0.72 | 33% | -17% | 0.69 | 0.73 | 0.68 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Steady momentum (stock agent)\|Steady momentum]] | 0.68 | 33% | -19% | 0.57 | 0.71 | 0.42 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | 0.64 | 33% | -25% | 0.55 | 0.65 | 0.39 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |

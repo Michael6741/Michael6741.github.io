@@ -11,8 +11,13 @@ tags: ['stocks', 'year']
 
 | Agent (self-tuned) | Return |
 |---|---|
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | +44.5% |
+| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | +32.7% |
 | [[Steady momentum (stock agent)\|Steady momentum]] | +32.4% |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +30.1% |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | +28.7% |
+| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | +28.7% |
+| [[Two of three alarms (stock agent)\|Two of three alarms]] | +28.7% |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +28.7% |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | +28.7% |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | +28.3% |
@@ -22,7 +27,7 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | +25.4% |
 | [[Sector rotation (stock agent)\|Sector rotation]] | +20.6% |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | +20.6% |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +20.0% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +20.1% |
 | [[All-weather mix (stock agent)\|All-weather mix]] | +2.1% |
 
 ← [[Stocks in 2020]] · [[Stocks in 2022]] → · [[Stock years]]

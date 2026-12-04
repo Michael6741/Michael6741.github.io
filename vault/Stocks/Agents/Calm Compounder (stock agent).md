@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Low volatility"
 champion: "no"
 setting: "n=25,vw=126,filt=200"
-paper_value: 10000.0
-sharpe_since_2008: 0.7106
-updated: "2026-12-03T23:32+00:00"
+paper_value: 10021.12
+sharpe_since_2008: 0.7117
+updated: "2026-12-04T22:35+00:00"
 tags: ['agent', 'stocks', 'low-volatility']
 ---
 # Calm Compounder (stock agent)
 
 **Rule:** Buys the calmest S&P 500 stocks (lowest volatility) each month; optional S&P trend switch to T-bills.
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-04 close)
 - Settings in use: `n=25,vw=126,filt=200` (picked from 12 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,000.00 from $10,000 since 2026-12-03 (+0.0%)
-- Last 12 months: +12.8%, worst drop -12%
+- Paper account: $10,021.12 from $10,000 since 2026-12-03 (+0.2%)
+- Last 12 months: +13.1%, worst drop -12%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

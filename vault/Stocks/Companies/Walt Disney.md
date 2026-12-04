@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Theme parks, films (Marvel, Pixar, Star Wars), ESPN and Disney+. The pandemic closed its parks in 2020.
 
-## Measured (2005 to 2026-12-03, dividends reinvested)
-- $10,000 became $59,273: +8.5% a year vs +10.6% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-04, dividends reinvested)
+- $10,000 became $59,310: +8.5% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.43 vs 0.63 · [[Volatility]] 28% · [[Beta]] 1.02 · [[Correlation]] with the market 0.70
 - Worst drop -61% (Mar 8, 2021 to Oct 4, 2023), still below that old high
 - Best year [[Stocks in 2013|2013]] +55% · worst year [[Stocks in 2022|2022]] -44%

@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The second-biggest US oil company. Moves almost one for one with the oil price and with Exxon.
 
-## Measured (2005 to 2026-12-03, dividends reinvested)
-- $10,000 became $96,137: +10.9% a year vs +10.6% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-04, dividends reinvested)
+- $10,000 became $96,128: +10.9% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.51 vs 0.63 · [[Volatility]] 28% · [[Beta]] 0.97 · [[Correlation]] with the market 0.65
 - Worst drop -56% (Jul 24, 2019 to Mar 23, 2020), back to the old high on Oct 20, 2021
 - Best year [[Stocks in 2022|2022]] +58% · worst year [[Stocks in 2020|2020]] -26%

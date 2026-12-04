@@ -15,10 +15,12 @@ Run on 2026-07-01 with only the data before that day. No change: [[S&P 500 buy a
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | 0.89 | 0% | -34% | 0.89 | 0.89 | 0.89 | champion |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | 0.88 | 27% | -23% | 0.73 | 0.96 | 0.91 | Sharpe not high enough, lost most single years, fails with triple costs |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | 0.83 | 18% | -27% | 0.80 | 0.86 | 0.99 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.75 | 27% | -34% | 0.73 | 0.72 | 0.83 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.69 | 9% | -47% | 0.68 | 0.66 | 0.77 | Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker |
 | [[Sector rotation (stock agent)\|Sector rotation]] | 0.66 | 27% | -17% | 0.55 | 0.67 | 0.63 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.62 | 18% | -16% | 0.50 | 0.66 | 0.66 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | 0.62 | 9% | -26% | 0.58 | 0.67 | 0.68 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.59 | 36% | -23% | 0.48 | 0.65 | 0.54 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.60 | 36% | -23% | 0.48 | 0.65 | 0.55 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Steady momentum (stock agent)\|Steady momentum]] | 0.56 | 18% | -26% | 0.43 | 0.59 | 0.58 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Dual momentum (stock agent)\|Dual momentum]] | 0.53 | 0% | -34% | 0.47 | 0.52 | 0.57 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | 0.51 | 27% | -32% | 0.39 | 0.56 | 0.58 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |

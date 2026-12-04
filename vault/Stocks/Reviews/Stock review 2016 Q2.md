@@ -13,7 +13,9 @@ Run on 2016-04-01 with only the data before that day. No change: [[All-weather m
 |---|---|---|---|---|---|---|---|
 | [[All-weather mix (stock agent)\|All-weather mix]] | 1.04 | 0% | -9% | 1.02 | 1.03 | 1.07 | champion |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.81 | 38% | -12% | 0.72 | 0.86 | 0.83 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.78 | 50% | -16% | 0.68 | 0.79 | 0.70 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.78 | 50% | -16% | 0.69 | 0.80 | 0.70 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.73 | 50% | -20% | 0.70 | 0.70 | 0.76 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.71 | 50% | -29% | 0.69 | 0.68 | 0.73 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | 0.67 | 38% | -20% | 0.65 | 0.69 | 0.58 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Steady momentum (stock agent)\|Steady momentum]] | 0.56 | 25% | -19% | 0.44 | 0.59 | 0.42 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | 0.53 | 25% | -25% | 0.43 | 0.56 | 0.35 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |

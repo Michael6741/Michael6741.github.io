@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Benchmark"
 champion: "no"
 setting: "filt=200"
-paper_value: 10000.0
-sharpe_since_2008: 0.6467
-updated: "2026-12-03T23:32+00:00"
+paper_value: 9981.27
+sharpe_since_2008: 0.6459
+updated: "2026-12-04T22:35+00:00"
 tags: ['agent', 'stocks', 'benchmark']
 ---
 # Equal-weight S&P 500 (stock agent)
 
 **Rule:** Owns every S&P 500 member in equal amounts; optional trend switch.
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-04 close)
 - Settings in use: `filt=200` (picked from 2 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,000.00 from $10,000 since 2026-12-03 (+0.0%)
-- Last 12 months: +11.8%, worst drop -8%
+- Paper account: $9,981.27 from $10,000 since 2026-12-03 (-0.2%)
+- Last 12 months: +10.7%, worst drop -8%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
 | 2008 | +8.0% | 0.65 | -26% |
-| 2011 | +8.0% | 0.65 | -26% |
+| 2011 | +7.9% | 0.65 | -26% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker.

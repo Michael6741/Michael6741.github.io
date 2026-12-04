@@ -11,10 +11,12 @@ tags: ['stocks', 'year']
 
 | Agent (self-tuned) | Return |
 |---|---|
+| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | +29.5% |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | +18.9% |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +18.3% |
 | [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +17.8% |
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | +16.1% |
+| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | +15.1% |
 | [[All-weather mix (stock agent)\|All-weather mix]] | +13.3% |
 | [[Sector rotation (stock agent)\|Sector rotation]] | +13.3% |
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +11.8% |
@@ -22,6 +24,9 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | +10.4% |
 | [[Steady momentum (stock agent)\|Steady momentum]] | +10.3% |
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | +9.7% |
+| [[Two of three alarms (stock agent)\|Two of three alarms]] | +8.8% |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | +8.7% |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | +8.2% |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | -2.0% |
 | [[Dual momentum (stock agent)\|Dual momentum]] | -7.9% |
 

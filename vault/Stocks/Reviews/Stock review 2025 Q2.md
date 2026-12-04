@@ -13,10 +13,12 @@ Run on 2025-04-01 with only the data before that day. No change: [[S&P 500 buy a
 |---|---|---|---|---|---|---|---|
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | 0.75 | 0% | -34% | 0.75 | 0.75 | 0.75 | champion |
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | 0.69 | 20% | -31% | 0.64 | 0.85 | 0.87 | Sharpe not high enough, lost most single years, fails with triple costs |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.63 | 20% | -34% | 0.62 | 0.61 | 0.69 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | 0.58 | 0% | -47% | 0.57 | 0.56 | 0.65 | Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | 0.58 | 10% | -27% | 0.55 | 0.60 | 0.69 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | 0.55 | 10% | -23% | 0.39 | 0.66 | 0.62 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.50 | 20% | -23% | 0.39 | 0.56 | 0.53 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.50 | 10% | -16% | 0.38 | 0.54 | 0.64 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.49 | 20% | -23% | 0.39 | 0.55 | 0.52 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Sector rotation (stock agent)\|Sector rotation]] | 0.43 | 20% | -20% | 0.31 | 0.46 | 0.48 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[All-weather mix (stock agent)\|All-weather mix]] | 0.43 | 30% | -24% | 0.39 | 0.42 | 0.63 | Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker |
 | [[Dip buyer (stock agent)\|Dip buyer]] | 0.42 | 30% | -41% | -0.26 | 0.35 | 0.28 | Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker |
