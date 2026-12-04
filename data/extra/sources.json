@@ -30,10 +30,10 @@
   "note": ""
  },
  "binance_BTC": {
-  "error": "HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=30)"
+  "error": "451 Client Error:  for url: https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1567296000000&limit=1000"
  },
  "binance_ETH": {
-  "error": "HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=30)"
+  "error": "451 Client Error:  for url: https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1567296000000&limit=1000"
  },
  "coinmetrics_CapMVRVCur": {
   "rows": 5983,
@@ -71,10 +71,16 @@
   "last": "2026-12-03",
   "note": ""
  },
- "coinbase_BTC": {
-  "error": "HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=30)"
+ "coinbase_4h_BTC-USD": {
+  "rows": 21750,
+  "first": "2016-12-31",
+  "last": "2026-12-04",
+  "note": ""
  },
- "coinbase_ETH": {
-  "error": "HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=30)"
+ "coinbase_4h_ETH-USD": {
+  "rows": 21750,
+  "first": "2016-12-31",
+  "last": "2026-12-04",
+  "note": ""
  }
 }
