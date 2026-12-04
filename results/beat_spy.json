@@ -1,0 +1,2267 @@
+{
+ "stocks": {
+  "benchmark": {
+   "design": {
+    "cagr": 0.09199508581451643,
+    "vol": 0.1655819166754726,
+    "sharpe": 0.42200204529590674,
+    "maxdd": -0.8407399476860209,
+    "years": 67.8,
+    "start": "1926-07-01",
+    "end": "1989-12-29"
+   },
+   "test": {
+    "cagr": 0.10994758047065911,
+    "vol": 0.18038003654987134,
+    "sharpe": 0.519602902371861,
+    "maxdd": -0.5456553593385387,
+    "years": 36.7,
+    "start": "1990-01-02",
+    "end": "2026-09-30"
+   },
+   "full": {
+    "cagr": 0.09826946136676429,
+    "vol": 0.17092489865544772,
+    "sharpe": 0.45783414265734323,
+    "maxdd": -0.8407399476860209,
+    "years": 104.5,
+    "start": "1926-07-01",
+    "end": "2026-09-30"
+   }
+  },
+  "candidates": {
+   "Trend switch": {
+    "rule": "Holds the market while it is above its N-day average, T-bills below.",
+    "picked": {
+     "n": 100
+    },
+    "design": {
+     "cagr": 0.11705821683029849,
+     "vol": 0.1048510772936216,
+     "sharpe": 0.8042962894761834,
+     "maxdd": -0.4211208269475434,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.0721947028811869,
+     "vol": 0.11214985268959975,
+     "sharpe": 0.43798074096243106,
+     "maxdd": -0.42212360133830606,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.04894667868680913,
+     "vol": 0.11242930909102038,
+     "sharpe": 0.24215913538708403,
+     "maxdd": -0.4917437177010462,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.07454750809429855,
+     "vol": 0.11211754214679101,
+     "sharpe": 0.45761876283710573,
+     "maxdd": -0.3458814670554702,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 0.0,
+    "luck_p": 0.5049833887043189,
+    "checks": {
+     "higher return": false,
+     "higher Sharpe": false,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": false,
+     "wins one day late": false,
+     "nearby settings win (60%+)": false,
+     "luck test (p<0.10)": false
+    },
+    "passed": 1,
+    "settings_tried": 4,
+    "grid": [
+     {
+      "params": {
+       "n": 100
+      },
+      "test_cagr": 0.0721947028811869,
+      "test_sharpe": 0.43798074096243106,
+      "test_maxdd": -0.42212360133830606
+     },
+     {
+      "params": {
+       "n": 150
+      },
+      "test_cagr": 0.07511070142981735,
+      "test_sharpe": 0.45313451745781624,
+      "test_maxdd": -0.438776673146133
+     },
+     {
+      "params": {
+       "n": 200
+      },
+      "test_cagr": 0.08491627739585761,
+      "test_sharpe": 0.526936601012217,
+      "test_maxdd": -0.31847025832852605
+     },
+     {
+      "params": {
+       "n": 250
+      },
+      "test_cagr": 0.09491013774113677,
+      "test_sharpe": 0.5929195918101867,
+      "test_maxdd": -0.23625169436701
+     }
+    ]
+   },
+   "Leveraged buy and hold": {
+    "rule": "Always holds L times the market (like a 2x index fund), no timing.",
+    "picked": {
+     "lev": 1.5
+    },
+    "design": {
+     "cagr": 0.09601179589030728,
+     "vol": 0.24838095452884718,
+     "sharpe": 0.3654790203301018,
+     "maxdd": -0.9487826725510484,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.12382430423853186,
+     "vol": 0.27057260468262906,
+     "sharpe": 0.4678629013114398,
+     "maxdd": -0.7465081887342075,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.12382430423853186,
+     "vol": 0.27057260468262906,
+     "sharpe": 0.4678629013114398,
+     "maxdd": -0.7465081887342075,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.12382430423853186,
+     "vol": 0.27057260468262906,
+     "sharpe": 0.4678629013114398,
+     "maxdd": -0.7465081887342075,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 1.0,
+    "luck_p": null,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": false,
+     "smaller or equal worst drop": false,
+     "wins with triple costs": true,
+     "wins one day late": true,
+     "nearby settings win (60%+)": true,
+     "luck test (p<0.10)": false
+    },
+    "passed": 4,
+    "settings_tried": 4,
+    "grid": [
+     {
+      "params": {
+       "lev": 1.25
+      },
+      "test_cagr": 0.11299629978065862,
+      "test_sharpe": 0.4686020441837315,
+      "test_maxdd": -0.646533273644771
+     },
+     {
+      "params": {
+       "lev": 1.5
+      },
+      "test_cagr": 0.12382430423853186,
+      "test_sharpe": 0.4678629013114398,
+      "test_maxdd": -0.7465081887342075
+     },
+     {
+      "params": {
+       "lev": 2.0
+      },
+      "test_cagr": 0.13870227319679307,
+      "test_sharpe": 0.466938972721075,
+      "test_maxdd": -0.882209665565048
+     },
+     {
+      "params": {
+       "lev": 3.0
+      },
+      "test_cagr": 0.1399687020395528,
+      "test_sharpe": 0.46601504413071015,
+      "test_maxdd": -0.9818321712664367
+     }
+    ]
+   },
+   "Leveraged trend": {
+    "rule": "Holds L times the market while it is above its N-day average, T-bills below.",
+    "picked": {
+     "lev": 1.25,
+     "n": 100
+    },
+    "design": {
+     "cagr": 0.12874058078262451,
+     "vol": 0.13105159302646371,
+     "sharpe": 0.7464899431741788,
+     "maxdd": -0.5012171587801002,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.07249512208815623,
+     "vol": 0.1401786515658544,
+     "sharpe": 0.37774809943391074,
+     "maxdd": -0.5176450114087533,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.04349538364420091,
+     "vol": 0.14052578639556454,
+     "sharpe": 0.18206863654399918,
+     "maxdd": -0.589209758836195,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.07543853042625437,
+     "vol": 0.14013898617405035,
+     "sharpe": 0.39737251678912544,
+     "maxdd": -0.43677398396850975,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 0.3333333333333333,
+    "luck_p": 0.4750830564784053,
+    "checks": {
+     "higher return": false,
+     "higher Sharpe": false,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": false,
+     "wins one day late": false,
+     "nearby settings win (60%+)": false,
+     "luck test (p<0.10)": false
+    },
+    "passed": 1,
+    "settings_tried": 16,
+    "grid": [
+     {
+      "params": {
+       "lev": 1.25,
+       "n": 100
+      },
+      "test_cagr": 0.07249512208815623,
+      "test_sharpe": 0.37774809943391074,
+      "test_maxdd": -0.5176450114087533
+     },
+     {
+      "params": {
+       "lev": 1.25,
+       "n": 150
+      },
+      "test_cagr": 0.07579743160585628,
+      "test_sharpe": 0.3930047731121807,
+      "test_maxdd": -0.5333499084530444
+     },
+     {
+      "params": {
+       "lev": 1.25,
+       "n": 200
+      },
+      "test_cagr": 0.0878407180203864,
+      "test_sharpe": 0.4664174807547594,
+      "test_maxdd": -0.40416613688927927
+     },
+     {
+      "params": {
+       "lev": 1.25,
+       "n": 250
+      },
+      "test_cagr": 0.10002723831415694,
+      "test_sharpe": 0.5326017829261438,
+      "test_maxdd": -0.29024695383344834
+     },
+     {
+      "params": {
+       "lev": 1.5,
+       "n": 100
+      },
+      "test_cagr": 0.07905040518284401,
+      "test_sharpe": 0.3768751028814627,
+      "test_maxdd": -0.594341111206969
+     },
+     {
+      "params": {
+       "lev": 1.5,
+       "n": 150
+      },
+      "test_cagr": 0.08289159811009661,
+      "test_sharpe": 0.3921332734475218,
+      "test_maxdd": -0.609919999140399
+     },
+     {
+      "params": {
+       "lev": 1.5,
+       "n": 200
+      },
+      "test_cagr": 0.0973822430175304,
+      "test_sharpe": 0.4655403371625438,
+      "test_maxdd": -0.47679862857056077
+     },
+     {
+      "params": {
+       "lev": 1.5,
+       "n": 250
+      },
+      "test_cagr": 0.11199230425057638,
+      "test_sharpe": 0.5317275580629401,
+      "test_maxdd": -0.3396045422218743
+     },
+     {
+      "params": {
+       "lev": 2.0,
+       "n": 100
+      },
+      "test_cagr": 0.08967024009960212,
+      "test_sharpe": 0.3757838548869795,
+      "test_maxdd": -0.7147602432209218
+     },
+     {
+      "params": {
+       "lev": 2.0,
+       "n": 150
+      },
+      "test_cagr": 0.09444936492176259,
+      "test_sharpe": 0.3910438967795441,
+      "test_maxdd": -0.7289051190118898
+     },
+     {
+      "params": {
+       "lev": 2.0,
+       "n": 200
+      },
+      "test_cagr": 0.11382488548465819,
+      "test_sharpe": 0.4644439055481079,
+      "test_maxdd": -0.5986249545287223
+     },
+     {
+      "params": {
+       "lev": 2.0,
+       "n": 250
+      },
+      "test_cagr": 0.13321345210973035,
+      "test_sharpe": 0.5306347748981778,
+      "test_maxdd": -0.43026068127220696
+     },
+     {
+      "params": {
+       "lev": 3.0,
+       "n": 100
+      },
+      "test_cagr": 0.10056166176785175,
+      "test_sharpe": 0.37469260433779533,
+      "test_maxdd": -0.8622642445374447
+     },
+     {
+      "params": {
+       "lev": 3.0,
+       "n": 150
+      },
+      "test_cagr": 0.10659393800851946,
+      "test_sharpe": 0.3899545177972169,
+      "test_maxdd": -0.871953827024331
+     },
+     {
+      "params": {
+       "lev": 3.0,
+       "n": 200
+      },
+      "test_cagr": 0.13551458248866988,
+      "test_sharpe": 0.46334747157792844,
+      "test_maxdd": -0.776616678713232
+     },
+     {
+      "params": {
+       "lev": 3.0,
+       "n": 250
+      },
+      "test_cagr": 0.1639818854550763,
+      "test_sharpe": 0.5295419894198725,
+      "test_maxdd": -0.5922003866646337
+     }
+    ]
+   },
+   "Jobs + trend, risk-matched": {
+    "rule": "Jobs + trend, scaled up (with a 2x index fund) until its swings match the market's, using only 1949-1989 to set the scale.",
+    "picked": {
+     "n": 250,
+     "u": 252
+    },
+    "design": {
+     "cagr": 0.10896386883465481,
+     "vol": 0.2416169339562679,
+     "sharpe": 0.417551808540389,
+     "maxdd": -0.949950824716843,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.1394779081835269,
+     "vol": 0.22341430973615561,
+     "sharpe": 0.5764476827267847,
+     "maxdd": -0.48349462816917266,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.13347960158120786,
+     "vol": 0.22349208611477864,
+     "sharpe": 0.5526959098360925,
+     "maxdd": -0.48349462816917266,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.14386936401860417,
+     "vol": 0.224112959271491,
+     "sharpe": 0.5925365783166833,
+     "maxdd": -0.48349462816917255,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 1.0,
+    "luck_p": 0.023255813953488372,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": true,
+     "wins one day late": true,
+     "nearby settings win (60%+)": true,
+     "luck test (p<0.10)": true
+    },
+    "passed": 7,
+    "settings_tried": 9,
+    "grid": [
+     {
+      "params": {
+       "n": 150,
+       "u": 126
+      },
+      "test_cagr": 0.13305930502079866,
+      "test_sharpe": 0.5558585382126707,
+      "test_maxdd": -0.5796057138228974
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 252
+      },
+      "test_cagr": 0.12692254816592152,
+      "test_sharpe": 0.5265213803585013,
+      "test_maxdd": -0.4886616541856592
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 365
+      },
+      "test_cagr": 0.13133502172992295,
+      "test_sharpe": 0.5464458556273681,
+      "test_maxdd": -0.5495771768403699
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 126
+      },
+      "test_cagr": 0.1376498940295492,
+      "test_sharpe": 0.5756413906007727,
+      "test_maxdd": -0.5152331217712258
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 252
+      },
+      "test_cagr": 0.129067984233185,
+      "test_sharpe": 0.5361289768794839,
+      "test_maxdd": -0.48349462816917266
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 365
+      },
+      "test_cagr": 0.13295657343248002,
+      "test_sharpe": 0.5563764904764354,
+      "test_maxdd": -0.4784076055948595
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 126
+      },
+      "test_cagr": 0.14758732659989438,
+      "test_sharpe": 0.613316297879814,
+      "test_maxdd": -0.4297777031480726
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 252
+      },
+      "test_cagr": 0.1394779081835269,
+      "test_sharpe": 0.5764476827267847,
+      "test_maxdd": -0.48349462816917266
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 365
+      },
+      "test_cagr": 0.14267161943307216,
+      "test_sharpe": 0.5942123387405275,
+      "test_maxdd": -0.4784076055948595
+     }
+    ]
+   },
+   "Jobs + trend": {
+    "rule": "Leaves the market only when BOTH its price is below its N-day average AND unemployment is rising (above its own average). Optionally leveraged.",
+    "picked": {
+     "n": 250,
+     "u": 252,
+     "lev": 1.0
+    },
+    "design": {
+     "cagr": 0.09909350351468427,
+     "vol": 0.1600101233652251,
+     "sharpe": 0.47157581467717724,
+     "maxdd": -0.8407399476860211,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.11560576143563894,
+     "vol": 0.14795795340675058,
+     "sharpe": 0.6318917579102736,
+     "maxdd": -0.3421628093489292,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.11171712809805512,
+     "vol": 0.14800949668763547,
+     "sharpe": 0.608119593461635,
+     "maxdd": -0.3421628093489293,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.11849245736736713,
+     "vol": 0.14842041670707987,
+     "sharpe": 0.6478069880145332,
+     "maxdd": -0.3421628093489293,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 0.9230769230769231,
+    "luck_p": 0.03986710963455149,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": true,
+     "wins one day late": true,
+     "nearby settings win (60%+)": true,
+     "luck test (p<0.10)": true
+    },
+    "passed": 7,
+    "settings_tried": 27,
+    "grid": [
+     {
+      "params": {
+       "n": 150,
+       "u": 126,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11072650029731368,
+      "test_sharpe": 0.6120933268433669,
+      "test_maxdd": -0.39784379463878305
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 126,
+       "lev": 1.5
+      },
+      "test_cagr": 0.13197060239555247,
+      "test_sharpe": 0.5559113425213262,
+      "test_maxdd": -0.5737866929945867
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 126,
+       "lev": 2.0
+      },
+      "test_cagr": 0.15654487735257017,
+      "test_sharpe": 0.5549080601294775,
+      "test_maxdd": -0.7001704143239176
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 252,
+       "lev": 1.0
+      },
+      "test_cagr": 0.10742005618743145,
+      "test_sharpe": 0.5816664524876188,
+      "test_maxdd": -0.3421628093489293
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 252,
+       "lev": 1.5
+      },
+      "test_cagr": 0.12642587285295992,
+      "test_sharpe": 0.5265474544223299,
+      "test_maxdd": -0.48576173691225266
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 252,
+       "lev": 2.0
+      },
+      "test_cagr": 0.14836516369319352,
+      "test_sharpe": 0.5255631580397843,
+      "test_maxdd": -0.6155760110920254
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 365,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11062696194763944,
+      "test_sharpe": 0.601646692794557,
+      "test_maxdd": -0.37355310042729584
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 365,
+       "lev": 1.5
+      },
+      "test_cagr": 0.13133502172992295,
+      "test_sharpe": 0.5464458556273681,
+      "test_maxdd": -0.5495771768403699
+     },
+     {
+      "params": {
+       "n": 150,
+       "u": 365,
+       "lev": 2.0
+      },
+      "test_cagr": 0.15507005422813758,
+      "test_sharpe": 0.5454600970957075,
+      "test_maxdd": -0.6777543693939599
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 126,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11363592587699878,
+      "test_sharpe": 0.6320663841123257,
+      "test_maxdd": -0.33969239055272393
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 126,
+       "lev": 1.5
+      },
+      "test_cagr": 0.13649370834899854,
+      "test_sharpe": 0.5756943735192904,
+      "test_maxdd": -0.5094677871155501
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 126,
+       "lev": 2.0
+      },
+      "test_cagr": 0.16279888755501504,
+      "test_sharpe": 0.5746876975358701,
+      "test_maxdd": -0.6377781537936682
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 252,
+       "lev": 1.0
+      },
+      "test_cagr": 0.108781442919899,
+      "test_sharpe": 0.5915063550365152,
+      "test_maxdd": -0.34216280934892895
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 252,
+       "lev": 1.5
+      },
+      "test_cagr": 0.12855493249215866,
+      "test_sharpe": 0.5361551607780991,
+      "test_maxdd": -0.4809554615025118
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 252,
+       "lev": 2.0
+      },
+      "test_cagr": 0.1513422799207116,
+      "test_sharpe": 0.5351667181341465,
+      "test_maxdd": -0.597516818467102
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 365,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11200341327228336,
+      "test_sharpe": 0.6117412856637177,
+      "test_maxdd": -0.34216280934892895
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 365,
+       "lev": 1.5
+      },
+      "test_cagr": 0.13350770263017608,
+      "test_sharpe": 0.5563499358449536,
+      "test_maxdd": -0.4809554615025118
+     },
+     {
+      "params": {
+       "n": 200,
+       "u": 365,
+       "lev": 2.0
+      },
+      "test_cagr": 0.1581163339052314,
+      "test_sharpe": 0.555360775310367,
+      "test_maxdd": -0.597516818467102
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 126,
+       "lev": 1.0
+      },
+      "test_cagr": 0.12011900953252574,
+      "test_sharpe": 0.6696333525251497,
+      "test_maxdd": -0.26575714430672337
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 126,
+       "lev": 1.5
+      },
+      "test_cagr": 0.1462936635977765,
+      "test_sharpe": 0.6133691794484936,
+      "test_maxdd": -0.4242307138212231
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 126,
+       "lev": 2.0
+      },
+      "test_cagr": 0.17605702960250547,
+      "test_sharpe": 0.612364429111113,
+      "test_maxdd": -0.5514283836959246
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 252,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11560576143563894,
+      "test_sharpe": 0.6318917579102736,
+      "test_maxdd": -0.3421628093489292
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 252,
+       "lev": 1.5
+      },
+      "test_cagr": 0.13889185960678652,
+      "test_sharpe": 0.5764738981682537,
+      "test_maxdd": -0.48095546150251167
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 252,
+       "lev": 2.0
+      },
+      "test_cagr": 0.1653599282783702,
+      "test_sharpe": 0.5754842647761826,
+      "test_maxdd": -0.5975168184671021
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 365,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11846753993972747,
+      "test_sharpe": 0.6496593495755085,
+      "test_maxdd": -0.3421628093489293
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 365,
+       "lev": 1.5
+      },
+      "test_cagr": 0.14329188802001291,
+      "test_sharpe": 0.5941857446774689,
+      "test_maxdd": -0.48095546150251167
+     },
+     {
+      "params": {
+       "n": 250,
+       "u": 365,
+       "lev": 2.0
+      },
+      "test_cagr": 0.17138968157131518,
+      "test_sharpe": 0.5931951153164364,
+      "test_maxdd": -0.597516818467102
+     }
+    ]
+   },
+   "Credit stress + trend": {
+    "rule": "Leaves the market only when its price is below its N-day average AND corporate-bond spreads are widening (fear of defaults).",
+    "picked": {
+     "n": 150,
+     "s": 252,
+     "k": 1.0,
+     "lev": 1.0
+    },
+    "design": {
+     "cagr": 0.11738006073366147,
+     "vol": 0.12960163808881742,
+     "sharpe": 0.6754111885485147,
+     "maxdd": -0.3650879849422176,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.09746676674748711,
+     "vol": 0.1377955973328675,
+     "sharpe": 0.5489436982076595,
+     "maxdd": -0.42591243433099957,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.08649343257368813,
+     "vol": 0.1380216008044789,
+     "sharpe": 0.4754413866519905,
+     "maxdd": -0.47227948657207475,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.1005563392542903,
+     "vol": 0.1382547877283384,
+     "sharpe": 0.5678925638407799,
+     "maxdd": -0.42816871547060253,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 0.6,
+    "luck_p": 0.23920265780730898,
+    "checks": {
+     "higher return": false,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": false,
+     "wins one day late": false,
+     "nearby settings win (60%+)": true,
+     "luck test (p<0.10)": false
+    },
+    "passed": 3,
+    "settings_tried": 36,
+    "grid": [
+     {
+      "params": {
+       "n": 150,
+       "s": 126,
+       "k": 1.0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.08921125882732084,
+      "test_sharpe": 0.485060345497209,
+      "test_maxdd": -0.45816213133400185
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 126,
+       "k": 1.0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.10014893344216835,
+      "test_sharpe": 0.4298179913654579,
+      "test_maxdd": -0.6407359607745624
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 126,
+       "k": 1.0,
+       "lev": 2.0
+      },
+      "test_cagr": 0.11389894955108537,
+      "test_sharpe": 0.42883148706686547,
+      "test_maxdd": -0.7632305346279449
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 126,
+       "k": 1.1,
+       "lev": 1.0
+      },
+      "test_cagr": 0.09420603065506006,
+      "test_sharpe": 0.4735745401384603,
+      "test_maxdd": -0.5686298977182866
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 126,
+       "k": 1.1,
+       "lev": 1.5
+      },
+      "test_cagr": 0.10397757063546664,
+      "test_sharpe": 0.4198704346424027,
+      "test_maxdd": -0.7520398826174166
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 126,
+       "k": 1.1,
+       "lev": 2.0
+      },
+      "test_cagr": 0.11580112713186552,
+      "test_sharpe": 0.41891141954598154,
+      "test_maxdd": -0.8592723494308772
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 252,
+       "k": 1.0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.09746676674748711,
+      "test_sharpe": 0.5489436982076595,
+      "test_maxdd": -0.42591243433099957
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 252,
+       "k": 1.0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.11321489643446592,
+      "test_sharpe": 0.4927297778096874,
+      "test_maxdd": -0.6013651488010454
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 252,
+       "k": 1.0,
+       "lev": 2.0
+      },
+      "test_cagr": 0.13215509697748584,
+      "test_sharpe": 0.49172591703580176,
+      "test_maxdd": -0.7238470293891011
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 252,
+       "k": 1.1,
+       "lev": 1.0
+      },
+      "test_cagr": 0.09309632145287128,
+      "test_sharpe": 0.49139153424252163,
+      "test_maxdd": -0.5228500441531774
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 252,
+       "k": 1.1,
+       "lev": 1.5
+      },
+      "test_cagr": 0.10431480882183575,
+      "test_sharpe": 0.4357875111594242,
+      "test_maxdd": -0.7097702300398423
+     },
+     {
+      "params": {
+       "n": 150,
+       "s": 252,
+       "k": 1.1,
+       "lev": 2.0
+      },
+      "test_cagr": 0.11824699049896781,
+      "test_sharpe": 0.4347945601298216,
+      "test_maxdd": -0.8250249325031789
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 126,
+       "k": 1.0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.09512605615661518,
+      "test_sharpe": 0.5258055762522529,
+      "test_maxdd": -0.38403791777824425
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 126,
+       "k": 1.0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.10931077193586103,
+      "test_sharpe": 0.47057181560371325,
+      "test_maxdd": -0.5637827444828298
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 126,
+       "k": 1.0,
+       "lev": 2.0
+      },
+      "test_cagr": 0.12642790963167228,
+      "test_sharpe": 0.4695854618111383,
+      "test_maxdd": -0.6930306130340582
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 126,
+       "k": 1.1,
+       "lev": 1.0
+      },
+      "test_cagr": 0.1005886341870661,
+      "test_sharpe": 0.5107397224520053,
+      "test_maxdd": -0.5311867284898224
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 126,
+       "k": 1.1,
+       "lev": 1.5
+      },
+      "test_cagr": 0.11379224339427862,
+      "test_sharpe": 0.45719991624120093,
+      "test_maxdd": -0.7188877866547011
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 126,
+       "k": 1.1,
+       "lev": 2.0
+      },
+      "test_cagr": 0.12912888036039805,
+      "test_sharpe": 0.45624383387046474,
+      "test_maxdd": -0.8336110693484158
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 252,
+       "k": 1.0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.10280425518227121,
+      "test_sharpe": 0.586713666366103,
+      "test_maxdd": -0.3421628093489293
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 252,
+       "k": 1.0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.12149495566649926,
+      "test_sharpe": 0.5304461446710659,
+      "test_maxdd": -0.4919368482006353
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 252,
+       "k": 1.0,
+       "lev": 2.0
+      },
+      "test_cagr": 0.14351698563324988,
+      "test_sharpe": 0.529441324150864,
+      "test_maxdd": -0.6178188587929009
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 252,
+       "k": 1.1,
+       "lev": 1.0
+      },
+      "test_cagr": 0.09745900031161114,
+      "test_sharpe": 0.5222269903757943,
+      "test_maxdd": -0.4850538242173671
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 252,
+       "k": 1.1,
+       "lev": 1.5
+      },
+      "test_cagr": 0.1112927354997304,
+      "test_sharpe": 0.4666485632418969,
+      "test_maxdd": -0.671428664363312
+     },
+     {
+      "params": {
+       "n": 200,
+       "s": 252,
+       "k": 1.1,
+       "lev": 2.0
+      },
+      "test_cagr": 0.1279555632763989,
+      "test_sharpe": 0.4656560667206024,
+      "test_maxdd": -0.7931595891796136
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 126,
+       "k": 1.0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.10310714216806072,
+      "test_sharpe": 0.5737914863680562,
+      "test_maxdd": -0.34216280934892895
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 126,
+       "k": 1.0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.12117907084728552,
+      "test_sharpe": 0.5184521829005874,
+      "test_maxdd": -0.48428808827963543
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 126,
+       "k": 1.0,
+       "lev": 2.0
+      },
+      "test_cagr": 0.14232732400207704,
+      "test_sharpe": 0.5174639440708064,
+      "test_maxdd": -0.6161748533838712
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 126,
+       "k": 1.1,
+       "lev": 1.0
+      },
+      "test_cagr": 0.10514188802475877,
+      "test_sharpe": 0.5359496795114366,
+      "test_maxdd": -0.4991593729715328
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 126,
+       "k": 1.1,
+       "lev": 1.5
+      },
+      "test_cagr": 0.120659660665271,
+      "test_sharpe": 0.48242264497247805,
+      "test_maxdd": -0.689535563902381
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 126,
+       "k": 1.1,
+       "lev": 2.0
+      },
+      "test_cagr": 0.1383761294027639,
+      "test_sharpe": 0.4814667902826373,
+      "test_maxdd": -0.8100866807352848
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 252,
+       "k": 1.0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.11235377049185691,
+      "test_sharpe": 0.6492559396691949,
+      "test_maxdd": -0.3421628093489295
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 252,
+       "k": 1.0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.1360531437273813,
+      "test_sharpe": 0.5929187556826101,
+      "test_maxdd": -0.48095546150251145
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 252,
+       "k": 1.0,
+       "lev": 2.0
+      },
+      "test_cagr": 0.16333377465577037,
+      "test_sharpe": 0.5919126880985164,
+      "test_maxdd": -0.5975168184671021
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 252,
+       "k": 1.1,
+       "lev": 1.0
+      },
+      "test_cagr": 0.10072643827055505,
+      "test_sharpe": 0.5422551724525584,
+      "test_maxdd": -0.45871884118636674
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 252,
+       "k": 1.1,
+       "lev": 1.5
+      },
+      "test_cagr": 0.11627443182608732,
+      "test_sharpe": 0.48678580887472767,
+      "test_maxdd": -0.6330688105992136
+     },
+     {
+      "params": {
+       "n": 250,
+       "s": 252,
+       "k": 1.1,
+       "lev": 2.0
+      },
+      "test_cagr": 0.1346934318694064,
+      "test_sharpe": 0.48579525901013865,
+      "test_maxdd": -0.7599916193754664
+     }
+    ]
+   },
+   "Momentum stocks": {
+    "rule": "Holds the stocks that rose most over the past year (Ken French momentum portfolios, value-weighted, after trading costs), optional trend switch and leverage.",
+    "picked": {
+     "k": "top 20%",
+     "n": 200,
+     "lev": 1.0
+    },
+    "design": {
+     "cagr": 0.13280104178901375,
+     "vol": 0.14326419075281313,
+     "sharpe": 0.7201176236040803,
+     "maxdd": -0.5494274563025808,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.09235831776545811,
+     "vol": 0.16007908549521851,
+     "sharpe": 0.4642253275513417,
+     "maxdd": -0.4196228085065642,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.07593796931265717,
+     "vol": 0.16014015582926858,
+     "sharpe": 0.3695015615476855,
+     "maxdd": -0.46958115410203205,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.08634915979470059,
+     "vol": 0.16135872888864616,
+     "sharpe": 0.4275943340587578,
+     "maxdd": -0.39231183096552835,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 0.7142857142857143,
+    "luck_p": 0.4684385382059801,
+    "checks": {
+     "higher return": false,
+     "higher Sharpe": false,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": false,
+     "wins one day late": false,
+     "nearby settings win (60%+)": true,
+     "luck test (p<0.10)": false
+    },
+    "passed": 2,
+    "settings_tried": 8,
+    "grid": [
+     {
+      "params": {
+       "k": "top 10%",
+       "n": 0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.1491506075811435,
+      "test_sharpe": 0.5759376053070436,
+      "test_maxdd": -0.5663394300591527
+     },
+     {
+      "params": {
+       "k": "top 10%",
+       "n": 0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.17082914309620256,
+      "test_sharpe": 0.5383797745591222,
+      "test_maxdd": -0.7327497475157648
+     },
+     {
+      "params": {
+       "k": "top 10%",
+       "n": 200,
+       "lev": 1.0
+      },
+      "test_cagr": 0.10993835065668511,
+      "test_sharpe": 0.498473253144599,
+      "test_maxdd": -0.49872423063076365
+     },
+     {
+      "params": {
+       "k": "top 10%",
+       "n": 200,
+       "lev": 1.5
+      },
+      "test_cagr": 0.1258447480082716,
+      "test_sharpe": 0.4626334327096345,
+      "test_maxdd": -0.6666391197472503
+     },
+     {
+      "params": {
+       "k": "top 20%",
+       "n": 0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.12905843649495408,
+      "test_sharpe": 0.5538032570433697,
+      "test_maxdd": -0.5470538853898186
+     },
+     {
+      "params": {
+       "k": "top 20%",
+       "n": 0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.1477589632251095,
+      "test_sharpe": 0.5095527817992803,
+      "test_maxdd": -0.7216053171402309
+     },
+     {
+      "params": {
+       "k": "top 20%",
+       "n": 200,
+       "lev": 1.0
+      },
+      "test_cagr": 0.09235831776545811,
+      "test_sharpe": 0.4642253275513417,
+      "test_maxdd": -0.4196228085065642
+     },
+     {
+      "params": {
+       "k": "top 20%",
+       "n": 200,
+       "lev": 1.5
+      },
+      "test_cagr": 0.10375277777802472,
+      "test_sharpe": 0.41993880401646755,
+      "test_maxdd": -0.5847811974700262
+     }
+    ]
+   },
+   "Profitable companies": {
+    "rule": "Holds the 30% most profitable companies (operating profit / book equity, Ken French), optional trend switch and leverage. Data from 1963.",
+    "picked": {
+     "n": 0,
+     "lev": 1.0
+    },
+    "design": {
+     "cagr": 0.09442672420241505,
+     "vol": 0.1685769079978897,
+     "sharpe": 0.43064051913748413,
+     "maxdd": -0.8407399476860211,
+     "years": 67.8,
+     "start": "1926-07-01",
+     "end": "1989-12-29"
+    },
+    "test": {
+     "cagr": 0.12460644106883678,
+     "vol": 0.17437156844152654,
+     "sharpe": 0.6066164303976851,
+     "maxdd": -0.4530634346146927,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "triple_costs": {
+     "cagr": 0.12460644106883678,
+     "vol": 0.17437156844152654,
+     "sharpe": 0.6066164303976851,
+     "maxdd": -0.4530634346146927,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "one_day_late": {
+     "cagr": 0.12460644106883678,
+     "vol": 0.17437156844152654,
+     "sharpe": 0.6066164303976851,
+     "maxdd": -0.4530634346146927,
+     "years": 36.7,
+     "start": "1990-01-02",
+     "end": "2026-09-30"
+    },
+    "nearby_share": 0.4,
+    "luck_p": null,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "wins with triple costs": true,
+     "wins one day late": true,
+     "nearby settings win (60%+)": false,
+     "luck test (p<0.10)": false
+    },
+    "passed": 5,
+    "settings_tried": 6,
+    "grid": [
+     {
+      "params": {
+       "n": 0,
+       "lev": 1.0
+      },
+      "test_cagr": 0.12460644106883678,
+      "test_sharpe": 0.6066164303976851,
+      "test_maxdd": -0.4530634346146927
+     },
+     {
+      "params": {
+       "n": 0,
+       "lev": 1.25
+      },
+      "test_cagr": 0.13178655073390866,
+      "test_sharpe": 0.5538572172826032,
+      "test_maxdd": -0.5535429180942253
+     },
+     {
+      "params": {
+       "n": 0,
+       "lev": 1.5
+      },
+      "test_cagr": 0.14710217188219143,
+      "test_sharpe": 0.5530925910055728,
+      "test_maxdd": -0.6361170563941891
+     },
+     {
+      "params": {
+       "n": 200,
+       "lev": 1.0
+      },
+      "test_cagr": 0.08693130283772454,
+      "test_sharpe": 0.5331625265844817,
+      "test_maxdd": -0.2916687764814101
+     },
+     {
+      "params": {
+       "n": 200,
+       "lev": 1.25
+      },
+      "test_cagr": 0.08992205979882395,
+      "test_sharpe": 0.4719674271879886,
+      "test_maxdd": -0.3754615291717689
+     },
+     {
+      "params": {
+       "n": 200,
+       "lev": 1.5
+      },
+      "test_cagr": 0.09976254012178742,
+      "test_sharpe": 0.4710804916758933,
+      "test_maxdd": -0.4509542894552795
+     }
+    ]
+   }
+  }
+ },
+ "crypto": {
+  "benchmark": {
+   "design": {
+    "cagr": 0.08253338229459328,
+    "vol": 0.13642542098026353,
+    "sharpe": 0.6062585430065304,
+    "maxdd": -0.19348896236287216,
+    "years": 4.2,
+    "start": "2014-10-01",
+    "end": "2018-12-31"
+   },
+   "test": {
+    "cagr": 0.16368289717985074,
+    "vol": 0.19315328469130352,
+    "sharpe": 0.7351128736846155,
+    "maxdd": -0.337172834481936,
+    "years": 7.9,
+    "start": "2019-01-02",
+    "end": "2026-12-03"
+   }
+  },
+  "candidates": {
+   "S&P 500 + Bitcoin sleeve": {
+    "rule": "Holds the S&P 500 with a small slice in Bitcoin, rebalanced monthly; no timing.",
+    "picked": {
+     "sleeve": 0.15
+    },
+    "design": {
+     "cagr": 0.19930249866424665,
+     "vol": 0.16275551711283878,
+     "sharpe": 1.161832543070551,
+     "maxdd": -0.25351803208769796,
+     "years": 4.2,
+     "start": "2014-10-01",
+     "end": "2018-12-31"
+    },
+    "test": {
+     "cagr": 0.22208895967193043,
+     "vol": 0.21290395675832635,
+     "sharpe": 0.9163682216418506,
+     "maxdd": -0.3337961975894802,
+     "years": 7.9,
+     "start": "2019-01-02",
+     "end": "2026-12-03"
+    },
+    "nearby_share": 1.0,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "nearby settings win (60%+)": true
+    },
+    "passed": 4,
+    "settings_tried": 3,
+    "grid": [
+     {
+      "params": {
+       "sleeve": 0.05
+      },
+      "test_cagr": 0.18382006674408657,
+      "test_sharpe": 0.8156524656379153,
+      "test_maxdd": -0.33481089254728646
+     },
+     {
+      "params": {
+       "sleeve": 0.1
+      },
+      "test_cagr": 0.20330287811656733,
+      "test_sharpe": 0.8760396966709272,
+      "test_maxdd": -0.3341678897267353
+     },
+     {
+      "params": {
+       "sleeve": 0.15
+      },
+      "test_cagr": 0.22208895967193043,
+      "test_sharpe": 0.9163682216418506,
+      "test_maxdd": -0.3337961975894802
+     }
+    ]
+   },
+   "S&P 500 + Bitcoin trend sleeve": {
+    "rule": "Holds the S&P 500 with a slice in Bitcoin only while Bitcoin is above its N-day average (T-bills otherwise).",
+    "picked": {
+     "sleeve": 0.15,
+     "n": 200
+    },
+    "design": {
+     "cagr": 0.23077683683941852,
+     "vol": 0.14805971534588555,
+     "sharpe": 1.4366635507593104,
+     "maxdd": -0.19470720385321827,
+     "years": 4.2,
+     "start": "2014-10-01",
+     "end": "2018-12-31"
+    },
+    "test": {
+     "cagr": 0.20460886868043904,
+     "vol": 0.1881478666425663,
+     "sharpe": 0.9334058730016231,
+     "maxdd": -0.32367153360282375,
+     "years": 7.9,
+     "start": "2019-01-02",
+     "end": "2026-12-03"
+    },
+    "nearby_share": 1.0,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "nearby settings win (60%+)": true
+    },
+    "passed": 4,
+    "settings_tried": 9,
+    "grid": [
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 50
+      },
+      "test_cagr": 0.1818188042028881,
+      "test_sharpe": 0.8336534115120071,
+      "test_maxdd": -0.33150717996392254
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 100
+      },
+      "test_cagr": 0.1859915944752697,
+      "test_sharpe": 0.8532767025510617,
+      "test_maxdd": -0.33013203843440175
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 200
+      },
+      "test_cagr": 0.1778908776096353,
+      "test_sharpe": 0.8137510483737306,
+      "test_maxdd": -0.33161785053518367
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 50
+      },
+      "test_cagr": 0.1995980598218896,
+      "test_sharpe": 0.9242992131103903,
+      "test_maxdd": -0.32737531386566565
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 100
+      },
+      "test_cagr": 0.20805318740404166,
+      "test_sharpe": 0.9637418727733028,
+      "test_maxdd": -0.3246120341982556
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 200
+      },
+      "test_cagr": 0.19154002311761342,
+      "test_sharpe": 0.8812378695163748,
+      "test_maxdd": -0.32760127256552285
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 50
+      },
+      "test_cagr": 0.2169983464523184,
+      "test_sharpe": 1.0019927555745183,
+      "test_maxdd": -0.32332564251150897
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 100
+      },
+      "test_cagr": 0.22984068953103987,
+      "test_sharpe": 1.0602210639789111,
+      "test_maxdd": -0.31916178987497923
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 200
+      },
+      "test_cagr": 0.20460886868043904,
+      "test_sharpe": 0.9334058730016231,
+      "test_maxdd": -0.32367153360282375
+     }
+    ]
+   },
+   "S&P 500 + Bitcoin liquidity sleeve": {
+    "rule": "Like the trend sleeve, but Bitcoin is held only while stablecoin supply (dollars parked in crypto) is growing.",
+    "picked": {
+     "sleeve": 0.05,
+     "n": 50,
+     "g": 60
+    },
+    "design": {
+     "cagr": 0.07885103581832698,
+     "vol": 0.1295257005828636,
+     "sharpe": 0.6051374953793444,
+     "maxdd": -0.18507997545339727,
+     "years": 4.2,
+     "start": "2014-10-01",
+     "end": "2018-12-31"
+    },
+    "test": {
+     "cagr": 0.17909395820502616,
+     "vol": 0.1869140197551884,
+     "sharpe": 0.8237189948546734,
+     "maxdd": -0.33150717996392265,
+     "years": 7.9,
+     "start": "2019-01-02",
+     "end": "2026-12-03"
+    },
+    "nearby_share": 1.0,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "nearby settings win (60%+)": true
+    },
+    "passed": 4,
+    "settings_tried": 18,
+    "grid": [
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 50,
+       "g": 30
+      },
+      "test_cagr": 0.18237303164520613,
+      "test_sharpe": 0.8383876374631938,
+      "test_maxdd": -0.32679717603498193
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 50,
+       "g": 60
+      },
+      "test_cagr": 0.17909395820502616,
+      "test_sharpe": 0.8237189948546734,
+      "test_maxdd": -0.33150717996392265
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 100,
+       "g": 30
+      },
+      "test_cagr": 0.1845616719108205,
+      "test_sharpe": 0.8486595984418963,
+      "test_maxdd": -0.325586323442249
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 100,
+       "g": 60
+      },
+      "test_cagr": 0.18101598453499723,
+      "test_sharpe": 0.8327959980272565,
+      "test_maxdd": -0.330132038434402
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 200,
+       "g": 30
+      },
+      "test_cagr": 0.18007484114996752,
+      "test_sharpe": 0.8253129951187973,
+      "test_maxdd": -0.32752235992434997
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 200,
+       "g": 60
+      },
+      "test_cagr": 0.1765431689858159,
+      "test_sharpe": 0.809540958078529,
+      "test_maxdd": -0.33161785053518356
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 50,
+       "g": 30
+      },
+      "test_cagr": 0.20077208571409644,
+      "test_sharpe": 0.9358222873934711,
+      "test_maxdd": -0.3163602594797612
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 50,
+       "g": 60
+      },
+      "test_cagr": 0.19412835146817886,
+      "test_sharpe": 0.9061135319992756,
+      "test_maxdd": -0.3273753138656659
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 100,
+       "g": 30
+      },
+      "test_cagr": 0.20519979112282316,
+      "test_sharpe": 0.9564227100471047,
+      "test_maxdd": -0.3139048542161934
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 100,
+       "g": 60
+      },
+      "test_cagr": 0.19800420729680024,
+      "test_sharpe": 0.9243079047884841,
+      "test_maxdd": -0.32461203419825546
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 200,
+       "g": 30
+      },
+      "test_cagr": 0.19600546096737825,
+      "test_sharpe": 0.9060066204933936,
+      "test_maxdd": -0.31783440467676227
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 200,
+       "g": 60
+      },
+      "test_cagr": 0.18886295212728554,
+      "test_sharpe": 0.8742137423041062,
+      "test_maxdd": -0.32760127256552296
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 50,
+       "g": 30
+      },
+      "test_cagr": 0.21885938120866433,
+      "test_sharpe": 1.0222124841065126,
+      "test_maxdd": -0.30649601553619654
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 50,
+       "g": 60
+      },
+      "test_cagr": 0.20876856599822058,
+      "test_sharpe": 0.9777443036694525,
+      "test_maxdd": -0.32332564251150864
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 100,
+       "g": 30
+      },
+      "test_cagr": 0.2255739096110143,
+      "test_sharpe": 1.0525496082757353,
+      "test_maxdd": -0.30276559534521397
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 100,
+       "g": 60
+      },
+      "test_cagr": 0.2146273778933765,
+      "test_sharpe": 1.0045383861692934,
+      "test_maxdd": -0.319161789874979
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 200,
+       "g": 30
+      },
+      "test_cagr": 0.21145181584432904,
+      "test_sharpe": 0.9723267544806375,
+      "test_maxdd": -0.30874111419641725
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 200,
+       "g": 60
+      },
+      "test_cagr": 0.20062411017089565,
+      "test_sharpe": 0.9250473145879363,
+      "test_maxdd": -0.3236715336028234
+     }
+    ]
+   },
+   "S&P 500 + Bitcoin Fed-liquidity sleeve": {
+    "rule": "Like the trend sleeve, but Bitcoin is held only while the Fed's balance sheet is growing.",
+    "picked": {
+     "sleeve": 0.15,
+     "n": 100,
+     "g": 126
+    },
+    "design": {
+     "cagr": 0.15177059207881394,
+     "vol": 0.12648678694133061,
+     "sharpe": 1.1336178977912896,
+     "maxdd": -0.1656172906282486,
+     "years": 4.2,
+     "start": "2014-10-01",
+     "end": "2018-12-31"
+    },
+    "test": {
+     "cagr": 0.18006969501688275,
+     "vol": 0.17604634631753083,
+     "sharpe": 0.8679802670756839,
+     "maxdd": -0.319161789874979,
+     "years": 7.9,
+     "start": "2019-01-02",
+     "end": "2026-12-03"
+    },
+    "nearby_share": 1.0,
+    "checks": {
+     "higher return": true,
+     "higher Sharpe": true,
+     "smaller or equal worst drop": true,
+     "nearby settings win (60%+)": true
+    },
+    "passed": 4,
+    "settings_tried": 18,
+    "grid": [
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 50,
+       "g": 63
+      },
+      "test_cagr": 0.1700688147697822,
+      "test_sharpe": 0.7854811563761521,
+      "test_maxdd": -0.3315071799639224
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 50,
+       "g": 126
+      },
+      "test_cagr": 0.16746103277059676,
+      "test_sharpe": 0.7729921154790431,
+      "test_maxdd": -0.3315071799639224
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 100,
+       "g": 63
+      },
+      "test_cagr": 0.1705638182615834,
+      "test_sharpe": 0.7879643046064462,
+      "test_maxdd": -0.33013203843440186
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 100,
+       "g": 126
+      },
+      "test_cagr": 0.16945813720525393,
+      "test_sharpe": 0.7824665509144509,
+      "test_maxdd": -0.33013203843440186
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 200,
+       "g": 63
+      },
+      "test_cagr": 0.16650869699253334,
+      "test_sharpe": 0.768693550242994,
+      "test_maxdd": -0.33161785053518333
+     },
+     {
+      "params": {
+       "sleeve": 0.05,
+       "n": 200,
+       "g": 126
+      },
+      "test_cagr": 0.16509057639998304,
+      "test_sharpe": 0.7618030976356293,
+      "test_maxdd": -0.33161785053518333
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 50,
+       "g": 63
+      },
+      "test_cagr": 0.17613881043839585,
+      "test_sharpe": 0.8334400819506955,
+      "test_maxdd": -0.3273753138656659
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 50,
+       "g": 126
+      },
+      "test_cagr": 0.1709058865763171,
+      "test_sharpe": 0.8076430615517345,
+      "test_maxdd": -0.3273753138656659
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 100,
+       "g": 63
+      },
+      "test_cagr": 0.17713238388011554,
+      "test_sharpe": 0.8385839700539581,
+      "test_maxdd": -0.3246120341982558
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 100,
+       "g": 126
+      },
+      "test_cagr": 0.1749217029073975,
+      "test_sharpe": 0.8273906934729178,
+      "test_maxdd": -0.3246120341982558
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 200,
+       "g": 63
+      },
+      "test_cagr": 0.16893153649649073,
+      "test_sharpe": 0.7974286482669077,
+      "test_maxdd": -0.3276012725655226
+     },
+     {
+      "params": {
+       "sleeve": 0.1,
+       "n": 200,
+       "g": 126
+      },
+      "test_cagr": 0.16610560374745575,
+      "test_sharpe": 0.7834821050471754,
+      "test_maxdd": -0.32760127256552285
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 50,
+       "g": 63
+      },
+      "test_cagr": 0.18188843867867122,
+      "test_sharpe": 0.8769476914504228,
+      "test_maxdd": -0.32332564251150864
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 50,
+       "g": 126
+      },
+      "test_cagr": 0.1740152062891529,
+      "test_sharpe": 0.8373269877286486,
+      "test_maxdd": -0.32332564251150864
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 100,
+       "g": 63
+      },
+      "test_cagr": 0.18338366151465713,
+      "test_sharpe": 0.8848614446812014,
+      "test_maxdd": -0.319161789874979
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 100,
+       "g": 126
+      },
+      "test_cagr": 0.18006969501688275,
+      "test_sharpe": 0.8679802670756839,
+      "test_maxdd": -0.319161789874979
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 200,
+       "g": 63
+      },
+      "test_cagr": 0.1709495664681826,
+      "test_sharpe": 0.8193621647228705,
+      "test_maxdd": -0.3236715336028234
+     },
+     {
+      "params": {
+       "sleeve": 0.15,
+       "n": 200,
+       "g": 126
+      },
+      "test_cagr": 0.16672759496682943,
+      "test_sharpe": 0.798458820833725,
+      "test_maxdd": -0.3236715336028234
+     }
+    ]
+   }
+  }
+ },
+ "leverage_check": {
+  "SSO": {
+   "real": {
+    "cagr": 0.2189807721353636,
+    "vol": 0.3422711099744196,
+    "sharpe": 0.7080946245557227,
+    "maxdd": -0.5934105299624451,
+    "years": 16.9,
+    "start": "2010-01-05",
+    "end": "2026-12-03"
+   },
+   "model": {
+    "cagr": 0.21357327391202774,
+    "vol": 0.3422991386623314,
+    "sharpe": 0.6949277822292877,
+    "maxdd": -0.5893655391658916,
+    "years": 16.9,
+    "start": "2010-01-05",
+    "end": "2026-12-03"
+   }
+  },
+  "UPRO": {
+   "real": {
+    "cagr": 0.2769296750537653,
+    "vol": 0.5124269169493244,
+    "sharpe": 0.7084993321043747,
+    "maxdd": -0.7681682911110468,
+    "years": 16.9,
+    "start": "2010-01-05",
+    "end": "2026-12-03"
+   },
+   "model": {
+    "cagr": 0.2679397436375557,
+    "vol": 0.5134511931921781,
+    "sharpe": 0.6939539936993553,
+    "maxdd": -0.7631236036005221,
+    "years": 16.9,
+    "start": "2010-01-05",
+    "end": "2026-12-03"
+   }
+  }
+ },
+ "bar": "(\"beats the S&P 500\"), judged only on years the settings were NOT picked on:\n  1. higher yearly return than buying and holding the market, and\n  2. higher Sharpe (return per unit of risk), and\n  3. a worst drop no deeper than the market's, and\n  4. still higher return with triple costs, and trading one day late, and\n  5. at least 60% of nearby settings also beat the market on return, and\n  6. a luck test: the real timing beats 300 randomly shifted copies of itself (p < 0.10)."
+}
