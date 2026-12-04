@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Momentum leaders (stock agent)\|Momentum leaders]] | -1.7% |
 
 ← [[Stocks in 2018]] · [[Stocks in 2020]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +31.2%
+- Events: [[Trade war (2018-2019)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Technology]] +50%, worst [[Energy]] +12%
+- Best big companies: [[Advanced Micro Devices]] +148%, [[Apple]] +89%, [[Nvidia]] +77%; worst: [[Pfizer]] -7%, [[AbbVie]] +1%, [[Boeing]] +3%
+- [[Federal Reserve|Fed]]: holding (paused at 2.25-2.50%); cutting (cut to 0-0.25%, the last two cuts as emergencies in March 2020)
+<!-- /stockweb -->

@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Dual momentum (stock agent)\|Dual momentum]] | -23.3% |
 
 ← [[Stocks in 2021]] · [[Stocks in 2023]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): -18.2%
+- Events: [[Bear market of 2022]] · [[AI boom (2023-)]]
+- Market: [[S&P 500 bull market 2020-2022]] · [[S&P 500 bear market 2022]] · [[S&P 500 bull market since 2022]]
+- Best sector [[Energy]] +64%, worst [[Consumer discretionary]] -36%
+- Best big companies: [[ExxonMobil]] +87%, [[Chevron]] +58%, [[Merck]] +49%; worst: [[Tesla]] -65%, [[Meta Platforms (Facebook)|Meta Platforms]] -64%, [[Advanced Micro Devices]] -55%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% with unlimited QE); hiking (raised 11 times to 5.25-5.50%, including four 0.75-point hikes in a row)
+<!-- /stockweb -->

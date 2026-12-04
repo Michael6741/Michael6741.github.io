@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | -2.7% |
 
 ← [[Stocks in 2015]] · [[Stocks in 2017]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +12.0%
+- Events: [[Oil price crash (2014-2016)]] · [[Brexit vote (June 2016)]] · [[US election rally (November 2016)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Energy]] +28%, worst [[Health care]] -3%
+- Best big companies: [[Advanced Micro Devices]] +295%, [[Nvidia]] +227%, [[Caterpillar]] +42%; worst: [[Nike]] -18%, [[Tesla]] -11%, [[Eli Lilly]] -10%
+- [[Federal Reserve|Fed]]: hiking (raised nine times to 2.25-2.50%)
+<!-- /stockweb -->

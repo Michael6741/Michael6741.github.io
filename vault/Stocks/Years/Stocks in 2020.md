@@ -26,3 +26,14 @@ tags: ['stocks', 'year']
 | [[Dual momentum (stock agent)\|Dual momentum]] | -7.9% |
 
 ← [[Stocks in 2019]] · [[Stocks in 2021]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +18.3%
+- Events: [[Covid stock crash (2020)]] · [[Fed goes to zero (March 2020)]] · [[Covid vaccine rally (November 2020)]] · [[Bond crash (2022)]]
+- Market: [[S&P 500 bull market 2009-2020]] · [[S&P 500 bear market 2020]] · [[S&P 500 bull market 2020-2022]]
+- Best sector [[Technology]] +44%, worst [[Energy]] -33%
+- Best big companies: [[Tesla]] +743%, [[Nvidia]] +122%, [[Advanced Micro Devices]] +100%; worst: [[Wells Fargo]] -42%, [[ExxonMobil]] -36%, [[Boeing]] -34%
+- [[Federal Reserve|Fed]]: cutting (cut to 0-0.25%, the last two cuts as emergencies in March 2020); at zero (held at 0-0.25% with unlimited QE)
+- [[Recession]] year
+<!-- /stockweb -->

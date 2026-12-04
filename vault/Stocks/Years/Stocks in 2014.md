@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | -5.9% |
 
 ← [[Stocks in 2013]] · [[Stocks in 2015]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +13.5%
+- Events: [[Oil price crash (2014-2016)]]
+- Market: [[S&P 500 bull market 2009-2020]]
+- Best sector [[Real estate]] +30%, worst [[Energy]] -9%
+- Best big companies: [[Broadcom]] +93%, [[Tesla]] +48%, [[Intel]] +44%; worst: [[Advanced Micro Devices]] -31%, [[Amazon]] -22%, [[IBM]] -12%
+- [[Federal Reserve|Fed]]: at zero (held at 0-0.25% for seven years, with three rounds of QE)
+<!-- /stockweb -->

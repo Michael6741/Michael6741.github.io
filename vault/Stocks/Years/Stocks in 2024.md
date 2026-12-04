@@ -26,3 +26,13 @@ tags: ['stocks', 'year']
 | [[Dip buyer (stock agent)\|Dip buyer]] | +1.8% |
 
 ← [[Stocks in 2023]] · [[Stocks in 2025]] → · [[Stock years]]
+
+<!-- stockweb -->
+## What happened
+- S&P 500 (SPY, with dividends): +24.9%
+- Events: [[Yen carry trade unwind (August 2024)]] · [[Fed starts cutting (September 2024)]]
+- Market: [[S&P 500 bull market since 2022]]
+- Best sector [[Financials]] +31%, worst [[Materials]] +0%
+- Best big companies: [[Nvidia]] +171%, [[Broadcom]] +110%, [[Netflix]] +83%; worst: [[Intel]] -60%, [[Boeing]] -32%, [[Nike]] -29%
+- [[Federal Reserve|Fed]]: holding (held at 5.25-5.50%); cutting (cut three times to 4.25-4.50%); holding (held at 4.25-4.50%)
+<!-- /stockweb -->

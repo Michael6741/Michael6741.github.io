@@ -35,3 +35,8 @@ Did not pass: Sharpe not high enough, lost most single years, fails with triple 
 [[Stocks in 2008\|2008]] -9% · [[Stocks in 2009\|2009]] +25% · [[Stocks in 2010\|2010]] +2% · [[Stocks in 2011\|2011]] -1% · [[Stocks in 2012\|2012]] +10% · [[Stocks in 2013\|2013]] +39% · [[Stocks in 2014\|2014]] +13% · [[Stocks in 2015\|2015]] -6% · [[Stocks in 2016\|2016]] +0% · [[Stocks in 2017\|2017]] +23% · [[Stocks in 2018\|2018]] -4% · [[Stocks in 2019\|2019]] +2% · [[Stocks in 2020\|2020]] +10% · [[Stocks in 2021\|2021]] +32% · [[Stocks in 2022\|2022]] -19% · [[Stocks in 2023\|2023]] +1% · [[Stocks in 2024\|2024]] +16% · [[Stocks in 2025\|2025]] +9% · [[Stocks in 2026\|2026]] +3%
 
 [[Stock brain]] · [[Stock leaderboard]]
+
+<!-- stockweb -->
+## Background
+[[Factor investing]] · [[Momentum crash]] · [[Stock findings - Momentum stocks]]
+<!-- /stockweb -->

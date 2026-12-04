@@ -52,3 +52,9 @@ Dashboard: https://michael6741.github.io
 - [[Stock brain]]: 13 stock agents on 20 years of S&P 500 data, the quarterly champion review, and what the Alpaca paper account holds
 - [[How the stock side learns]] · [[Stock leaderboard]] · [[Stock reviews]] · [[Stock years]] · [[Testing the learning rule]]
 <!-- /stocks -->
+
+<!-- stockweb -->
+## Stock market web
+- [[Stock market web]]: sectors, 50 big companies, US market events since 2006, S&P 500 bull and bear markets, the Fed, rates and recessions, and findings from 20 years of prices
+- [[Strategy concepts]] · [[Trade patterns]] · [[Stock findings]]
+<!-- /stockweb -->
