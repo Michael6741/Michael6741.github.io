@@ -75,19 +75,25 @@ function Setup-BotPC {
 
     Write-Host "`n[6/6] Letting the bots see whether this PC is on (one token, used by both repos)..." -ForegroundColor Cyan
     $have = gh secret list -R $repos[1].repo 2>$null | Select-String RUNNER_CHECK_TOKEN
-    if ($have) {
+    if ($have -and -not $env:RESET_TOKEN) {
         Write-Host "RUNNER_CHECK_TOKEN is already saved."
     } else {
         Write-Host "A GitHub page is opening. Follow the steps from the chat to make the token, then paste it here." -ForegroundColor Yellow
         Start-Process 'https://github.com/settings/personal-access-tokens/new'
-        $secure = Read-Host 'Paste the token (it stays hidden) and press Enter' -AsSecureString
-        $plain = [Runtime.InteropServices.Marshal]::PtrToStringBSTR([Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure))
+        # Plain Read-Host: in Windows PowerShell 5.1 a hidden prompt turns Ctrl+V into a control character.
+        do {
+            $plain = (Read-Host 'Right-click to paste the token (starts with github_pat_), then press Enter').Trim()
+            $ok = $plain -match '^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$'
+            if (-not $ok) { Write-Host "That doesn't look like a token. Copy it again from the GitHub page and right-click to paste." -ForegroundColor Red }
+        } until ($ok)
+        Clear-Host
         foreach ($r in $repos) { gh secret set RUNNER_CHECK_TOKEN -R $r.repo --body $plain }
     }
 
     Write-Host "`nRunners GitHub can see now:" -ForegroundColor Cyan
     foreach ($r in $repos) {
-        gh api "repos/$($r.repo)/actions/runners" --jq '.runners[] | "  " + .name + ": " + .status'
+        # ConvertFrom-Json, not --jq: Windows PowerShell 5.1 mangles quotes inside arguments to programs.
+        (gh api "repos/$($r.repo)/actions/runners" | ConvertFrom-Json).runners | ForEach-Object { Write-Host "  $($_.name): $($_.status)" }
     }
     Write-Host "`nAll done. Leave the PC on and plugged in. When it's off, GitHub runs the bots instead." -ForegroundColor Green
 }

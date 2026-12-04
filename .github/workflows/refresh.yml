@@ -50,6 +50,7 @@ jobs:
           CHECK_TOKEN: ${{ secrets.RUNNER_CHECK_TOKEN }}
         run: |
           where="$WHERE"
+          CHECK_TOKEN=$(printf '%s' "$CHECK_TOKEN" | tr -d '[:space:]')   # a pasted token can carry a stray newline
           if [ "$where" = auto ]; then
             where=cloud
             if [ -n "$CHECK_TOKEN" ]; then
