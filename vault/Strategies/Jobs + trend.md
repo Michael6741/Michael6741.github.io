@@ -15,3 +15,5 @@ tags: [strategy, stocks, macro]
 
 **Agents:** "Jobs + trend" and "Jobs + trend 1.5x" in the [[Stock brain]].
 Concepts: [[Market regime]] · [[Out-of-sample test]] · [[Lesson - Jobs data tells a dip from a recession]]
+
+**Follow-up (2026-12-04):** the [[Simulation lab (Dec 2026)]] added a fast crash exit for crashes jobs data is too slow for: [[Jobs + trend + crash brake]]. It beat this rule on risk in simulations and in real 1990-2026 data.

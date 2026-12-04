@@ -12,7 +12,7 @@
  const lastPx = {BTC: 0, ETH: 0};
  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const pc = v => v == null || !isFinite(v) ? 'n/a' : (v >= 0 ? '+' : '−') + Math.abs(v * 100).toFixed(1) + '%';
- const FAM = ['Trend', 'Mean reversion', 'Volatility', 'Calendar', 'On-chain', 'Cross-asset', 'New data', 'Team'];
+ const FAM = ['Trend', 'Mean reversion', 'Volatility', 'Calendar', 'On-chain', 'Cross-asset', 'New data', 'Simulation-tested', 'Candidate', 'Team'];
 
  function layout(){
   const r = devicePixelRatio || 1; W = host.clientWidth; H = host.clientHeight;

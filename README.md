@@ -56,6 +56,9 @@ Agents never affect the bot's own trades.
 - `bot/agents.py`     the 20 shootout methods as paper-trading agents
 - `bot/market.py`     market history notes and today's similar-past-markets note
 - `bot/memory.py`     writes the bot's journal, trade notes and trade memory into vault/
+- `bot/simlab.py`     simulation lab: ~4,400 rules run through 1,600 simulated market histories (reshuffled real
+                      history + made-up economies), survivors checked on unseen real years -> results/simlab*.json
+                      (`python bot/simlab.py`, ~20 min; findings in vault/Research/Simulation lab (Dec 2026).md)
 
 ## Run
     pip install pandas numpy requests pyarrow

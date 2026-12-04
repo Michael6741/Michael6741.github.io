@@ -18,6 +18,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Trade database]]: 1.24 million simulated trades from all 20 agents on 31 coins since 2010, and [[Smarter agents]]: what they learned from it
 - [[Team agents]]: team vote, market mood switch, conviction sizing, [[Funding rates]] and [[Fear and Greed index]] agents, and a daily vs 4-hour test. None beat [[Twin Trend]].
 - [[Agent leaderboard]]: all 20 tested methods running as paper-trading agents
+- [[Simulation lab (Dec 2026)]]: 4,423 rules run through 1,600 simulated market histories (recessions, inflation, crashes, bubbles); what survived, and why picking on real history alone fails
 - [[Concepts]], [[Market events]], [[Lessons learned]]: the brain's building blocks
 
 ## Folders
@@ -26,7 +27,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Memory/` the bot's running summary
 - `Strategies/` every method tested, with results and why it passed or failed (`Shootout/` has the 20)
 - `Market/` market history and today's context, rebuilt by the bot
-- `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]], [[Ideas inbox review (Dec 2026)]], [[Short-term trading test (Dec 2026)]], [[Beat the S&P 500 study (Dec 2026)]]
+- `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]], [[Ideas inbox review (Dec 2026)]], [[Short-term trading test (Dec 2026)]], [[Beat the S&P 500 study (Dec 2026)]], [[Simulation lab (Dec 2026)]]
 - `Reviews/` decisions, newest last
 - `Ideas/` your inbox
 - `Database/` the trade database summary, the smarter-agents results and a sortable agents table (Agents.base)

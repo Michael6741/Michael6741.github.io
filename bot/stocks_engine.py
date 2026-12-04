@@ -44,6 +44,8 @@ def load_members(dates):
 def rebal_dates(idx, freq):
     """Last trading day of each week ("W") or month ("M"). The newest period counts only once it has
     ended (a Friday, or the last weekday of the month), so a half-finished month never triggers a trade."""
+    if freq == "D":                      # every trading day (rules that must react to fast crashes)
+        return pd.DatetimeIndex(idx)
     s = pd.Series(idx, index=idx)
     key = idx.to_period("W-FRI" if freq == "W" else "M")
     out = pd.DatetimeIndex(s.groupby(key).max().values)

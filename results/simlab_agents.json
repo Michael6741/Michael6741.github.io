@@ -1,0 +1,147 @@
+{
+ "_twin": {
+  "base": {
+   "cagr": 0.4432563933848719,
+   "sharpe": 1.410561192610542,
+   "max_dd": -0.36515421829305916
+  },
+  "cost3": {
+   "cagr": 0.34151542122428524,
+   "sharpe": 1.1551314268592838,
+   "max_dd": -0.41108031860333716
+  },
+  "late": {
+   "cagr": 0.37291124508007556,
+   "sharpe": 1.2279109361710105,
+   "max_dd": -0.4412025067714601
+  }
+ },
+ "Twin Trend, bigger risk budget": {
+  "market": "crypto",
+  "rule": "Twin n=50 tv=1.0 tilt=True",
+  "robust": true,
+  "sims": {
+   "Reshuffled history": {
+    "cagr": 1.4417343743936375,
+    "sharpe": 1.845986440390659,
+    "mdd": -0.6329362866242767,
+    "win_sharpe": 1.0,
+    "vs_ref_win_sharpe": 0.2475,
+    "ruin": 0.635
+   },
+   "Made-up economies": {
+    "cagr": 1.1330862544344769,
+    "sharpe": 1.70954212486485,
+    "mdd": -0.6634288207974542,
+    "win_sharpe": 0.9875,
+    "vs_ref_win_sharpe": 0.9425,
+    "ruin": 0.7
+   }
+  },
+  "score": {
+   "base": {
+    "cagr": 0.6503869868488537,
+    "sharpe": 1.3210192565059558,
+    "max_dd": -0.5023102154843899
+   },
+   "cost3": {
+    "cagr": 0.4920740305926192,
+    "sharpe": 1.0986377562797864,
+    "max_dd": -0.5585711493706138
+   },
+   "late": {
+    "cagr": 0.5423972406340349,
+    "sharpe": 1.1700356163026344,
+    "max_dd": -0.5822092579768708
+   }
+  },
+  "beats_twin": false
+ },
+ "Twin Trend + bubble brake": {
+  "market": "crypto",
+  "rule": "Twin+bubble n=100 stretch=3.0",
+  "robust": true,
+  "sims": {
+   "Reshuffled history": {
+    "cagr": 0.578050634927404,
+    "sharpe": 1.7687980549409152,
+    "mdd": -0.3661639655900915,
+    "win_sharpe": 0.995,
+    "vs_ref_win_sharpe": 0.1125,
+    "ruin": 0.0025
+   },
+   "Made-up economies": {
+    "cagr": 0.6025303515999935,
+    "sharpe": 1.6603215088836292,
+    "mdd": -0.4336570948456091,
+    "win_sharpe": 0.9875,
+    "vs_ref_win_sharpe": 0.7225,
+    "ruin": 0.0525
+   }
+  },
+  "score": {
+   "base": {
+    "cagr": 0.35991637751208705,
+    "sharpe": 1.2076142434143613,
+    "max_dd": -0.3424638921698936
+   },
+   "cost3": {
+    "cagr": 0.272498075314221,
+    "sharpe": 0.9760751028445394,
+    "max_dd": -0.40727360664038315
+   },
+   "late": {
+    "cagr": 0.32162564162088625,
+    "sharpe": 1.1018710943039016,
+    "max_dd": -0.39886805466981134
+   }
+  },
+  "beats_twin": false
+ },
+ "Jobs + trend + crash brake": {
+  "market": "stocks",
+  "rule": "Crash brake x=0.08 v=0.3 ma=250 lev=1.0",
+  "robust": true,
+  "sims": {
+   "Reshuffled history": {
+    "cagr": 0.12419975563658348,
+    "sharpe": 0.7169930688272137,
+    "mdd": -0.2966270052706199,
+    "win_sharpe": 0.8775,
+    "vs_ref_win_sharpe": 0.6175,
+    "ruin": 0.0
+   },
+   "Made-up economies": {
+    "cagr": 0.10304782739544649,
+    "sharpe": 0.4686470249539345,
+    "mdd": -0.3379223681840424,
+    "win_sharpe": 0.7375,
+    "vs_ref_win_sharpe": 0.5125,
+    "ruin": 0.035
+   }
+  }
+ },
+ "Two of three alarms": {
+  "market": "stocks",
+  "rule": "2-of-3 ma=250 u=6 v=0.2 lev=1.0",
+  "robust": true,
+  "sims": {
+   "Reshuffled history": {
+    "cagr": 0.12215513001466294,
+    "sharpe": 0.7316055934615804,
+    "mdd": -0.24058219495590683,
+    "win_sharpe": 0.8725,
+    "vs_ref_win_sharpe": 0.5925,
+    "ruin": 0.0
+   },
+   "Made-up economies": {
+    "cagr": 0.10774924585899093,
+    "sharpe": 0.518066817432693,
+    "mdd": -0.2923823232072238,
+    "win_sharpe": 0.7775,
+    "vs_ref_win_sharpe": 0.765,
+    "ruin": 0.0075
+   }
+  }
+ }
+}

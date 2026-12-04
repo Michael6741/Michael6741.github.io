@@ -201,7 +201,8 @@ const ABOUT = {
  'Cross-asset': 'Cross-asset: switches between BTC and ETH, whichever has been stronger.',
  'Team': 'Team: does not read the market itself. It combines the other agents, choosing whom to follow using only their past results.',
  'New data': 'New data: adds a signal the original agents never had (futures funding rates or the Fear & Greed index). Sits in cash when the data feed is unreachable.',
- 'Candidate': 'Candidate: a possible change to the real bot that passed testing, running live here first. The bot only changes if the owner switches it on.'};
+ 'Candidate': 'Candidate: a possible change to the real bot that passed testing, running live here first. The bot only changes if the owner switches it on.',
+ 'Simulation-tested': 'Simulation-tested: survived thousands of simulated market histories (reshuffled real history and made-up economies), then was checked on real years it never saw. Paper only.'};
 const sh = x => x ? num(x.sharpe).toFixed(2) : 'n/a';
 function teamBlock(a){
  const t = a.team; if (!t) return '';
