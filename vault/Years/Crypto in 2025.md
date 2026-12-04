@@ -18,7 +18,7 @@ Worst: [[EOS]] -80%, [[VET]] -78%, [[NEO]] -76%
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +32%
 - Best: [[ETH-BTC rotation agent|ETH-BTC rotation]] +50%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +6%
-- Worst: [[Day-of-week agent|Day-of-week]] -22%, [[MACD agent|MACD]] -22%, [[Moving-average filter agent|Moving-average filter]] -19%
+- Worst: [[Day-of-week agent|Day-of-week]] -22%, [[MACD agent|MACD]] -22%, [[Donchian breakout agent|Donchian breakout]] -21%
 
 ## What happened
 Events: [[Bybit hack (2025)]] · [[US strategic bitcoin reserve (2025)]] · [[2025-26 bear market]] · [[October 2025 liquidation crash]]

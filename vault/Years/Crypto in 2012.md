@@ -18,7 +18,7 @@ Worst: [[BTC]] +156%
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +70%
 - Best: [[MACD agent|MACD]] +218%, [[Buy after deep crashes agent|Buy after deep crashes]] +187%, [[Halving cycle agent|Halving cycle]] +187%
-- Worst: [[Exchange net flows agent|Exchange net flows]] -5%, [[Active-address momentum agent|Active-address momentum]] +51%, [[Moving-average filter agent|Moving-average filter]] +53%
+- Worst: [[Exchange net flows agent|Exchange net flows]] -5%, [[Donchian breakout agent|Donchian breakout]] +36%, [[Active-address momentum agent|Active-address momentum]] +51%
 
 ## What happened
 Events: [[First halving (2012)]]

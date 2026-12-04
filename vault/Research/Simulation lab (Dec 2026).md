@@ -17,7 +17,7 @@ Each market gets two kinds of worlds, 400 histories each (1,600 in total):
 
 | World | Stocks (30 years each) | Crypto (12 years each) |
 |---|---|---|
-| **Reshuffled history** | Real months from 1948-1989 (prices, T-bill rate, change in unemployment) cut into chunks of about a year and glued together in random order | Real Bitcoin days from 2012-2018 in chunks of about two months, with growth toned down to ~40%/yr |
+| **Reshuffled history** | Real months from 1948-1989 (prices, T-bill rate, change in unemployment) cut into chunks of about a year and glued together in random order | Real [[Bitcoin]] days from 2012-2018 in chunks of about two months, with growth toned down to ~40%/yr |
 | **Made-up economies** | An economy that moves between expansion, overheating, scares, recessions, crashes, recoveries and stagflation, with unemployment and interest rates moving along. Six flavors: normal, crash-heavy, inflation-heavy, calm, lost decade, and fast crashes with late jobs data | Accumulation, bull runs, blow-off tops, crashes and sideways years, plus flash crashes. Five flavors: normal, fading bubbles, choppy, giant bubbles, long winter |
 
 Only the *design* years feed the simulators, so the real test years (stocks 1990-2026, crypto 2019-2026) stay unseen. Ether in the simulations is a stand-in: Bitcoin with more kick plus its own wandering trend.

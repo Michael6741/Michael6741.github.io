@@ -18,7 +18,7 @@ Worst: [[ZEC]] -28%, [[DASH]] -25%, [[EOS]] -4%
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +55%
 - Best: [[Hash-rate ribbon agent|Hash-rate ribbon]] +172%, [[Buy after deep crashes agent|Buy after deep crashes]] +155%, [[MVRV valuation bands agent|MVRV valuation bands]] +155%
-- Worst: [[Turn of the month agent|Turn of the month]] +17%, [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] +30%, [[Bollinger band reversion agent|Bollinger band reversion]] +36%
+- Worst: [[Turn of the month agent|Turn of the month]] +17%, [[Donchian breakout agent|Donchian breakout]] +18%, [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] +30%
 
 ## What happened
 Events: [[USDC depeg (2023)]] · [[Shanghai upgrade (2023)]] · [[SEC sues Binance and Coinbase (2023)]] · [[BlackRock files for a bitcoin ETF (2023)]] · [[Binance settlement (2023)]]

@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-04 04:34 UTC
+updated: 2026-12-04 05:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -45,10 +45,11 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 42 | 0 |
+| [[BTC]] | 43 | 0 |
 | [[ZEC]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
 | [[ETH]] | 1 | 0 |
+| [[XRP]] | 1 | 0 |
 
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
@@ -56,11 +57,11 @@ None yet.
 | [[Bear market]] | 11 | 1 |
 | [[Regulatory risk]] | 7 | 0 |
 | [[Exchange risk]] | 5 | 0 |
-| [[Rate hikes and cuts]] | 3 | 0 |
-| [[Federal Reserve]] | 3 | 3 |
+| [[Rate hikes and cuts]] | 4 | 0 |
+| [[Federal Reserve]] | 4 | 3 |
+| [[Inflation]] | 3 | 3 |
 | [[Stablecoins]] | 3 | 0 |
 | [[AI boom (2023-)]] | 2 | 4 |
-| [[Inflation]] | 2 | 3 |
 | [[Earnings]] | 2 | 0 |
 | [[Bull market]] | 2 | 0 |
 | [[Market sentiment]] | 1 | 0 |
@@ -93,17 +94,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-04 04:34 | 10 |
-| CNBC Economy | ok | 2026-12-04 04:34 | 30 |
-| CNBC Markets | ok | 2026-12-04 04:34 | 30 |
-| CoinDesk | ok | 2026-12-04 04:34 | 25 |
+| Bitcoin Magazine | ok | 2026-12-04 05:34 | 10 |
+| CNBC Economy | ok | 2026-12-04 05:34 | 30 |
+| CNBC Markets | ok | 2026-12-04 05:34 | 30 |
+| CoinDesk | ok | 2026-12-04 05:34 | 25 |
 | CoinGecko | ok | 2026-12-04 02:35 | 1 |
-| Cointelegraph | ok | 2026-12-04 04:34 | 30 |
-| Decrypt | ok | 2026-12-04 04:34 | 37 |
+| Cointelegraph | ok | 2026-12-04 05:34 | 30 |
+| Decrypt | ok | 2026-12-04 05:34 | 37 |
 | FRED economy numbers | ok | 2026-12-04 02:35 | 7 |
-| Fed speeches | ok | 2026-12-04 04:34 | 15 |
-| Federal Reserve | ok | 2026-12-04 04:34 | 20 |
-| SEC | ok | 2026-12-04 04:34 | 25 |
+| Fed speeches | ok | 2026-12-04 05:34 | 15 |
+| Federal Reserve | ok | 2026-12-04 05:34 | 20 |
+| SEC | ok | 2026-12-04 05:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-04 02:35 | 49 |
 

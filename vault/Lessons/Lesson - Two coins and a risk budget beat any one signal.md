@@ -8,6 +8,6 @@ All 48 [[Twin Trend]] variants in the [[Simulation lab (Dec 2026)]] passed the r
 
 The difference is not the signal. It is (1) spreading over two coins and (2) a risk budget: holding less when the market is wild ([[Lesson - Volatility sizing was the most useful add-on]]). Doubling the budget from 40% to 100% roughly doubled the return in simulations but made a 60%+ drop likely (about 2 in 3 histories).
 
-Caveat: Ether in the simulations is a stand-in built from Bitcoin, so this flatters two-coin rules a little.
+Caveat: Ether in the simulations is a stand-in built from [[Bitcoin]], so this flatters two-coin rules a little.
 
 Evidence: `results/simlab.json` · All lessons: [[Lessons learned]]

@@ -18,7 +18,7 @@ Worst: [[EOS]] +15%, [[LTC]] +16%, [[BCH]] +26%
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +64%
 - Best: [[ETH-BTC rotation agent|ETH-BTC rotation]] +238%, [[Turn of the month agent|Turn of the month]] +148%, [[Active-address momentum agent|Active-address momentum]] +98%
-- Worst: [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] -49%, [[Bollinger band reversion agent|Bollinger band reversion]] +3%, [[Donchian breakout agent|Donchian breakout]] +12%
+- Worst: [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] -49%, [[Bollinger band reversion agent|Bollinger band reversion]] +3%, [[Day-of-week agent|Day-of-week]] +16%
 
 ## What happened
 Events: [[2021 bull run]] · [[Tesla buys bitcoin (2021)]] · [[Coinbase goes public (2021)]] · [[May 2021 crash]] · [[China mining ban (2021)]] · [[El Salvador adopts bitcoin (2021)]] · [[First bitcoin futures ETF (2021)]]
