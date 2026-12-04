@@ -9,7 +9,7 @@ tests_passed: 5
 smart: "no"
 db_trades: 99642
 db_win_rate: 0.288
-updated: "2026-12-04 00:03 UTC"
+updated: "2026-12-04 00:38 UTC"
 tags: [agent, trend, out]
 ---
 # Moving-average crossover agent
@@ -18,10 +18,15 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while its 10-day average is above its 50-day average. Strategy note: [[Moving-average crossover]]
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-02 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +1.5%, worst drop -19.8%, invested 49% of days
+
+## What the research says
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
+Trade database: [[Findings - Moving-average crossover]]
+Lessons for trend methods: [[Lesson - Trend following works in crypto]] · [[Lesson - Extra stops added little to a trend filter]] · [[Lesson - Self-tuning rarely beats good fixed settings]]
 
 ## Smarter version ([[Smarter agents]])
 Its self-tuning version didn't clear the bar, so it keeps its original settings.
@@ -49,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]

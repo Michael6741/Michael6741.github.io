@@ -9,7 +9,7 @@ tests_passed: 0
 smart: "no"
 db_trades: 1506
 db_win_rate: 0.463
-updated: "2026-12-04 00:03 UTC"
+updated: "2026-12-04 00:38 UTC"
 tags: [agent, on-chain, out]
 ---
 # Hash-rate ribbon agent
@@ -18,10 +18,15 @@ tags: [agent, on-chain, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while 14-day hash rate is above its 60-day average. Strategy note: [[Hash-rate ribbon]]
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-02 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -26.3%, worst drop -33.9%, invested 39% of days
+
+## What the research says
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
+Trade database: [[Findings - Hash-rate ribbon]]
+Lessons for on-chain methods: [[Lesson - Great backtests can be fake]] · [[Lesson - Few independent cases]]
 
 ## Smarter version ([[Smarter agents]])
 Its self-tuning version didn't clear the bar, so it keeps its original settings.
@@ -49,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]

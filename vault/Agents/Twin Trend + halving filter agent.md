@@ -9,19 +9,23 @@ tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 00:03 UTC"
+updated: "2026-12-04 00:38 UTC"
 tags: [agent, candidate, out]
 ---
 # Twin Trend + halving filter agent
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Twin Trend's exact rules, but holds only half its position from 540 days after each halving until the next one. Cleared the bar in the Dec 2026 ideas review; running here as a live test before the owner decides. Strategy note: [[Twin Trend + halving filter]]
+**Rule:** Twin Trend's exact rules, but holds only half its position from 540 days after each halving until the next one. Cleared the bar in the Dec 2026 ideas review; running here as a live test before the owner decides. Strategy note: [[Halving cycle as a filter]]
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-02 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-04
 - Same rules over the last 365 days, after costs: +10.5%, worst drop -8.6%, invested 52% of days
+
+## What the research says
+Notes about this agent: [[Ideas inbox review (Dec 2026)]] · [[2026-12-03 Ideas inbox review]] · [[Halving cycle as a filter]] · [[Ideas inbox]] · [[Lesson - Cycle timing cut drawdowns but cost return]]
+Lessons for candidate methods: [[Lesson - Few independent cases]]
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
@@ -47,4 +51,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-03 | start → out | $52,753 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Halving cycle as a filter]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
