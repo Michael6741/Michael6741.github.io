@@ -1,39 +1,114 @@
 name: Research feed
 
 # Gathers crypto news headlines, new research papers and whole-market numbers into the vault
-# (vault/Feed/) and data/feed/, every 6 hours on GitHub's servers. See bot/crawl.py.
+# (vault/Feed/) and data/feed/, every 6 hours. See bot/crawl.py.
+# Runs on Mikey's Windows PC (self-hosted runner labelled "home-pc") when it is switched on,
+# and on GitHub's own servers when it is off, exactly like refresh.yml. The "pick" job decides.
 on:
   schedule:
     - cron: "23 */6 * * *"   # 00:23, 06:23, 12:23, 18:23 UTC
   workflow_dispatch:
+    inputs:
+      where:
+        description: "auto = PC if it is on, else GitHub. cloud / home force one."
+        default: auto
+        type: choice
+        options: [auto, cloud, home]
 
 permissions:
   contents: write
-
-concurrency:
-  group: refresh            # same queue as the hourly bot, so their commits never collide
-  cancel-in-progress: false
+  actions: write   # lets "pick" cancel a run that is stuck waiting for a PC that fell asleep
 
 jobs:
-  crawl:
+  pick:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+    outputs:
+      runner: ${{ steps.pick.outputs.runner }}
+      home: ${{ steps.pick.outputs.home }}
     steps:
+      - name: Cancel older runs stuck waiting for the PC
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          wf=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .workflow_id)
+          cutoff=$(date -u -d '-20 minutes' +%s)
+          for st in queued in_progress; do
+            for id in $(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$wf/runs?status=$st&per_page=50" \
+                         --jq ".workflow_runs[] | select(.id != $GITHUB_RUN_ID) | select((.run_started_at|fromdateiso8601) < $cutoff) | .id"); do
+              stuck=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" \
+                       --jq '[.jobs[] | select(.status=="queued" and (.labels|index("home-pc")))] | length')
+              if [ "$stuck" -gt 0 ]; then
+                echo "Run $id has waited over 20 minutes for the PC; cancelling it so this run can go ahead."
+                gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/cancel" || true
+              fi
+            done
+          done
+      - name: Pick the PC or GitHub
+        id: pick
+        env:
+          WHERE: ${{ inputs.where || vars.RUNNER_MODE || 'auto' }}
+          CHECK_TOKEN: ${{ secrets.RUNNER_CHECK_TOKEN }}
+        run: |
+          where="$WHERE"
+          CHECK_TOKEN=$(printf '%s' "$CHECK_TOKEN" | tr -d '[:space:]')   # a pasted token can carry a stray newline
+          if [ "$where" = auto ]; then
+            where=cloud
+            if [ -n "$CHECK_TOKEN" ]; then
+              online=$(GH_TOKEN="$CHECK_TOKEN" gh api "repos/$GITHUB_REPOSITORY/actions/runners" \
+                --jq '[.runners[] | select(.status=="online" and ([.labels[].name]|index("home-pc")))] | length' || echo 0)
+              [ "${online:-0}" -gt 0 ] && where=home
+            else
+              echo "No RUNNER_CHECK_TOKEN secret, so the PC can't be seen; using GitHub."
+            fi
+          fi
+          echo "Running on: $where"
+          case "$where" in
+            home) echo 'runner=["self-hosted","home-pc"]' >> "$GITHUB_OUTPUT"; echo home=true >> "$GITHUB_OUTPUT" ;;
+            *)    echo 'runner="ubuntu-latest"'           >> "$GITHUB_OUTPUT"; echo home=false >> "$GITHUB_OUTPUT" ;;
+          esac
+          echo "### Ran on: $where" >> "$GITHUB_STEP_SUMMARY"
+
+  crawl:
+    needs: pick
+    runs-on: ${{ fromJSON(needs.pick.outputs.runner) }}
+    timeout-minutes: 15
+    concurrency:
+      group: refresh          # same queue as the hourly bot, so their commits never collide
+      cancel-in-progress: false
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: "1"         # Windows: read and write notes as UTF-8
+    steps:
+      - name: Windows line endings and long paths
+        if: runner.os == 'Windows'
+        run: |
+          git config --global core.autocrlf true
+          git config --global core.longpaths true
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
+        if: needs.pick.outputs.home != 'true'
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: requirements.txt
-      - run: pip install -r requirements.txt
+      - name: Python on the PC (kept between runs)
+        if: needs.pick.outputs.home == 'true'
+        run: |
+          venv="$RUNNER_WORKSPACE/.venv"
+          [ -d "$venv" ] || py -3 -m venv "$venv"
+          if [ -d "$venv/Scripts" ]; then cygpath -w "$venv/Scripts" >> "$GITHUB_PATH"; else echo "$venv/bin" >> "$GITHUB_PATH"; fi
+      - run: python -m pip install -q --upgrade pip && python -m pip install -q -r requirements.txt
       - name: Gather the feed
-        run: python3 bot/crawl.py
+        run: python bot/crawl.py
       - name: Commit
         run: |
           git config user.name "twin-trend-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/feed vault/Feed
           git diff --cached --quiet && exit 0
-          git commit -m "Research feed update"
+          git commit -m "Research feed update ($RUNNER_NAME)"
           git pull --rebase --autostash
           git push

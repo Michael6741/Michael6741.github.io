@@ -21,7 +21,8 @@ survey of options, and ask before anything hard to undo. Paper money only: there
 - The hourly bot (`refresh.yml`) runs on the Windows PC when it's on (self-hosted runner "home-pc"),
   otherwise on GitHub. Workflow steps call `python`, not `python3`, so the PC finds its Python.
   `PYTHONUTF8=1` is set; still pass `encoding="utf-8"` when new code reads or writes notes.
-- The research feed (`crawl.yml`, `bot/crawl.py`) runs on GitHub only.
+- The research feed (`crawl.yml`, `bot/crawl.py`) and `fetch-extra.yml` use the same pick: PC first, GitHub if the PC is off.
+  Only the tiny "pick" job always runs on GitHub (it has to check whether the PC is online).
 - On the Mac, the GitHub CLI is at `~/.local/bin/gh` and system Python has no pandas: use a virtualenv.
 
 ## Changing the real bot
