@@ -4,27 +4,27 @@ family: "Trend"
 signal: "out"
 paper_value: 10000.0
 paper_return: 0.0000
-last_365d_return: -0.0647
+last_365d_return: -0.1687
 tests_passed: 3
 smart: "no"
 db_trades: 79196
 db_win_rate: 0.391
-updated: "2026-12-04 00:38 UTC"
+updated: "2026-12-04 06:51 UTC"
 tags: [agent, trend, out]
 ---
 # Donchian breakout agent
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys [[Bitcoin|BTC]] on a 20-day high, sells on a 10-day low. Strategy note: [[Donchian breakout]]
+**Rule:** Buys [[Bitcoin|BTC]] on a 100-day high, sells on a 20-day low. (Was 20/10 until Dec 2026: the simulation lab found the fast version failed in made-up markets, and the slower one also did better on real 2019-2026 data.) Strategy note: [[Donchian breakout]]
 
-## Right now (2026-12-02 close)
+## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -6.5%, worst drop -17.4%, invested 33% of days
+- Same rules over the last 365 days, after costs: -16.9%, worst drop -16.9%, invested 14% of days
 
 ## What the research says
-Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
+Notes about this agent: [[Simulation lab (Dec 2026)]] · [[Strategy shootout (Dec 2026)]] · [[2026-12-04 Simulation lab review]] · [[Lesson - Slow trend rules survive more worlds]] · [[Smarter agents]] · [[Trade database]]
 Trade database: [[Findings - Donchian breakout]]
 Lessons for trend methods: [[Lesson - Trend following works in crypto]] · [[Lesson - Extra stops added little to a trend filter]] · [[Lesson - Self-tuning rarely beats good fixed settings]]
 
@@ -42,8 +42,8 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **3 of 9** made money (33%), average win +5.6%, average loss -3.7%
-- Since 2019: **28 of 71** made money (39%), average win +19.0%, average loss -5.5%
+- Last 365 days: **0 of 3** made money (0%), average loss -5.9%
+- Since 2019: **10 of 23** made money (43%), average win +38.3%, average loss -5.9%
 - Live paper: 0 of 0 closed votes made money
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]

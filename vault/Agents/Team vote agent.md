@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9975.54
-paper_return: -0.0024
-last_365d_return: -0.0954
+paper_value: 9937.82
+paper_return: -0.0062
+last_365d_return: -0.0978
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 00:38 UTC"
+updated: "2026-12-04 06:51 UTC"
 tags: [agent, team, in]
 ---
 # Team vote agent
@@ -18,19 +18,19 @@ tags: [agent, team, in]
 
 **Rule:** Each month, follows the 8 agents with the best Sharpe over the past year, weighted by that Sharpe. Strategy note: [[Team vote]]
 
-## Right now (2026-12-02 close)
+## Right now (2026-12-03 close)
 - Signal: **invested** ([[Bitcoin|BTC]] 15%)
-- Paper account: $9,975.54 from $10,000 (-0.2%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -9.5%, worst drop -10.7%, invested 76% of days
+- Paper account: $9,937.82 from $10,000 (-0.6%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -9.8%, worst drop -11.9%, invested 76% of days
 
 ## What the research says
-Notes about this agent: [[Team agents]]
+Notes about this agent: [[Beat the S&P 500 study (Dec 2026)]] · [[Lesson - Picking last year's best agents backfired]] · [[Team agents]]
 Lessons for team methods: [[Lesson - Combining agents did not beat Twin Trend]] · [[Lesson - Simpler beat fancier]]
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **2 of 4** made money (50%), average win +0.8%, average loss -3.8%
-- Since 2019: **75 of 144** made money (52%), average win +6.5%, average loss -3.1%
+- Last 365 days: **2 of 4** made money (50%), average win +1.2%, average loss -3.5%
+- Since 2019: **75 of 143** made money (52%), average win +6.5%, average loss -3.0%
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## Team details ([[Team agents]])
@@ -40,7 +40,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | | This agent | Twin Trend |
 |---|---|---|
 | Sharpe, normal costs | 0.95 | 1.41 |
-| Sharpe, triple costs | 0.76 | 1.16 |
+| Sharpe, triple costs | 0.75 | 1.16 |
 | Sharpe, a day late | 0.87 | 1.23 |
 | Worst drop | -45.4% | -36.5% |
 
@@ -52,4 +52,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]

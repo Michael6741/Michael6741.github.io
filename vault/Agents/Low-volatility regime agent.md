@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Volatility"
-signal: "in"
-paper_value: 9698.15
-paper_return: -0.0302
-last_365d_return: -0.3084
+signal: "out"
+paper_value: 9441.34
+paper_return: -0.0559
+last_365d_return: -0.3813
 tests_passed: 1
 smart: "no"
 db_trades: 63288
 db_win_rate: 0.389
-updated: "2026-12-04 00:38 UTC"
-tags: [agent, volatility, in]
+updated: "2026-12-04 06:51 UTC"
+tags: [agent, volatility, out]
 ---
 # Low-volatility regime agent
 
@@ -18,10 +18,10 @@ tags: [agent, volatility, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] only when 30-day volatility is below 1.2x its 1-year median. Strategy note: [[Low-volatility regime]]
 
-## Right now (2026-12-02 close)
-- Signal: **invested** (BTC 100%)
-- Paper account: $9,698.15 from $10,000 (-3.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -30.8%, worst drop -34.3%, invested 82% of days
+## Right now (2026-12-03 close)
+- Signal: **in cash** (all cash)
+- Paper account: $9,441.34 from $10,000 (-5.6%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -38.1%, worst drop -41.1%, invested 82% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
@@ -42,9 +42,9 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **2 of 4** made money (50%), average win +7.1%, average loss -8.6%
-- Since 2019: **22 of 42** made money (52%), average win +28.8%, average loss -11.9%
-- Live paper: 0 of 1 closed votes made money (one open since 2026-12-02)
+- Last 365 days: **2 of 5** made money (40%), average win +7.1%, average loss -17.4%
+- Since 2019: **22 of 43** made money (51%), average win +28.8%, average loss -13.0%
+- Live paper: 0 of 2 closed votes made money
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 1 of 6 tests · 2019-2026: +35.8%/yr, Sharpe 0.87, worst drop -74.6%
@@ -52,8 +52,9 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-03 | in → out | $52,753 |
 | 2026-12-02 | out → in | $58,868 |
 | 2026-12-03 | in → out | $52,753 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
+Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
