@@ -5,7 +5,9 @@
 # Nothing secret is stored on the PC: the Alpaca keys stay in GitHub secrets.
 
 function Setup-BotPC {
-    $ErrorActionPreference = 'Stop'
+    # 'Continue', not 'Stop': Windows PowerShell 5.1 treats any text a program (gh, winget, git)
+    # writes to its error stream as a fatal error under 'Stop'. Each step checks its own result instead.
+    $ErrorActionPreference = 'Continue'
     $ProgressPreference = 'SilentlyContinue'
     $me = [Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()
     if (-not $me.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
@@ -55,17 +57,20 @@ function Setup-BotPC {
     $release = gh api repos/actions/runner/releases/latest | ConvertFrom-Json
     $asset = $release.assets | Where-Object { $_.name -like "actions-runner-win-$arch-*.zip" } | Select-Object -First 1
     $zip = Join-Path $env:TEMP $asset.name
-    if (-not (Test-Path $zip)) { Invoke-WebRequest $asset.browser_download_url -OutFile $zip }
+    if (-not $asset) { Write-Host "Couldn't find the runner download. Check the internet connection and paste the line again." -ForegroundColor Red; return }
+    if (-not (Test-Path $zip)) { Invoke-WebRequest $asset.browser_download_url -OutFile $zip -ErrorAction Stop }
     foreach ($r in $repos) {
         if (Test-Path (Join-Path $r.dir '.runner')) { Write-Host "$($r.name) is already set up."; continue }
         New-Item -ItemType Directory -Force -Path $r.dir | Out-Null
         Expand-Archive -Path $zip -DestinationPath $r.dir -Force
         $token = gh api -X POST "repos/$($r.repo)/actions/runners/registration-token" --jq .token
+        if (-not $token) { Write-Host "GitHub didn't give a runner token for $($r.repo). Paste the line again to retry." -ForegroundColor Red; return }
         Push-Location $r.dir
         try {
             .\config.cmd --unattended --url "https://github.com/$($r.repo)" --token $token `
                 --name $r.name --labels home-pc --runasservice --replace
         } finally { Pop-Location }
+        if (-not (Test-Path (Join-Path $r.dir '.runner'))) { Write-Host "Setting up $($r.name) failed (see above). Paste the line again to retry." -ForegroundColor Red; return }
     }
 
     Write-Host "`n[6/6] Letting the bots see whether this PC is on (one token, used by both repos)..." -ForegroundColor Cyan
