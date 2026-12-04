@@ -1,26 +1,101 @@
 {
- "updated": "2026-12-04T00:45:32+00:00",
- "CoinDesk": {
-  "ok": true,
-  "items": 25
- },
- "Cointelegraph": {
-  "ok": true,
-  "items": 30
- },
- "Decrypt": {
-  "ok": true,
-  "items": 37
- },
- "Bitcoin Magazine": {
-  "ok": true,
-  "items": 10
- },
- "arXiv": {
-  "ok": false,
-  "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=(abs:bitcoin+OR+abs:cryptocurrency+OR+abs:crypto)+AND+(cat:q-fin.TR+OR+cat:q-fin.ST+OR+cat:q-fin.PM+OR+cat:q-fi"
- },
- "CoinGecko": {
-  "ok": true
+ "updated": "2026-12-04T02:28:05+00:00",
+ "sources": {
+  "_feeds": {
+   "tried": "2026-12-04T02:28:05+00:00"
+  },
+  "CoinDesk": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 25
+  },
+  "Cointelegraph": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 30
+  },
+  "Decrypt": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 37
+  },
+  "Bitcoin Magazine": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 10
+  },
+  "CNBC Markets": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 30
+  },
+  "CNBC Economy": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 30
+  },
+  "MarketWatch": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /public/rss/mw_topstories"
+  },
+  "Yahoo Finance": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://finance.yahoo.com/news/rssindex"
+  },
+  "Federal Reserve": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 20
+  },
+  "Fed speeches": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": true,
+   "last_ok": "2026-12-04T02:28:05+00:00",
+   "items": 15
+  },
+  "SEC": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /news/pressreleases.rss"
+  },
+  "BLS": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /feed/bls_latest.rss"
+  },
+  "BEA": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /rss/rss.xml"
+  },
+  "SEC EDGAR filings": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /files/company_tickers.json"
+  },
+  "FRED economy numbers": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)"
+  },
+  "arXiv papers": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /api/query"
+  },
+  "CoinGecko": {
+   "tried": "2026-12-04T02:28:05+00:00",
+   "ok": false,
+   "error": "robots.txt asks crawlers not to fetch /api/v3/global"
+  }
  }
 }

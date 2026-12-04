@@ -4,10 +4,14 @@ tags: [feed, research]
 ---
 # Research papers
 
-The newest papers on crypto trading and markets from [arXiv](https://arxiv.org) (quantitative finance), gathered automatically. Worth a look when an idea could be tested: add it to the [[Ideas inbox]].
+The newest papers on trading and markets from [arXiv](https://arxiv.org) (quantitative finance), gathered automatically twice a day. Each one links to the idea it studies, so the concept notes (and the agents that use them) can find it. Worth a look when an idea could be tested: add it to the [[Ideas inbox]].
 
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
+## Stocks
+None yet.
+
+## Crypto
 ### [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319v1)
 2026-12-01 · Henry Zhang
 > Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type...
@@ -167,85 +171,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Bootstrapping autoregressive duration models](https://arxiv.org/abs/2607.28294v2)
 2026-07-30 · Giuseppe Cavaliere, Anders Rahbek, Frederik Vilandt
 > This paper develops bootstrap methods for likelihood-based inference in autoregressive conditional duration (ACD) models, where the sample size is endogenously determined by durations observed over a fixed time span. This feature fundamentally shapes the asymptotic framework, particularly so when the durations do not have finite expectation. Building on recent limit theory for heavy-tailed and int...
-
-### [Where does the criticality live? Early-warning signals are event-heterogeneous across seven crypto-perpetual liquidation cascades](https://arxiv.org/abs/2607.27070v1)
-2026-07-29 · Ramon Marc Garcia Seuma
-> Do crypto perpetual-futures crashes carry a reproducible early-warning fingerprint of a critical transition, and in which state variable? We study seven major BTC liquidation cascades (2022-2025, including the record 19B USD event of 10 October 2025) using minute-level price and 5-minute leverage/order-flow data. On detrended residuals we compute rolling variance and lag-1 autocorrelation and test...
-
-### [Bitcoin Runs on a Clock: Why Every Price Indicator Dies and the Halving Clock Doesn't](https://arxiv.org/abs/2607.26188v1)
-2026-07-28 · Josh Molnar
-> Every widely followed Bitcoin cycle indicator (Pi Cycle, MVRV, Mayer, Puell) called turns precisely for a decade, then degraded in one sequence: precise, then early, then silent. This is one structural phenomenon. Across the four halving epochs (2011-2026), the per-cycle maxima of five top-calling oscillators decline monotonically while minima end higher, so any threshold calibrated on past cycles...
-
-### [Forecasting Economically Significant Bitcoin Moves: A Multi-Scale TCN with Profit-Optimized Thresholds](https://arxiv.org/abs/2608.26174v1)
-2026-07-25 · Parsa Yousefnezhad, Gholamreza Mansourfar, Mohammadreza Feizi Derakhshi
-> Bitcoin's future fluctuations are a substantial concern for investments and risk management. Investors and financial institutions require accurate forecasts of these price movements to hedge and optimize portfolios. This study aims to answer the question of whether Bitcoin's price will rise beyond 5% within the next 7 days by utilizing on-chain, market, and sentiment data from February 2018 to Dec...
-
-### [Are cryptocurrencies real financial bubbles? Evidence from quantitative analyses](https://arxiv.org/abs/2607.21826v1)
-2026-07-23 · Marco Bianchetti, Camilla Ricci, Marco Scaringi
-> The growth of peer-to-peer exchanges and the blockchain technology has led to a proliferation of cryptocurrencies and to a massive increase in the number of investors who actually negotiate digital money. Cryptocurrencies trade at prices mainly driven by investor sentiment, becoming a potential source of financial bubbles and instabilities. In this work, we apply quantitative models to the study o...
-
-### [Predictive Extrema, Unprofitable Policies: An AI-Assisted Audit of Candle-Based Binance Spot Timing Models](https://arxiv.org/abs/2607.19453v1)
-2026-07-21 · Ayoub Jadouli
-> We audit whether candle-based machine-learning models can turn predictions of cryptocurrency extrema or short-horizon outcomes into positive Binance Spot paper policies after assumed costs. Numerical results come from scripted fixed-seed model runs and deterministic simulators; human-supervised AI agents supported the July 20 evidence-integrity revision through literature retrieval, separately tas...
-
-### [Detecting unusual trading patterns on cryptocurrency exchanges by means of complexity measures](https://arxiv.org/abs/2607.13916v1)
-2026-07-15 · Jakub Zwydak, Marcin Wątorek, Jarosław Kwapień, Stanisław Drożdż
-> Artificial transaction generation remains an important source of potential market manipulation on cryptocurrency exchanges, as it may distort reported liquidity and reduce market transparency. This study proposes a diagnostic framework for detecting unusual trading patterns based on complexity and statistical-structure measures derived from high-frequency trade-level data. The analysis considers l...
-
-### [Does Regulation Bite at Gateways? Evidence from MiCA and Stablecoins](https://arxiv.org/abs/2607.09514v1)
-2026-07-10 · Nicola Borri, Kirill Shakhnov
-> Gateways are trading venues where regulation can change the assets investors can trade. We study this margin using MiCA-EU's Markets in Crypto-Assets Regulation-which led several exchanges to delist USDT pairs for European Economic Area users, while USDC obtained MiCA authorization. First, aggregate market shares and trading volumes barely move. Second, comparing Regulated-facing exchanges with gl...
-
-### [The Quarter-Hour Effect: Periodic Algorithmic Trading and Return Predictability in Cryptocurrency Futures](https://arxiv.org/abs/2607.09426v2)
-2026-07-10 · Chan Kim, Peter Reinhard Hansen
-> Cryptocurrency markets exhibit periodic bursts in volatility and volume at one-minute, five-minute, and quarter-hour marks. Using trade data for six Binance perpetual contracts, we link these bursts to algorithmic participation: trade-size roundness declines sharply during them. The Autocorrelation Map, a clock-phase-resolved display, reveals serial dependence in order flow and returns at quarter-...
-
-### [Stablecoin Integration and Stress Transmission Through Crypto-Asset Service Providers: Evidence from Austria](https://arxiv.org/abs/2607.08524v2)
-2026-07-09 · Pietro Saggese, Michael Sigmund, Burkhard Raunig, Esther Segalla
-> Stablecoins are increasingly entangled with traditional finance, making their response to stress a financial stability concern. However, blockchain pseudonymity and the lack of geographic identifiers force existing work to rely on indirect proxies to infer and locate market participants. In this paper, we exploit a regulatory registry that directly identifies the on-chain addresses of every crypto...
-
-### [Settlement Manipulation in Prediction Markets](https://arxiv.org/abs/2606.31675v2)
-2026-06-30 · David Dai, Ruizhe Jia, Shihao Yu
-> Prediction markets increasingly list contracts settling on an asset price that holders can move by trading the underlying. We build a model showing that such contracts transfer wealth from prediction-market liquidity traders to manipulators and the prediction-market maker and harm price discovery in the underlying, even as it becomes more liquid. After the launch of Polymarket's five-minute Bitcoi...
-
-### [The Bounce Has No Direction: Sign, Magnitude, and the Microstructure of Equity Return Predictability](https://arxiv.org/abs/2606.29591v1)
-2026-06-28 · Victoria Portnaya
-> SPY's lag-1 return autocorrelation ($\hatρ(1)=-0.081$, $z=-7.4$) is among the most significant regularities in empirical equity finance, yet the standard variance-ratio (VR) test cannot determine whether it reflects directional reversal or magnitude shrinkage - phenomena with entirely different trading implications. We develop the Fourier-Residue Identity (FRI), which decomposes return autocorrela...
-
-### [CryptoGAT: Are Time Series Models Effective for Cryptocurrency Forecasting?](https://arxiv.org/abs/2606.27670v1)
-2026-06-26 · Yu Peng, Matloob Khushi, Josiah Poon
-> Cryptocurrency price prediction is a significant challenge in quantitative investment. In recent years, time series models have made significant progress in financial forecasting tasks, especially in the stock market. Despite the growing performance over the past few years, we question the validity of this line of research in cryptocurrency prediction. Specifically, time series models (e.g., LSTM,...
-
-### [Time-dependent weighted directed networks of cryptocurrency interaction from high-frequency returns](https://arxiv.org/abs/2606.25466v3)
-2026-06-24 · Shubhangam Shukla, Mahesh Peyyala, Abhijit Chakraborty
-> We investigate the evolving structure of interactions in cryptocurrency markets using a network-based framework constructed from high-frequency price data spanning 2020-2025. Directed and weighted networks are constructed from statistically significant Granger causal relationships between cryptocurrency log-returns, enabling us to quantify the flow of influence across assets. We find that normaliz...
-
-### [Do Prediction Markets Match Option Prices? Bitcoin Threshold Evidence from Binance and Polymarket](https://arxiv.org/abs/2606.19517v1)
-2026-06-17 · Victoria Portnaya
-> The digitization of financial markets has produced two classes of platforms that price, in principle, the same state - contingent payoffs: centralized crypto-option exchanges and blockchain-based prediction markets. This paper provides the first option-implied benchmark test of prediction-market pricing for cryptocurrency threshold contracts. For each hour in a matched sample, we compare the Polym...
-
-### [Beyond the Smile: A Hybrid Convolutional VAE for Crypto Volatility Surfaces](https://arxiv.org/abs/2606.16961v1)
-2026-06-15 · Sadanand Singh, Allam Reddy, Manan Chopra
-> We present a convolutional variational autoencoder for cryptocurrency implied-volatility surfaces, together with a deployable predictor that combines it with a quadratic smile re-fit through a deterministic per-tenor routing rule. Trained on 6,034 fully-filled hourly Binance Options surfaces of BTC and ETH spanning May-October 2023 and parameterised on a common $6 \times 7$ tenor-delta grid, the m...
-
-### [Crashing Together, Rallying Apart: Dynamic Conditional Tail Dependence in Cryptocurrency Markets](https://arxiv.org/abs/2606.16840v1)
-2026-06-15 · Rama Siva Sarwari Mallela, Manuele Leonelli
-> Cryptocurrency markets are prone to violent, synchronised drawdowns, challenging the claim that a basket of crypto-assets offers genuine internal diversification. Because standard covariance-based metrics fail to capture asymptotic tail dependence, they systematically understate systemic risk and overstate diversification benefits precisely when markets crash. This study maps the conditional depen...
-
-### [Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid](https://arxiv.org/abs/2606.15715v2)
-2026-06-14 · Davide Barone, Fabrizio Lillo
-> Whether a market should let large traders disclose their intentions before they trade is a first-order question in market design. Theory is divided: preannouncement can separate uninformed liquidity demand from informed order flow and attract liquidity provision, lowering execution costs, or it can invite front-running and predation. Direct evidence is scarce because credible preannouncement of la...
-
-### [Proof of Stake economy under centralized exchanges--a mean field model](https://arxiv.org/abs/2606.09003v3)
-2026-06-08 · Wenpin Tang
-> We consider the interaction between centralized trading and decentralized Proof of Stake (PoS) blockchain ecosystems. Motivated by the increasing dominance of centralized exchanges and the institutionalization of crypto markets, we study how trading activities on centralized exchanges affect staking behavior, token allocation, and decentralization within a PoS blockchain. We formulate a continuous...
-
-### [Dynamic Multi-Pair Trading Strategy in Cryptocurrency Markets with Deep Reinforcement Learning](https://arxiv.org/abs/2606.04574v3)
-2026-06-03 · Damian Lebiedź, Robert Ślepaczuk
-> This study aims to determine whether the application of Deep Reinforcement Learning (DRL) as a specialized execution overlay can enhance pair trading in highly volatile cryptocurrency markets. Although classical implementations of the strategy have proven successful in traditional equities, they frequently exhibit rigidity and suffer from severe divergence risks when applied to high-variance envir...
-
-### [Hybrid News Sentiment Engine: Real-Time Market Analysis via Adaptive Ensemble Learning on News-Price Pairs](https://arxiv.org/abs/2606.03457v1)
-2026-06-02 · Andreas Aigner
-> We present a hybrid news sentiment engine that continuously learns market sentiment from paired news headlines and concurrent asset-price snapshots without requiring any neural network training or GPU compute. The system uses a three-way ensemble combining (1) a financial-domain lexicon (FinBERT-style keyword scoring), (2) an adaptive statistical TF-IDF cluster learner that organizes headlines int...
 
 Back to [[Feed]]
