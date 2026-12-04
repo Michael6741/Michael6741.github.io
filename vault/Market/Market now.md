@@ -1,6 +1,6 @@
 ---
 type: "market"
-updated: "2026-12-04 00:03 UTC"
+updated: "2026-12-04 00:30 UTC"
 tags: [market]
 ---
 # Market now
@@ -24,6 +24,9 @@ tags: [market]
 
 Similar days: 2013-07-01, 2014-08-31, 2014-10-01, 2014-10-31, 2018-05-28, 2018-08-20, 2019-09-27, 2019-11-22, 2021-07-20, 2022-01-22, 2022-02-21, 2022-05-29, 2022-07-17, 2022-08-28, 2026-02-24
 
+> [!warning] History, not a forecast
+> Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", BTC was higher only 51% of the time. See [[Lesson - Similar past days were a coin flip]].
+
 ## [[ETH]] on 2026-12-03: [[Bear market]], [[2025-26 bear market]]
 | Measure | Now | Higher than this share of past days |
 |---|---|---|
@@ -38,6 +41,9 @@ Similar days: 2013-07-01, 2014-08-31, 2014-10-01, 2014-10-31, 2018-05-28, 2018-0
 - Price got back above its 50-day average within 30 days in 73% of them
 
 Similar days: 2016-10-29, 2016-11-29, 2018-08-06, 2018-11-03, 2019-09-06, 2019-10-24, 2019-12-16, 2022-10-19, 2023-06-15, 2023-09-01, 2023-10-12, 2024-09-16, 2025-03-01, 2025-04-05, 2026-06-30
+
+> [!warning] History, not a forecast
+> Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", BTC was higher only 51% of the time. See [[Lesson - Similar past days were a coin flip]].
 
 ## How to read this
 - [[Similar past markets]] are matched on all four measures at once, by how unusual each is versus history. 15 cases is a small sample; treat a lopsided result as a lead, not a forecast.
