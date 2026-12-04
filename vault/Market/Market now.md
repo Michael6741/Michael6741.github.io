@@ -1,35 +1,35 @@
 ---
 type: "market"
-updated: "2026-12-03 23:32 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [market]
 ---
 # Market now
 
 > Rebuilt by the bot every hour. Context only: [[Twin Trend]]'s rules make every trade, and this note can't change them.
 
-- Crypto [[Fear and Greed index]]: **13 (Extreme Fear)**. 0 is extreme fear, 100 extreme greed.
+- Crypto [[Fear and Greed index]]: **6 (Extreme Fear)**. 0 is extreme fear, 100 extreme greed.
 
-## [[BTC]] on 2026-12-02: [[Bear market]], [[2025-26 bear market]]
+## [[BTC]] on 2026-12-03: [[Bear market]], [[2025-26 bear market]]
 | Measure | Now | Higher than this share of past days |
 |---|---|---|
-| [[50-day moving average\|distance from 50-day average]] | -18% | 7% |
-| [[Volatility\|30-day volatility (yearly)]] | 37% | 16% |
-| [[All-time high\|drop from all-time high]] | -53% | 44% |
-| [[Momentum\|90-day change]] | -28% | 12% |
+| [[50-day moving average\|distance from 50-day average]] | -26% | 3% |
+| [[Volatility\|30-day volatility (yearly)]] | 59% | 48% |
+| [[All-time high\|drop from all-time high]] | -58% | 37% |
+| [[Momentum\|90-day change]] | -34% | 9% |
 
 **The 15 most similar past days** (at least a month apart) were followed by:
-- Next 30 days: median +3%, higher 67% of the time (all days: 57%), range -16% to +24%
-- Next 90 days: median +3%, higher 60% of the time
-- Price got back above its 50-day average within 30 days in 73% of them
+- Next 30 days: median +6%, higher 67% of the time (all days: 57%), range -31% to +57%
+- Next 90 days: median -11%, higher 33% of the time
+- Price got back above its 50-day average within 30 days in 67% of them
 
-Similar days: 2012-11-14, 2014-09-17, 2016-09-01, 2018-06-09, 2019-10-19, 2019-12-15, 2022-01-20, 2022-09-05, 2023-06-15, 2023-08-26, 2024-07-07, 2025-11-22, 2026-02-04, 2026-03-29, 2026-06-30
+Similar days: 2013-07-01, 2014-08-31, 2014-10-01, 2014-10-31, 2018-05-28, 2018-08-20, 2019-09-27, 2019-11-22, 2021-07-20, 2022-01-22, 2022-02-21, 2022-05-29, 2022-07-17, 2022-08-28, 2026-02-24
 
-## [[ETH]] on 2026-12-02: [[Bear market]], [[2025-26 bear market]]
+## [[ETH]] on 2026-12-03: [[Bear market]], [[2025-26 bear market]]
 | Measure | Now | Higher than this share of past days |
 |---|---|---|
-| [[50-day moving average\|distance from 50-day average]] | -20% | 9% |
-| [[Volatility\|30-day volatility (yearly)]] | 50% | 12% |
-| [[All-time high\|drop from all-time high]] | -66% | 29% |
+| [[50-day moving average\|distance from 50-day average]] | -21% | 8% |
+| [[Volatility\|30-day volatility (yearly)]] | 49% | 11% |
+| [[All-time high\|drop from all-time high]] | -67% | 28% |
 | [[Momentum\|90-day change]] | -34% | 13% |
 
 **The 15 most similar past days** (at least a month apart) were followed by:

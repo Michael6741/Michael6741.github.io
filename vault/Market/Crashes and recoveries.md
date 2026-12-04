@@ -19,7 +19,7 @@ tags: [market]
 | 2017-12-16 | $19,641 | 2018-12-15 | $3,185 | -84% | [[2017 bubble]], [[2018 crypto winter]] | 364 | 2020-11-30 | 716 |
 | 2021-04-13 | $63,446 | 2021-07-20 | $29,767 | -53% | [[2021 bull run]] | 98 | 2021-10-19 | 91 |
 | 2021-11-08 | $67,542 | 2022-11-09 | $15,758 | -77% | [[2021 bull run]], [[FTX collapse (2022)]] | 366 | 2024-03-04 | 481 |
-| 2025-10-06 | $124,824 | 2026-06-30 | $58,559 | -53% | [[2025-26 bear market]] | 267 | not yet | 155+ |
+| 2025-10-06 | $124,824 | 2026-12-03 | $52,753 | -58% | [[2025-26 bear market]] | 423 | not yet | 0+ |
 
 ## ETH: every fall of 30% or more from an all-time high
 | Peak | Price | Bottom | Price | Fall | Event | Days falling | Back to the high | Days to recover |
@@ -33,7 +33,7 @@ tags: [market]
 | 2018-01-13 | $1,380 | 2018-12-15 | $82.83 | -94% | [[2018 crypto winter]] | 336 | 2021-01-19 | 766 |
 | 2021-05-11 | $4,156 | 2021-07-20 | $1,785 | -57% | [[2021 bull run]] | 70 | 2021-10-23 | 95 |
 | 2021-11-08 | $4,811 | 2022-06-18 | $993 | -79% | [[2021 bull run]], [[2022 Terra-Luna collapse]] | 222 | 2025-08-22 | 1161 |
-| 2025-08-22 | $4,831 | 2026-06-25 | $1,565 | -68% | [[2025-26 bear market]] | 307 | not yet | 160+ |
+| 2025-08-22 | $4,831 | 2026-06-25 | $1,565 | -68% | [[2025-26 bear market]] | 307 | not yet | 161+ |
 
 ## Lessons
 - Big falls take months to reach bottom and often years to recover. A strategy that cuts the fall in half needs far less time to get back.

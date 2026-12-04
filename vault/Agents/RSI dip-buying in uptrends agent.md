@@ -9,7 +9,7 @@ tests_passed: 1
 smart: "no"
 db_trades: 52668
 db_win_rate: 0.552
-updated: "2026-12-03 16:25 UTC"
+updated: "2026-12-04 00:03 UTC"
 tags: [agent, mean-reversion, out]
 ---
 # RSI dip-buying in uptrends agent
@@ -18,7 +18,7 @@ tags: [agent, mean-reversion, out]
 
 **Rule:** Buys BTC when 14-day RSI drops below 40 while above its 200-day average; sells when RSI tops 70. Strategy note: [[RSI dip-buying in uptrends]]
 
-## Right now (2026-12-02 close)
+## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -8.6%, worst drop -11.4%, invested 4% of days
@@ -49,4 +49,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
+Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
