@@ -19,3 +19,5 @@ tags: [review]
 - Owner: decide whether to switch on "hold 50% from day 540 after a halving". It would apply **right now**: day 540 after the April 2024 halving was 2025-10-12, about when the current bear market began. It would stay on until the next halving (about April 2028). With Twin Trend in cash today it changes nothing yet; it would halve any buy before 2028.
 - If it's switched on, run it as a paper agent alongside Twin Trend first.
 - Consider a caveat in [[Market now]] that the analog section isn't predictive.
+
+**Owner decision (2026-12-03):** test first. Running live as [[Twin Trend + halving filter agent]] with its own $10,000 paper account, next to [[Twin Trend]]. The real bot is unchanged.
