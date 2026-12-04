@@ -87,7 +87,8 @@ function Setup-BotPC {
 
     Write-Host "`nRunners GitHub can see now:" -ForegroundColor Cyan
     foreach ($r in $repos) {
-        gh api "repos/$($r.repo)/actions/runners" --jq '.runners[] | "  " + .name + ": " + .status'
+        # ConvertFrom-Json, not --jq: Windows PowerShell 5.1 mangles quotes inside arguments to programs.
+        (gh api "repos/$($r.repo)/actions/runners" | ConvertFrom-Json).runners | ForEach-Object { Write-Host "  $($_.name): $($_.status)" }
     }
     Write-Host "`nAll done. Leave the PC on and plugged in. When it's off, GitHub runs the bots instead." -ForegroundColor Green
 }
