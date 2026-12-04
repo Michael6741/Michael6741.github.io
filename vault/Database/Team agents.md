@@ -9,7 +9,7 @@ tags: [research, agent, team]
 Eight newer agents (Dec 2026). Four combine the original 20 agents instead of reading the market themselves, and four use data the originals never had. Each runs its own $10,000 paper account like the others.
 
 - **[[Team vote agent|Team vote]]**: each month follows the 8 agents with the best [[Sharpe ratio]] over the past year, weighted by that Sharpe.
-- **[[Market mood switch agent|Market mood switch]]**: labels each day bull, bear or sideways ([[Market regime]]: BTC above or below a rising or falling 200-day average). Each January it learns which 3 agents did best in each mood, using earlier years only.
+- **[[Market mood switch agent|Market mood switch]]**: labels each day bull, bear or sideways ([[Market regime]]: [[Bitcoin|BTC]] above or below a rising or falling 200-day average). Each January it learns which 3 agents did best in each mood, using earlier years only.
 - **[[Majority vote agent|Majority vote]]**: one agent, one vote. Holds a coin only while at least 70% of the trend and volatility agents hold it, sized to 40% [[Volatility]]. Added after the [[Beat the S&P 500 study (Dec 2026)]] found that picking last year's best agents (the Team vote) did worse than counting everyone's vote equally.
 - **[[Stablecoin liquidity trend agent|Stablecoin liquidity trend]]**: trend following, but only while the dollars parked in stablecoins are growing (new money waiting to buy crypto).
 - **[[Conviction sizing agent|Conviction sizing]]**: the more of the 7 trend agents agree, the bigger the position ([[Position sizing]]), sized to 40% [[Volatility]].

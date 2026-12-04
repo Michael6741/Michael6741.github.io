@@ -8,7 +8,7 @@ results: results/beat_spy.json
 # Beat the S&P 500 study (Dec 2026)
 
 **Question:** with more data, can any rule beat simply holding the S&P 500, honestly, after costs?
-**Short answer:** one stock rule passed every test ([[Jobs + trend]]), but its whole edge came from the two recession crashes of 2000-2009 and it **lagged the S&P 500 over the last ten years**. Adding a small Bitcoin slice to the S&P 500 beat it since 2019, but that rests on Bitcoin's huge run and may not repeat. Nothing here is a sure thing; the S&P 500 stays the stock champion.
+**Short answer:** one stock rule passed every test ([[Jobs + trend]]), but its whole edge came from the two recession crashes of 2000-2009 and it **lagged the S&P 500 over the last ten years**. Adding a small [[Bitcoin]] slice to the S&P 500 beat it since 2019, but that rests on Bitcoin's huge run and may not repeat. Nothing here is a sure thing; the S&P 500 stays the stock champion.
 
 Code: `bot/beat_spy.py` (re-run with `python bot/beat_spy.py`). Data: `bot/fetch_research.py`.
 
