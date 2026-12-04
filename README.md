@@ -74,3 +74,14 @@ S&P 500 member since 2005 that free data has, plus ETFs (`data/stocks/`). `bot/s
 each agent every quarter with past data only and runs a quarterly champion review with the same bar as the
 crypto bot; `bot/stocks_daily.py` does this once per US trading day from `refresh.yml` and publishes
 `data/stocks/target.json`, which the private twin-trend-live repo trades on Alpaca paper.
+
+## Desktop app (Windows)
+`desktop/` is "Twin Trend Desktop": the dashboard, agents, stocks, backtest report, a vault reader and a
+Bot control page (recent runs of both bots, the PC's runner services, "Run it now" buttons) in its own window.
+Install on Windows with one line in PowerShell (no administrator needed), which also adds a Desktop icon:
+
+    irm https://raw.githubusercontent.com/Michael6741/Michael6741.github.io/main/setup/desktop-app.ps1 | iex
+
+It's standard-library Python (`desktop/app.py`) serving a read-only copy of this repo kept in
+`%LOCALAPPDATA%\TwinTrendDesktop\site` (refreshed from GitHub every 5 minutes) on 127.0.0.1:8765, shown in an
+Edge app window. It never runs the bots: "Run it now" asks GitHub to start the normal workflow, so it can't double trade.

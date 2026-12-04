@@ -103,6 +103,10 @@ def pull():
         ok, _, err = run([GIT, "fetch", "--depth", "1", "origin", branch], timeout=180)
         if ok:
             ok, _, err = run([GIT, "reset", "--hard", "--quiet", "FETCH_HEAD"], timeout=60)
+        elif branch != "main":  # installed from a test branch that's since been merged and deleted: follow main
+            ok, _, err = run([GIT, "fetch", "--depth", "1", "origin", "main"], timeout=180)
+            if ok:
+                ok, _, err = run([GIT, "checkout", "--quiet", "--force", "-B", "main", "FETCH_HEAD"], timeout=60)
         if ok:
             state["pulled_at"] = time.time()
             state["pull_error"] = None
