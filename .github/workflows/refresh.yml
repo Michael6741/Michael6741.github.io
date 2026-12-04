@@ -152,7 +152,7 @@ jobs:
         run: |
           for i in $(seq 1 40); do
             st=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.name=="refresh") | .status' || true)
-            if [ -n "$st" ] && [ "$st" != queued ]; then echo "The PC started the job."; exit 0; fi
+            case "$st" in in_progress|completed) echo "The PC started the job."; exit 0 ;; esac
             sleep 15
           done
           echo "The PC didn't start the job within 10 minutes; running on GitHub instead."
