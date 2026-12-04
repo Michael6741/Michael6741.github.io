@@ -17,7 +17,7 @@ Worst: [[BTC]] +1471%
 
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +316%
-- Best: [[Moving-average crossover agent|Moving-average crossover]] +5744%, [[Donchian breakout agent|Donchian breakout]] +5621%, [[Multi-length trend vote agent|Multi-length trend vote]] +4495%
+- Best: [[Moving-average crossover agent|Moving-average crossover]] +5744%, [[Multi-length trend vote agent|Multi-length trend vote]] +4495%, [[Moving-average filter agent|Moving-average filter]] +3627%
 - Worst: [[Low-volatility regime agent|Low-volatility regime]] -55%, [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] -25%, [[MVRV valuation bands agent|MVRV valuation bands]] -6%
 
 ## What happened

@@ -9,7 +9,7 @@ tests_passed: 5
 smart: "no"
 db_trades: 1460
 db_win_rate: 0.346
-updated: "2026-12-04 00:38 UTC"
+updated: "2026-12-04 06:51 UTC"
 tags: [agent, on-chain, out]
 ---
 # MVRV valuation bands agent
@@ -18,7 +18,7 @@ tags: [agent, on-chain, out]
 
 **Rule:** Buys [[Bitcoin|BTC]] when market value falls below its realized value (MVRV under 1), sells above 3.5. Strategy note: [[MVRV valuation bands]]
 
-## Right now (2026-12-02 close)
+## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +0.0%, worst drop +0.0%, invested 0% of days
@@ -53,4 +53,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-02]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]

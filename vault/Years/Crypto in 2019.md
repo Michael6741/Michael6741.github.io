@@ -17,7 +17,7 @@ Worst: [[XLM]] -61%, [[ZEC]] -54%, [[DASH]] -49%
 
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +39%
-- Best: [[Active-address momentum agent|Active-address momentum]] +131%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +110%, [[Buy after deep crashes agent|Buy after deep crashes]] +94%
+- Best: [[Active-address momentum agent|Active-address momentum]] +131%, [[Donchian breakout agent|Donchian breakout]] +113%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +110%
 - Worst: [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] -15%, [[Halving cycle agent|Halving cycle]] +3%, [[Bollinger band reversion agent|Bollinger band reversion]] +16%
 
 ## What happened

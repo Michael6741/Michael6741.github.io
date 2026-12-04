@@ -14,7 +14,7 @@ A [[Bear market]] in [[BTC]]: from a high of $67,542 on 2021-11-08 to a low of $
 
 ## How the agents did (rules replayed after costs)
 - [[Twin Trend]]: -34% vs holding BTC -77%
-- Best: [[Halving cycle agent|Halving cycle]] +0%, [[Bollinger band reversion agent|Bollinger band reversion]] -7%, [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] -19%, [[MVRV valuation bands agent|MVRV valuation bands]] -29%
+- Best: [[Halving cycle agent|Halving cycle]] +0%, [[Donchian breakout agent|Donchian breakout]] -4%, [[Bollinger band reversion agent|Bollinger band reversion]] -7%, [[RSI dip-buying in uptrends agent|RSI dip-buying in uptrends]] -19%
 - Worst: [[Hash-rate ribbon agent|Hash-rate ribbon]] -78%, [[Day-of-week agent|Day-of-week]] -78%, [[Buy after deep crashes agent|Buy after deep crashes]] -75%
 
 ## Coins

@@ -25,7 +25,8 @@ UA = {"User-Agent": "Mozilla/5.0"}
 START = "2005-01-01"
 # ETFs: the market, bonds, gold, cash (BIL = T-bills) and the 9 original sector funds
 ETFS = ["SPY", "QQQ", "IWM", "EFA", "EEM", "AGG", "IEF", "TLT", "SHY", "GLD", "BIL", "VNQ", "DBC",
-        "XLB", "XLE", "XLF", "XLI", "XLK", "XLP", "XLU", "XLV", "XLY"]
+        "XLB", "XLE", "XLF", "XLI", "XLK", "XLP", "XLU", "XLV", "XLY",
+        "SSO"]   # 2x S&P 500 fund, used by the risk-matched "Jobs + trend" agent (history before it is modelled)
 
 
 def membership(refresh=False):

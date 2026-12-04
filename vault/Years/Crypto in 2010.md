@@ -17,8 +17,8 @@ Worst: [[BTC]] +249%
 
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +87%
-- Best: [[Buy after deep crashes agent|Buy after deep crashes]] +397%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +394%, [[Donchian breakout agent|Donchian breakout]] +377%
-- Worst: [[Bollinger band reversion agent|Bollinger band reversion]] +5%, [[Volatility targeting agent|Volatility targeting]] +80%
+- Best: [[Buy after deep crashes agent|Buy after deep crashes]] +397%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +394%, [[Time-series momentum agent|Time-series momentum]] +368%
+- Worst: [[Bollinger band reversion agent|Bollinger band reversion]] +5%, [[Donchian breakout agent|Donchian breakout]] +48%, [[Volatility targeting agent|Volatility targeting]] +80%
 
 ## What happened
 Events: [[Bitcoin Pizza Day (2010)]]

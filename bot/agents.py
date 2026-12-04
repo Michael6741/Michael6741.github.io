@@ -167,7 +167,7 @@ def eth_btc(c, o, lookback):
 AGENTS = {
     "Moving-average filter": (sma_filter, dict(n=20), "Trend", "Holds BTC while it is above its 20-day average."),
     "Moving-average crossover": (ma_cross, dict(fast=10, slow=50), "Trend", "Holds BTC while its 10-day average is above its 50-day average."),
-    "Donchian breakout": (donchian, dict(entry=20, exit=10), "Trend", "Buys BTC on a 20-day high, sells on a 10-day low."),
+    "Donchian breakout": (donchian, dict(entry=100, exit=20), "Trend", "Buys BTC on a 100-day high, sells on a 20-day low. (Was 20/10 until Dec 2026: the simulation lab found the fast version failed in made-up markets, and the slower one also did better on real 2019-2026 data.)"),
     "Time-series momentum": (ts_momentum, dict(lookback=14), "Trend", "Holds BTC while it is up over the last 14 days."),
     "Multi-length trend vote": (trend_vote, dict(lengths=(10, 20, 50)), "Trend", "Holds a third of the account in BTC for each of its 10, 20 and 50-day averages it is above."),
     "MACD": (macd, dict(fast=12, slow=26, signal=9), "Trend", "Holds BTC while the MACD line (12/26) is above its 9-day signal line."),
@@ -337,24 +337,26 @@ def backtest(w, close):
     return gross - (w - drift).abs().sum(axis=1) * COST
 
 
-def votes(w, close, since):
+def votes(w, close, since, r=None):
     """Each 'vote' is one stretch the agent held a position (cash -> coin -> cash, or a switch between
     coins), measured after costs. Returns counts, win rate and the last few votes, for votes started on
-    or after `since`."""
-    r = backtest(w, close)
+    or after `since`. Pass `r` (the agent's backtest) to skip recomputing it."""
+    r = backtest(w, close) if r is None else r
     held = w.gt(1e-9)
-    state = held["BTC"].astype(int) + 2 * held["ETH"].astype(int)       # 0 cash, 1 BTC, 2 ETH, 3 both
-    out, start, cur = [], None, 0
-    idx = list(w.index)
-    for i, d in enumerate(idx):
-        st = int(state.iloc[i])
-        if st != cur:
-            if cur != 0 and start is not None:
-                out.append((idx[start], d, float((1 + r.iloc[start:i + 1]).prod() - 1), True))
-            start = i if st != 0 else None
-            cur = st
-    if cur != 0 and start is not None:
-        out.append((idx[start], None, float((1 + r.iloc[start:]).prod() - 1), False))
+    state = (held["BTC"].astype(int) + 2 * held["ETH"].astype(int)).values   # 0 cash, 1 BTC, 2 ETH, 3 both
+    idx = w.index
+    growth = np.concatenate([[1.0], np.cumprod(1 + r.reindex(idx).fillna(0.0).values)])
+    prev = np.concatenate([[0], state[:-1]])
+    change = np.flatnonzero(state != prev)                      # days the holding changed
+    out = []
+    for k, i in enumerate(change):                              # a stretch starts at i, ends at the next change
+        if state[i] == 0:
+            continue
+        j = change[k + 1] if k + 1 < len(change) else None
+        if j is None:
+            out.append((idx[i], None, float(growth[-1] / growth[i] - 1), False))
+        else:
+            out.append((idx[i], idx[j], float(growth[j + 1] / growth[i] - 1), True))
     openv = out[-1] if out and not out[-1][3] else None
     done = [v for v in out if v[3] and v[0] >= pd.Timestamp(since)]
     wins = [v for v in done if v[2] > 0]
@@ -378,8 +380,8 @@ def curve(r):
     return [round(float(v), 4) for v in eq.iloc[::7].tolist() + [eq.iloc[-1]]]
 
 
-def last_year(w, close):
-    r = backtest(w, close).iloc[-365:]
+def last_year(w, close, full=None):
+    r = (backtest(w, close) if full is None else full).iloc[-365:]
     return _stats(r, w.iloc[-365:]), curve(r)
 
 
@@ -476,9 +478,10 @@ def run(root, hist, px, close_day, research):
             st.setdefault("daily", []).append([close_day, round(st["cash"] + sum(st["units"][c] * px[c] for c in ("BTC", "ETH")), 2)])
             st["daily"] = st["daily"][-400:]
         value = st["cash"] + sum(st["units"][c] * px[c] for c in ("BTC", "ETH"))
-        last365, crv = last_year(w, close)
+        r_all = backtest(w, close)                     # one backtest per agent, shared by the summaries below
+        last365, crv = last_year(w, close, r_all)
         yr_ago = (close.index[-1] - pd.Timedelta(days=365)).strftime("%Y-%m-%d")
-        v365, v19 = votes(w, close, yr_ago), votes(w, close, "2019-01-01")
+        v365, v19 = votes(w, close, yr_ago, r_all), votes(w, close, "2019-01-01", r_all)
         live = st.get("trips", [])
         res = research.get(name, {})
         out[name] = {"family": fam, "rule": rule, "settings": settings, "online": online, "team": extra,
@@ -603,6 +606,7 @@ FAMILY_LESSONS = {
     "Team": ["Lesson - Combining agents did not beat Twin Trend", "Lesson - Simpler beat fancier"],
     "New data": ["Lesson - Combining agents did not beat Twin Trend", "Lesson - Similar past days were a coin flip"],
     "Candidate": ["Lesson - Cycle timing cut drawdowns but cost return", "Lesson - Few independent cases"],
+    "Simulation-tested": ["Lesson - One history is one roll of the dice", "Lesson - Slow trend rules survive more worlds"],
 }
 STRATEGY_NOTE = {"Twin Trend + halving filter": "Halving cycle as a filter"}
 
@@ -690,7 +694,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 {flips}
 
-Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents', 'Candidate': 'Halving cycle as a filter'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
+Family: [[{ {'Trend': 'Trend following', 'Mean reversion': 'Mean reversion', 'Volatility': 'Volatility', 'Calendar': 'Seasonality', 'On-chain': 'On-chain data', 'Cross-asset': 'ETH-BTC ratio', 'Team': 'Team agents', 'New data': 'Team agents', 'Candidate': 'Halving cycle as a filter', 'Simulation-tested': 'Simulation lab (Dec 2026)'}.get(a['family'], 'Team agents') }]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[{data['close']}]]
 """)
     rows = sorted(ag.items(), key=lambda kv: -kv[1]["last365"]["return"])
     lines = "\n".join(f"| [[{n} agent\\|{n}]] | {a['family']} | {a['signal']} | {a['votes_365']['wins']}/{a['votes_365']['votes']} | {_p(a['return'])} | {_p(a['last365']['return'])} | "

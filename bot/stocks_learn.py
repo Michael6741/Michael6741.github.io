@@ -104,6 +104,8 @@ def review(tuned, grid, q, champ):
         c_dd = E.stats(window_stats(tuned["spy"]["n"], q))["maxdd"]
     rows = []
     for key in tuned:
+        if key in (A.RESEARCH_ONLY | A.ON_TRIAL) and key != champ:
+            continue
         w = window_stats(tuned[key]["n"], q)
         if len(w) < MIN_YEARS * 250:
             continue

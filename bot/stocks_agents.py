@@ -4,11 +4,18 @@ Every agent has a small grid of settings. The learning step (stocks_learn.py) pi
 walk-forward (only with data before the year it trades) and never sees the future.
 """
 import itertools
+from pathlib import Path
 import numpy as np, pandas as pd
 from stocks_engine import rebal_dates
 
 SECTORS = ["XLB", "XLE", "XLF", "XLI", "XLK", "XLP", "XLU", "XLV", "XLY"]
-NOT_STOCKS = {"SPY", "QQQ", "IWM", "EFA", "EEM", "AGG", "IEF", "TLT", "SHY", "GLD", "BIL", "VNQ", "DBC", *SECTORS}
+NOT_STOCKS = {"SPY", "QQQ", "IWM", "EFA", "EEM", "AGG", "IEF", "TLT", "SHY", "GLD", "BIL", "VNQ", "DBC", "SSO", "BTC", *SECTORS}
+# agents the champion review skips: they hold something the Alpaca stock trader can't buy
+RESEARCH_ONLY = {"btc"}
+# agents found by the simulation lab (bot/simlab.py), on paper trial: also skipped by the champion review, so
+# the Alpaca stock trader can't switch to them until the owner says yes
+ON_TRIAL = {"brake", "alarms"}
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def _w(dates, cols):
@@ -138,6 +145,89 @@ def stock_twin(m, ma, vt):
     return W
 
 
+def unemployment(m):
+    """US unemployment rate as it was KNOWN on each trading day: a month's figure counts from 40 days after
+    the first of that month (it is published in the first week of the next month). Long history from
+    data/extra/research/fred.csv, newest months from the research crawler's data/feed/economy.csv."""
+    def load():
+        parts = []
+        f = ROOT / "data" / "extra" / "research" / "fred.csv"
+        if f.exists():
+            parts.append(pd.read_csv(f, parse_dates=["date"], index_col="date")["UNRATE"].dropna())
+        e = ROOT / "data" / "feed" / "economy.csv"
+        if e.exists():
+            x = pd.read_csv(e, parse_dates=["date"])
+            x = x[x["series"] == "UNRATE"]
+            parts.append(pd.Series(pd.to_numeric(x["value"], errors="coerce").values, index=x["date"]).dropna())
+        if not parts:
+            return pd.Series(np.nan, index=m.dates)
+        s = pd.concat(parts)
+        s = s[~s.index.duplicated(keep="last")].sort_index()
+        s.index = s.index + pd.Timedelta(days=40)
+        return s.reindex(m.dates.union(s.index)).ffill().reindex(m.dates)
+    return m.cached(("unrate",), load)
+
+
+def jobs_trend(m, ma, u, lev):
+    """Leave the S&P 500 only when BOTH its price is below its moving average AND unemployment is above
+    its own average of the last u trading days (jobs getting worse). Otherwise hold it, optionally scaled up
+    with the 2x fund (lev=1.5 -> half SPY, half SSO)."""
+    d = rebal_dates(m.dates, "W")
+    une = unemployment(m)
+    weak = (une > une.rolling(u, min_periods=u // 2).mean()).loc[d]
+    on = (_above(m, "SPY", ma).loc[d] | ~weak).astype(float)
+    on[une.loc[d].isna()] = 1.0                       # no jobs data -> just hold the market
+    W = _w(d, ["SPY", "SSO"])
+    W["SPY"] = on * (2 - lev)
+    W["SSO"] = on * (lev - 1)
+    return W
+
+
+def _latch(enter, exit_, start=1.0):
+    """1 after an enter signal, 0 after an exit signal, unchanged otherwise (enter wins a tie), as in simlab."""
+    mark = pd.Series(np.where(enter, 1.0, np.where(exit_, 0.0, np.nan)), index=enter.index)
+    return mark.ffill().fillna(start)
+
+
+def crash_brake(m, ma, u, drop, vol):
+    """Jobs + trend, plus a fast exit for crashes too quick for monthly jobs data (like March 2020): sell when
+    the S&P 500 fell more than `drop` in 20 trading days while its volatility is above `vol`; buy back once it
+    is above its 50-day average again. Found in the Dec 2026 simulation lab; decided every trading day."""
+    d = rebal_dates(m.dates, "D")
+    une = unemployment(m)
+    weak = une > une.rolling(u, min_periods=u // 2).mean()
+    px, r = m.ffpx["SPY"], m.ret["SPY"]
+    base = _above(m, "SPY", ma) | ~weak
+    panic = (px / px.shift(20) - 1 < -drop) & (r.rolling(20).std() * np.sqrt(252) > vol)
+    safe = _latch(_above(m, "SPY", 50), panic)
+    on = (base & (safe > 0)).astype(float)            # no jobs data -> base is "in" (as in jobs_trend)
+    W = _w(d, ["SPY"]); W["SPY"] = on.loc[d]
+    return W
+
+
+def two_alarms(m, ma, u, vol):
+    """Steps out of the S&P 500 only when at least two of three alarms ring: price below its moving average,
+    unemployment rising, 20-day volatility above `vol`. The most robust stock rule in the simulation lab."""
+    d = rebal_dates(m.dates, "D")
+    une = unemployment(m)
+    weak = (une > une.rolling(u, min_periods=u // 2).mean()).astype(int)
+    hot = (m.ret["SPY"].rolling(21).std() * np.sqrt(252) > vol).astype(int)
+    alarms = (~_above(m, "SPY", ma)).astype(int) + weak + hot
+    W = _w(d, ["SPY"]); W["SPY"] = (alarms < 2).astype(float).loc[d]
+    return W
+
+
+def btc_sleeve(m, sleeve, ma):
+    """The S&P 500 with a small slice in Bitcoin, held only while Bitcoin is above its moving average
+    (that slice sits in T-bills otherwise). Rebalanced monthly; the trend check runs weekly."""
+    d = rebal_dates(m.dates, "W")
+    on = _above(m, "BTC", ma).loc[d].astype(float)
+    W = _w(d, ["SPY", "BTC"])
+    W["SPY"] = 1 - sleeve
+    W["BTC"] = sleeve * on
+    return W
+
+
 AGENTS = {
     # key: (name, function, settings grid, family, plain rule)
     "spy": ("S&P 500 buy and hold", spy_hold, {}, "Benchmark",
@@ -164,6 +254,23 @@ AGENTS = {
                 "Holds the 2-4 strongest of 9 sector funds, only those beating T-bills."),
     "dual": ("Dual momentum", dual_momentum, {"lb": [126, 189, 252]}, "Rotation",
              "US stocks or international stocks, whichever is stronger, or bonds when neither beats T-bills."),
+    "jobs": ("Jobs + trend", jobs_trend, {"ma": [150, 200, 250], "u": [126, 252, 365], "lev": [1.0]}, "Macro",
+             "Holds the S&P 500, stepping into T-bills only when its price is below its moving average AND "
+             "unemployment is rising. Found in the Dec 2026 'beat the S&P 500' study (1990-2026 test)."),
+    "jobs2": ("Jobs + trend 1.5x", jobs_trend, {"ma": [150, 200, 250], "u": [126, 252, 365], "lev": [1.5]}, "Macro",
+              "Jobs + trend, scaled to the market's own swings with a 2x S&P 500 fund (half SPY, half SSO when in). "
+              "The only stock rule that beat the S&P 500 on return AND risk in the 1990-2026 test."),
+    "btc": ("S&P 500 + Bitcoin trend slice", btc_sleeve, {"sleeve": [0.05, 0.10, 0.15], "ma": [100, 200]}, "Cross-asset",
+            "Holds the S&P 500 with 5-15% in Bitcoin while Bitcoin is above its moving average (T-bills otherwise). "
+            "Research only: never the champion, because the stock trader can't buy Bitcoin."),
+    "brake": ("Jobs + trend + crash brake", crash_brake, {"ma": [200, 250], "u": [126, 252], "drop": [0.08, 0.10], "vol": [0.30]}, "Simulation-tested",
+              "Jobs + trend, plus a fast exit when the S&P 500 drops 8-10% in four weeks with volatility above 30%; back in above "
+              "its 50-day average. Beat buying and holding on risk in 88% of reshuffled histories and 74% of made-up economies, "
+              "then beat both the market and Jobs + trend on risk in real 1990-2026 data it never saw. Paper trial only."),
+    "alarms": ("Two of three alarms", two_alarms, {"ma": [200, 250], "u": [126], "vol": [0.20, 0.25]}, "Simulation-tested",
+               "Holds the S&P 500 unless two of three alarms ring: price below its moving average, unemployment rising, "
+               "volatility above 20-25%. The steadiest rule across simulated economies (smallest drops); trails the market "
+               "on return. Paper trial only."),
     "allw": ("All-weather mix", all_weather, {"win": [63, 126], "trend": [0, 1]}, "Diversified",
              "Stocks, long bonds, gold and medium bonds sized so each carries equal risk; optional trend filter."),
 }

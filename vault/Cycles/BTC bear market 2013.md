@@ -14,7 +14,7 @@ A [[Bear market]] in [[BTC]]: from a high of $154 on 2013-04-24 to a low of $66.
 
 ## How the agents did (rules replayed after costs)
 - [[Twin Trend]]: -5% vs holding BTC -57%
-- Best: [[Donchian breakout agent|Donchian breakout]] +2%, [[Adaptive moving average (KAMA) agent|Adaptive moving average (KAMA)]] +0%, [[MVRV valuation bands agent|MVRV valuation bands]] +0%, [[Exchange net flows agent|Exchange net flows]] +0%
+- Best: [[Donchian breakout agent|Donchian breakout]] +0%, [[Adaptive moving average (KAMA) agent|Adaptive moving average (KAMA)]] +0%, [[MVRV valuation bands agent|MVRV valuation bands]] +0%, [[Exchange net flows agent|Exchange net flows]] +0%
 - Worst: [[Day-of-week agent|Day-of-week]] -56%, [[Turn of the month agent|Turn of the month]] -54%, [[ETH-BTC rotation agent|ETH-BTC rotation]] -53%
 
 ## Coins

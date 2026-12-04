@@ -14,7 +14,7 @@ A [[Bull market]] in [[BTC]]: from a low of $0.0858 on 2010-07-18 to a high of $
 
 ## How the agents did (rules replayed after costs)
 - [[Twin Trend]]: +110% vs holding BTC +367%
-- Best: [[Buy after deep crashes agent|Buy after deep crashes]] +564%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +560%, [[Donchian breakout agent|Donchian breakout]] +535%, [[Time-series momentum agent|Time-series momentum]] +472%
+- Best: [[Buy after deep crashes agent|Buy after deep crashes]] +564%, [[Hash-rate ribbon agent|Hash-rate ribbon]] +560%, [[Time-series momentum agent|Time-series momentum]] +472%, [[Moving-average filter agent|Moving-average filter]] +427%
 - Worst: [[Exchange net flows agent|Exchange net flows]] +0%, [[MVRV valuation bands agent|MVRV valuation bands]] +0%, [[Halving cycle agent|Halving cycle]] +0%
 
 ## Coins
