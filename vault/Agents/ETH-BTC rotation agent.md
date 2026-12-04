@@ -16,7 +16,7 @@ tags: [agent, cross-asset, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds whichever of BTC or ETH rose more over the last 30 days. Self-tuning: re-picks its settings every January from the trade database; this year lookback: 14 with 200-day filter + volatility sizing. Strategy note: [[ETH-BTC rotation]]
+**Rule:** Holds whichever of [[Bitcoin|BTC]] or ETH rose more over the last 30 days. Self-tuning: re-picks its settings every January from the trade database; this year lookback: 14 with 200-day filter + volatility sizing. Strategy note: [[ETH-BTC rotation]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

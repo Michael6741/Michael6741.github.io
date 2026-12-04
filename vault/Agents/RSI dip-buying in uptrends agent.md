@@ -16,7 +16,7 @@ tags: [agent, mean-reversion, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys BTC when 14-day RSI drops below 40 while above its 200-day average; sells when RSI tops 70. Strategy note: [[RSI dip-buying in uptrends]]
+**Rule:** Buys [[Bitcoin|BTC]] when 14-day RSI drops below 40 while above its 200-day average; sells when RSI tops 70. Strategy note: [[RSI dip-buying in uptrends]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

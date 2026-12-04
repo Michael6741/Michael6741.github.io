@@ -16,7 +16,7 @@ tags: [agent, on-chain, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while more money left exchanges than arrived over 90 days. Strategy note: [[Exchange net flows]]
+**Rule:** Holds [[Bitcoin|BTC]] while more money left exchanges than arrived over 90 days. Strategy note: [[Exchange net flows]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

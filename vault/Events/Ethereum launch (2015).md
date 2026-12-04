@@ -10,7 +10,7 @@ tags: [event, eth]
 Ethereum's main network went live after a 2014 crowd sale. ETH data in this vault starts later, once it traded on major exchanges.
 
 ## What BTC did next
-BTC closed at $288 that day. 7 days later: -3%, 30 days later: -20%, 90 days later: +6%. Market mood that day: sideways.
+[[Bitcoin|BTC]] closed at $288 that day. 7 days later: -3%, 30 days later: -20%, 90 days later: +6%. Market mood that day: sideways.
 
 Coins: [[ETH]]
 Time: [[Crypto in 2015]] · [[Crypto in July 2015]] · Cycle: [[BTC bull market 2015-2017]]

@@ -16,7 +16,7 @@ tags: [agent, trend, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while it is up over the last 14 days. Strategy note: [[Time-series momentum]]
+**Rule:** Holds [[Bitcoin|BTC]] while it is up over the last 14 days. Strategy note: [[Time-series momentum]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

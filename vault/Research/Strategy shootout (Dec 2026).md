@@ -6,7 +6,7 @@ tags: [research]
 ---
 # Strategy shootout (Dec 2026)
 
-20 trading methods on Bitcoin daily prices from January 2011 to December 2026, all through the same six tests. Settings picked on 2011 to 2018 only; judged on 2019 to May 2026. Full report: https://claude.ai/artifact/JJQAc3SCJxJgojQ3fnNP1k
+20 trading methods on [[Bitcoin]] daily prices from January 2011 to December 2026, all through the same six tests. Settings picked on 2011 to 2018 only; judged on 2019 to May 2026. Full report: https://claude.ai/artifact/JJQAc3SCJxJgojQ3fnNP1k
 
 ## The six tests
 Concepts: [[Backtesting]] · [[Out-of-sample test]] · [[Walk-forward test]] · [[Parameter sensitivity]] · [[Stress test]] · [[Luck test]] · [[Monte Carlo test]] · [[Sharpe ratio]]

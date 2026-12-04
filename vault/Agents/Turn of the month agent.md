@@ -16,7 +16,7 @@ tags: [agent, calendar, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC in the first and last 10 days of each month. Strategy note: [[Turn of the month]]
+**Rule:** Holds [[Bitcoin|BTC]] in the first and last 10 days of each month. Strategy note: [[Turn of the month]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

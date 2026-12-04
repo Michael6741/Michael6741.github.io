@@ -16,7 +16,7 @@ tags: [agent, calendar, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC every day except Sunday. Strategy note: [[Day-of-week]]
+**Rule:** Holds [[Bitcoin|BTC]] every day except Sunday. Strategy note: [[Day-of-week]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

@@ -16,7 +16,7 @@ tags: [agent, new-data, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC above its 50-day average unless the Fear & Greed index (7-day average) is 80 or higher. Strategy note: [[Fear & Greed trend]]
+**Rule:** Holds [[Bitcoin|BTC]] above its 50-day average unless the Fear & Greed index (7-day average) is 80 or higher. Strategy note: [[Fear & Greed trend]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

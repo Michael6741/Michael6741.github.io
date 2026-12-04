@@ -16,7 +16,7 @@ tags: [agent, on-chain, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys BTC when market value falls below its realized value (MVRV under 1), sells above 3.5. Strategy note: [[MVRV valuation bands]]
+**Rule:** Buys [[Bitcoin|BTC]] when market value falls below its realized value (MVRV under 1), sells above 3.5. Strategy note: [[MVRV valuation bands]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

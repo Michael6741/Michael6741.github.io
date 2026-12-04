@@ -4,7 +4,7 @@ tags: [market]
 ---
 # Halving history
 
-Every four years the new-bitcoin reward halves. Past halvings and what BTC did around them:
+Every four years the new-bitcoin reward halves. Past halvings and what [[Bitcoin|BTC]] did around them:
 
 | Halving | BTC price | Year before | +6 months | +1 year | +18 months | +2 years |
 |---|---|---|---|---|---|---|

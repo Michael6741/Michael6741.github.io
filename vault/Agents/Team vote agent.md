@@ -19,7 +19,7 @@ tags: [agent, team, in]
 **Rule:** Each month, follows the 8 agents with the best Sharpe over the past year, weighted by that Sharpe. Strategy note: [[Team vote]]
 
 ## Right now (2026-12-03 close)
-- Signal: **invested** (BTC 15%)
+- Signal: **invested** ([[Bitcoin|BTC]] 15%)
 - Paper account: $9,970.91 from $10,000 (-0.3%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -11.1%, worst drop -12.2%, invested 76% of days
 

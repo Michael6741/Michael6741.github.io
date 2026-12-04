@@ -4,7 +4,7 @@ tags: [market]
 ---
 # Signal stats
 
-For every day in history: what the market looked like, and what happened over the next 30 and 90 days. This is the raw material for testing ideas. Over all days, BTC was higher 30 days later 57% of the time, so a signal is only interesting if it moves that number a lot.
+For every day in history: what the market looked like, and what happened over the next 30 and 90 days. This is the raw material for testing ideas. Over all days, [[Bitcoin|BTC]] was higher 30 days later 57% of the time, so a signal is only interesting if it moves that number a lot.
 
 Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their next 30 days), so the real number of independent cases is about 30 times smaller than "Days". A pattern here is a lead to test, not a rule.
 

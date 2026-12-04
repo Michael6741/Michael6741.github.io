@@ -16,7 +16,7 @@ tags: [agent, trend, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while it is above its 20-day average. Self-tuning: re-picks its settings every January from the trade database; this year n: 40 with volatility sizing. Strategy note: [[Moving-average filter]]
+**Rule:** Holds [[Bitcoin|BTC]] while it is above its 20-day average. Self-tuning: re-picks its settings every January from the trade database; this year n: 40 with volatility sizing. Strategy note: [[Moving-average filter]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

@@ -9,7 +9,7 @@ tags: [research, agent, team]
 Six newer agents (Dec 2026). Three combine the original 20 agents instead of reading the market themselves, and three use data the originals never had. Each runs its own $10,000 paper account like the others.
 
 - **[[Team vote agent|Team vote]]**: each month follows the 8 agents with the best [[Sharpe ratio]] over the past year, weighted by that Sharpe.
-- **[[Market mood switch agent|Market mood switch]]**: labels each day bull, bear or sideways ([[Market regime]]: BTC above or below a rising or falling 200-day average). Each January it learns which 3 agents did best in each mood, using earlier years only.
+- **[[Market mood switch agent|Market mood switch]]**: labels each day bull, bear or sideways ([[Market regime]]: [[Bitcoin|BTC]] above or below a rising or falling 200-day average). Each January it learns which 3 agents did best in each mood, using earlier years only.
 - **[[Conviction sizing agent|Conviction sizing]]**: the more of the 7 trend agents agree, the bigger the position ([[Position sizing]]), sized to 40% [[Volatility]].
 - **[[Funding-rate guard agent|Funding-rate guard]]**: trend following that steps aside when [[Funding rates]] are in the top 10% of the past year.
 - **[[Fear & Greed contrarian agent|Fear & Greed contrarian]]** and **[[Fear & Greed trend agent|Fear & Greed trend]]**: use the [[Fear and Greed index]].

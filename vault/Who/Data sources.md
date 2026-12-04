@@ -6,7 +6,7 @@ tags: [hub, data]
 
 Where every number in this vault and on the website comes from.
 
-- [[Coin Metrics]]: BTC and ETH prices since 2010, and all [[On-chain data]] (fetched on GitHub's servers)
+- [[Coin Metrics]]: [[Bitcoin|BTC]] and ETH prices since 2010, and all [[On-chain data]] (fetched on GitHub's servers)
 - [[Yahoo Finance]]: daily prices for the other coins, and recent days for all
 - [[Coinbase]]: live prices on the website and the 4-hour price history
 - [[alternative.me]]: the [[Fear and Greed index]]

@@ -5,3 +5,11 @@ data/prices.parquet
 vault/.obsidian/workspace*.json
 vault/.obsidian/cache
 vault/.trash/
+# macOS folder files
+.DS_Store
+# Obsidian settings that differ per computer (graph.json stays shared: its colour groups)
+vault/.obsidian/app.json
+vault/.obsidian/appearance.json
+vault/.obsidian/core-plugins.json
+vault/.obsidian/core-plugins-migration.json
+vault/.obsidian/hotkeys.json

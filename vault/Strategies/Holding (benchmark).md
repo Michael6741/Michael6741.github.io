@@ -6,7 +6,7 @@ tags: [strategy, benchmark]
 ---
 # Holding (benchmark)
 
-Buy Bitcoin (or 50/50 BTC+ETH) and never sell. Every strategy is measured against this.
+Buy [[Bitcoin]] (or 50/50 BTC+ETH) and never sell. Every strategy is measured against this.
 
 - 2011 to 2026: 115%/yr but a worst drop of -93%.
 - 2019 to 2026: 51%/yr, worst drop -77%.

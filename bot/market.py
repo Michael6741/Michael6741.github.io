@@ -456,6 +456,9 @@ def market_now(vault, hist, fg=None):
 - Price got back above its 50-day average within 30 days in {a['trend_on_30d']:.0%} of them
 
 Similar days: {', '.join(a['dates'])}
+
+> [!warning] History, not a forecast
+> Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", BTC was higher only 51% of the time. See [[Lesson - Similar past days were a coin flip]].
 """)
     fgl = f"- Crypto [[Fear and Greed index]]: **{fg['value']} ({fg['label']})**. 0 is extreme fear, 100 extreme greed.\n" if fg else ""
     write(vault, "Market now", fm({"type": "market", "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
@@ -484,7 +487,7 @@ def one_liner(m):
             bits.append(f"{c}: the 15 most similar past days were higher 30 days later {a['fwd30_up']:.0%} of the time "
                         f"(median {pc(a['fwd30_med'])})")
     fg = m.get("fear_greed")
-    s = "; ".join(bits) + "." if bits else ""
+    s = "; ".join(bits) + " (history, not a forecast)." if bits else ""
     if fg:
         s += f" Fear & Greed: {fg['value']} ({fg['label']})."
     return s.strip()

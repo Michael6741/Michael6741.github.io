@@ -16,7 +16,7 @@ tags: [agent, calendar, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC from a year before to a year after each halving. Strategy note: [[Halving cycle]]
+**Rule:** Holds [[Bitcoin|BTC]] from a year before to a year after each halving. Strategy note: [[Halving cycle]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

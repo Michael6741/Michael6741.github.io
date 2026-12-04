@@ -10,7 +10,7 @@ tags: [event, eth]
 Hackers stole about $1.5 billion of ETH from the exchange Bybit, the largest crypto theft on record. Bybit stayed solvent.
 
 ## What BTC did next
-BTC closed at $96,049 that day. 7 days later: -12%, 30 days later: -11%, 90 days later: +16%. Market mood that day: bull.
+[[Bitcoin|BTC]] closed at $96,049 that day. 7 days later: -12%, 30 days later: -11%, 90 days later: +16%. Market mood that day: bull.
 
 Coins: [[ETH]]
 Time: [[Crypto in 2025]] · [[Crypto in February 2025]] · Cycle: [[BTC bull market 2022-2025]]

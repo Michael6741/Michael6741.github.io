@@ -22,7 +22,7 @@ Method 20 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: Cross-asset. Se
 
 ## Numbers, 2019 to May 2026 (not used for tuning)
 - Yearly return 47% · Sharpe 0.91 · worst drop -73%
-- Holding Bitcoin over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
+- Holding [[Bitcoin]] over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
 - Walk-forward Sharpe 0.80 · triple-cost Sharpe 0.63 · one-day-late return 48%/yr
 - Luck test p = 0.14 (lower is better, under 0.10 passes) · in the market 100% of the time · 28.8 trades a year
 

@@ -16,7 +16,7 @@ tags: [agent, trend, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Holds BTC while the MACD line (12/26) is above its 9-day signal line. Strategy note: [[MACD]]
+**Rule:** Holds [[Bitcoin|BTC]] while the MACD line (12/26) is above its 9-day signal line. Strategy note: [[MACD]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

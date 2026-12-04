@@ -16,7 +16,7 @@ tags: [agent, mean-reversion, in]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys BTC 2.5 standard deviations below its 20-day average, sells back at the average. Strategy note: [[Bollinger band reversion]]
+**Rule:** Buys [[Bitcoin|BTC]] 2.5 standard deviations below its 20-day average, sells back at the average. Strategy note: [[Bollinger band reversion]]
 
 ## Right now (2026-12-03 close)
 - Signal: **invested** (BTC 100%)

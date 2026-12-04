@@ -16,7 +16,7 @@ tags: [agent, mean-reversion, out]
 
 > Written by the bot once per daily close. Paper money only; this agent never trades for the real bot.
 
-**Rule:** Buys BTC after a 30% fall from its 1-year high and holds for a year. Self-tuning: re-picks its settings every January from the trade database; this year dd: 0.3, hold: 365 with 200-day filter + volatility sizing. Strategy note: [[Buy after deep crashes]]
+**Rule:** Buys [[Bitcoin|BTC]] after a 30% fall from its 1-year high and holds for a year. Self-tuning: re-picks its settings every January from the trade database; this year dd: 0.3, hold: 365 with 200-day filter + volatility sizing. Strategy note: [[Buy after deep crashes]]
 
 ## Right now (2026-12-03 close)
 - Signal: **in cash** (all cash)

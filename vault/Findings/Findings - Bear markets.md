@@ -4,7 +4,7 @@ tags: [finding, regime]
 ---
 # Findings - Bear markets
 
-Every agent's simulated trades that started in a [[Bear market]] (BTC more than 100% above its last low, or more than 50% below its last high), all coins and settings. Across all agents, 21% of these trades made money (bull: 43%, bear: 21%).
+Every agent's simulated trades that started in a [[Bear market]] ([[Bitcoin|BTC]] more than 100% above its last low, or more than 50% below its last high), all coins and settings. Across all agents, 21% of these trades made money (bull: 43%, bear: 21%).
 
 | Agent | Trades | Won | Median trade | |
 |---|---|---|---|---|

@@ -22,7 +22,7 @@ Method 19 of 20 in the [[Strategy shootout (Dec 2026)]]. Family: On-chain. Setti
 
 ## Numbers, 2019 to May 2026 (not used for tuning)
 - Yearly return 27% · Sharpe 0.82 · worst drop -65%
-- Holding Bitcoin over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
+- Holding [[Bitcoin]] over the same window: 51%/yr, Sharpe 0.98, worst drop -77%
 - Walk-forward Sharpe 0.82 · triple-cost Sharpe 0.73 · one-day-late return 29%/yr
 - Luck test p = 0.34 (lower is better, under 0.10 passes) · in the market 50% of the time · 10.4 trades a year
 
