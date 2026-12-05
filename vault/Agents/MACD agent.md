@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Trend"
-signal: "in"
-paper_value: 9513.15
-paper_return: -0.0487
-last_365d_return: -0.1122
+signal: "out"
+paper_value: 8233.62
+paper_return: -0.1766
+last_365d_return: -0.2250
 tests_passed: 3
 smart: "no"
 db_trades: 53130
 db_win_rate: 0.335
-updated: "2026-12-04 06:51 UTC"
-tags: [agent, trend, in]
+updated: "2026-12-05 05:33 UTC"
+tags: [agent, trend, out]
 ---
 # MACD agent
 
@@ -18,10 +18,10 @@ tags: [agent, trend, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] while the MACD line (12/26) is above its 9-day signal line. Strategy note: [[MACD]]
 
-## Right now (2026-12-03 close)
-- Signal: **invested** (BTC 100%)
-- Paper account: $9,513.15 from $10,000 (-4.9%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -11.2%, worst drop -20.4%, invested 51% of days
+## Right now (2026-12-04 close)
+- Signal: **in cash** (all cash)
+- Paper account: $8,233.62 from $10,000 (-17.7%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -22.5%, worst drop -31.5%, invested 51% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
@@ -42,9 +42,9 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **4 of 12** made money (33%), average win +9.1%, average loss -3.0%
-- Since 2019: **38 of 102** made money (37%), average win +16.9%, average loss -4.9%
-- Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
+- Last 365 days: **4 of 13** made money (31%), average win +9.1%, average loss -5.4%
+- Since 2019: **38 of 103** made money (37%), average win +16.9%, average loss -5.2%
+- Live paper: 0 of 1 closed votes made money
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 3 of 6 tests · 2019-2026: +37.1%/yr, Sharpe 0.96, worst drop -53.1%
@@ -52,6 +52,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-04 | in → out | $45,443 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]

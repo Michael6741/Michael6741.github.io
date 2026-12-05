@@ -9,7 +9,7 @@ tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 06:51 UTC"
+updated: "2026-12-05 05:33 UTC"
 tags: [agent, simulation-tested, out]
 ---
 # Twin Trend + bubble brake agent
@@ -18,7 +18,7 @@ tags: [agent, simulation-tested, out]
 
 **Rule:** Twin Trend with a slower 100-day trend, holding only half its position while [[Bitcoin|BTC]] is more than 3x its 200-day average (blow-off tops end in crashes). Smallest drops of any rule in the simulation lab and in 2019-2026. Strategy note: [[Twin Trend + bubble brake]]
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-04 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-04
 - Same rules over the last 365 days, after costs: -2.7%, worst drop -17.0%, invested 37% of days
@@ -51,4 +51,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Simulation lab (Dec 2026)]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Simulation lab (Dec 2026)]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]

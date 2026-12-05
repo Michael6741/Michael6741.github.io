@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Team"
-signal: "in"
-paper_value: 9937.82
-paper_return: -0.0062
-last_365d_return: -0.0978
+signal: "out"
+paper_value: 9740.11
+paper_return: -0.0260
+last_365d_return: -0.1143
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 06:51 UTC"
-tags: [agent, team, in]
+updated: "2026-12-05 05:33 UTC"
+tags: [agent, team, out]
 ---
 # Team vote agent
 
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Each month, follows the 8 agents with the best Sharpe over the past year, weighted by that Sharpe. Strategy note: [[Team vote]]
 
-## Right now (2026-12-03 close)
-- Signal: **invested** ([[Bitcoin|BTC]] 15%)
-- Paper account: $9,937.82 from $10,000 (-0.6%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -9.8%, worst drop -11.9%, invested 76% of days
+## Right now (2026-12-04 close)
+- Signal: **in cash** (all cash)
+- Paper account: $9,740.11 from $10,000 (-2.6%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -11.4%, worst drop -13.8%, invested 76% of days
 
 ## What the research says
 Notes about this agent: [[Beat the S&P 500 study (Dec 2026)]] · [[Lesson - Picking last year's best agents backfired]] · [[Team agents]]
@@ -29,9 +29,9 @@ Lessons for team methods: [[Lesson - Combining agents did not beat Twin Trend]] 
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **2 of 4** made money (50%), average win +1.2%, average loss -3.5%
-- Since 2019: **75 of 143** made money (52%), average win +6.5%, average loss -3.0%
-- Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
+- Last 365 days: **2 of 5** made money (40%), average win +1.2%, average loss -3.6%
+- Since 2019: **75 of 144** made money (52%), average win +6.5%, average loss -3.0%
+- Live paper: 0 of 1 closed votes made money
 
 ## Team details ([[Team agents]])
 - Following now: [[Time-series momentum agent|Time-series momentum]] (32%), [[Moving-average filter agent|Moving-average filter]] (27%), [[MACD agent|MACD]] (15%), [[Buy after deep crashes agent|Buy after deep crashes]] (11%), [[Moving-average crossover agent|Moving-average crossover]] (11%), [[Multi-length trend vote agent|Multi-length trend vote]] (4%)
@@ -48,8 +48,9 @@ Did not beat Twin Trend, so the bot does not use it.
 
 
 ## Signal changes (memory)
-| Close | Change | BTC price |
+| Close | Change | [[Bitcoin\|BTC]] price |
 |---|---|---|
+| 2026-12-04 | in → out | $45,443 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]

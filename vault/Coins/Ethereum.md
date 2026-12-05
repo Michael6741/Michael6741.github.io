@@ -7,8 +7,8 @@ launched: "2015"
 data_from: "2015-08-08"
 all_time_high: 4831.104977
 ath_date: "2025-08-22"
-last_close: 1611.6
-below_ath: -0.666
+last_close: 1413.95
+below_ath: -0.707
 corr_btc: 0.6
 tags: [coin, smart-contract-platform]
 ---
@@ -17,9 +17,9 @@ tags: [coin, smart-contract-platform]
 The main smart-contract chain, proposed by [[Vitalik Buterin]] and launched in July 2015. Most [[DeFi]], [[Stablecoins|stablecoins]] and tokens live on it. Switched from mining to [[Proof of stake]] in [[The Merge (2022)]].
 
 - Sector: [[Sector - Smart-contract platform]] · Launched: 2015
-- Price data from 2015-08-08 (4,136 days)
-- All-time high $4,831 on 2025-08-22; last close $1,612 (-67% from the high)
-- Yearly volatility now 49%; typical 101% ([[Volatility]])
+- Price data from 2015-08-08 (4,137 days)
+- All-time high $4,831 on 2025-08-22; last close $1,414 (-71% from the high)
+- Yearly volatility now 72%; typical 101% ([[Volatility]])
 - Daily moves vs [[BTC]]: correlation 0.60 over its whole history, 0.89 over the last year ([[Correlation]])
 
 Market history and today's numbers: [[ETH]] · [[Market now]]
@@ -30,7 +30,7 @@ Market history and today's numbers: [[ETH]] · [[Market now]]
 | 2018-01-13 | 2018-12-15 | -94% | 2021-01-19 | [[2018 crypto winter]] |
 | 2021-11-08 | 2022-06-18 | -79% | 2025-08-22 | [[2021 bull run]], [[2022 Terra-Luna collapse]], [[Celsius and 3AC collapse (2022)]] |
 | 2015-08-13 | 2015-10-21 | -78% | 2016-01-23 | [[Mt. Gox collapse (2014)]] |
-| 2025-08-22 | 2026-06-25 | -68% | not yet | [[2025-26 bear market]], [[October 2025 liquidation crash]] |
+| 2025-08-22 | 2026-12-04 | -71% | not yet | [[2025-26 bear market]], [[October 2025 liquidation crash]] |
 
 ## Year by year
 | Year | Return | Worst drop in year | Year-end |
@@ -46,7 +46,7 @@ Market history and today's numbers: [[ETH]] · [[Market now]]
 | [[Crypto in 2023\|2023]] | +91% | -27% | $2,279 |
 | [[Crypto in 2024\|2024]] | +46% | -45% | $3,332 |
 | [[Crypto in 2025\|2025]] | -11% | -60% | $2,968 |
-| [[Crypto in 2026\|2026]] | -46% | -53% | $1,612 |
+| [[Crypto in 2026\|2026]] | -52% | -58% | $1,414 |
 
 ## In the trade database
 51,485 completed simulated trades on ETH across all agents and settings ([[Trade database]]). Overall 42% made money; in [[Bear market|bear markets]] 26% of 21,492 trades won, in [[Bull market|bull markets]] 53% of 29,993 trades won.

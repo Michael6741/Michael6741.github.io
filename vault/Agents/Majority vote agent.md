@@ -9,7 +9,7 @@ tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 06:51 UTC"
+updated: "2026-12-05 05:33 UTC"
 tags: [agent, team, out]
 ---
 # Majority vote agent
@@ -18,7 +18,7 @@ tags: [agent, team, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] and ETH (half each, sized to about 40% yearly volatility) only while at least 70% of the trend and volatility agents agree. One agent, one vote: no chasing last year's winners. Strategy note: [[Majority vote]]
 
-## Right now (2026-12-03 close)
+## Right now (2026-12-04 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-04
 - Same rules over the last 365 days, after costs: -0.9%, worst drop -9.5%, invested 34% of days
@@ -34,7 +34,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 - Live paper: 0 of 0 closed votes made money
 
 ## Team details ([[Team agents]])
-- Trend agents agreeing: BTC 22%, ETH 0%
+- Trend agents agreeing: BTC 11%, ETH 0%
 
 ### Tested from 2019-01-01 vs [[Twin Trend]] ([[Walk-forward test]])
 | | This agent | Twin Trend |
@@ -52,4 +52,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]

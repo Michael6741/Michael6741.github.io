@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "On-chain"
-signal: "out"
-paper_value: 10000.0
-paper_return: 0.0000
-last_365d_return: 0.0000
+signal: "in"
+paper_value: 9985.0
+paper_return: -0.0015
+last_365d_return: -0.0015
 tests_passed: 5
 smart: "no"
 db_trades: 1460
 db_win_rate: 0.346
-updated: "2026-12-04 06:51 UTC"
-tags: [agent, on-chain, out]
+updated: "2026-12-05 05:33 UTC"
+tags: [agent, on-chain, in]
 ---
 # MVRV valuation bands agent
 
@@ -18,10 +18,10 @@ tags: [agent, on-chain, out]
 
 **Rule:** Buys [[Bitcoin|BTC]] when market value falls below its realized value (MVRV under 1), sells above 3.5. Strategy note: [[MVRV valuation bands]]
 
-## Right now (2026-12-03 close)
-- Signal: **in cash** (all cash)
-- Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +0.0%, worst drop +0.0%, invested 0% of days
+## Right now (2026-12-04 close)
+- Signal: **invested** (BTC 100%)
+- Paper account: $9,985.00 from $10,000 (-0.1%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -0.1%, worst drop -0.1%, invested 0% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Paid on-chain data for MVRV]] · [[Smarter agents]] · [[Trade database]]
@@ -41,9 +41,9 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes
-- Since 2019: no completed votes
-- Live paper: 0 of 0 closed votes made money
+- Last 365 days: no completed votes (holding since 2026-12-04, -0.1%)
+- Since 2019: no completed votes (holding since 2026-12-04, -0.1%)
+- Live paper: 0 of 0 closed votes made money (one open since 2026-12-04)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 5 of 6 tests · 2019-2026: +61.1%/yr, Sharpe 1.18, worst drop -61.5%
@@ -51,6 +51,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-04 | out → in | $45,443 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]

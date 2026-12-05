@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Team"
-signal: "in"
-paper_value: 9995.0
-paper_return: -0.0005
-last_365d_return: -0.0430
+signal: "out"
+paper_value: 9547.37
+paper_return: -0.0453
+last_365d_return: -0.0830
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-04 06:51 UTC"
-tags: [agent, team, in]
+updated: "2026-12-05 05:33 UTC"
+tags: [agent, team, out]
 ---
 # Market mood switch agent
 
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Each January, learns which 3 agents did best in bull, bear and sideways markets; each day follows the ones that suit today's mood. Strategy note: [[Market mood switch]]
 
-## Right now (2026-12-03 close)
-- Signal: **invested** ([[Bitcoin|BTC]] 33%)
-- Paper account: $9,995.00 from $10,000 (-0.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -4.3%, worst drop -14.5%, invested 77% of days
+## Right now (2026-12-04 close)
+- Signal: **in cash** (all cash)
+- Paper account: $9,547.37 from $10,000 (-4.5%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -8.3%, worst drop -18.5%, invested 77% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]]
@@ -29,9 +29,9 @@ Lessons for team methods: [[Lesson - Combining agents did not beat Twin Trend]] 
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **2 of 8** made money (25%), average win +8.8%, average loss -2.3%
-- Since 2019: **18 of 91** made money (20%), average win +39.6%, average loss -1.6%
-- Live paper: 0 of 0 closed votes made money (one open since 2026-12-03)
+- Last 365 days: **2 of 9** made money (22%), average win +8.8%, average loss -3.2%
+- Since 2019: **18 of 92** made money (20%), average win +39.6%, average loss -1.7%
+- Live paper: 0 of 1 closed votes made money
 
 ## Team details ([[Team agents]])
 - Market mood today: **bear** ([[Market regime|market mood]])
@@ -49,9 +49,10 @@ Did not beat Twin Trend, so the bot does not use it.
 
 
 ## Signal changes (memory)
-| Close | Change | BTC price |
+| Close | Change | [[Bitcoin\|BTC]] price |
 |---|---|---|
+| 2026-12-04 | in → out | $45,443 |
 | 2026-12-03 | out → in | $52,753 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-03]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]
