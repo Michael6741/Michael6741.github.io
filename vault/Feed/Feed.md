@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-05 05:33 UTC
+updated: 2026-12-05 06:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -102,17 +102,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-05 05:33 | 10 |
-| CNBC Economy | ok | 2026-12-05 05:33 | 30 |
-| CNBC Markets | ok | 2026-12-05 05:33 | 30 |
-| CoinDesk | ok | 2026-12-05 05:33 | 25 |
+| Bitcoin Magazine | ok | 2026-12-05 06:33 | 10 |
+| CNBC Economy | ok | 2026-12-05 06:33 | 30 |
+| CNBC Markets | ok | 2026-12-05 06:33 | 30 |
+| CoinDesk | ok | 2026-12-05 06:33 | 25 |
 | CoinGecko | ok | 2026-12-05 02:34 | 1 |
-| Cointelegraph | ok | 2026-12-05 05:33 | 30 |
-| Decrypt | ok | 2026-12-05 05:33 | 38 |
+| Cointelegraph | ok | 2026-12-05 06:33 | 30 |
+| Decrypt | ok | 2026-12-05 06:33 | 38 |
 | FRED economy numbers | ok | 2026-12-05 02:34 | 7 |
-| Fed speeches | ok | 2026-12-05 05:33 | 15 |
-| Federal Reserve | ok | 2026-12-05 05:33 | 20 |
-| SEC | ok | 2026-12-05 05:33 | 25 |
+| Fed speeches | ok | 2026-12-05 06:33 | 15 |
+| Federal Reserve | ok | 2026-12-05 06:33 | 20 |
+| SEC | ok | 2026-12-05 06:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-05 02:34 | 0 |
 
