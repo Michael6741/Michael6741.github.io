@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-05 18:34 UTC
+updated: 2026-12-05 19:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -102,17 +102,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-05 18:34 | 10 |
-| CNBC Economy | ok | 2026-12-05 18:34 | 30 |
-| CNBC Markets | ok | 2026-12-05 18:34 | 30 |
-| CoinDesk | ok | 2026-12-05 18:34 | 25 |
+| Bitcoin Magazine | ok | 2026-12-05 19:34 | 10 |
+| CNBC Economy | ok | 2026-12-05 19:34 | 30 |
+| CNBC Markets | ok | 2026-12-05 19:34 | 30 |
+| CoinDesk | ok | 2026-12-05 19:34 | 25 |
 | CoinGecko | ok | 2026-12-05 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-05 18:34 | 30 |
-| Decrypt | ok | 2026-12-05 18:34 | 37 |
+| Cointelegraph | ok | 2026-12-05 19:34 | 30 |
+| Decrypt | ok | 2026-12-05 19:34 | 37 |
 | FRED economy numbers | failed | 2026-12-05 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-05 18:34 | 15 |
-| Federal Reserve | ok | 2026-12-05 18:34 | 20 |
-| SEC | ok | 2026-12-05 18:34 | 25 |
+| Fed speeches | ok | 2026-12-05 19:34 | 15 |
+| Federal Reserve | ok | 2026-12-05 19:34 | 20 |
+| SEC | ok | 2026-12-05 19:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-05 14:33 | 0 |
 
