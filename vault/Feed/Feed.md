@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-05 07:54 UTC
+updated: 2026-12-05 08:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.64 trillion (-15.7% in 24 hours)
-- [[BTC]] dominance: 53.2% · [[ETH]] dominance: 10.2%
+- Total crypto market cap: $1.69 trillion (-10.0% in 24 hours)
+- [[BTC]] dominance: 53.4% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -47,7 +47,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 88 | 0 |
+| [[BTC]] | 89 | 0 |
 | [[ETH]] | 3 | 0 |
 | [[ZEC]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -61,8 +61,8 @@ None yet.
 | [[Regulatory risk]] | 12 | 0 |
 | [[Federal Reserve]] | 6 | 1 |
 | [[Exchange risk]] | 5 | 0 |
+| [[Leverage]] | 5 | 0 |
 | [[Rate hikes and cuts]] | 4 | 0 |
-| [[Leverage]] | 4 | 0 |
 | [[Inflation]] | 3 | 2 |
 | [[Stablecoins]] | 3 | 0 |
 | [[Bull market]] | 3 | 0 |
@@ -102,17 +102,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-05 07:33 | 10 |
-| CNBC Economy | ok | 2026-12-05 07:33 | 30 |
-| CNBC Markets | ok | 2026-12-05 07:33 | 30 |
-| CoinDesk | ok | 2026-12-05 07:33 | 25 |
-| CoinGecko | ok | 2026-12-05 02:34 | 1 |
-| Cointelegraph | ok | 2026-12-05 07:33 | 30 |
-| Decrypt | ok | 2026-12-05 07:33 | 37 |
+| Bitcoin Magazine | ok | 2026-12-05 08:33 | 10 |
+| CNBC Economy | ok | 2026-12-05 08:33 | 30 |
+| CNBC Markets | ok | 2026-12-05 08:33 | 30 |
+| CoinDesk | ok | 2026-12-05 08:33 | 25 |
+| CoinGecko | ok | 2026-12-05 08:33 | 1 |
+| Cointelegraph | ok | 2026-12-05 08:33 | 30 |
+| Decrypt | ok | 2026-12-05 08:33 | 37 |
 | FRED economy numbers | ok | 2026-12-05 02:34 | 7 |
-| Fed speeches | ok | 2026-12-05 07:33 | 15 |
-| Federal Reserve | ok | 2026-12-05 07:33 | 20 |
-| SEC | ok | 2026-12-05 07:33 | 25 |
+| Fed speeches | ok | 2026-12-05 08:33 | 15 |
+| Federal Reserve | ok | 2026-12-05 08:33 | 20 |
+| SEC | ok | 2026-12-05 08:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-05 02:34 | 0 |
 
