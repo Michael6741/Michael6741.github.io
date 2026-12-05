@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-05 01:34 UTC
+updated: 2026-12-05 02:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -10,15 +10,15 @@ What the research crawler found. It runs every hour with the bots, on the Window
 ## Economy now ([[Economy now|details]])
 - Fed funds rate: 3.89%
 - 2-year Treasury yield: 4.86%
-- 10-year Treasury yield: 5.07%
+- 10-year Treasury yield: 5.08%
 - 10-year minus 2-year: 0.22pts
-- VIX: 18.38
-- Unemployment rate: 4.10%
+- VIX: 18.46
+- Unemployment rate: 4.00%
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.77 trillion (-7.8% in 24 hours)
-- [[BTC]] dominance: 54.1% · [[ETH]] dominance: 10.4%
+- Total crypto market cap: $1.64 trillion (-15.7% in 24 hours)
+- [[BTC]] dominance: 53.2% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -47,7 +47,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 84 | 0 |
+| [[BTC]] | 88 | 0 |
 | [[ETH]] | 3 | 0 |
 | [[ZEC]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -57,11 +57,12 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Bear market]] | 22 | 0 |
+| [[Bear market]] | 23 | 0 |
 | [[Regulatory risk]] | 12 | 0 |
 | [[Federal Reserve]] | 6 | 1 |
 | [[Exchange risk]] | 5 | 0 |
 | [[Rate hikes and cuts]] | 4 | 0 |
+| [[Leverage]] | 4 | 0 |
 | [[Inflation]] | 3 | 2 |
 | [[Stablecoins]] | 3 | 0 |
 | [[Bull market]] | 3 | 0 |
@@ -71,7 +72,6 @@ None yet.
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 2 | 0 |
 | [[On-chain data]] | 2 | 0 |
 | [[Liquidation]] | 2 | 0 |
-| [[Leverage]] | 2 | 0 |
 | [[Warren Buffett]] | 1 | 0 |
 | [[Smart contract risk]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
@@ -102,18 +102,18 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-05 01:34 | 10 |
-| CNBC Economy | ok | 2026-12-05 01:34 | 30 |
-| CNBC Markets | ok | 2026-12-05 01:34 | 30 |
-| CoinDesk | ok | 2026-12-05 01:34 | 25 |
-| CoinGecko | ok | 2026-12-04 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-05 01:34 | 30 |
-| Decrypt | ok | 2026-12-05 01:34 | 38 |
-| FRED economy numbers | failed | 2026-12-04 02:35 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-05 01:34 | 15 |
-| Federal Reserve | ok | 2026-12-05 01:34 | 20 |
-| SEC | ok | 2026-12-05 01:34 | 25 |
+| Bitcoin Magazine | ok | 2026-12-05 02:34 | 10 |
+| CNBC Economy | ok | 2026-12-05 02:34 | 30 |
+| CNBC Markets | ok | 2026-12-05 02:34 | 30 |
+| CoinDesk | ok | 2026-12-05 02:34 | 25 |
+| CoinGecko | ok | 2026-12-05 02:34 | 1 |
+| Cointelegraph | ok | 2026-12-05 02:34 | 30 |
+| Decrypt | ok | 2026-12-05 02:34 | 38 |
+| FRED economy numbers | ok | 2026-12-05 02:34 | 7 |
+| Fed speeches | ok | 2026-12-05 02:34 | 15 |
+| Federal Reserve | ok | 2026-12-05 02:34 | 20 |
+| SEC | ok | 2026-12-05 02:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-04 14:33 | 0 |
+| arXiv papers | ok | 2026-12-05 02:34 | 0 |
 
 Back to [[Home]]

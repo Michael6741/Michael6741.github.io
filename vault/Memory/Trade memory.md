@@ -1,9 +1,9 @@
 ---
 type: "memory"
-updated: "2026-12-05 01:34 UTC"
+updated: "2026-12-05 02:34 UTC"
 days_live: 2
 return: 0.0
-hold_return: -0.2175
+hold_return: -0.2152
 max_drawdown: 0.0
 fills: 0
 rides_closed: 0
@@ -20,7 +20,7 @@ tags:
 
 ## Scoreboard
 - [[Paper trading|Paper account]]: $10,000.00 from $10,000.00 (+0.0%) over 2 days
-- Holding 50/50 BTC+ETH over the same time: -21.7%
+- Holding 50/50 BTC+ETH over the same time: -21.5%
 - Worst [[Drawdown|drop]] so far: 0.0% (backtest worst -28%, stress tests -36%)
 - Fills: 0 · [[Trading costs|fees and slippage]] paid: $0.00
 - Completed rides: 0 · winners: 0 · [[Whipsaw|whipsaws]] (loss in under 10 days): 0
