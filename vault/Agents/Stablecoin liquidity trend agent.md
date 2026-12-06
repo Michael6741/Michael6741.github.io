@@ -9,7 +9,7 @@ tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-05 05:33 UTC"
+updated: "2026-12-06 07:34 UTC"
 tags: [agent, new-data, out]
 ---
 # Stablecoin liquidity trend agent
@@ -18,7 +18,7 @@ tags: [agent, new-data, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] above its 50-day average, but only while the money parked in stablecoins has grown over the last 60 days (DefiLlama). Strategy note: [[Stablecoin liquidity trend]]
 
-## Right now (2026-12-04 close)
+## Right now (2026-12-05 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-04
 - Same rules over the last 365 days, after costs: -4.9%, worst drop -19.2%, invested 34% of days
@@ -51,4 +51,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-04]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-05]]

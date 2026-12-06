@@ -19,7 +19,7 @@ tags: [market]
 | Nov | 17 | +8% | 59% |
 | Dec | 17 | -3% | 47% |
 
-Average daily move by weekday: Mon +0.49%, Tue +0.42%, Wed +0.48%, Thu +0.17%, Fri +0.32%, Sat +0.30%, Sun +0.11%.
+Average daily move by weekday: Mon +0.49%, Tue +0.42%, Wed +0.48%, Thu +0.17%, Fri +0.32%, Sat +0.29%, Sun +0.11%.
 
 ## Lessons
 - With about 15 samples per month, none of these differences survive a luck test. Day-of-week and turn-of-month methods failed in the [[Strategy shootout (Dec 2026)]]. Kept here so nobody builds a strategy on them by accident.
