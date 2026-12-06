@@ -181,20 +181,21 @@
  // seed the last hour with real 1-minute candles so the charts are full on load.
  // Coinbase first, then Kraken (same exchange as the backup live feed), then CoinGecko's 5-minute prices.
  const hourAgo = () => Date.now() - 61 * 60e3;
+ const fetch4 = u => fetch(u, {signal: AbortSignal.timeout(4000)});   // a blocked site can hang for 20s+; give up fast
  const HIST = [
-  ['Coinbase', 'one-minute candles', async k => { const r = await fetch(`https://api.exchange.coinbase.com/products/${k}-USD/candles?granularity=60`); if (!r.ok) return [];
+  ['Coinbase', 'one-minute candles', async k => { const r = await fetch4(`https://api.exchange.coinbase.com/products/${k}-USD/candles?granularity=60`); if (!r.ok) return [];
     return (await r.json()).map(c => [c[0] * 1000 + 60e3, +c[4]]); }],
-  ['Kraken', 'one-minute candles', async k => { const r = await fetch(`https://api.kraken.com/0/public/OHLC?pair=${k === 'BTC' ? 'XBT' : k}USD&interval=1`); if (!r.ok) return [];
+  ['Kraken', 'one-minute candles', async k => { const r = await fetch4(`https://api.kraken.com/0/public/OHLC?pair=${k === 'BTC' ? 'XBT' : k}USD&interval=1`); if (!r.ok) return [];
     const res = (await r.json()).result || {}, key = Object.keys(res).find(x => x !== 'last'); return key ? res[key].map(c => [c[0] * 1000 + 60e3, +c[4]]) : []; }],
-  ['CoinGecko', 'five-minute points', async k => { const r = await fetch(`https://api.coingecko.com/api/v3/coins/${k === 'BTC' ? 'bitcoin' : 'ethereum'}/market_chart?vs_currency=usd&days=1`); if (!r.ok) return [];
+  ['CoinGecko', 'five-minute points', async k => { const r = await fetch4(`https://api.coingecko.com/api/v3/coins/${k === 'BTC' ? 'bitcoin' : 'ethereum'}/market_chart?vs_currency=usd&days=1`); if (!r.ok) return [];
     return (await r.json()).prices || []; }],
  ];
  async function seed(){
-  for (const k of COINS) for (const [name, what, get] of HIST) {
+  await Promise.all(COINS.map(async k => { for (const [name, what, get] of HIST) {
    let rows = []; try { rows = (await get(k)).filter(r => r[0] > hourAgo()); } catch (e) {}
    if (rows.length < 5) continue;
-   mergeTicks(k, rows); log(`<b>history</b> ${k} · ${rows.length} ${what} loaded from ${name}`); break;
-  }
+   mergeTicks(k, rows); log(`<b>history</b> ${k} · ${rows.length} ${what} loaded from ${name}`); return;
+  } }));
  }
 
  // ---------- bot + agents ----------
