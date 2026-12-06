@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-06 10:33 UTC
+updated: 2026-12-06 11:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -43,6 +43,7 @@ None yet.
 | [[Morgan Stanley]] | 1 | 0 |
 | [[Amazon]] | 1 | 0 |
 | [[Alphabet (Google)]] | 1 | 0 |
+| [[Meta Platforms (Facebook)]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
@@ -58,7 +59,7 @@ None yet.
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
 | [[Bear market]] | 23 | 0 |
-| [[Regulatory risk]] | 13 | 0 |
+| [[Regulatory risk]] | 14 | 0 |
 | [[Federal Reserve]] | 6 | 1 |
 | [[Exchange risk]] | 6 | 0 |
 | [[Leverage]] | 5 | 0 |
@@ -102,17 +103,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-06 10:33 | 10 |
-| CNBC Economy | ok | 2026-12-06 10:33 | 30 |
-| CNBC Markets | ok | 2026-12-06 10:33 | 30 |
-| CoinDesk | ok | 2026-12-06 10:33 | 25 |
+| Bitcoin Magazine | ok | 2026-12-06 11:33 | 10 |
+| CNBC Economy | ok | 2026-12-06 11:33 | 30 |
+| CNBC Markets | ok | 2026-12-06 11:33 | 30 |
+| CoinDesk | ok | 2026-12-06 11:33 | 25 |
 | CoinGecko | ok | 2026-12-06 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-06 10:33 | 30 |
-| Decrypt | ok | 2026-12-06 10:33 | 37 |
+| Cointelegraph | ok | 2026-12-06 11:33 | 30 |
+| Decrypt | ok | 2026-12-06 11:33 | 37 |
 | FRED economy numbers | ok | 2026-12-06 02:35 | 7 |
-| Fed speeches | ok | 2026-12-06 10:33 | 15 |
-| Federal Reserve | ok | 2026-12-06 10:33 | 20 |
-| SEC | ok | 2026-12-06 10:33 | 25 |
+| Fed speeches | ok | 2026-12-06 11:33 | 15 |
+| Federal Reserve | ok | 2026-12-06 11:33 | 20 |
+| SEC | ok | 2026-12-06 11:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-06 02:35 | 0 |
 
