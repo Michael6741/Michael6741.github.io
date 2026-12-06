@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-06 07:34 UTC
+updated: 2026-12-06 07:42 UTC
 tags: [feed, stocks, macro]
 ---
 # Economy now
