@@ -40,6 +40,7 @@ jobs:
               if [ "$stuck" -gt 0 ]; then
                 echo "Run $id has waited over 20 minutes for the PC; cancelling it so this run can go ahead."
                 gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/cancel" || true
+                touch "$RUNNER_TEMP/pc-stuck"
               fi
             done
           done
@@ -50,6 +51,9 @@ jobs:
           CHECK_TOKEN: ${{ secrets.RUNNER_CHECK_TOKEN }}
         run: |
           where="$WHERE"
+          if [ "$where" = auto ] && [ -e "$RUNNER_TEMP/pc-stuck" ]; then
+            echo "The PC left a run waiting, so this one goes to GitHub."; where=cloud
+          fi
           CHECK_TOKEN=$(printf '%s' "$CHECK_TOKEN" | tr -d '[:space:]')   # a pasted token can carry a stray newline
           if [ "$where" = auto ]; then
             where=cloud
@@ -133,3 +137,37 @@ jobs:
           git commit -m "Hourly paper bot update ($RUNNER_NAME)"
           git pull --rebase --autostash
           git push
+
+  # The PC can look online to GitHub yet not pick up the job (asleep, runner stuck). If the job
+  # hasn't started within 10 minutes, start the same run on GitHub and cancel this one.
+  watchdog:
+    needs: pick
+    if: needs.pick.outputs.home == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Wait for the PC to start the job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            st=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.name=="refresh") | .status' || true)
+            case "$st" in in_progress|completed) echo "The PC started the job."; exit 0 ;; esac
+            sleep 15
+          done
+          echo "The PC didn't start the job within 10 minutes; running on GitHub instead."
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/refresh.yml/dispatches" -f ref="$GITHUB_REF_NAME" -f 'inputs[where]=cloud'
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/cancel"
+
+  # If the PC switched off or lost its connection mid-run, start the same run again on GitHub.
+  # Safe to repeat: the bot skips a close it already decided and Alpaca refuses a repeated order id.
+  rerun-on-github:
+    needs: [pick, refresh]
+    if: always() && needs.pick.outputs.home == 'true' && needs.refresh.result == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: The PC run failed; run again on GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/refresh.yml/dispatches" -f ref="$GITHUB_REF_NAME" -f 'inputs[where]=cloud'
