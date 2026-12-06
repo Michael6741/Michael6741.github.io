@@ -11,7 +11,7 @@
  const C = {hot: '#21e6ff', mag: '#ff2bd6', good: '#2bff88', bad: '#ff3d6e', amber: '#ffb627', mut: '#6d8ba0', rule: '#143046', ink: '#d9f6ff', bg: '#03060b'};
  host.classList.add('waiting'); host.dataset.wait = 'Booting agent network…';
  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
- let D = null, waves = [], links = [], nodes = [], byName = {}, fams = [], bot, coins = {}, packets = [], bursts = [], calls = [], W = 0, H = 0, R = 0, cx = 0, cy = 0, hover = null, rr = 0, sent = [];
+ let D = null, waves = [], links = [], streams = [], nodes = [], byName = {}, fams = [], bot, coins = {}, packets = [], bursts = [], calls = [], W = 0, H = 0, R = 0, cx = 0, cy = 0, hover = null, rr = 0, sent = [];
  const lastPx = {BTC: 0, ETH: 0}, hist = {BTC: [], ETH: []}, lastLog = {BTC: 0, ETH: 0};
  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const pc = v => v == null || !isFinite(v) ? 'n/a' : (v >= 0 ? '+' : '−') + Math.abs(v * 100).toFixed(1) + '%';
@@ -87,10 +87,17 @@
   for (const t of nodes.filter(n => n.a.team?.members)) { const m = Object.entries(t.a.team.members); const [name] = m[Math.floor(Math.random() * m.length)];
    if (byName[name]) packet(byName[name], t, C.mag, 1100); } }, 700);
  setInterval(() => { if (!D) return; nodes.filter(n => n.a.traded_now).forEach(n => bursts.push({x: n.x, y: n.y, t0: performance.now(), color: col(n.a)})); }, 2200);
- // chatter: agents of the same family trade messages, with a brief handshake line (illustrative)
- setInterval(() => { if (!D || reduce || nodes.length < 2) return; const a = nodes[Math.floor(Math.random() * nodes.length)];
-  const peers = nodes.filter(n => n !== a && n.a.family === a.a.family), b = peers.length && Math.random() < .75 ? peers[Math.floor(Math.random() * peers.length)] : nodes[Math.floor(Math.random() * nodes.length)];
-  if (b === a) return; packet(a, b, Math.random() < .5 ? C.hot : C.mag, 700 + Math.random() * 400, true); links.push({a, b, t0: performance.now()}); if (links.length > 14) links.shift(); }, 170);
+ // chatter: streams of particles flow between agents, mostly within a family, plus team members to their
+ // team agent and agents to the bot (illustrative), with a brief handshake line when a stream opens
+ const pickPair = () => { const a = nodes[Math.floor(Math.random() * nodes.length)], r = Math.random();
+  if (r < .15) return [a, bot];
+  if (r < .3 && a.a.team?.members) { const m = Object.keys(a.a.team.members), o = byName[m[Math.floor(Math.random() * m.length)]]; if (o) return [o, a]; }
+  const peers = nodes.filter(n => n !== a && n.a.family === a.a.family), b = peers.length && r < .8 ? peers[Math.floor(Math.random() * peers.length)] : nodes[Math.floor(Math.random() * nodes.length)];
+  return b === a ? null : [a, b]; };
+ setInterval(() => { if (!D || reduce || nodes.length < 2) return; streams = streams.filter(st => performance.now() - st.t0 < st.life);
+  while (streams.length < (W < 560 ? 12 : 20)) { const pr = pickPair(); if (!pr) continue; const [a, b] = pr, now = performance.now();
+   streams.push({a, b, t0: now - Math.random() * 300, life: 2200 + Math.random() * 2600, period: 900 + Math.random() * 700, n: 5 + Math.floor(Math.random() * 5), color: b === bot ? col(a.a) : b.a?.family === 'Team' ? C.mag : Math.random() < .6 ? C.hot : C.mag, wob: 2 + Math.random() * 4, ph: Math.random() * 6});
+   links.push({a, b, t0: now}); if (links.length > 20) links.shift(); sent.push(now); } }, 120);
  // the core broadcasts a "send me your votes" wave; agents light up as it reaches them
  let bc = 0;
  setInterval(() => { if (!D || reduce) return; waves.push({t0: performance.now(), hit: new Set()}); if (++bc % 4 === 1) log('BCAST', 'core → all agents · request votes', 'hot'); }, 3200);
@@ -142,6 +149,16 @@
    g.strokeStyle = `rgba(33,230,255,${.5 * (1 - u)})`; g.lineWidth = 2; g.beginPath(); g.arc(cx, cy, wr, 0, 7); g.stroke(); g.lineWidth = 1;
    for (const n of nodes) if (!w.hit.has(n) && Math.hypot(n.x - cx, n.y - cy) <= wr) { w.hit.add(n); n.flash = Math.max(n.flash, .8); if (n.a.online && Math.random() < .3) setTimeout(() => packet(n, bot, col(n.a), 900), 100 + Math.random() * 500); }
    return true; });
+  g.globalCompositeOperation = 'lighter';
+  for (const st of streams) { const age = now - st.t0; if (age < 0 || age > st.life) continue; const fade = Math.min(1, age / 300, (st.life - age) / 400), q = ctrl(st.a, st.b);
+   const dx = st.b.x - st.a.x, dy = st.b.y - st.a.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L;
+   for (let i = 0; i < st.n; i++) { const u = (age / st.period + i / st.n) % 1, p = qpt(st.a, q, st.b, u), w = Math.sin(u * Math.PI) * Math.sin(now / 180 + i * 1.7 + st.ph) * st.wob;
+    const x = p.x + nx * w, y = p.y + ny * w, t = qpt(st.a, q, st.b, Math.max(0, u - .035)), a = fade * Math.sin(u * Math.PI);
+    g.globalAlpha = a * .5; g.strokeStyle = st.color; g.lineWidth = 1.2; g.beginPath(); g.moveTo(t.x + nx * w, t.y + ny * w); g.lineTo(x, y); g.stroke();
+    g.globalAlpha = a; g.fillStyle = st.color; g.beginPath(); g.arc(x, y, 1.3 + (i % 3) * .45, 0, 7); g.fill();
+    g.globalAlpha = a * .25; g.beginPath(); g.arc(x, y, 4, 0, 7); g.fill(); }
+   if (age % st.period < 40) st.b.flash = Math.max(st.b.flash || 0, .4); }
+  g.globalAlpha = 1; g.lineWidth = 1; g.globalCompositeOperation = 'source-over';
   bursts = bursts.filter(b => { const u = (now - b.t0) / 1400; if (u >= 1) return false; g.strokeStyle = b.color; g.globalAlpha = 1 - u; hex(g, b.x, b.y, 6 + 26 * u, 0); g.stroke(); g.globalAlpha = 1; return true; });
   // agents: diamonds pointing at the core; the sweep pings them as it passes
   for (const n of nodes) { const c = col(n.a); n.flash *= .93;
