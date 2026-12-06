@@ -134,9 +134,16 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 
 <section class="band" id="net" style="padding-bottom:0"><div class="wrap">
  <div class="netbox panel">
-  <div class="nethead"><h3>Agent network · live <b class="live"><i></i>streaming</b></h3><div class="netstats" id="netStats"></div></div>
-  <div class="netcv" id="netCv"><canvas aria-label="Network of the 26 trading agents, the bot and the two coins"></canvas><div class="nettip" id="netTip" hidden></div></div>
-  <div class="netlegend"><span><i style="background:var(--good)"></i>holding a coin</span><span><i style="background:var(--amber)"></i>in cash</span><span><i class="ln" style="background:var(--mag)"></i>team links</span><span><i class="ln" style="background:var(--good)"></i>current holdings</span><span>Pulses: live price ticks reaching the agents, and each agent's current vote reaching the bot. Hover a node for details.</span></div>
+  <div class="nethead">
+   <div class="nh-l"><span class="nh-lights"><i></i><i></i><i></i></span><h3>Agent network<span class="nh-path">://core/live</span></h3><b class="nh-live"><i></i>Live streaming</b></div>
+   <div class="nh-r"><span>pkt/s <b id="netRate">000</b></span><span>uplink <b>coinbase</b></span><span id="netClock">--:--:-- UTC</span></div>
+  </div>
+  <div class="netgrid">
+   <aside class="netside" id="netSide"><div id="netStats" class="netstats"></div></aside>
+   <div class="netcv" id="netCv"><canvas aria-label="Live network of the trading agents around the Twin Trend bot and the two coins"></canvas><div class="nettip" id="netTip" hidden></div><span class="nc c1"></span><span class="nc c2"></span><span class="nc c3"></span><span class="nc c4"></span></div>
+   <aside class="netlogbox"><h4>Event log<span>live</span></h4><div class="netlog" id="netLog" aria-live="off"></div></aside>
+  </div>
+  <div class="netlegend"><span><i class="sq" style="background:var(--good)"></i>holding a coin</span><span><i class="sq hollow"></i>in cash</span><span><i class="ln" style="background:var(--good)"></i>bars: last 365 days return</span><span><i class="ln" style="background:var(--mag)"></i>team links</span><span><i class="ln dash"></i>current holdings</span><span>Tap or hover an agent for details. Price pulses and votes are real; the radar, waves and chatter between agents are for show.</span></div>
  </div>
 </div></section>
 
