@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-07 22:57 UTC
+updated: 2026-12-07 23:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -49,7 +49,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 121 | 0 |
+| [[BTC]] | 122 | 0 |
 | [[ETH]] | 6 | 0 |
 | [[ZEC]] | 3 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -105,17 +105,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-07 22:36 | 10 |
-| CNBC Economy | ok | 2026-12-07 22:36 | 30 |
-| CNBC Markets | ok | 2026-12-07 22:36 | 30 |
+| Bitcoin Magazine | ok | 2026-12-07 23:34 | 10 |
+| CNBC Economy | ok | 2026-12-07 23:34 | 30 |
+| CNBC Markets | ok | 2026-12-07 23:34 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-07 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-07 22:36 | 30 |
-| Decrypt | ok | 2026-12-07 22:36 | 36 |
+| Cointelegraph | ok | 2026-12-07 23:34 | 30 |
+| Decrypt | ok | 2026-12-07 23:34 | 36 |
 | FRED economy numbers | failed | 2026-12-07 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-07 22:36 | 15 |
-| Federal Reserve | failed | 2026-12-07 21:34 | 404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml |
-| SEC | ok | 2026-12-07 22:36 | 25 |
+| Fed speeches | ok | 2026-12-07 23:34 | 15 |
+| Federal Reserve | ok | 2026-12-07 23:34 | 20 |
+| SEC | ok | 2026-12-07 23:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-07 14:33 | 0 |
 
