@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLP"
 tags: [stocks, sector]
-cagr: 0.0933
+cagr: 0.0932
 worst_drop: -0.324
 ---
 # Consumer staples
 
 Things people buy no matter what: food, drinks, toothpaste, supermarkets. Slow growth, steady dividends, small drops in crashes.
 
-## Measured (XLP fund, 2005 to 2026-12-04)
+## Measured (XLP fund, 2005 to 2026-12-07)
 - +9.3% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.70 · [[Volatility]] 14% · [[Beta]] 0.54
 - Worst drop -32% (Sep 12, 2008 to Mar 9, 2009), back to the old high on Mar 17, 2010
@@ -38,7 +38,7 @@ Things people buy no matter what: food, drinks, toothpaste, supermarkets. Slow g
 | [[Stocks in 2023\|2023]] | -1% | +26% | -27% |
 | [[Stocks in 2024\|2024]] | +12% | +25% | -13% |
 | [[Stocks in 2025\|2025]] | +2% | +18% | -16% |
-| [[Stocks in 2026\|2026]] | +22% | +8% | +14% |
+| [[Stocks in 2026\|2026]] | +21% | +7% | +15% |
 
 ## Big companies
 [[Walmart]] · [[Procter & Gamble]] · [[Coca-Cola]] · [[PepsiCo]] · [[Costco]] · PM

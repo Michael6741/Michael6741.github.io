@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=50,lb=126,filt=200"
-paper_value: 10108.72
-sharpe_since_2008: 0.5101
-updated: "2026-12-04T22:35+00:00"
+paper_value: 10086.66
+sharpe_since_2008: 0.5093
+updated: "2026-12-07T22:35+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Steady momentum (stock agent)
 
 **Rule:** Momentum per unit of risk: best smooth risers that are above their 200-day average.
 
-## Right now (2026-12-04 close)
+## Right now (2026-12-07 close)
 - Settings in use: `n=50,lb=126,filt=200` (picked from 8 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,108.72 from $10,000 since 2026-12-03 (+1.1%)
-- Last 12 months: +5.3%, worst drop -19%
+- Paper account: $10,086.66 from $10,000 since 2026-12-03 (+0.9%)
+- Last 12 months: +4.1%, worst drop -19%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +6.9% | 0.51 | -26% |
-| 2011 | +7.3% | 0.54 | -26% |
+| 2008 | +6.8% | 0.51 | -26% |
+| 2011 | +7.2% | 0.53 | -26% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker.

@@ -4,7 +4,7 @@ ticker: "XOM"
 sector: "Energy"
 cagr: 0.0906
 worst_drop: -0.624
-beta: 0.87
+beta: 0.86
 tags: [stocks, company]
 ---
 # ExxonMobil
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 The biggest US oil company. The largest company in the S&P 500 in the late 2000s, it was dropped from the Dow in 2020 after the oil crash, then was the best big stock of 2022.
 
-## Measured (2005 to 2026-12-04, dividends reinvested)
-- $10,000 became $66,972: +9.1% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
-- [[Sharpe ratio]] 0.46 vs 0.63 · [[Volatility]] 27% · [[Beta]] 0.87 · [[Correlation]] with the market 0.62
+## Measured (2005 to 2026-12-07, dividends reinvested)
+- $10,000 became $66,910: +9.1% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+- [[Sharpe ratio]] 0.46 vs 0.62 · [[Volatility]] 27% · [[Beta]] 0.86 · [[Correlation]] with the market 0.62
 - Worst drop -62% (Jun 23, 2014 to Mar 23, 2020), back to the old high on Jan 25, 2022
 - Best year [[Stocks in 2022|2022]] +87% · worst year [[Stocks in 2020|2020]] -36%
 - Up in 14 of 22 calendar years; beat the S&P 500 in 9

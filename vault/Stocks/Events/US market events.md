@@ -34,7 +34,7 @@ The big moments in US stocks since 2006, each measured from the bot's data. Cryp
 | 2020-11-06 | [[Covid vaccine rally (November 2020)]] | +2.2% | -1.0% |
 | 2021-01-20 | [[GameStop short squeeze (January 2021)]] | +0.8% | -3.7% |
 | 2022-01-03 | [[Bear market of 2022]] | -24.1% | -24.5% |
-| 2022-11-30 | [[AI boom (2023-)]] | +94.0% | -18.8% |
+| 2022-11-30 | [[AI boom (2023-)]] | +92.2% | -18.8% |
 | 2023-03-08 | [[Regional bank crisis (2023)]] | +2.1% | -4.7% |
 | 2023-05-24 | [[Nvidia's AI forecast (May 2023)]] | +0.9% | -1.8% |
 | 2024-07-16 | [[Yen carry trade unwind (August 2024)]] | -7.9% | -8.4% |

@@ -2,7 +2,7 @@
 type: "company"
 ticker: "PFE"
 sector: "Health care"
-cagr: 0.0508
+cagr: 0.0509
 worst_drop: -0.59
 beta: 0.67
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Drug maker that, with BioNTech, made the first approved Covid vaccine (results announced November 9, 2020). Sales then fell back and the stock slid.
 
-## Measured (2005 to 2026-12-04, dividends reinvested)
-- $10,000 became $29,610: +5.1% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
-- [[Sharpe ratio]] 0.33 vs 0.63 · [[Volatility]] 23% · [[Beta]] 0.67 · [[Correlation]] with the market 0.55
+## Measured (2005 to 2026-12-07, dividends reinvested)
+- $10,000 became $29,671: +5.1% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+- [[Sharpe ratio]] 0.33 vs 0.62 · [[Volatility]] 23% · [[Beta]] 0.67 · [[Correlation]] with the market 0.55
 - Worst drop -59% (Dec 16, 2021 to Apr 10, 2025), still below that old high
 - Best year [[Stocks in 2021|2021]] +67% · worst year [[Stocks in 2023|2023]] -41%
 - Up in 15 of 22 calendar years; beat the S&P 500 in 8

@@ -29,11 +29,11 @@ Do [[Treasury bonds]] still protect a stock portfolio?
 | [[Stocks in 2023\|2023]] | +26% | +3% | +0.13 |
 | [[Stocks in 2024\|2024]] | +25% | -8% | +0.06 |
 | [[Stocks in 2025\|2025]] | +18% | +4% | +0.10 |
-| [[Stocks in 2026\|2026]] | +8% | -4% | +0.15 |
+| [[Stocks in 2026\|2026]] | +7% | -4% | +0.15 |
 
 - 2007-2021: average yearly correlation -0.41, negative in 15 of 15 years. Stocks and long bonds moved in opposite directions, so bonds cushioned crashes like 2008 and 2020.
-- Since 2022: average +0.11, positive in 5 of 5 years. When [[Inflation]] drives rates, both can fall together. Years both fell: [[Stocks in 2018|2018]], [[Stocks in 2022|2022]].
-- A daily-rebalanced [[60-40 portfolio]] (S&P 500 + AGG) made +8.0% a year with a worst drop of -35% vs +10.6% and -55% for stocks alone.
+- Since 2022: average +0.10, positive in 5 of 5 years. When [[Inflation]] drives rates, both can fall together. Years both fell: [[Stocks in 2018|2018]], [[Stocks in 2022|2022]].
+- A daily-rebalanced [[60-40 portfolio]] (S&P 500 + AGG) made +7.9% a year with a worst drop of -35% vs +10.6% and -55% for stocks alone.
 
 Agents: [[All-weather mix (stock agent)|All-weather mix]] · [[Dual momentum (stock agent)|Dual momentum]] · Related: [[Bond crash (2022)]] · [[Diversification]] · [[Risk parity]] · [[Correlation]]
 

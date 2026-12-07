@@ -2,7 +2,7 @@
 type: "company"
 ticker: "JNJ"
 sector: "Health care"
-cagr: 0.0991
+cagr: 0.099
 worst_drop: -0.344
 beta: 0.5
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Drugs and medical devices (it spun off its consumer brands as Kenvue in 2023). One of the few US companies with a top AAA credit rating.
 
-## Measured (2005 to 2026-12-04, dividends reinvested)
-- $10,000 became $79,335: +9.9% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
-- [[Sharpe ratio]] 0.63 vs 0.63 · [[Volatility]] 17% · [[Beta]] 0.50 · [[Correlation]] with the market 0.54
+## Measured (2005 to 2026-12-07, dividends reinvested)
+- $10,000 became $79,223: +9.9% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+- [[Sharpe ratio]] 0.63 vs 0.62 · [[Volatility]] 17% · [[Beta]] 0.50 · [[Correlation]] with the market 0.54
 - Worst drop -34% (Sep 8, 2008 to Mar 9, 2009), back to the old high on May 11, 2011
 - Best year [[Stocks in 2025|2025]] +47% · worst year [[Stocks in 2023|2023]] -9%
 - Up in 16 of 22 calendar years; beat the S&P 500 in 9

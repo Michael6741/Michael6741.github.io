@@ -2,15 +2,15 @@
 type: "sector"
 fund: "VNQ"
 tags: [stocks, sector]
-cagr: 0.0695
+cagr: 0.0693
 worst_drop: -0.731
 ---
 # Real estate
 
 Real estate investment trusts (REITs) that own offices, towers, warehouses, apartments and data centers. Split out of Financials in September 2016. The bot uses the VNQ fund as its stand-in.
 
-## Measured (VNQ fund, 2005 to 2026-12-04)
-- +7.0% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
+## Measured (VNQ fund, 2005 to 2026-12-07)
+- +6.9% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.38 · [[Volatility]] 28% · [[Beta]] 1.11
 - Worst drop -73% (Feb 7, 2007 to Mar 6, 2009), back to the old high on Sep 7, 2012
 - Best year [[Stocks in 2021|2021]] +41%, worst [[Stocks in 2008|2008]] -37%
@@ -38,7 +38,7 @@ Real estate investment trusts (REITs) that own offices, towers, warehouses, apar
 | [[Stocks in 2023\|2023]] | +12% | +26% | -14% |
 | [[Stocks in 2024\|2024]] | +5% | +25% | -20% |
 | [[Stocks in 2025\|2025]] | +3% | +18% | -14% |
-| [[Stocks in 2026\|2026]] | +12% | +8% | +5% |
+| [[Stocks in 2026\|2026]] | +12% | +7% | +5% |
 
 ## Big companies
 [[American Tower]] · PLD · EQIX · SPG
