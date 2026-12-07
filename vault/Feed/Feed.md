@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-07 16:33 UTC
+updated: 2026-12-07 17:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 53.8% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-07 · SEC: [SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors](https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently)
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
 - 2026-12-04 · SEC: [SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications](https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications)
 - 2026-12-04 · SEC: [SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-11-25 · Federal Reserve: [Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm)
 - 2026-11-25 · Federal Reserve: [Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm)
 - 2026-11-25 · SEC: [SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting](https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting)
-- 2026-11-25 · Fed speeches: [Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas](https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -40,16 +40,16 @@ None yet.
 |---|---|---|
 | [[Amazon]] | 2 | 0 |
 | [[Nvidia]] | 2 | 3 |
+| [[Tesla]] | 2 | 0 |
 | [[Costco]] | 1 | 0 |
 | [[Morgan Stanley]] | 1 | 0 |
 | [[Alphabet (Google)]] | 1 | 0 |
 | [[Meta Platforms (Facebook)]] | 1 | 0 |
-| [[Tesla]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 109 | 0 |
+| [[BTC]] | 111 | 0 |
 | [[ETH]] | 6 | 0 |
 | [[ZEC]] | 3 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -63,17 +63,17 @@ None yet.
 | [[Regulatory risk]] | 15 | 0 |
 | [[Federal Reserve]] | 6 | 1 |
 | [[Exchange risk]] | 6 | 0 |
+| [[Stablecoins]] | 5 | 0 |
+| [[Market sentiment]] | 5 | 0 |
+| [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
 | [[Rate hikes and cuts]] | 4 | 0 |
-| [[Stablecoins]] | 4 | 0 |
-| [[Market sentiment]] | 4 | 0 |
-| [[Bull market]] | 4 | 0 |
 | [[Inflation]] | 3 | 2 |
+| [[Earnings]] | 3 | 0 |
 | [[AI boom (2023-)]] | 3 | 3 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 3 | 0 |
 | [[On-chain data]] | 3 | 0 |
 | [[Liquidation]] | 3 | 0 |
-| [[Earnings]] | 2 | 0 |
 | [[Warren Buffett]] | 1 | 0 |
 | [[Smart contract risk]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
@@ -104,17 +104,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-07 16:33 | 10 |
-| CNBC Economy | ok | 2026-12-07 16:33 | 30 |
-| CNBC Markets | ok | 2026-12-07 16:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-07 17:33 | 10 |
+| CNBC Economy | ok | 2026-12-07 17:33 | 30 |
+| CNBC Markets | ok | 2026-12-07 17:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-07 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-07 16:33 | 30 |
-| Decrypt | ok | 2026-12-07 16:33 | 37 |
+| Cointelegraph | ok | 2026-12-07 17:33 | 30 |
+| Decrypt | ok | 2026-12-07 17:33 | 36 |
 | FRED economy numbers | failed | 2026-12-07 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-07 16:33 | 15 |
-| Federal Reserve | ok | 2026-12-07 16:33 | 20 |
-| SEC | ok | 2026-12-07 16:33 | 25 |
+| Fed speeches | ok | 2026-12-07 17:33 | 15 |
+| Federal Reserve | ok | 2026-12-07 17:33 | 20 |
+| SEC | ok | 2026-12-07 17:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-07 14:33 | 0 |
 
