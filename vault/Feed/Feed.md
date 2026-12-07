@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-06 23:34 UTC
+updated: 2026-12-07 00:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -76,7 +76,7 @@ None yet.
 | [[Warren Buffett]] | 1 | 0 |
 | [[Smart contract risk]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
-| [[Nasdaq-100]] | 1 | 1 |
+| [[Nasdaq-100]] | 1 | 0 |
 | [[Treasury bonds]] | 1 | 0 |
 
 ## Daily news notes
@@ -103,17 +103,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-06 23:27 | 10 |
-| CNBC Economy | ok | 2026-12-06 23:27 | 30 |
-| CNBC Markets | ok | 2026-12-06 23:27 | 30 |
-| CoinDesk | ok | 2026-12-06 23:27 | 25 |
+| Bitcoin Magazine | ok | 2026-12-07 00:34 | 10 |
+| CNBC Economy | ok | 2026-12-07 00:34 | 30 |
+| CNBC Markets | ok | 2026-12-07 00:34 | 30 |
+| CoinDesk | ok | 2026-12-07 00:34 | 25 |
 | CoinGecko | ok | 2026-12-06 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-06 23:27 | 30 |
-| Decrypt | ok | 2026-12-06 23:27 | 37 |
+| Cointelegraph | ok | 2026-12-07 00:34 | 30 |
+| Decrypt | ok | 2026-12-07 00:34 | 37 |
 | FRED economy numbers | failed | 2026-12-06 02:35 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-06 23:27 | 15 |
-| Federal Reserve | ok | 2026-12-06 23:27 | 20 |
-| SEC | ok | 2026-12-06 23:27 | 25 |
+| Fed speeches | ok | 2026-12-07 00:34 | 15 |
+| Federal Reserve | ok | 2026-12-07 00:34 | 20 |
+| SEC | ok | 2026-12-07 00:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-06 14:33 | 0 |
 
