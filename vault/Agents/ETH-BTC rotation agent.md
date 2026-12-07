@@ -9,7 +9,7 @@ tests_passed: 1
 smart: "yes"
 db_trades: 6434
 db_win_rate: 0.437
-updated: "2026-12-06 07:34 UTC"
+updated: "2026-12-07 06:33 UTC"
 tags: [agent, cross-asset, out]
 ---
 # ETH-BTC rotation agent
@@ -18,7 +18,7 @@ tags: [agent, cross-asset, out]
 
 **Rule:** Holds whichever of [[Bitcoin|BTC]] or ETH rose more over the last 30 days. Self-tuning: re-picks its settings every January from the trade database; this year lookback: 14 with 200-day filter + volatility sizing. Strategy note: [[ETH-BTC rotation]]
 
-## Right now (2026-12-05 close)
+## Right now (2026-12-06 close)
 - Signal: **in cash** (all cash)
 - Paper account: $9,712.72 from $10,000 (-2.9%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -12.8%, worst drop -21.4%, invested 23% of days
@@ -55,4 +55,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-03 | in → out | $52,753 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[ETH-BTC ratio]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-05]]
+Family: [[ETH-BTC ratio]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]

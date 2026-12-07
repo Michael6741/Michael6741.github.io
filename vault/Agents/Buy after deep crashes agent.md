@@ -9,7 +9,7 @@ tests_passed: 0
 smart: "yes"
 db_trades: 40898
 db_win_rate: 0.159
-updated: "2026-12-06 07:34 UTC"
+updated: "2026-12-07 06:33 UTC"
 tags: [agent, mean-reversion, out]
 ---
 # Buy after deep crashes agent
@@ -18,7 +18,7 @@ tags: [agent, mean-reversion, out]
 
 **Rule:** Buys [[Bitcoin|BTC]] after a 30% fall from its 1-year high and holds for a year. Self-tuning: re-picks its settings every January from the trade database; this year dd: 0.3, hold: 365 with 200-day filter + volatility sizing. Strategy note: [[Buy after deep crashes]]
 
-## Right now (2026-12-05 close)
+## Right now (2026-12-06 close)
 - Signal: **in cash** (all cash)
 - Paper account: $9,712.72 from $10,000 (-2.9%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +1.9%, worst drop -17.6%, invested 23% of days
@@ -55,4 +55,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-03 | in → out | $52,753 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-05]]
+Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]

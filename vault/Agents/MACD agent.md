@@ -4,12 +4,12 @@ family: "Trend"
 signal: "out"
 paper_value: 8233.62
 paper_return: -0.1766
-last_365d_return: -0.1996
+last_365d_return: -0.1986
 tests_passed: 3
 smart: "no"
 db_trades: 53130
 db_win_rate: 0.335
-updated: "2026-12-06 07:34 UTC"
+updated: "2026-12-07 06:33 UTC"
 tags: [agent, trend, out]
 ---
 # MACD agent
@@ -18,10 +18,10 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while the MACD line (12/26) is above its 9-day signal line. Strategy note: [[MACD]]
 
-## Right now (2026-12-05 close)
+## Right now (2026-12-06 close)
 - Signal: **in cash** (all cash)
 - Paper account: $8,233.62 from $10,000 (-17.7%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -20.0%, worst drop -31.5%, invested 50% of days
+- Same rules over the last 365 days, after costs: -19.9%, worst drop -31.5%, invested 50% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
@@ -55,4 +55,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-04 | in → out | $45,443 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-05]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]

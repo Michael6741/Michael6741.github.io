@@ -7,8 +7,8 @@ launched: "2009"
 data_from: "2010-07-18"
 all_time_high: 124824.453667
 ath_date: "2025-10-06"
-last_close: 43018.335938
-below_ath: -0.655
+last_close: 46390.51
+below_ath: -0.628
 corr_btc: 1.0
 tags: [coin, store-of-value]
 ---
@@ -17,9 +17,9 @@ tags: [coin, store-of-value]
 The first cryptocurrency, created by [[Satoshi Nakamoto]]. Secured by [[Proof of work]] mining, with a fixed 21 million supply cut in half every four years by the [[Bitcoin halving]]. Everything else in crypto still tends to move with it.
 
 - Sector: [[Sector - Store of value]] · Launched: 2009
-- Price data from 2010-07-18 (5,985 days)
-- All-time high $124,824 on 2025-10-06; last close $43,018 (-66% from the high)
-- Yearly volatility now 82%; typical 88% ([[Volatility]])
+- Price data from 2010-07-18 (5,986 days)
+- All-time high $124,824 on 2025-10-06; last close $46,391 (-63% from the high)
+- Yearly volatility now 93%; typical 88% ([[Volatility]])
 
 Market history and today's numbers: [[BTC]] · [[Market now]]
 
@@ -50,7 +50,7 @@ Market history and today's numbers: [[BTC]] · [[Market now]]
 | [[Crypto in 2023\|2023]] | +155% | -20% | $42,217 |
 | [[Crypto in 2024\|2024]] | +121% | -26% | $93,390 |
 | [[Crypto in 2025\|2025]] | -6% | -32% | $87,517 |
-| [[Crypto in 2026\|2026]] | -51% | -56% | $43,018 |
+| [[Crypto in 2026\|2026]] | -47% | -56% | $46,391 |
 
 ## In the trade database
 82,858 completed simulated trades on BTC across all agents and settings ([[Trade database]]). Overall 42% made money; in [[Bear market|bear markets]] 25% of 24,828 trades won, in [[Bull market|bull markets]] 49% of 58,030 trades won.

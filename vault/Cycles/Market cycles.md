@@ -24,7 +24,7 @@ Every [[BTC]] [[Bull market]] (a rise of 100%+ from a low) and [[Bear market]] (
 | [[BTC bull market 2021]] | 2021-07-20 | 2021-11-08 | 111 | +127% | +33% |
 | [[BTC bear market 2021-2022]] | 2021-11-08 | 2022-11-09 | 366 | -77% | -34% |
 | [[BTC bull market 2022-2025]] | 2022-11-09 | 2025-10-06 | 1,062 | +692% | +200% |
-| [[BTC bear market 2025-2026]] | 2025-10-06 | 2026-12-05 | 425 | -66% | +12% |
+| [[BTC bear market 2025-2026]] | 2025-10-06 | 2026-12-06 | 426 | -63% | +12% |
 
 Twin Trend usually gives up part of each bull run (it waits for the trend to show) and loses far less in bears: that trade-off is the whole strategy ([[Lesson - Holding wins on return, not on risk]]).
 
