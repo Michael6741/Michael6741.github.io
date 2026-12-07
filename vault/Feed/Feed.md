@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-07 18:33 UTC
+updated: 2026-12-07 19:35 UTC
 tags: [feed]
 ---
 # Feed
@@ -38,9 +38,9 @@ None yet.
 ## Companies in the news (headline count)
 | Company | Last 7 days | 7 days before |
 |---|---|---|
+| [[Nvidia]] | 3 | 3 |
 | [[Tesla]] | 3 | 0 |
 | [[Amazon]] | 2 | 0 |
-| [[Nvidia]] | 2 | 3 |
 | [[Costco]] | 1 | 0 |
 | [[Morgan Stanley]] | 1 | 0 |
 | [[Alphabet (Google)]] | 1 | 0 |
@@ -49,20 +49,21 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 113 | 0 |
+| [[BTC]] | 115 | 0 |
 | [[ETH]] | 6 | 0 |
 | [[ZEC]] | 3 | 0 |
 | [[XRP]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
 | [[SOL]] | 1 | 0 |
+| [[XMR]] | 1 | 0 |
 
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Bear market]] | 26 | 0 |
+| [[Bear market]] | 27 | 0 |
 | [[Regulatory risk]] | 15 | 0 |
+| [[Exchange risk]] | 7 | 0 |
 | [[Federal Reserve]] | 6 | 1 |
-| [[Exchange risk]] | 6 | 0 |
 | [[Stablecoins]] | 5 | 0 |
 | [[Market sentiment]] | 5 | 0 |
 | [[Bull market]] | 5 | 0 |
@@ -104,17 +105,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-07 18:33 | 10 |
-| CNBC Economy | ok | 2026-12-07 18:33 | 30 |
-| CNBC Markets | ok | 2026-12-07 18:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-07 19:35 | 10 |
+| CNBC Economy | ok | 2026-12-07 19:35 | 30 |
+| CNBC Markets | ok | 2026-12-07 19:35 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-07 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-07 18:33 | 30 |
-| Decrypt | ok | 2026-12-07 18:33 | 36 |
+| Cointelegraph | ok | 2026-12-07 19:35 | 30 |
+| Decrypt | ok | 2026-12-07 19:35 | 36 |
 | FRED economy numbers | failed | 2026-12-07 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-07 18:33 | 15 |
-| Federal Reserve | ok | 2026-12-07 18:33 | 20 |
-| SEC | ok | 2026-12-07 18:33 | 25 |
+| Fed speeches | ok | 2026-12-07 19:35 | 15 |
+| Federal Reserve | ok | 2026-12-07 19:35 | 20 |
+| SEC | ok | 2026-12-07 19:35 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-07 14:33 | 0 |
 
