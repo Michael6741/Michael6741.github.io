@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-07 12:33 UTC
+updated: 2026-12-07 13:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 100 | 0 |
+| [[BTC]] | 101 | 0 |
 | [[ETH]] | 5 | 0 |
 | [[ZEC]] | 3 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -103,17 +103,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-07 12:33 | 10 |
-| CNBC Economy | ok | 2026-12-07 12:33 | 30 |
-| CNBC Markets | ok | 2026-12-07 12:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-07 13:33 | 10 |
+| CNBC Economy | ok | 2026-12-07 13:33 | 30 |
+| CNBC Markets | ok | 2026-12-07 13:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-07 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-07 12:33 | 30 |
-| Decrypt | ok | 2026-12-07 12:33 | 37 |
+| Cointelegraph | ok | 2026-12-07 13:33 | 30 |
+| Decrypt | ok | 2026-12-07 13:33 | 37 |
 | FRED economy numbers | ok | 2026-12-07 02:34 | 7 |
-| Fed speeches | ok | 2026-12-07 12:33 | 15 |
-| Federal Reserve | ok | 2026-12-07 12:33 | 20 |
-| SEC | ok | 2026-12-07 12:33 | 25 |
+| Fed speeches | ok | 2026-12-07 13:33 | 15 |
+| Federal Reserve | ok | 2026-12-07 13:33 | 20 |
+| SEC | ok | 2026-12-07 13:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-07 02:34 | 0 |
 
