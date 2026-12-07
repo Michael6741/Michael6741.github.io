@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-07 01:34 UTC
+updated: 2026-12-07 02:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.72 trillion (+1.9% in 24 hours)
-- [[BTC]] dominance: 54.7% · [[ETH]] dominance: 10.3%
+- Total crypto market cap: $1.75 trillion (+2.8% in 24 hours)
+- [[BTC]] dominance: 54.0% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -103,18 +103,18 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-07 01:34 | 10 |
-| CNBC Economy | ok | 2026-12-07 01:34 | 30 |
-| CNBC Markets | ok | 2026-12-07 01:34 | 30 |
-| CoinDesk | ok | 2026-12-07 01:34 | 25 |
-| CoinGecko | ok | 2026-12-06 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-07 01:34 | 30 |
-| Decrypt | ok | 2026-12-07 01:34 | 37 |
-| FRED economy numbers | failed | 2026-12-06 02:35 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-07 01:34 | 15 |
-| Federal Reserve | ok | 2026-12-07 01:34 | 20 |
-| SEC | ok | 2026-12-07 01:34 | 25 |
+| Bitcoin Magazine | ok | 2026-12-07 02:34 | 10 |
+| CNBC Economy | ok | 2026-12-07 02:34 | 30 |
+| CNBC Markets | ok | 2026-12-07 02:34 | 30 |
+| CoinDesk | ok | 2026-12-07 02:34 | 25 |
+| CoinGecko | ok | 2026-12-07 02:34 | 1 |
+| Cointelegraph | ok | 2026-12-07 02:34 | 30 |
+| Decrypt | ok | 2026-12-07 02:34 | 37 |
+| FRED economy numbers | ok | 2026-12-07 02:34 | 7 |
+| Fed speeches | ok | 2026-12-07 02:34 | 15 |
+| Federal Reserve | ok | 2026-12-07 02:34 | 20 |
+| SEC | ok | 2026-12-07 02:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-06 14:33 | 0 |
+| arXiv papers | ok | 2026-12-07 02:34 | 0 |
 
 Back to [[Home]]
