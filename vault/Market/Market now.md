@@ -1,6 +1,6 @@
 ---
 type: "market"
-updated: "2026-12-07 17:32 UTC"
+updated: "2026-12-07 18:33 UTC"
 tags: [market]
 ---
 # Market now
