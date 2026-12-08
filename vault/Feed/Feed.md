@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-08 12:33 UTC
+updated: 2026-12-08 13:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 55.3% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-08 · SEC: [SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets](https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american)
 - 2026-12-07 · SEC: [SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme](https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme)
 - 2026-12-07 · SEC: [SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors](https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently)
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-01 · Federal Reserve: [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
 - 2026-12-01 · SEC: [SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations](https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations)
 - 2026-11-25 · Federal Reserve: [Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm)
-- 2026-11-25 · Federal Reserve: [Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -44,12 +44,13 @@ None yet.
 | [[Morgan Stanley]] | 1 | 0 |
 | [[Alphabet (Google)]] | 1 | 0 |
 | [[Meta Platforms (Facebook)]] | 1 | 0 |
+| [[Microsoft]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 128 | 0 |
-| [[ETH]] | 7 | 0 |
+| [[BTC]] | 130 | 0 |
+| [[ETH]] | 8 | 0 |
 | [[ZEC]] | 3 | 0 |
 | [[XRP]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -64,7 +65,7 @@ None yet.
 | [[Regulatory risk]] | 18 | 0 |
 | [[Exchange risk]] | 8 | 0 |
 | [[Federal Reserve]] | 7 | 2 |
-| [[Stablecoins]] | 5 | 0 |
+| [[Stablecoins]] | 6 | 0 |
 | [[Market sentiment]] | 5 | 0 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 5 | 0 |
 | [[Bull market]] | 5 | 0 |
@@ -105,17 +106,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-08 12:33 | 10 |
-| CNBC Economy | ok | 2026-12-08 12:33 | 30 |
-| CNBC Markets | ok | 2026-12-08 12:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-08 13:33 | 10 |
+| CNBC Economy | ok | 2026-12-08 13:33 | 30 |
+| CNBC Markets | ok | 2026-12-08 13:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-08 08:32 | 1 |
-| Cointelegraph | ok | 2026-12-08 12:33 | 30 |
-| Decrypt | ok | 2026-12-08 12:33 | 36 |
+| Cointelegraph | ok | 2026-12-08 13:33 | 30 |
+| Decrypt | ok | 2026-12-08 13:33 | 36 |
 | FRED economy numbers | ok | 2026-12-08 02:34 | 7 |
-| Fed speeches | ok | 2026-12-08 12:33 | 15 |
-| Federal Reserve | ok | 2026-12-08 12:33 | 20 |
-| SEC | ok | 2026-12-08 12:33 | 25 |
+| Fed speeches | ok | 2026-12-08 13:33 | 15 |
+| Federal Reserve | ok | 2026-12-08 13:33 | 20 |
+| SEC | ok | 2026-12-08 13:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-08 02:34 | 3 |
 
