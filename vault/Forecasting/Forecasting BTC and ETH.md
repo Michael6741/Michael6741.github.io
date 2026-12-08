@@ -14,7 +14,7 @@ Start here for everything about predicting [[Bitcoin]] and Ether over hours and 
 ## Notes
 - Study: [[Forecast lab (Dec 2026)]] · decision: [[2026-12-08 Forecast lab review]]
 - The live forecaster: [[BTC and ETH forecaster]] · its odds every hour and the Kalshi comparison: [[Forecast now]]
-- Where it plays: [[Prediction market]] (play money)
+- Where it plays: [[Prediction market]] (play money) and [[Kalshi paper bets]] (paper bets at Kalshi's real prices)
 - Ideas to test next: [[Implied volatility in the forecaster]] · [[Kalshi demo bot]]
 
 ## Concepts

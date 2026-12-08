@@ -11,6 +11,6 @@ Kalshi is a US exchange (regulated by the CFTC) for yes/no contracts that pay $1
 - **What a forecaster must beat:** not a coin flip, but Kalshi's own price after the fee and spread.
 - **API:** public market data needs no account; trading needs an API key. Kalshi has a demo exchange with fake money.
 
-This project only *reads* Kalshi's public prices (see [[Forecast now]]); it does not trade there. See [[Kalshi demo bot]] for what a test would need.
+This project only *reads* Kalshi's public prices (see [[Forecast now]]); it does not trade there. Since 2026-12-08 it also writes down the bets our forecasters would make at those real prices, fees included, and settles them from Kalshi's results: [[Kalshi paper bets]]. Kalshi's API answers from the home PC; the cloud sandbox Claude works in can't reach it. See [[Kalshi demo bot]] for what a test would need.
 
 Related: [[Prediction market]] · [[Brier score]] · [[Bid-ask spread]] · Hub: [[Forecasting BTC and ETH]]
