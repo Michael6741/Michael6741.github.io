@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-08 14:33 UTC
+updated: 2026-12-08 15:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.4% · [[ETH]] dominance: 10.1%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
 - 2026-12-08 · SEC: [SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets](https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american)
 - 2026-12-07 · SEC: [SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme](https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme)
 - 2026-12-07 · SEC: [SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors](https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-02 · SEC: [SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers](https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)
 - 2026-12-01 · Federal Reserve: [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
 - 2026-12-01 · SEC: [SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations](https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations)
-- 2026-11-25 · Federal Reserve: [Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -49,7 +49,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 131 | 0 |
+| [[BTC]] | 132 | 0 |
 | [[ETH]] | 8 | 0 |
 | [[ZEC]] | 4 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -106,17 +106,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-08 14:33 | 10 |
-| CNBC Economy | ok | 2026-12-08 14:33 | 30 |
-| CNBC Markets | ok | 2026-12-08 14:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-08 15:33 | 10 |
+| CNBC Economy | ok | 2026-12-08 15:33 | 30 |
+| CNBC Markets | ok | 2026-12-08 15:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-08 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-08 14:33 | 30 |
-| Decrypt | ok | 2026-12-08 14:33 | 36 |
+| Cointelegraph | ok | 2026-12-08 15:33 | 30 |
+| Decrypt | ok | 2026-12-08 15:33 | 36 |
 | FRED economy numbers | failed | 2026-12-08 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-08 14:33 | 15 |
-| Federal Reserve | ok | 2026-12-08 14:33 | 20 |
-| SEC | ok | 2026-12-08 14:33 | 25 |
+| Fed speeches | ok | 2026-12-08 15:33 | 15 |
+| Federal Reserve | ok | 2026-12-08 15:33 | 20 |
+| SEC | ok | 2026-12-08 15:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-08 14:33 | 1 |
 
