@@ -126,7 +126,13 @@ def kalshi_log(now, hourly):
         if not h:
             continue
         spot = h[-1][1]
-        ms = kalshi_get("/markets", series_ticker=series, status="open", limit=1000).get("markets", [])
+        ms, cursor = [], None
+        for _ in range(5):                     # page through every open market in the series
+            j = kalshi_get("/markets", series_ticker=series, status="open", limit=1000, **({"cursor": cursor} if cursor else {}))
+            ms += j.get("markets", [])
+            cursor = j.get("cursor")
+            if not cursor:
+                break
         by_close = {}
         for m in ms:
             if m.get("floor_strike") is None or m.get("strike_type") not in ("greater", "greater_or_equal"):
