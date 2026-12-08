@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Simulation-tested"
 champion: "no"
 setting: "ma=200,u=126,drop=0.08,vol=0.3"
-paper_value: 9755.94
-sharpe_since_2008: 0.8491
-updated: "2026-12-07T22:35+00:00"
+paper_value: 9799.5
+sharpe_since_2008: 0.8507
+updated: "2026-12-08T22:36+00:00"
 tags: ['agent', 'stocks', 'simulation-tested']
 ---
 # Jobs + trend + crash brake (stock agent)
 
 **Rule:** Jobs + trend, plus a fast exit when the S&P 500 drops 8-10% in four weeks with volatility above 30%; back in above its 50-day average. Beat buying and holding on risk in 88% of reshuffled histories and 74% of made-up economies, then beat both the market and Jobs + trend on risk in real 1990-2026 data it never saw. Paper trial only.
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Settings in use: `ma=200,u=126,drop=0.08,vol=0.3` (picked from 8 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,755.94 from $10,000 since 2026-12-03 (-2.4%)
-- Last 12 months: +2.4%, worst drop -11%
+- Paper account: $9,799.50 from $10,000 since 2026-12-03 (-2.0%)
+- Last 12 months: +2.9%, worst drop -11%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
 | 2008 | +11.3% | 0.85 | -24% |
-| 2011 | +11.5% | 0.83 | -24% |
+| 2011 | +11.5% | 0.84 | -24% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Not enough out-of-sample history to be judged yet.

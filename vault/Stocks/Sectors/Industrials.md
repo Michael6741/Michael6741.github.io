@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLI"
 tags: [stocks, sector]
-cagr: 0.1005
+cagr: 0.1004
 worst_drop: -0.623
 ---
 # Industrials
 
 Planes, trains, machinery, defense, shipping and building companies. Tracks the business cycle closely.
 
-## Measured (XLI fund, 2005 to 2026-12-07)
+## Measured (XLI fund, 2005 to 2026-12-08)
 - +10.0% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.57 · [[Volatility]] 21% · [[Beta]] 0.99
 - Worst drop -62% (Oct 9, 2007 to Mar 9, 2009), back to the old high on Apr 29, 2011
@@ -38,7 +38,7 @@ Planes, trains, machinery, defense, shipping and building companies. Tracks the 
 | [[Stocks in 2023\|2023]] | +18% | +26% | -8% |
 | [[Stocks in 2024\|2024]] | +17% | +25% | -8% |
 | [[Stocks in 2025\|2025]] | +19% | +18% | +2% |
-| [[Stocks in 2026\|2026]] | +8% | +7% | +2% |
+| [[Stocks in 2026\|2026]] | +8% | +7% | +1% |
 
 ## Big companies
 [[General Electric]] · [[Caterpillar]] · [[Boeing]] · HON · UPS · LMT · RTX · UNP

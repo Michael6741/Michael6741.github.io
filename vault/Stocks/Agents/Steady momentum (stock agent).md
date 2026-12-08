@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=50,lb=126,filt=200"
-paper_value: 10086.66
-sharpe_since_2008: 0.5093
-updated: "2026-12-07T22:35+00:00"
+paper_value: 10070.92
+sharpe_since_2008: 0.5087
+updated: "2026-12-08T22:36+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Steady momentum (stock agent)
 
 **Rule:** Momentum per unit of risk: best smooth risers that are above their 200-day average.
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Settings in use: `n=50,lb=126,filt=200` (picked from 8 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,086.66 from $10,000 since 2026-12-03 (+0.9%)
-- Last 12 months: +4.1%, worst drop -19%
+- Paper account: $10,070.92 from $10,000 since 2026-12-03 (+0.7%)
+- Last 12 months: +3.9%, worst drop -19%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

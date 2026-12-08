@@ -3,18 +3,18 @@ type: "stock-agent"
 family: "Benchmark"
 champion: "no"
 setting: "filt=200"
-paper_value: 9882.63
-sharpe_since_2008: 0.6418
-updated: "2026-12-07T22:35+00:00"
+paper_value: 9887.15
+sharpe_since_2008: 0.6419
+updated: "2026-12-08T22:36+00:00"
 tags: ['agent', 'stocks', 'benchmark']
 ---
 # Equal-weight S&P 500 (stock agent)
 
 **Rule:** Owns every S&P 500 member in equal amounts; optional trend switch.
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Settings in use: `filt=200` (picked from 2 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,882.63 from $10,000 since 2026-12-03 (-1.2%)
+- Paper account: $9,887.15 from $10,000 since 2026-12-03 (-1.1%)
 - Last 12 months: +9.3%, worst drop -8%
 - Quarters as champion since 2011: 0
 

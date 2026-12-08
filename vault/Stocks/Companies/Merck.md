@@ -2,7 +2,7 @@
 type: "company"
 ticker: "MRK"
 sector: "Health care"
-cagr: 0.1128
+cagr: 0.1131
 worst_drop: -0.633
 beta: 0.66
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Drug maker; its cancer drug Keytruda became one of the best-selling medicines in the world.
 
-## Measured (2005 to 2026-12-07, dividends reinvested)
-- $10,000 became $104,172: +11.3% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-08, dividends reinvested)
+- $10,000 became $104,755: +11.3% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.56 vs 0.62 · [[Volatility]] 25% · [[Beta]] 0.66 · [[Correlation]] with the market 0.50
 - Worst drop -63% (Dec 10, 2007 to Mar 9, 2009), back to the old high on Apr 23, 2013
 - Best year [[Stocks in 2022|2022]] +49% · worst year [[Stocks in 2008|2008]] -45%

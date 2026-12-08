@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Rotation"
 champion: "no"
 setting: "k=4,lb=252"
-paper_value: 10022.86
-sharpe_since_2008: 0.5069
-updated: "2026-12-07T22:35+00:00"
+paper_value: 9985.03
+sharpe_since_2008: 0.5054
+updated: "2026-12-08T22:36+00:00"
 tags: ['agent', 'stocks', 'rotation']
 ---
 # Sector rotation (stock agent)
 
 **Rule:** Holds the 2-4 strongest of 9 sector funds, only those beating T-bills.
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Settings in use: `k=4,lb=252` (picked from 9 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,022.86 from $10,000 since 2026-12-03 (+0.2%)
-- Last 12 months: +23.6%, worst drop -8%
+- Paper account: $9,985.03 from $10,000 since 2026-12-03 (-0.1%)
+- Last 12 months: +23.1%, worst drop -8%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
@@ -42,7 +42,7 @@ Did not pass: Sharpe not high enough, lost most single years, fails with triple 
 - 2025-07-01: `k=4,lb=252` (Sharpe 0.57 on the history before)
 
 ## By year
-[[Stocks in 2008\|2008]] -20% · [[Stocks in 2009\|2009]] +25% · [[Stocks in 2010\|2010]] -6% · [[Stocks in 2011\|2011]] +6% · [[Stocks in 2012\|2012]] +8% · [[Stocks in 2013\|2013]] +30% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -12% · [[Stocks in 2016\|2016]] +3% · [[Stocks in 2017\|2017]] +14% · [[Stocks in 2018\|2018]] -7% · [[Stocks in 2019\|2019]] +17% · [[Stocks in 2020\|2020]] +13% · [[Stocks in 2021\|2021]] +21% · [[Stocks in 2022\|2022]] -11% · [[Stocks in 2023\|2023]] +10% · [[Stocks in 2024\|2024]] +11% · [[Stocks in 2025\|2025]] +2% · [[Stocks in 2026\|2026]] +24%
+[[Stocks in 2008\|2008]] -20% · [[Stocks in 2009\|2009]] +25% · [[Stocks in 2010\|2010]] -6% · [[Stocks in 2011\|2011]] +6% · [[Stocks in 2012\|2012]] +8% · [[Stocks in 2013\|2013]] +30% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -12% · [[Stocks in 2016\|2016]] +3% · [[Stocks in 2017\|2017]] +14% · [[Stocks in 2018\|2018]] -7% · [[Stocks in 2019\|2019]] +17% · [[Stocks in 2020\|2020]] +13% · [[Stocks in 2021\|2021]] +21% · [[Stocks in 2022\|2022]] -11% · [[Stocks in 2023\|2023]] +10% · [[Stocks in 2024\|2024]] +11% · [[Stocks in 2025\|2025]] +2% · [[Stocks in 2026\|2026]] +23%
 
 [[Stock brain]] · [[Stock leaderboard]]
 
