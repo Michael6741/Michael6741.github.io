@@ -15,7 +15,7 @@ All 30 coins in the [[Trade database]], with price history since each one starte
 | [[AVAX\|Avalanche]] | AVAX | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2020 | -95% | 0.59 |
 | [[BCH\|Bitcoin Cash]] | BCH | [[Sector - Payments\|Payments]] | 2017 | -95% | 0.63 |
 | [[BNB\|BNB]] | BNB | [[Sector - Exchange token\|Exchange token]] | 2017 | -57% | 0.63 |
-| [[Bitcoin\|Bitcoin]] | BTC | [[Sector - Store of value\|Store of value]] | 2010 | -63% | 1.00 |
+| [[Bitcoin\|Bitcoin]] | BTC | [[Sector - Store of value\|Store of value]] | 2010 | -62% | 1.00 |
 | [[DASH\|Dash]] | DASH | [[Sector - Payments\|Payments]] | 2017 | -98% | 0.57 |
 | [[DOGE\|Dogecoin]] | DOGE | [[Sector - Meme\|Meme]] | 2017 | -92% | 0.41 |
 | [[DOT\|Polkadot]] | DOT | [[Sector - Interoperability\|Interoperability]] | 2020 | -99% | 0.63 |

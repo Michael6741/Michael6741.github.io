@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-08T05:34:44+00:00
+updated: 2026-12-08T06:33:20+00:00
 ---
 # Prediction market
 
@@ -14,9 +14,9 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Open questions
 | Question | Crowd chance of YES | Baseline at open | Resolves |
 |---|---|---|---|
-| Will Bitcoin close above $46,500 on Tue Dec 15? | 49% | 49% | 2026-12-15 |
-| Will Bitcoin close below $42,500 (about 8% down) on Tue Dec 22? | 37% | 25% | 2026-12-22 |
-| Will Ether close above $1,425 on Tue Dec 15? | 38% | 52% | 2026-12-15 |
+| Will Bitcoin close above $46,500 on Tue Dec 15? | 58% | 49% | 2026-12-15 |
+| Will Bitcoin close below $42,500 (about 8% down) on Tue Dec 22? | 30% | 25% | 2026-12-22 |
+| Will Ether close above $1,425 on Tue Dec 15? | 41% | 52% | 2026-12-15 |
 | Will SPY (the S&P 500) close above $721.14 on Tue Dec 15? | 64% | 50% | 2026-12-15 |
 | Will QQQ (the Nasdaq 100) close above $644.16 on Tue Dec 15? | 60% | 50% | 2026-12-15 |
 | Will the VIX fear gauge be above 21.5 on Tue Dec 15? | 54% | 51% | 2026-12-15 |
@@ -32,18 +32,18 @@ A play-money market (P$, never real money) where every research agent turns what
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
 | [[Momentum leaders (stock agent)|Momentum leaders]] | P$1,017 | +17 | 0 |  |  |
+| [[Volatility targeting agent|Volatility targeting]] | P$1,016 | +16 | 0 |  |  |
+| [[Turn of the month agent|Turn of the month]] | P$1,016 | +16 | 0 |  |  |
+| [[Exchange net flows agent|Exchange net flows]] | P$1,016 | +16 | 0 |  |  |
+| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,016 | +16 | 0 |  |  |
 | [[S&P 500 buy and hold (stock agent)|S&P 500 buy and hold]] | P$1,013 | +13 | 0 |  |  |
+| [[Day-of-week agent|Day-of-week]] | P$1,012 | +12 | 0 |  |  |
 | [[Calm Compounder (stock agent)|Calm Compounder]] | P$1,012 | +12 | 0 |  |  |
-| Market baseline | P$1,012 | +12 | 0 |  |  |
 | [[Jobs + trend 1.5x (stock agent)|Jobs + trend 1.5x]] | P$1,012 | +12 | 0 |  |  |
 | [[Steady momentum (stock agent)|Steady momentum]] | P$1,010 | +10 | 0 |  |  |
-| [[Market mood switch agent|Market mood switch]] | P$1,010 | +10 | 0 |  |  |
-| [[S&P 500 + Bitcoin trend slice (stock agent)|S&P 500 + Bitcoin trend slice]] | P$1,008 | +8 | 0 |  |  |
-| [[Jobs + trend + crash brake (stock agent)|Jobs + trend + crash brake]] | P$1,008 | +8 | 0 |  |  |
-| [[Momentum + calm blend (stock agent)|Momentum + calm blend]] | P$1,007 | +7 | 0 |  |  |
 
 ## Every agent's record
-Linked here so each agent's memory note shows it: [[Momentum leaders (stock agent)]] · [[S&P 500 buy and hold (stock agent)]] · [[Calm Compounder (stock agent)]] · [[Jobs + trend 1.5x (stock agent)]] · [[Steady momentum (stock agent)]] · [[Market mood switch agent]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Jobs + trend + crash brake (stock agent)]] · [[Momentum + calm blend (stock agent)]] · [[MACD agent]] · [[Hash-rate ribbon agent]] · [[Adaptive moving average (KAMA) agent]] · [[Day-of-week agent]] · [[Donchian breakout agent]] · [[Buy after deep crashes agent]] · [[Team vote agent]] · [[Majority vote agent]] · [[Volatility targeting agent]] · [[Turn of the month agent]] · [[MVRV valuation bands agent]] · [[Exchange net flows agent]] · [[Halving cycle agent]] · [[RSI dip-buying in uptrends agent]] · [[Multi-length trend vote agent]] · [[Twin Trend, bigger risk budget agent]] · [[Fear & Greed trend agent]] · [[Time-series momentum agent]] · [[Low-volatility regime agent]] · [[Moving-average crossover agent]] · [[Twin Trend + halving filter agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Stock Twin Trend (stock agent)]] · [[Conviction sizing agent]] · [[Moving-average filter agent]] · [[Funding-rate guard agent]] · [[Twin Trend + bubble brake agent]] · [[ETH-BTC rotation agent]] · [[Jobs + trend (stock agent)]] · [[Fear & Greed contrarian agent]] · [[Stablecoin liquidity trend agent]] · [[Dip buyer (stock agent)]] · [[Active-address momentum agent]] · [[Sector rotation (stock agent)]] · [[Bollinger band reversion agent]] · [[Nasdaq trend switch (stock agent)]] · [[Dual momentum (stock agent)]] · [[All-weather mix (stock agent)]] · [[Two of three alarms (stock agent)]] · [[S&P 500 trend switch (stock agent)]]
+Linked here so each agent's memory note shows it: [[Momentum leaders (stock agent)]] · [[Volatility targeting agent]] · [[Turn of the month agent]] · [[Exchange net flows agent]] · [[MVRV valuation bands agent]] · [[S&P 500 buy and hold (stock agent)]] · [[Day-of-week agent]] · [[Calm Compounder (stock agent)]] · [[Jobs + trend 1.5x (stock agent)]] · [[Steady momentum (stock agent)]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Jobs + trend + crash brake (stock agent)]] · [[Momentum + calm blend (stock agent)]] · [[Hash-rate ribbon agent]] · [[Market mood switch agent]] · [[Active-address momentum agent]] · [[Donchian breakout agent]] · [[Buy after deep crashes agent]] · [[Team vote agent]] · [[Majority vote agent]] · [[RSI dip-buying in uptrends agent]] · [[Multi-length trend vote agent]] · [[Twin Trend, bigger risk budget agent]] · [[Fear & Greed trend agent]] · [[Time-series momentum agent]] · [[Low-volatility regime agent]] · [[Moving-average crossover agent]] · [[Twin Trend + halving filter agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Stock Twin Trend (stock agent)]] · [[Adaptive moving average (KAMA) agent]] · [[Fear & Greed contrarian agent]] · [[Jobs + trend (stock agent)]] · [[Halving cycle agent]] · [[Moving-average filter agent]] · [[Dip buyer (stock agent)]] · [[MACD agent]] · [[Sector rotation (stock agent)]] · [[Bollinger band reversion agent]] · [[Stablecoin liquidity trend agent]] · [[Conviction sizing agent]] · [[Nasdaq trend switch (stock agent)]] · [[Twin Trend + bubble brake agent]] · [[Funding-rate guard agent]] · [[ETH-BTC rotation agent]] · [[Dual momentum (stock agent)]] · [[All-weather mix (stock agent)]] · [[Two of three alarms (stock agent)]] · [[S&P 500 trend switch (stock agent)]]
 
 ## How it works
 - Market maker: LMSR with liquidity 120; it opens each question at the baseline chance.

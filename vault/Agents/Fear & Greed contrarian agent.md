@@ -2,14 +2,14 @@
 type: agent
 family: "New data"
 signal: "in"
-paper_value: 8922.97
-paper_return: -0.1077
-last_365d_return: -0.4797
+paper_value: 8839.02
+paper_return: -0.1161
+last_365d_return: -0.4737
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-07 06:33 UTC"
+updated: "2026-12-08 06:32 UTC"
 tags: [agent, new-data, in]
 ---
 # Fear & Greed contrarian agent
@@ -18,23 +18,23 @@ tags: [agent, new-data, in]
 
 **Rule:** Buys [[Bitcoin|BTC]] when the Fear & Greed index (7-day average) is below 25 and sells above 75. Strategy note: [[Fear & Greed contrarian]]
 
-## Right now (2026-12-06 close)
+## Right now (2026-12-07 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,922.97 from $10,000 (-10.8%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -48.0%, worst drop -55.7%, invested 100% of days
+- Paper account: $8,839.02 from $10,000 (-11.6%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -47.4%, worst drop -55.7%, invested 100% of days
 
 ## What the research says
-Notes about this agent: [[Team agents]]
+Notes about this agent: [[Team agents]] · [[Prediction market]]
 Lessons for new data methods: [[Lesson - Combining agents did not beat Twin Trend]] · [[Lesson - Similar past days were a coin flip]]
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes (holding since 2025-03-02, -50.9%)
+- Last 365 days: no completed votes (holding since 2025-03-02, -49.8%)
 - Since 2019: **3 of 3** made money (100%), average win +16.1%
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## Team details ([[Team agents]])
-- [[Fear and Greed index]] now: 8 (data to 2026-12-06)
+- [[Fear and Greed index]] now: 6 (data to 2026-12-07)
 
 ### Tested from 2019-01-01 vs [[Twin Trend]] ([[Walk-forward test]])
 | | This agent | Twin Trend |
@@ -52,4 +52,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]

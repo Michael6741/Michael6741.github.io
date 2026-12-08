@@ -28,7 +28,7 @@ A bear market here is a fall of at least 50% from a high; a bull market is a ris
 | [[Bull market\|Bull]] | 2021-07-20 | 2021-11-08 | 111 | $29,767 → $67,542 | +127% | [[2021 bull run]] |
 | [[Bear market\|Bear]] | 2021-11-08 | 2022-11-09 | 366 | $67,542 → $15,758 | -77% | [[2021 bull run]], [[FTX collapse (2022)]] |
 | [[Bull market\|Bull]] | 2022-11-09 | 2025-10-06 | 1,062 | $15,758 → $124,824 | +692% | [[FTX collapse (2022)]], [[2025-26 bear market]] |
-| [[Bear market\|Bear (current)]] | 2025-10-06 | 2026-12-06 | 426 | $124,824 → $46,391 | -63% | [[2025-26 bear market]] |
+| [[Bear market\|Bear (current)]] | 2025-10-06 | 2026-12-07 | 427 | $124,824 → $47,399 | -62% | [[2025-26 bear market]] |
 
 Completed bulls lasted 187 days at the median; bears 163 days.
 
@@ -56,7 +56,7 @@ Completed bulls lasted 187 days at the median; bears 163 days.
 | [[Bull market\|Bull]] | 2022-06-18 | 2024-03-11 | 632 | $993 → $4,073 | +310% | [[2022 Terra-Luna collapse]], [[Spot Bitcoin ETFs approved (2024)]] |
 | [[Bear market\|Bear]] | 2024-03-11 | 2025-04-08 | 393 | $4,073 → $1,471 | -64% | [[Spot Bitcoin ETFs approved (2024)]] |
 | [[Bull market\|Bull]] | 2025-04-08 | 2025-08-22 | 136 | $1,471 → $4,831 | +228% |  |
-| [[Bear market\|Bear (current)]] | 2025-08-22 | 2026-12-06 | 471 | $4,831 → $1,431 | -70% | [[2025-26 bear market]] |
+| [[Bear market\|Bear (current)]] | 2025-08-22 | 2026-12-07 | 472 | $4,831 → $1,442 | -70% | [[2025-26 bear market]] |
 
 Completed bulls lasted 181 days at the median; bears 128 days.
 
