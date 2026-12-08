@@ -2,14 +2,14 @@
 type: agent
 family: "On-chain"
 signal: "in"
-paper_value: 8847.61
-paper_return: -0.1152
-last_365d_return: -0.3145
+paper_value: 8764.38
+paper_return: -0.1236
+last_365d_return: -0.2996
 tests_passed: 1
 smart: "no"
 db_trades: 1790
 db_win_rate: 0.47
-updated: "2026-12-07 06:33 UTC"
+updated: "2026-12-08 06:32 UTC"
 tags: [agent, on-chain, in]
 ---
 # Active-address momentum agent
@@ -18,13 +18,13 @@ tags: [agent, on-chain, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] while 30-day active addresses are above their 90-day average. Strategy note: [[Active-address momentum]]
 
-## Right now (2026-12-06 close)
+## Right now (2026-12-07 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,847.61 from $10,000 (-11.5%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -31.4%, worst drop -45.9%, invested 36% of days
+- Paper account: $8,764.38 from $10,000 (-12.4%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -30.0%, worst drop -45.9%, invested 37% of days
 
 ## What the research says
-Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
 Trade database: [[Findings - Active-address momentum]]
 Lessons for on-chain methods: [[Lesson - Great backtests can be fake]] · [[Lesson - Few independent cases]]
 
@@ -43,7 +43,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: **5 of 11** made money (45%), average win +8.1%, average loss -6.4%
-- Since 2019: **6 of 13** made money (46%), average win +7.3%, average loss -5.9%
+- Since 2019: **6 of 13** made money (46%), average win +6.9%, average loss -5.9%
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]

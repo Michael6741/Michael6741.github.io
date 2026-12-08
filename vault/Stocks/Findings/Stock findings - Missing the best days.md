@@ -1,6 +1,6 @@
 ---
 type: "stock-finding"
-cagr_all: 0.1049
+cagr_all: 0.1051
 tags: [stocks, finding]
 ---
 # Stock findings - Missing the best days

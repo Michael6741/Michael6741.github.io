@@ -2,14 +2,14 @@
 type: agent
 family: "Volatility"
 signal: "in"
-paper_value: 9173.02
-paper_return: -0.0827
-last_365d_return: -0.3899
+paper_value: 9145.1
+paper_return: -0.0855
+last_365d_return: -0.3893
 tests_passed: 1
 smart: "no"
 db_trades: 17076
 db_win_rate: 0.158
-updated: "2026-12-07 06:33 UTC"
+updated: "2026-12-08 06:32 UTC"
 tags: [agent, volatility, in]
 ---
 # Volatility targeting agent
@@ -18,13 +18,13 @@ tags: [agent, volatility, in]
 
 **Rule:** Always in [[Bitcoin|BTC]], sized to about 30% yearly volatility. Strategy note: [[Volatility targeting]]
 
-## Right now (2026-12-06 close)
-- Signal: **invested** (BTC 32%)
-- Paper account: $9,173.02 from $10,000 (-8.3%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -39.0%, worst drop -45.6%, invested 100% of days
+## Right now (2026-12-07 close)
+- Signal: **invested** (BTC 33%)
+- Paper account: $9,145.10 from $10,000 (-8.5%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -38.9%, worst drop -45.6%, invested 100% of days
 
 ## What the research says
-Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Calm markets were better to hold]] · [[Lesson - Volatility sizing was the most useful add-on]] · [[Smarter agents]] · [[Trade database]]
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Calm markets were better to hold]] · [[Lesson - Volatility sizing was the most useful add-on]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
 Trade database: [[Findings - Volatility targeting]]
 
 ## Smarter version ([[Smarter agents]])
@@ -41,8 +41,8 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes (holding since 2010-07-20, +60235.4%)
-- Since 2019: no completed votes (holding since 2010-07-20, +60235.4%)
+- Last 365 days: no completed votes (holding since 2010-07-20, +60660.4%)
+- Since 2019: no completed votes (holding since 2010-07-20, +60660.4%)
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
@@ -53,4 +53,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]
+Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]

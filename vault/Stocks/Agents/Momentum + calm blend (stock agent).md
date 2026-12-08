@@ -3,18 +3,18 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=50,filt=200"
-paper_value: 9985.49
-sharpe_since_2008: 0.6836
-updated: "2026-12-07T22:35+00:00"
+paper_value: 9980.41
+sharpe_since_2008: 0.6833
+updated: "2026-12-08T22:36+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Momentum + calm blend (stock agent)
 
 **Rule:** Ranks stocks half on 12-month momentum, half on calmness; buys the best mix.
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Settings in use: `n=50,filt=200` (picked from 4 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,985.49 from $10,000 since 2026-12-03 (-0.1%)
+- Paper account: $9,980.41 from $10,000 since 2026-12-03 (-0.2%)
 - Last 12 months: +7.8%, worst drop -9%
 - Quarters as champion since 2011: 0
 

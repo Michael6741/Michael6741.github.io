@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLF"
 tags: [stocks, sector]
-cagr: 0.0589
+cagr: 0.059
 worst_drop: -0.827
 ---
 # Financials
 
 Banks, insurers, brokers, payment networks and Berkshire Hathaway. The center of the 2008 crisis. Banks earn more when interest rates are higher and the yield curve is steep. Visa and Mastercard moved here from Technology in 2023.
 
-## Measured (XLF fund, 2005 to 2026-12-07)
+## Measured (XLF fund, 2005 to 2026-12-08)
 - +5.9% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.34 · [[Volatility]] 29% · [[Beta]] 1.27
 - Worst drop -83% (Jun 1, 2007 to Mar 6, 2009), back to the old high on Jul 5, 2017

@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Bulldozers, mining trucks and engines. A bellwether for global building and mining, especially in China.
 
-## Measured (2005 to 2026-12-07, dividends reinvested)
-- $10,000 became $201,288: +14.7% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-08, dividends reinvested)
+- $10,000 became $201,184: +14.7% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.59 vs 0.62 · [[Volatility]] 32% · [[Beta]] 1.17 · [[Correlation]] with the market 0.69
 - Worst drop -73% (Jul 19, 2007 to Mar 2, 2009), back to the old high on Sep 24, 2010
 - Best year [[Stocks in 2017|2017]] +75% · worst year [[Stocks in 2008|2008]] -37%

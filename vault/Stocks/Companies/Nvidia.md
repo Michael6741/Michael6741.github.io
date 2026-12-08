@@ -2,7 +2,7 @@
 type: "company"
 ticker: "NVDA"
 sector: "Technology"
-cagr: 0.3508
+cagr: 0.3502
 worst_drop: -0.851
 beta: 1.59
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Designs the graphics chips that turned out to be ideal for training AI models. Went from a gaming-chip company to one of the most valuable companies in the world after ChatGPT; led by co-founder Jensen Huang.
 
-## Measured (2005 to 2026-12-07, dividends reinvested)
-- $10,000 became $7,292,812: +35.1% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-08, dividends reinvested)
+- $10,000 became $7,236,526: +35.0% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.86 vs 0.62 · [[Volatility]] 49% · [[Beta]] 1.59 · [[Correlation]] with the market 0.62
 - Worst drop -85% (Oct 17, 2007 to Nov 20, 2008), back to the old high on Apr 15, 2016
 - Best year [[Stocks in 2023|2023]] +239% · worst year [[Stocks in 2008|2008]] -76%

@@ -9,7 +9,7 @@ tests_passed: 5
 smart: "no"
 db_trades: 18597
 db_win_rate: 0.241
-updated: "2026-12-07 06:33 UTC"
+updated: "2026-12-08 06:32 UTC"
 tags: [agent, calendar, out]
 ---
 # Halving cycle agent
@@ -18,13 +18,13 @@ tags: [agent, calendar, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] from a year before to a year after each halving. Strategy note: [[Halving cycle]]
 
-## Right now (2026-12-06 close)
+## Right now (2026-12-07 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +0.0%, worst drop +0.0%, invested 0% of days
 
 ## What the research says
-Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Halving cycle as a filter]] · [[Smarter agents]] · [[Trade database]]
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Halving cycle as a filter]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
 Trade database: [[Findings - Halving cycle]]
 Lessons for calendar methods: [[Lesson - Calendar effects are noise]] · [[Lesson - Few independent cases]]
 
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]
+Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]

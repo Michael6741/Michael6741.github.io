@@ -9,7 +9,7 @@ tests_passed: 1
 smart: "yes"
 db_trades: 179402
 db_win_rate: 0.231
-updated: "2026-12-07 06:33 UTC"
+updated: "2026-12-08 06:32 UTC"
 tags: [agent, trend, out]
 ---
 # Moving-average filter agent
@@ -18,13 +18,13 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while it is above its 20-day average. Self-tuning: re-picks its settings every January from the trade database; this year n: 40 with volatility sizing. Strategy note: [[Moving-average filter]]
 
-## Right now (2026-12-06 close)
+## Right now (2026-12-07 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +8.6%, worst drop -16.9%, invested 46% of days
 
 ## What the research says
-Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]]
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
 Trade database: [[Findings - Moving-average filter]]
 Lessons for trend methods: [[Lesson - Trend following works in crypto]] · [[Lesson - Extra stops added little to a trend filter]] · [[Lesson - Self-tuning rarely beats good fixed settings]]
 
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]

@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLY"
 tags: [stocks, sector]
-cagr: 0.1039
+cagr: 0.1038
 worst_drop: -0.59
 ---
 # Consumer discretionary
 
 Things people buy when they feel rich: cars, online shopping, restaurants, home improvement, travel. Amazon and Tesla dominate it. Swings with the economy.
 
-## Measured (XLY fund, 2005 to 2026-12-07)
+## Measured (XLY fund, 2005 to 2026-12-08)
 - +10.4% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.56 · [[Volatility]] 22% · [[Beta]] 1.03
 - Worst drop -59% (Jun 4, 2007 to Mar 9, 2009), back to the old high on Jan 27, 2011

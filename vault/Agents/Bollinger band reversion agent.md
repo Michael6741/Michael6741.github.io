@@ -2,14 +2,14 @@
 type: agent
 family: "Mean reversion"
 signal: "in"
-paper_value: 8847.61
-paper_return: -0.1152
-last_365d_return: -0.2823
+paper_value: 8764.38
+paper_return: -0.1236
+last_365d_return: -0.2667
 tests_passed: 1
 smart: "no"
 db_trades: 37890
 db_win_rate: 0.548
-updated: "2026-12-07 06:33 UTC"
+updated: "2026-12-08 06:32 UTC"
 tags: [agent, mean-reversion, in]
 ---
 # Bollinger band reversion agent
@@ -18,13 +18,13 @@ tags: [agent, mean-reversion, in]
 
 **Rule:** Buys [[Bitcoin|BTC]] 2.5 standard deviations below its 20-day average, sells back at the average. Strategy note: [[Bollinger band reversion]]
 
-## Right now (2026-12-06 close)
+## Right now (2026-12-07 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,847.61 from $10,000 (-11.5%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -28.2%, worst drop -40.1%, invested 19% of days
+- Paper account: $8,764.38 from $10,000 (-12.4%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -26.7%, worst drop -40.1%, invested 19% of days
 
 ## What the research says
-Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Buying dips failed]] · [[Smarter agents]] · [[Trade database]]
+Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Buying dips failed]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
 Trade database: [[Findings - Bollinger band reversion]]
 Lessons for mean reversion methods: [[Lesson - Fees eat fast trading]]
 
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-06]]
+Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]

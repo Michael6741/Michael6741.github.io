@@ -2,7 +2,7 @@
 type: "company"
 ticker: "CVX"
 sector: "Energy"
-cagr: 0.1087
+cagr: 0.1088
 worst_drop: -0.558
 beta: 0.97
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The second-biggest US oil company. Moves almost one for one with the oil price and with Exxon.
 
-## Measured (2005 to 2026-12-07, dividends reinvested)
-- $10,000 became $95,996: +10.9% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-08, dividends reinvested)
+- $10,000 became $96,191: +10.9% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.51 vs 0.62 · [[Volatility]] 28% · [[Beta]] 0.97 · [[Correlation]] with the market 0.65
 - Worst drop -56% (Jul 24, 2019 to Mar 23, 2020), back to the old high on Oct 20, 2021
 - Best year [[Stocks in 2022|2022]] +58% · worst year [[Stocks in 2020|2020]] -26%

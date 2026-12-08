@@ -13,7 +13,7 @@ tags: [stocks, company]
 
 Second-largest US bank. Bought Countrywide and Merrill Lynch in 2008 and needed a bailout; Berkshire Hathaway invested in 2011.
 
-## Measured (2005 to 2026-12-07, dividends reinvested)
+## Measured (2005 to 2026-12-08, dividends reinvested)
 - $10,000 became $16,406: +2.3% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.27 vs 0.62 · [[Volatility]] 45% · [[Beta]] 1.57 · [[Correlation]] with the market 0.66
 - Worst drop -93% (Oct 5, 2007 to Mar 6, 2009), back to the old high on May 6, 2021

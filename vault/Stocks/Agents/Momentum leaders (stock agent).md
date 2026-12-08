@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=10,lb=126,filt=0"
-paper_value: 10037.08
-sharpe_since_2008: 0.3996
-updated: "2026-12-07T22:35+00:00"
+paper_value: 9975.18
+sharpe_since_2008: 0.3979
+updated: "2026-12-08T22:36+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Momentum leaders (stock agent)
 
 **Rule:** Buys the S&P 500 stocks that rose most over the last 6 or 12 months (skipping the last month).
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Settings in use: `n=10,lb=126,filt=0` (picked from 12 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,037.08 from $10,000 since 2026-12-03 (+0.4%)
-- Last 12 months: -10.5%, worst drop -38%
+- Paper account: $9,975.18 from $10,000 since 2026-12-03 (-0.2%)
+- Last 12 months: -11.0%, worst drop -38%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +6.1% | 0.40 | -38% |
-| 2011 | +5.6% | 0.38 | -38% |
+| 2008 | +6.0% | 0.40 | -38% |
+| 2011 | +5.5% | 0.37 | -38% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker.
