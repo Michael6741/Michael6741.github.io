@@ -77,6 +77,31 @@ def note_name(key):
     return f"{A.AGENTS[key][0]} (stock agent)"
 
 
+def write_team(m, settings, as_of):
+    """What every stock agent holds right now, and their equal-weight average: the Alpaca paper account's
+    "team slice" (Michael6741/twin-trend-live, bot/team_live.py) copies the average.
+    settings: {agent key: setting label}."""
+    agents, avg = {}, {}
+    for k, (name, fn, *_rest) in A.AGENTS.items():
+        try:
+            W = fn(m, **params_of(k, settings.get(k, "default")))
+        except Exception as e:  # one broken agent must not stop the others
+            print("team weights failed for", k, e); continue
+        row = W.iloc[-1]; row = row[row > 1e-6].sort_values(ascending=False)
+        w = {t: round(float(x), 5) for t, x in row.items()}
+        agents[k] = {"name": name, "setting": settings.get(k, "default"), "weights": w,
+                     "cash_weight": round(max(0.0, 1 - float(row.sum())), 5)}
+    n = len(agents)
+    for a in agents.values():
+        for t, x in a["weights"].items():
+            avg[t] = avg.get(t, 0.0) + x / n
+    team = {"as_of_close": as_of, "agent_count": n,
+            "weights": {t: round(x, 6) for t, x in sorted(avg.items(), key=lambda kv: -kv[1])},
+            "agents": agents, "generated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    (DS / "team_target.json").write_text(json.dumps(team, indent=1))
+    return team
+
+
 def compute(m, log=print):
     G = L.run_grid(m, log=log)
     T = L.self_tune(G, m.dates)
@@ -97,6 +122,10 @@ def main(force=False):
     m = E.Market()
     as_of = str(m.dates[-1].date())
     if state.get("last_close") == as_of and not force:
+        tf, sf = DS / "team_target.json", DS / "site.json"
+        if sf.exists() and (not tf.exists() or json.loads(tf.read_text()).get("as_of_close") != as_of):
+            write_team(m, {a["key"]: a["setting_now"] for a in json.loads(sf.read_text())["agents"]}, as_of)
+            print("stocks: team target written for", as_of)
         STATE.write_text(json.dumps(state, indent=1))
         print("stocks: nothing new since", as_of)
         return
@@ -124,6 +153,7 @@ def main(force=False):
               "champion": champ, "learning_check": guard,
               "generated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     (DS / "target.json").write_text(json.dumps(target, indent=1))
+    write_team(m, {k: T[k]["picks"][-1]["setting"] for k in A.AGENTS}, as_of)
 
     # ---- stats ----
     spy = T["spy"]["n"]
