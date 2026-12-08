@@ -84,6 +84,15 @@ the stock half of the vault from the price data: `Stocks/Sectors`, `Companies` (
 recessions, bonds, gold), `Who`, `Findings` (measured stock findings), plus strategy concepts in `Concepts/`
 and cross-agent trade patterns from the crypto trade database in `Findings/`. Hub: `vault/Stocks/Stock market web.md`.
 
+## Prediction market (Dec 2026)
+`predict.html` + `bot/predict.py` (hourly step of `refresh.yml`) + `vault/Predictions/Prediction market.md`.
+Play money only. The bot keeps yes/no questions open (Bitcoin and Ether price, an 8% Bitcoin drop, SPY, QQQ,
+the VIX, the 10-year yield, unemployment, inflation). Every crypto and stock agent turns what it holds into a
+forecast and bets P$ against an LMSR market maker; a no-opinion "Market baseline" trader is the yardstick.
+Questions settle from the same data the bots use (Coinbase closes, stock closes, FRED) and agents are ranked on
+money and Brier score. State lives in `data/predict/market.json`; your own bets on the page stay in your browser.
+It never changes the real bots.
+
 ## Desktop app (Windows)
 `desktop/` is "Twin Trend Desktop": the dashboard, agents, stocks, backtest report, a vault reader and a
 Bot control page (recent runs of both bots, the PC's runner services, "Run it now" buttons) in its own window.

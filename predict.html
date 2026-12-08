@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A play-money prediction market: the bot's research agents bet on Bitcoin, stocks and the economy, and you can bet against them.">
+<title>Prediction Market</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f8);--mut:light-dark(#4b6874,#93b3bf);--rule:light-dark(#b5d3dd,#1d4252);--card:light-dark(#ecf8fb,#0b2e3c);--hot:#ff2e7e;--good:light-dark(#0b7a4b,#3fd394);--bad:light-dark(#c8102e,#ff6b81);--amber:#ffb627;--mag:#ff2bd6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4vw,44px);font-weight:700}
+h2{font-size:clamp(22px,2.6vw,28px);font-weight:700;margin-bottom:10px}
+a{color:var(--hot)}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px}
+.note{font-size:14px;color:var(--mut);max-width:78ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:18px 28px;margin-top:22px;padding-top:16px;border-top:3px solid var(--ink)}
+.fg b{display:block;font:700 clamp(24px,3vw,34px)/1.05 "Space Grotesk",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.fg span{font-size:14px;color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px;align-items:start}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chips button{font:600 12px inherit;font-family:inherit;color:var(--mut);background:none;border:1px solid var(--rule);border-radius:3px;padding:5px 10px;cursor:pointer}
+.chips button[aria-pressed=true]{color:var(--bg);background:var(--hot);border-color:var(--hot)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--mut);text-align:left;padding:6px 8px;border-bottom:2px solid var(--ink);white-space:nowrap}
+td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+td.n,th.n{text-align:right}
+tr.you td{color:var(--hot);font-weight:700}
+.ok{color:var(--good)}.bad{color:var(--bad)}
+details summary{cursor:pointer;color:var(--mut);font-size:13px}
+.qs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22em),1fr));gap:16px}
+.q{display:flex;flex-direction:column;gap:10px}
+.q h3{font-size:17px;line-height:1.25;margin:0}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--rule);border-radius:2px;padding:0 5px;color:var(--mut);margin-right:4px}
+.odds{display:flex;align-items:baseline;gap:10px}
+.odds b{font:700 34px/1 "Space Grotesk",sans-serif;color:var(--hot)}
+.odds span{font-size:12px;color:var(--mut)}
+.bar{height:8px;border-radius:4px;background:color-mix(in srgb,var(--bad) 45%,transparent);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--good)}
+.spark{width:100%;height:36px}
+.meta{font-size:12px;color:var(--mut)}
+.bet{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.bet input{width:5.5em;font:inherit;font-size:13px;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:3px;padding:5px 6px}
+.bet button{font:600 13px inherit;font-family:inherit;border-radius:3px;padding:6px 10px;cursor:pointer;background:none}
+.bet .y{color:var(--good);border:1px solid var(--good)}.bet .y:hover{background:color-mix(in srgb,var(--good) 18%,transparent)}
+.bet .no{color:var(--bad);border:1px solid var(--bad)}.bet .no:hover{background:color-mix(in srgb,var(--bad) 18%,transparent)}
+.bet label{font-size:12px;color:var(--mut);display:flex;gap:4px;align-items:center}
+.mine{font-size:12px;color:var(--amber)}
+.who{font-size:12px;margin:6px 0 0;padding:0;list-style:none;max-height:14em;overflow:auto}
+.who li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--rule);padding:2px 0}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--card);border:1px solid var(--hot);padding:8px 14px;border-radius:4px;font-size:13px;z-index:60}
+.reset{font:inherit;font-size:12px;color:var(--mut);background:none;border:1px solid var(--rule);border-radius:3px;padding:4px 10px;cursor:pointer}
+</style>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<section class="band"><div class="wrap">
+ <div class="head">
+  <div><h1>Prediction market</h1><p class="note" style="margin:6px 0 0">Play money only (P$). Every hour the bot's research agents turn what they hold into forecasts and bet on yes/no questions about Bitcoin, stocks and the economy. The price of YES is the crowd's chance it happens. Questions settle by themselves from real data, and the leaderboard shows who forecasts best. Your bets stay in this browser and never touch the real bots.</p></div>
+  <p class="note" style="margin:0"><a href="index.html">← Crypto bot</a> · <a href="agents.html">Agents</a> · <a href="stocks.html">Stocks</a> · <a href="https://github.com/Michael6741/michael6741.github.io/blob/main/vault/Predictions/Prediction%20market.md">Market in the vault</a></p>
+ </div>
+ <div class="figs" id="figs"><div class="fg"><span>Loading the market…</span></div></div>
+ <p class="note" id="msg" hidden></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Open questions</h2>
+ <p class="note">Bet on YES or NO at the crowd's price: a YES share bought at 40¢ pays P$1 if YES happens, so you win when you think the crowd is wrong. "My chance" is your own forecast; it's scored like the agents' even if you don't bet.</p>
+ <div class="qs" id="open"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="panel">
+  <div class="head"><h2>My bets</h2><button class="reset" id="reset" title="Start again with P$1,000">Reset my account</button></div>
+  <div class="scroll"><table><thead><tr><th>Question</th><th>Bet</th><th class="n">Paid</th><th class="n">Price</th><th class="n">Now worth</th><th>Result</th></tr></thead><tbody id="mine"></tbody></table></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Leaderboard</h2>
+ <p class="note">Money = cash plus open bets at today's prices. Brier score = the average squared gap between a forecast and what happened (0 is perfect, 0.25 is a coin flip). "vs baseline" is how much better (+) or worse (−) than the no-opinion Market baseline on the same questions. Give it a few dozen questions before reading much into it.</p>
+ <div class="chips" id="lbchips"></div>
+ <div class="scroll"><table><thead><tr><th>#</th><th>Trader</th><th>Family</th><th class="n">Money</th><th class="n">Profit</th><th class="n">Settled</th><th class="n">Brier</th><th class="n">vs baseline</th></tr></thead><tbody id="lb"></tbody></table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2>Settled questions</h2>
+ <div class="scroll"><table><thead><tr><th>Question</th><th>Answer</th><th class="n">Crowd said</th><th class="n">Actual</th><th>Best forecaster</th></tr></thead><tbody id="done"></tbody></table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <details><summary>How the market works</summary>
+  <ul class="note">
+   <li>Questions open by themselves: one each for Bitcoin up, a Bitcoin 8% drop, Ether, SPY, QQQ, the VIX, the 10-year yield, unemployment and inflation. When one settles, a new one replaces it.</li>
+   <li>A market maker (an automatic counterparty using the LMSR formula) opens each question at a neutral chance from recent volatility, and moves the price a little with every bet.</li>
+   <li>Crypto agents lean "up" on a coin they hold and "down" on one they don't. Stock agents lean by how much of their money is in stocks (and the other way on the VIX). The "Market baseline" trader has no opinion. That's how we learn whether an agent's position actually says something about the next week.</li>
+   <li>Each trader starts with P$1,000 and bets at most P$40 per question each time new data comes in (less after losing).</li>
+   <li>Questions settle from the same data the bots use: Coinbase daily closes, the stock brain's closes and FRED. If the data never arrives, the question is cancelled and everyone gets their money back.</li>
+   <li>Play money only. Nothing here changes the real bots; an agent that forecasts well earns a closer look in the vault, nothing more.</li>
+  </ul>
+ </details>
+</div></section>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = p => Math.round(p * 100) + '%';
+const money = v => (v < 0 ? '−' : '') + 'P$' + Math.abs(v).toLocaleString('en-US', {maximumFractionDigits: 0});
+const signed = v => (v >= 0 ? '+' : '−') + Math.abs(v).toLocaleString('en-US', {maximumFractionDigits: 0});
+const KEY = 'tt-predict-v1', START = 1000;
+let M, me, side = 'all';
+const B = () => (M.settings && M.settings.liquidity) || 120;
+const price = q => 1 / (1 + Math.exp((q.no - q.yes) / B()));
+function load() { try { me = JSON.parse(localStorage.getItem(KEY)); } catch (e) {} if (!me || !me.bets) me = {cash: START, bets: [], picks: {}}; me.picks = me.picks || {}; }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(me)); } catch (e) {} }
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2600); }
+const byId = () => Object.fromEntries(M.questions.map(q => [q.id, q]));
+
+function settleMine() {
+  const Q = byId();
+  for (const b of me.bets) {
+    if (b.done) continue;
+    const q = Q[b.qid];
+    if (!q) continue;
+    if (q.status === 'resolved') { b.done = true; b.payout = (q.outcome === 1) === (b.side === 'yes') ? b.shares : 0; me.cash += b.payout; }
+    else if (q.status === 'void') { b.done = true; b.payout = b.stake; me.cash += b.stake; }
+  }
+  save();
+}
+
+function myStats() {
+  const Q = byId();
+  let mark = 0;
+  for (const b of me.bets) if (!b.done && Q[b.qid]) { const p = price(Q[b.qid]); mark += b.shares * (b.side === 'yes' ? p : 1 - p); }
+  const br = [], vs = [];
+  for (const [id, p] of Object.entries(me.picks)) {
+    const q = Q[id];
+    if (!q || q.status !== 'resolved') continue;
+    const b = (p - q.outcome) ** 2; br.push(b);
+    const base = q.scores && q.scores['Market baseline'];
+    if (base && base.brier != null) vs.push(base.brier - b);
+  }
+  const avg = a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
+  return {worth: me.cash + mark, resolved: br.length, brier: avg(br), vs_base: avg(vs)};
+}
+
+function spark(h) {
+  if (!h || h.length < 2) return '';
+  const w = 300, ht = 36, n = h.length - 1;
+  const pts = h.map(([, p], i) => `${(i / n * w).toFixed(1)},${(ht - p * ht).toFixed(1)}`).join(' ');
+  return `<svg class="spark" viewBox="0 0 ${w} ${ht}" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="${w}" y1="${ht / 2}" y2="${ht / 2}" stroke="currentColor" stroke-opacity=".2" stroke-dasharray="3 3"/><polyline points="${pts}" fill="none" stroke="var(--hot)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+}
+
+function figs() {
+  const open = M.questions.filter(q => q.status === 'open'), done = M.questions.filter(q => q.status === 'resolved');
+  const lb = M.leaderboard.filter(r => r.resolved >= 5 && r.brier != null).sort((a, b) => a.brier - b.brier)[0];
+  const s = myStats();
+  $('figs').innerHTML = [
+    [open.length, 'open questions'], [done.length, 'settled so far'], [Object.keys(M.traders || {}).length, 'traders (agents + baseline)'],
+    [lb ? lb.name : '–', lb ? `best forecaster (Brier ${lb.brier.toFixed(3)})` : 'best forecaster (needs 5 settled)'],
+    [money(s.worth), 'your play money']
+  ].map(([b, t]) => `<div class="fg"><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join('');
+  $('msg').hidden = false;
+  $('msg').textContent = `Market updated ${new Date(M.updated_utc).toLocaleString()} · ${M.trades.length} recent agent bets.`;
+}
+
+function openQs() {
+  const T = M.traders || {};
+  const open = M.questions.filter(q => q.status === 'open');
+  $('open').innerHTML = open.map(q => {
+    const p = price(q), pos = Object.entries(q.positions || {});
+    const yes = pos.filter(([, v]) => v.yes > v.no).length, no = pos.filter(([, v]) => v.no > v.yes).length;
+    const f = Object.entries(q.forecasts || {}).map(([w, a]) => [w, a[a.length - 1][1]]).sort((a, b) => b[1] - a[1]);
+    const mine = me.bets.filter(b => b.qid === q.id && !b.done);
+    const pick = me.picks[q.id];
+    const when = q.resolve_date ? new Date(q.resolve_date + 'T12:00:00Z').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'}) : 'the next report';
+    return `<div class="panel q">
+      <div><span class="tag">${esc(q.topic)}</span><span class="meta">settles ${esc(when)}</span></div>
+      <h3>${esc(q.text)}</h3>
+      <div class="odds"><b>${pct(p)}</b><span>crowd's chance of YES<br>opened at ${pct(q.open_price)} (no-opinion baseline)</span></div>
+      <div class="bar" title="YES ${pct(p)} / NO ${pct(1 - p)}"><i style="width:${(p * 100).toFixed(1)}%"></i></div>
+      ${spark(q.history)}
+      <div class="meta">${yes} agents bet YES · ${no} bet NO · last real value ${esc(Number(q.base_value).toLocaleString('en-US', {maximumFractionDigits: 2}))} (${esc(q.base_date)})</div>
+      <div class="bet" data-q="${q.id}">
+        <input type="number" min="1" step="1" value="10" aria-label="Stake in play dollars" title="Stake (P$)">
+        <button class="y" data-side="yes">YES @ ${Math.round(p * 100)}¢</button>
+        <button class="no" data-side="no">NO @ ${Math.round((1 - p) * 100)}¢</button>
+        <label>My chance <input type="number" min="0" max="100" step="1" class="pick" value="${pick == null ? '' : Math.round(pick * 100)}" placeholder="%" aria-label="My chance of YES, percent"></label>
+      </div>
+      ${mine.length ? `<div class="mine">You hold ${mine.map(b => `${b.shares.toFixed(1)} ${b.side.toUpperCase()}`).join(', ')}</div>` : ''}
+      ${f.length ? `<details><summary>What each agent thinks (${f.length})</summary><ol class="who">${f.map(([w, fp]) => { const v = (q.positions || {})[w]; const bet = v ? (v.yes > v.no ? '<span class="ok">YES</span>' : '<span class="bad">NO</span>') : '<span class="meta">no bet</span>'; return `<li><span>${esc((T[w] || {}).name || w)}</span><span>${pct(fp)} ${bet}</span></li>`; }).join('')}</ol></details>` : ''}
+    </div>`;
+  }).join('') || '<p class="note">No questions open yet: the hourly bot opens them on its next run.</p>';
+}
+
+function myBets() {
+  const Q = byId();
+  const rows = [...me.bets].reverse().map(b => {
+    const q = Q[b.qid];
+    let now = '', res = 'open';
+    if (b.done) { now = money(b.payout); res = b.payout > b.stake ? `<span class="ok">won ${signed(b.payout - b.stake)}</span>` : b.payout === b.stake ? 'cancelled, refunded' : `<span class="bad">lost ${signed(b.payout - b.stake)}</span>`; }
+    else if (q) { const p = price(q); now = money(b.shares * (b.side === 'yes' ? p : 1 - p)); }
+    return `<tr><td>${esc(b.text)}</td><td>${b.side.toUpperCase()} · ${b.shares.toFixed(1)} shares</td><td class="n">${money(b.stake)}</td><td class="n">${Math.round(b.price * 100)}¢</td><td class="n">${now}</td><td>${res}</td></tr>`;
+  });
+  $('mine').innerHTML = rows.join('') || `<tr><td colspan="6" class="meta">No bets yet. You have ${money(me.cash)} to play with.</td></tr>`;
+}
+
+function board() {
+  const s = myStats();
+  const youRow = {id: 'you', name: 'You', family: 'Human', side: 'you', worth: s.worth, profit: s.worth - START, resolved: s.resolved, brier: s.brier, vs_base: s.vs_base};
+  const SIDES = {all: 'Everyone', crypto: 'Crypto agents', stock: 'Stock agents'};
+  $('lbchips').innerHTML = Object.entries(SIDES).map(([k, v]) => `<button data-s="${k}" aria-pressed="${k === side}">${v}</button>`).join('');
+  const rows = [...M.leaderboard, youRow].filter(r => side === 'all' || r.side === side || r.side === 'both' || r.side === 'you').sort((a, b) => b.worth - a.worth);
+  $('lb').innerHTML = rows.map((r, i) => `<tr class="${r.id === 'you' ? 'you' : ''}"><td>${i + 1}</td><td>${esc(r.name)}</td><td>${esc(r.family)}</td><td class="n">${money(r.worth)}</td><td class="n ${r.profit >= 0 ? 'ok' : 'bad'}">${signed(r.profit)}</td><td class="n">${r.resolved}</td><td class="n">${r.brier == null ? '–' : r.brier.toFixed(3)}</td><td class="n ${r.vs_base > 0 ? 'ok' : r.vs_base < 0 ? 'bad' : ''}">${r.vs_base == null ? '–' : (r.vs_base >= 0 ? '+' : '−') + Math.abs(r.vs_base).toFixed(3)}</td></tr>`).join('');
+}
+
+function done() {
+  const T = M.traders || {};
+  const qs = M.questions.filter(q => q.status === 'resolved').reverse();
+  $('done').innerHTML = qs.map(q => {
+    const best = Object.entries(q.scores || {}).filter(([, s]) => s.brier != null).sort((a, b) => a[1].brier - b[1].brier)[0];
+    return `<tr><td>${esc(q.text)}</td><td class="${q.outcome ? 'ok' : 'bad'}">${q.outcome ? 'YES' : 'NO'}</td><td class="n">${pct(q.final_price)}</td><td class="n">${esc(Number(q.result_value).toLocaleString('en-US', {maximumFractionDigits: 2}))} <span class="meta">${esc(q.result_date)}</span></td><td>${best ? esc((T[best[0]] || {}).name || best[0]) : '–'}</td></tr>`;
+  }).join('') || '<tr><td colspan="5" class="meta">Nothing settled yet. The first questions settle about a week after they open.</td></tr>';
+}
+
+function render() { settleMine(); figs(); openQs(); myBets(); board(); done(); }
+
+$('open').addEventListener('click', e => {
+  const btn = e.target.closest('button[data-side]');
+  if (!btn) return;
+  const box = btn.closest('.bet'), q = byId()[+box.dataset.q];
+  const stake = Math.floor(+box.querySelector('input').value || 0);
+  if (!q || q.status !== 'open') return;
+  if (stake < 1) return toast('Enter a stake of at least P$1.');
+  if (stake > me.cash) return toast(`You only have ${money(me.cash)}.`);
+  const p = price(q), sd = btn.dataset.side, px = sd === 'yes' ? p : 1 - p;
+  if (px >= 0.995) return toast('That side is already almost certain; nothing to win.');
+  me.cash -= stake;
+  me.bets.push({qid: q.id, text: q.text, side: sd, stake, price: px, shares: stake / px, t: new Date().toISOString()});
+  save(); render();
+  toast(`Bought ${(stake / px).toFixed(1)} ${sd.toUpperCase()} shares for ${money(stake)}.`);
+});
+$('open').addEventListener('change', e => {
+  if (!e.target.classList.contains('pick')) return;
+  const id = +e.target.closest('.bet').dataset.q, v = e.target.value;
+  if (v === '') delete me.picks[id]; else me.picks[id] = Math.min(1, Math.max(0, +v / 100));
+  save(); figs(); board();
+});
+$('lbchips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { side = b.dataset.s; board(); } });
+$('reset').onclick = () => { if (confirm('Start again with P$1,000? Your bets and forecasts here will be cleared.')) { me = {cash: START, bets: [], picks: {}}; save(); render(); } };
+
+load();
+fetch('data/predict/market.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { M = d; render(); })
+  .catch(e => { $('figs').innerHTML = `<div class="fg"><span>The market hasn't been built yet (${esc(e)}). It appears after the next hourly bot run.</span></div>`; });
+</script>
+</body>
+</html>

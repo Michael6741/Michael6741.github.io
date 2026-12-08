@@ -124,6 +124,9 @@ jobs:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python bot/crawl.py
+      - name: Prediction market (agents bet play money on yes/no questions; settles them from the data above)
+        continue-on-error: true
+        run: python bot/predict.py
       - name: Commit updated data
         run: |
           git config user.name "twin-trend-bot"
