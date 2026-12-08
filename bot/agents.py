@@ -617,7 +617,7 @@ def _research_section(vault, name, family):
     v = Path(vault)
     targets = {name, f"{name} agent", STRATEGY_NOTE.get(name, name)}
     found = []
-    for folder in ("Research", "Reviews", "Ideas", "Lessons", "Database"):
+    for folder in ("Research", "Reviews", "Ideas", "Lessons", "Database", "Predictions"):
         for f in sorted((v / folder).glob("*.md")):
             text = f.read_text(errors="ignore")
             if any(f"[[{t}]]" in text or f"[[{t}|" in text or f"[[{t}\\|" in text for t in targets):
