@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-07 23:34 UTC
+updated: 2026-12-08 00:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -38,10 +38,9 @@ None yet.
 ## Companies in the news (headline count)
 | Company | Last 7 days | 7 days before |
 |---|---|---|
-| [[Nvidia]] | 3 | 3 |
+| [[Nvidia]] | 3 | 2 |
 | [[Tesla]] | 3 | 0 |
 | [[Amazon]] | 2 | 0 |
-| [[Costco]] | 1 | 0 |
 | [[Morgan Stanley]] | 1 | 0 |
 | [[Alphabet (Google)]] | 1 | 0 |
 | [[Meta Platforms (Facebook)]] | 1 | 0 |
@@ -63,18 +62,18 @@ None yet.
 | [[Bear market]] | 28 | 0 |
 | [[Regulatory risk]] | 16 | 0 |
 | [[Exchange risk]] | 7 | 0 |
-| [[Federal Reserve]] | 6 | 1 |
+| [[Federal Reserve]] | 5 | 2 |
 | [[Stablecoins]] | 5 | 0 |
 | [[Market sentiment]] | 5 | 0 |
 | [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
-| [[Rate hikes and cuts]] | 4 | 0 |
-| [[Inflation]] | 3 | 2 |
-| [[Earnings]] | 3 | 0 |
-| [[AI boom (2023-)]] | 3 | 3 |
+| [[AI boom (2023-)]] | 3 | 2 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 3 | 0 |
 | [[On-chain data]] | 3 | 0 |
 | [[Liquidation]] | 3 | 0 |
+| [[Rate hikes and cuts]] | 2 | 2 |
+| [[Inflation]] | 2 | 3 |
+| [[Earnings]] | 2 | 1 |
 | [[Warren Buffett]] | 1 | 0 |
 | [[Smart contract risk]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
@@ -105,17 +104,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-07 23:34 | 10 |
-| CNBC Economy | ok | 2026-12-07 23:34 | 30 |
-| CNBC Markets | ok | 2026-12-07 23:34 | 30 |
+| Bitcoin Magazine | ok | 2026-12-08 00:34 | 10 |
+| CNBC Economy | ok | 2026-12-08 00:34 | 30 |
+| CNBC Markets | ok | 2026-12-08 00:34 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-07 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-07 23:34 | 30 |
-| Decrypt | ok | 2026-12-07 23:34 | 36 |
+| Cointelegraph | ok | 2026-12-08 00:34 | 30 |
+| Decrypt | ok | 2026-12-08 00:34 | 36 |
 | FRED economy numbers | failed | 2026-12-07 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-07 23:34 | 15 |
-| Federal Reserve | ok | 2026-12-07 23:34 | 20 |
-| SEC | ok | 2026-12-07 23:34 | 25 |
+| Fed speeches | ok | 2026-12-08 00:34 | 15 |
+| Federal Reserve | ok | 2026-12-08 00:34 | 20 |
+| SEC | ok | 2026-12-08 00:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-07 14:33 | 0 |
 
