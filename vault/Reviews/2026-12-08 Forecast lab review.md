@@ -6,7 +6,7 @@ tags: [review, forecasting]
 ---
 # 2026-12-08 Forecast lab review
 
-**Question:** can we predict whether Bitcoin and Ether finish above a price at a set time (Kalshi-style), and how?
+**Question:** can we predict whether [[Bitcoin]] and Ether finish above a price at a set time (Kalshi-style), and how?
 **Tested:** 9 signals and a combined model for direction at 1 hour, 4 hours, 1 day and 1 week; 9 ways of turning recent prices (and options-implied volatility) into a chance of "above $X", on ladders of 11 strikes. Train on 2017-2022, score on 2023-2026. Full numbers: [[Forecast lab (Dec 2026)]].
 **Result:**
 - Direction: coin flip at every horizon. A small bounce-back after short drops is real (52-54% over 1-4 hours) but too small to pay fees.

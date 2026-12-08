@@ -6,7 +6,7 @@ tags: [strategy, forecasting]
 ---
 # BTC and ETH forecaster
 
-A trader in the [[Prediction market]] that gives the chance Bitcoin or Ether finishes above a price at a set time. Code: `bot/forecaster.py` (settings frozen in `results/forecast_params.json` by `bot/forecast_lab.py`). Live odds: [[Forecast now]].
+A trader in the [[Prediction market]] that gives the chance [[Bitcoin]] or Ether finishes above a price at a set time. Code: `bot/forecaster.py` (settings frozen in `results/forecast_params.json` by `bot/forecast_lab.py`). Live odds: [[Forecast now]].
 
 ## How it thinks
 1. **How jumpy is the price right now?** A mix of the last day's, week's and month's hourly moves (HAR blend; the mix was fitted on training years). See [[Volatility clustering]].
