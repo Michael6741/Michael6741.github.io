@@ -29,7 +29,8 @@ survey of options, and ask before anything hard to undo. Paper money only: there
 - On the Mac, the GitHub CLI is at `~/.local/bin/gh` and system Python has no pandas: use a virtualenv.
 
 ## Kalshi
-`bot/forecast_live.py` only READS Kalshi's public prices (no account, no key) into `data/kalshi/`. Kalshi trading,
+`bot/forecast_live.py` only READS Kalshi's public prices (no account, no key) into `data/kalshi/`; `bot/kalshi_bets.py`
+logs PAPER bets at those prices (`data/kalshi/bets.csv`, `bets.json`, shown on predict.html) and never places orders. Kalshi trading,
 even on the demo exchange, needs the bar in `vault/Ideas/Kalshi demo bot.md` and the owner's yes.
 
 ## Changing the real bot
@@ -45,7 +46,7 @@ even on the demo exchange, needs the bar in `vault/Ideas/Kalshi demo bot.md` and
   `Journal/`, `Trades/`, `Feed/`, `Coins/`, `Years/`, `Months/`, `Cycles/`, `Findings/`, `Events/`, `Who/`,
   `Indicators/`, `Risks/`, `Predictions/`, everything in `Stocks/` and many `Concepts/`. Change their generator
   in `bot/` instead (`agents.py`, `market.py`, `memory.py`, `crawl.py`, `vault_web.py`, `vault_knowledge.py`,
-  `stocks_daily.py`, `stocks_web.py`, `stocks_knowledge.py`, `predict.py`, `forecast_live.py`). Text between `<!-- stockweb -->` markers is
+  `stocks_daily.py`, `stocks_web.py`, `stocks_knowledge.py`, `predict.py`, `forecast_live.py`, `kalshi_bets.py`). Text between `<!-- stockweb -->` markers is
   rewritten by `stocks_web.py`, which deletes notes it no longer writes in its own `Stocks/` folders.
 - Safe to edit by hand: `Research/`, `Reviews/`, `Ideas/`, `Strategies/`, `Rules/`, `Forecasting/`, `Home.md`, and lessons
   you add yourself.

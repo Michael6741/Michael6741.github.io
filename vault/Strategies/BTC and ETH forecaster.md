@@ -23,6 +23,7 @@ A trader in the [[Prediction market]] that gives the chance Bitcoin or Ether fin
 ## Track record
 - Forecast lab, unseen year: 2.3% (BTC) and 2.0% (ETH) better Brier than the naive bell curve at 1 hour; about 1% at 1 day. [[Forecast lab (Dec 2026)]]
 - Against Kalshi's real prices: being logged hourly from 2026-12-08, read only. See [[Forecast now]].
+- Paper bets at Kalshi's real prices (P$10 when its chance beats price + fee by 3¢), with a twin that leans with the crypto agents: [[Kalshi paper bets]].
 
 Never trades real money. Changing that would need the bar in [[How the bot learns]] and Mikey's yes ([[2026-12-08 Forecast lab review]]).
 Hub: [[Forecasting BTC and ETH]]

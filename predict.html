@@ -56,6 +56,7 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
 .who{font-size:12px;margin:6px 0 0;padding:0;list-style:none;max-height:14em;overflow:auto}
 .who li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--rule);padding:2px 0}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--card);border:1px solid var(--hot);padding:8px 14px;border-radius:4px;font-size:13px;z-index:60}
+#kalshi td.n,#kcal td{white-space:nowrap}
 .reset{font:inherit;font-size:12px;color:var(--mut);background:none;border:1px solid var(--rule);border-radius:3px;padding:4px 10px;cursor:pointer}
 </style>
 <link rel="stylesheet" href="theme.css">
@@ -64,7 +65,7 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
 <section class="band"><div class="wrap">
  <div class="head">
   <div><h1>Prediction market</h1><p class="note" style="margin:6px 0 0">Play money only (P$). Every hour the bot's research agents turn what they hold into forecasts and bet on yes/no questions about Bitcoin, stocks and the economy. The price of YES is the crowd's chance it happens. Questions settle by themselves from real data, and the leaderboard shows who forecasts best. Your bets stay in this browser and never touch the real bots.</p></div>
-  <p class="note" style="margin:0"><a href="index.html">← Crypto bot</a> · <a href="agents.html">Agents</a> · <a href="stocks.html">Stocks</a> · <a href="https://github.com/Michael6741/michael6741.github.io/blob/main/vault/Predictions/Prediction%20market.md">Market in the vault</a></p>
+  <p class="note" style="margin:0"><a href="index.html">← Crypto bot</a> · <a href="#kalshi">Bets vs Kalshi</a> · <a href="agents.html">Agents</a> · <a href="stocks.html">Stocks</a> · <a href="https://github.com/Michael6741/michael6741.github.io/blob/main/vault/Predictions/Prediction%20market.md">Market in the vault</a></p>
  </div>
  <div class="figs" id="figs"><div class="fg"><span>Loading the market…</span></div></div>
  <p class="note" id="msg" hidden></p>
@@ -81,6 +82,21 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
   <div class="head"><h2>My bets</h2><button class="reset" id="reset" title="Start again with P$1,000">Reset my account</button></div>
   <div class="scroll"><table><thead><tr><th>Question</th><th>Bet</th><th class="n">Paid</th><th class="n">Price</th><th class="n">Now worth</th><th>Result</th></tr></thead><tbody id="mine"></tbody></table></div>
  </div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="kalshi"><div class="wrap">
+ <h2>Our bets against Kalshi (paper)</h2>
+ <p class="note">Every hour the bot reads Kalshi's real prices for Bitcoin and Ether ("above $X at 5 PM?" and price ranges) and writes down the bets our forecasters <i>would</i> make: P$10 on YES or NO whenever their chance beats Kalshi's price plus Kalshi's fee by 3 cents or more. Each bet is settled from Kalshi's own result. No Kalshi account and no real money: this is how we find out whether the forecasts know anything Kalshi's prices don't.</p>
+ <div class="figs" id="kfigs"><div class="fg"><span>Loading…</span></div></div>
+ <p class="note" id="kbar"></p>
+ <div class="two" style="margin-top:14px">
+  <div class="panel"><h3 style="margin-bottom:8px">Bettors</h3><div class="scroll"><table><thead><tr><th>Bettor</th><th class="n">Bets</th><th class="n">Settled</th><th class="n">Hit rate</th><th class="n">Profit</th><th class="n">Return</th><th class="n">Brier ours</th><th class="n">Brier Kalshi</th></tr></thead><tbody id="kbettors"></tbody></table></div>
+   <p class="meta">Brier = average squared gap between a forecast and what happened (lower is better). "Brier Kalshi" scores Kalshi's own price on the same bets: that's the number to beat.</p></div>
+  <div class="panel"><h3 style="margin-bottom:8px">Calibration (settled bets)</h3><div class="scroll"><table><thead><tr><th>Said</th><th class="n">Ours: bets</th><th class="n">Ours: came true</th><th class="n">Kalshi: bets</th><th class="n">Kalshi: came true</th></tr></thead><tbody id="kcal"></tbody></table></div>
+   <p class="meta">A well-calibrated forecaster's "30%" comes true about 30% of the time.</p></div>
+ </div>
+ <div class="chips" id="kchips" style="margin-top:16px"></div>
+ <div class="scroll"><table><thead><tr><th>Placed (UTC)</th><th>Bettor</th><th>Market</th><th>Bet</th><th class="n">Our chance</th><th class="n">Kalshi</th><th class="n">Paid</th><th class="n">Closes / result</th></tr></thead><tbody id="kbets"></tbody></table></div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
@@ -259,6 +275,40 @@ $('reset').onclick = () => { if (confirm('Start again with P$1,000? Your bets an
 load();
 fetch('data/predict/market.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { M = d; render(); })
   .catch(e => { $('figs').innerHTML = `<div class="fg"><span>The market hasn't been built yet (${esc(e)}). It appears after the next hourly bot run.</span></div>`; });
+
+// ---- paper bets against Kalshi (data/kalshi/bets.json, written hourly by bot/kalshi_bets.py)
+let K, kview = 'open';
+const usd = v => (v < 0 ? '−' : '') + '$' + Math.abs(v).toFixed(2);
+const strikeText = b => {
+  const c = b.coin === 'BTC' ? 'Bitcoin' : 'Ether', f = x => '$' + Number(x).toLocaleString('en-US', {maximumFractionDigits: 2});
+  return b.kind === 'above' ? `${c} above ${f(b.floor)}` : b.kind === 'below' ? `${c} below ${f(b.cap)}` : `${c} ${f(b.floor)} to ${f(b.cap)}`;
+};
+function kalshi() {
+  const bs = Object.entries(K.bettors || {}), st = K.status || {}, bar = K.bar || {};
+  const tot = bs.reduce((a, [, o]) => ({bets: a.bets + o.bets, settled: a.settled + o.settled, profit: a.profit + o.profit, staked: a.staked + o.staked}), {bets: 0, settled: 0, profit: 0, staked: 0});
+  const best = bs.filter(([, o]) => o.settled).sort((a, b) => b[1].profit - a[1].profit)[0];
+  $('kfigs').innerHTML = [
+    [tot.bets, 'paper bets placed'], [tot.settled, 'settled by Kalshi'],
+    [`<span class="${tot.profit >= 0 ? 'ok' : 'bad'}">${usd(tot.profit)}</span>`, `profit after fees on ${usd(tot.staked)} staked`],
+    [best ? esc(best[0]) : '–', 'best bettor so far'],
+  ].map(([b, t]) => `<div class="fg"><b>${b}</b><span>${t}</span></div>`).join('');
+  $('kbar').innerHTML = (st.error ? `<span class="bad">Kalshi couldn't be reached on the last run (${esc(st.error.slice(0, 90))}).</span> ` : `Last run ${esc((K.updated_utc || '').slice(0, 16).replace('T', ' '))} UTC on ${esc(st.runner)}: looked at ${st.markets_seen} markets, placed ${st.placed}, settled ${st.settled}. `)
+    + `Before any test on Kalshi's demo exchange: ${bar.settled_markets || 0} of ${bar.need_markets} settled markets, ${Math.max(0, bar.days || 0)} of ${bar.need_days} days, our Brier below Kalshi's, and a profit after fees. Then Mikey decides.`;
+  $('kbettors').innerHTML = bs.map(([n, o]) => `<tr><td>${esc(n)}</td><td class="n">${o.bets}</td><td class="n">${o.settled}</td><td class="n">${o.hit_rate == null ? '–' : pct(o.hit_rate)}</td><td class="n ${o.profit >= 0 ? 'ok' : 'bad'}">${usd(o.profit)}</td><td class="n">${o.roi == null ? '–' : (o.roi * 100).toFixed(1) + '%'}</td><td class="n ${o.brier_ours != null && o.brier_ours < o.brier_kalshi ? 'ok' : ''}">${o.brier_ours ?? '–'}</td><td class="n">${o.brier_kalshi ?? '–'}</td></tr>`).join('') || '<tr><td colspan="8" class="meta">No bets yet.</td></tr>';
+  const cal = {};
+  for (const [, o] of bs) for (const c of o.calibration || []) {
+    const a = cal[c.bin] = cal[c.bin] || {on: 0, oh: 0, kn: 0, kh: 0};
+    a.on += c.ours_n; a.oh += (c.ours_hit || 0) * c.ours_n; a.kn += c.kalshi_n; a.kh += (c.kalshi_hit || 0) * c.kalshi_n;
+  }
+  const rows = Object.entries(cal).filter(([, a]) => a.on || a.kn);
+  $('kcal').innerHTML = rows.map(([bin, a]) => `<tr><td>${bin}</td><td class="n">${a.on}</td><td class="n">${a.on ? pct(a.oh / a.on) : '–'}</td><td class="n">${a.kn}</td><td class="n">${a.kn ? pct(a.kh / a.kn) : '–'}</td></tr>`).join('') || '<tr><td colspan="5" class="meta">Fills in once bets settle.</td></tr>';
+  $('kchips').innerHTML = [['open', `Open bets (${(K.open || []).length})`], ['recent', 'Recently settled']].map(([k, v]) => `<button data-k="${k}" aria-pressed="${k === kview}">${v}</button>`).join('');
+  const list = K[kview] || [];
+  $('kbets').innerHTML = list.map(b => `<tr><td>${esc(b.placed_utc)}</td><td>${esc(b.bettor)}</td><td>${esc(strikeText(b))}<div class="meta">${esc(b.ticker)}</div></td><td class="${b.side === 'yes' ? 'ok' : 'bad'}">${b.side.toUpperCase()} at ${Math.round(b.price * 100)}¢ × ${b.contracts}</td><td class="n">${pct(+b.our_p)}</td><td class="n">${pct(+b.kalshi_mid)}</td><td class="n">${usd(+b.cost)}</td><td class="n">${b.result ? `${b.result.toUpperCase()} <span class="${+b.profit >= 0 ? 'ok' : 'bad'}">${usd(+b.profit)}</span>` : esc(b.close_utc)}</td></tr>`).join('') || `<tr><td colspan="8" class="meta">${kview === 'open' ? 'No open bets right now.' : 'Nothing settled yet.'}</td></tr>`;
+}
+$('kchips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { kview = b.dataset.k; kalshi(); } });
+fetch('data/kalshi/bets.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { K = d; kalshi(); })
+  .catch(e => { $('kfigs').innerHTML = `<div class="fg"><span>No Kalshi bets yet (${esc(e)}). They appear after the next hourly bot run that can reach Kalshi.</span></div>`; });
 </script>
 </body>
 </html>
