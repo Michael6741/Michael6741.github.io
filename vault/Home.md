@@ -11,6 +11,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Market now]]: [[Bitcoin|BTC]] and ETH today against 16 years of history, and what happened after similar markets
 - [[Market data]]: bull and bear markets, crashes, volatility, signal stats, halvings
 - [[Ideas inbox]]: things to test next
+- [[Forecasting BTC and ETH]]: what predicts Bitcoin and Ether over the next hour, day and week (direction: a coin flip; size of the move: predictable), the [[BTC and ETH forecaster]] and its odds every hour in [[Forecast now]], next to Kalshi's real prices
 - [[Prediction market]]: every agent bets play money on yes/no questions (Bitcoin, stocks, VIX, rates, jobs); who forecasts best, settled from real data every hour
 - [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed and SEC releases, [[Company filings]], [[Economy now]] and new [[Research papers]]
 - [[How the bot learns]] and [[Limits]]: the rules
@@ -28,12 +29,13 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Memory/` the bot's running summary
 - `Strategies/` every method tested, with results and why it passed or failed (`Shootout/` has the 20)
 - `Market/` market history and today's context, rebuilt by the bot
-- `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]], [[Ideas inbox review (Dec 2026)]], [[Short-term trading test (Dec 2026)]], [[Beat the S&P 500 study (Dec 2026)]], [[Simulation lab (Dec 2026)]]
+- `Research/` the big studies: [[Original backtest (Dec 2026)]], [[Strategy shootout (Dec 2026)]], [[Ideas inbox review (Dec 2026)]], [[Short-term trading test (Dec 2026)]], [[Beat the S&P 500 study (Dec 2026)]], [[Simulation lab (Dec 2026)]], [[Forecast lab (Dec 2026)]]
 - `Reviews/` decisions, newest last
 - `Ideas/` your inbox
 - `Database/` the trade database summary, the smarter-agents results and a sortable agents table (Agents.base)
 - `Agents/` one memory note per agent, written by the bot
-- `Predictions/` the prediction market, rewritten hourly by `bot/predict.py`
+- `Predictions/` the prediction market and [[Forecast now]], rewritten hourly by `bot/predict.py` and `bot/forecast_live.py`
+- `Forecasting/` concepts for short-term forecasting (hand-written)
 - `Concepts/`, `Events/`, `Lessons/` small linked notes
 - `Templates/` Idea and Review templates
 

@@ -27,6 +27,10 @@ What the research and the bot have taught so far. New lessons come from reviews 
 - [[Lesson - Slow trend rules survive more worlds]]
 - [[Lesson - Leverage breaks in bad economies]]
 - [[Lesson - Two coins and a risk budget beat any one signal]]
+- [[Lesson - Direction is a coin flip, size is predictable]]
+- [[Lesson - Crypto moves most when US markets open]]
+- [[Lesson - Real moves have fatter tails than a bell curve]]
+- [[Lesson - Short-term bounces are real but too small to trade]]
 
 See also: [[Concepts]] · [[Trade memory]]
 
