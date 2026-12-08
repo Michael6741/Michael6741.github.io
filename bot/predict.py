@@ -39,6 +39,7 @@ Q_STAKE = 160.0       # most a trader spends on one question in total
 EDGE = 0.03           # only bet when your chance differs from the price by at least this
 TILT = 0.35           # how strongly an agent's holdings lean its forecast (in standard deviations)
 BASE = "Market baseline"
+FORECASTER = "BTC/ETH Forecaster"   # bot/forecaster.py: volatility-based chances from the forecast lab
 SAFE = {"BIL", "SHY", "IEF", "TLT", "AGG", "GLD", "DBC"}   # not stocks: bonds, T-bills, gold, commodities
 JOBS = {"jobs", "jobs2", "brake", "alarms"}               # stock agents that watch unemployment
 
@@ -99,6 +100,10 @@ def load_series():
 TEMPLATES = {
     "btc_up":   dict(series="BTC", kind="date", days=7, scale="log", dir="above", who="crypto", round=500,
                      text="Will Bitcoin close above ${x:,.0f} on {d}?", topic="Bitcoin"),
+    "btc_day":  dict(series="BTC", kind="date", days=1, scale="log", dir="above", who="crypto", round=250,
+                     text="Will Bitcoin close above ${x:,.0f} on {d}? (1-day, Kalshi-style)", topic="Bitcoin"),
+    "eth_day":  dict(series="ETH", kind="date", days=1, scale="log", dir="above", who="crypto", round=10,
+                     text="Will Ether close above ${x:,.0f} on {d}? (1-day, Kalshi-style)", topic="Ether"),
     "btc_drop": dict(series="BTC", kind="date", days=14, scale="log", dir="below", who="crypto", round=500, move=-0.08,
                      text="Will Bitcoin close below ${x:,.0f} (about 8% down) on {d}?", topic="Bitcoin"),
     "eth_up":   dict(series="ETH", kind="date", days=7, scale="log", dir="above", who="crypto", round=25,
@@ -174,7 +179,8 @@ def forecast(q, series, tilt, today):
 # ---------------------------------------------------------------- traders
 def load_traders():
     """Every trader and how it leans on each kind of question (tilt -1..+1, or None = no opinion, sits out)."""
-    tr = {BASE: dict(name=BASE, family="Baseline", side="both", note="", lean={})}
+    tr = {BASE: dict(name=BASE, family="Baseline", side="both", note="", lean={}),
+          FORECASTER: dict(name=FORECASTER, family="Forecaster", side="crypto", note="BTC and ETH forecaster", lean={})}
     try:
         ag = json.loads((ROOT / "data/agents.json").read_text(encoding="utf-8"))["agents"]
         for name, a in ag.items():
@@ -204,6 +210,23 @@ def load_traders():
     except Exception as e:
         print("stock agents not available:", e)
     return tr
+
+
+def forecaster_p(q, hourly):
+    """The forecaster's chance of YES on a BTC/ETH question (None = sits out). A close dated D is the price at
+    the end of day D (00:00 UTC the next morning)."""
+    if q["series"] not in ("BTC", "ETH") or q["kind"] != "date" or not hourly.get(q["series"]):
+        return None
+    try:
+        import forecaster
+        when = datetime.fromisoformat(q["resolve_date"]).replace(tzinfo=timezone.utc) + timedelta(days=1)
+        p = forecaster.prob_above(q["series"], q["threshold"], when, hourly[q["series"]])
+    except Exception as e:
+        print("forecaster failed:", e)
+        return None
+    if p is None:
+        return None
+    return min(0.99, max(0.01, p if q["dir"] == "above" else 1 - p))
 
 
 def lean_for(trader, q):
@@ -342,6 +365,22 @@ def run(now=None, series=None, traders=None, state=None):
     st = state if state is not None else (json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else None)
     st = st or dict(version=1, started=today, next_id=0, questions=[], accounts={}, trades=[])
 
+    # hourly BTC/ETH prices (bot/forecast_live.py keeps them fresh). Everyone forecasts and new questions are
+    # priced from the latest hourly price, so the Forecaster's only edge is its volatility model, not fresher data.
+    # Questions still RESOLVE from the daily closes in `series` only.
+    hourly = {}
+    try:
+        sys.path.insert(0, str(ROOT / "bot"))
+        import forecaster
+        hourly = {c: forecaster.load_hourly(c) for c in ("BTC", "ETH")}
+    except Exception as e:
+        print("hourly prices not available:", e)
+    fseries = dict(series)
+    for c, h in hourly.items():
+        s = series.get(c) or []
+        if h and s and (now - h[-1][0]).total_seconds() < 6 * 3600 and h[-1][0].date().isoformat() > s[-1][0]:
+            fseries[c] = s + [(h[-1][0].date().isoformat(), h[-1][1])]
+
     # 1. resolve (or void, if the data never came)
     for q in [q for q in st["questions"] if q["status"] == "open"]:
         r = resolution(q, series)
@@ -356,25 +395,34 @@ def run(now=None, series=None, traders=None, state=None):
     have = {q["template"] for q in st["questions"] if q["status"] == "open"}
     for key in TEMPLATES:
         if key not in have:
-            q = open_question(st, key, series, today)
+            q = open_question(st, key, fseries, today)
             if q:
                 st["questions"].append(q)
 
     # 3. trade: each trader re-forecasts and bets once per new data point of the question's series
+    #    (the BTC/ETH Forecaster works from hourly prices, so it may re-bet once per new hourly bar)
     rng = random.Random(today)                      # fair, but repeatable, order of traders each day
     for q in [q for q in st["questions"] if q["status"] == "open"]:
         s = series.get(q["series"]) or []
         latest = s[-1][0] if s else None
-        if latest is None or latest == q.get("seen"):
+        h = hourly.get(q["series"]) or []
+        stamp = h[-1][0].strftime("%Y-%m-%d %H:%M") if h and q["kind"] == "date" else None
+        new_daily = latest is not None and latest != q.get("seen")
+        new_hour = stamp is not None and stamp != q.get("seen_fc") and q["resolve_date"] >= today
+        if not (new_daily or new_hour):
             continue
-        q["seen"] = latest
+        if new_daily:
+            q["seen"] = latest
+        if new_hour:
+            q["seen_fc"] = stamp
         names = sorted(traders)
         rng.shuffle(names)
         for who in names:
-            tilt = lean_for(traders[who], q)
-            if tilt is None:
-                continue
-            p = forecast(q, s, tilt, today)
+            if who == FORECASTER:
+                p = forecaster_p(q, hourly) if new_hour else None
+            else:
+                tilt = lean_for(traders[who], q) if new_daily else None
+                p = None if tilt is None else forecast(q, fseries.get(q["series"]) or s, tilt, today)
             if p is None:
                 continue
             acct = st["accounts"].setdefault(who, _acct())
@@ -393,7 +441,10 @@ def run(now=None, series=None, traders=None, state=None):
                                          round(c, 2), round(price(q), 4)])
             if not any(pos.values()):
                 q["positions"].pop(who)
-        q["history"].append([today, round(price(q), 4)])
+        if q["history"] and q["history"][-1][0] == today:
+            q["history"][-1] = [today, round(price(q), 4)]     # one point per day on the chart
+        else:
+            q["history"].append([today, round(price(q), 4)])
         q["history"] = q["history"][-60:]
 
     # 4. tidy: keep the last 150 resolved questions and 600 trades
@@ -484,6 +535,8 @@ def write_note(st):
           f"point (less once it has lost money) and P${Q_STAKE:.0f} per question, and only when its chance differs from the price by {EDGE * 100:.0f}+ points.",
           f"- An agent holding the asset leans its expected move up by {TILT} standard deviations; one in cash leans down. "
           "Stock agents lean by how much of their money is in stocks (and the opposite way on the VIX).",
+          "- The [[BTC and ETH forecaster]] doesn't lean on holdings: it prices BTC/ETH questions from hourly volatility "
+          "(see [[Forecast lab (Dec 2026)]]) and may re-bet once per new hourly price. Everyone forecasts from the latest hourly price.",
           "- Mikey's own bets live in his browser on the Predictions page, and never move these prices.",
           "", "See also: [[Home]] · [[Agent leaderboard]] · [[Feed]]", ""]
     NOTE.parent.mkdir(parents=True, exist_ok=True)

@@ -1,80 +1,104 @@
 {
  "fear_greed": {
-  "rows": 3225,
+  "rows": 3229,
   "first": "2018-02-01",
-  "last": "2026-12-04",
+  "last": "2026-12-08",
   "note": ""
  },
  "funding_deribit_BTC-PERPETUAL": {
-  "rows": 2776,
+  "rows": 2780,
   "first": "2019-04-30",
-  "last": "2026-12-04",
+  "last": "2026-12-08",
   "note": ""
  },
  "funding_deribit_ETH-PERPETUAL": {
-  "rows": 2776,
+  "rows": 2780,
   "first": "2019-04-30",
-  "last": "2026-12-04",
+  "last": "2026-12-08",
   "note": ""
  },
  "funding_kraken_BTC": {
-  "rows": 367,
+  "rows": 371,
   "first": "2025-12-03",
-  "last": "2026-12-04",
+  "last": "2026-12-08",
   "note": ""
  },
  "funding_kraken_ETH": {
-  "rows": 367,
+  "rows": 371,
   "first": "2025-12-03",
-  "last": "2026-12-04",
+  "last": "2026-12-08",
   "note": ""
  },
  "binance_BTC": {
-  "error": "HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=30)"
+  "error": "451 Client Error:  for url: https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1567296000000&limit=1000"
  },
  "binance_ETH": {
-  "error": "HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=30)"
+  "error": "451 Client Error:  for url: https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1567296000000&limit=1000"
  },
  "coinmetrics_CapMVRVCur": {
-  "rows": 5983,
+  "rows": 5987,
   "first": "2010-07-18",
-  "last": "2026-12-03",
+  "last": "2026-12-07",
   "note": ""
  },
  "coinmetrics_AdrActCnt": {
-  "rows": 6000,
+  "rows": 6004,
   "first": "2010-07-01",
-  "last": "2026-12-03",
+  "last": "2026-12-07",
   "note": ""
  },
  "coinmetrics_HashRate": {
-  "rows": 6000,
+  "rows": 6004,
   "first": "2010-07-01",
-  "last": "2026-12-03",
+  "last": "2026-12-07",
   "note": ""
  },
  "coinmetrics_FlowInExUSD": {
-  "rows": 5703,
+  "rows": 5707,
   "first": "2011-04-24",
-  "last": "2026-12-03",
+  "last": "2026-12-07",
   "note": ""
  },
  "coinmetrics_FlowOutExUSD": {
-  "rows": 5703,
+  "rows": 5707,
   "first": "2011-04-24",
-  "last": "2026-12-03",
+  "last": "2026-12-07",
   "note": ""
  },
  "coinmetrics_SplyExNtv": {
-  "rows": 5703,
+  "rows": 5707,
   "first": "2011-04-24",
-  "last": "2026-12-03",
+  "last": "2026-12-07",
   "note": ""
  },
- "coinbase_BTC": {
-  "error": "HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=30)"
+ "coinbase_4h_BTC-USD": {
+  "rows": 21826,
+  "first": "2016-12-22",
+  "last": "2026-12-08",
+  "note": ""
  },
- "coinbase_ETH": {
-  "error": "HTTPSConnectionPool(host='api.exchange.coinbase.com', port=443): Read timed out. (read timeout=30)"
+ "coinbase_4h_ETH-USD": {
+  "rows": 21826,
+  "first": "2016-12-22",
+  "last": "2026-12-08",
+  "note": ""
+ },
+ "deribit_dvol_BTC": {
+  "rows": 50044,
+  "first": "2021-03-24",
+  "last": "2026-12-08",
+  "note": ""
+ },
+ "deribit_dvol_ETH": {
+  "rows": 50044,
+  "first": "2021-03-24",
+  "last": "2026-12-08",
+  "note": ""
+ },
+ "kalshi_probe": {
+  "rows": 200,
+  "first": "2026-01-01",
+  "last": "2026-07-19",
+  "note": "200 open KXBTCD markets"
  }
 }

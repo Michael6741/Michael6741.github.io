@@ -3,7 +3,8 @@
   - Crypto Fear & Greed index history (alternative.me, daily since 2018)
   - Perpetual futures funding rates for BTC and ETH (Deribit, Kraken Futures, Binance if reachable)
   - BTC on-chain metrics (Coin Metrics community API)
-  - Hourly BTC and ETH prices from Coinbase since 2017, resampled to 4-hour bars
+  - Hourly BTC and ETH prices from Coinbase since 2017 (saved hourly and as 4-hour bars)
+  - Deribit DVOL implied volatility (hourly since 2021) and a read-only Kalshi reachability probe
 Prints which sources worked. Every source is optional.
 """
 import json, sys, time
@@ -125,16 +126,50 @@ def coinbase_hourly(product):
     df = pd.DataFrame(out, columns=["t", "low", "high", "open", "close", "volume"]).drop_duplicates("t")
     df.index = pd.to_datetime(df.t, unit="s")
     df = df.sort_index()
+    hourly = df[["open", "high", "low", "close", "volume"]]
+    hourly.round(6).to_csv(OUT / f"{product.split('-')[0]}_1h.csv", index_label="time")   # the forecaster's data
     bars = df.resample("4h").agg({"open": "first", "high": "max", "low": "min", "close": "last", "volume": "sum"}).dropna()
     bars.round(6).to_csv(OUT / f"{product.split('-')[0]}_4h.csv", index_label="time")
     ok(f"coinbase_4h_{product}", bars)
+
+
+def deribit_dvol(coin):
+    """Deribit's DVOL: the options market's expected volatility for the next 30 days (like the VIX for crypto),
+    hourly since 2021. The forecast lab compares it with volatility measured from past prices."""
+    out, end = [], int(time.time() * 1000)
+    start_all = int(pd.Timestamp("2021-03-01").timestamp() * 1000)
+    while end > start_all:
+        start = max(start_all, end - 900 * 3600 * 1000)
+        r = requests.get("https://www.deribit.com/api/v2/public/get_volatility_index_data", headers=UA, timeout=30,
+                         params={"currency": coin, "start_timestamp": start, "end_timestamp": end, "resolution": "3600"})
+        r.raise_for_status()
+        out += r.json().get("result", {}).get("data", [])
+        end = start - 1
+        time.sleep(0.15)
+    df = pd.DataFrame(out, columns=["t", "open", "high", "low", "close"]).drop_duplicates("t")
+    df.index = pd.to_datetime(df.t, unit="ms")
+    df = df.sort_index()[["close"]].rename(columns={"close": "dvol"})
+    df.to_csv(OUT / f"dvol_{coin}_1h.csv", index_label="time")
+    ok(f"deribit_dvol_{coin}", df)
+
+
+def kalshi_probe():
+    """Read-only check that Kalshi's public market data can be reached from here, and what it looks like."""
+    r = requests.get("https://api.elections.kalshi.com/trade-api/v2/markets", headers=UA, timeout=30,
+                     params={"series_ticker": "KXBTCD", "status": "open", "limit": 200})
+    r.raise_for_status()
+    ms = r.json().get("markets", [])
+    (OUT / "kalshi_probe.json").write_text(json.dumps({"count": len(ms), "sample": ms[:3]}, indent=1))
+    ok("kalshi_probe", pd.Series(range(len(ms)), index=pd.date_range("2026-01-01", periods=len(ms))), f"{len(ms)} open KXBTCD markets")
 
 
 for name, fn in [("fear_greed", fear_greed), ("deribit_BTC", lambda: deribit("BTC-PERPETUAL")),
                  ("deribit_ETH", lambda: deribit("ETH-PERPETUAL")), ("kraken_BTC", lambda: kraken("PF_XBTUSD", "BTC")),
                  ("kraken_ETH", lambda: kraken("PF_ETHUSD", "ETH")), ("binance_BTC", lambda: binance("BTCUSDT", "BTC")),
                  ("binance_ETH", lambda: binance("ETHUSDT", "ETH")), ("coinmetrics", coinmetrics),
-                 ("coinbase_BTC", lambda: coinbase_hourly("BTC-USD")), ("coinbase_ETH", lambda: coinbase_hourly("ETH-USD"))]:
+                 ("coinbase_BTC", lambda: coinbase_hourly("BTC-USD")), ("coinbase_ETH", lambda: coinbase_hourly("ETH-USD")),
+                 ("dvol_BTC", lambda: deribit_dvol("BTC")), ("dvol_ETH", lambda: deribit_dvol("ETH")),
+                 ("kalshi_probe", kalshi_probe)]:
     try:
         fn()
     except Exception as e:

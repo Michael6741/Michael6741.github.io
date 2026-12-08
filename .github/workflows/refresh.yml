@@ -124,6 +124,14 @@ jobs:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python bot/crawl.py
+      - name: BTC/ETH forecaster (fresh hourly prices, its own odds, read-only log of Kalshi's prices)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python bot/forecast_live.py
+      - name: Paper bets against Kalshi's real BTC/ETH prices (no account, no orders; settles from Kalshi's results)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python bot/kalshi_bets.py
       - name: Prediction market (agents bet play money on yes/no questions; settles them from the data above)
         continue-on-error: true
         run: python bot/predict.py
