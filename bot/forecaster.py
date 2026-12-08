@@ -3,8 +3,8 @@
 Built from the forecast lab (bot/forecast_lab.py, notes in vault/Research/Forecast lab (Dec 2026).md). In plain words:
 1. Measure how jumpy the price has been, mixing the last day, week and month of hourly moves
    (a "HAR blend"; the mix was fit on past data by the lab).
-2. Adjust for the hour of day: hourly moves are about 1.5x the average around the US stock market open
-   (13:00-17:00 UTC) and about 0.75x in the quiet Asian-night hours.
+2. Adjust for the hour of day, re-measured from the last 365 days: lately hourly moves are about 1.5x the
+   average around the US stock market open (13:00-16:00 UTC) and about 0.7x in the quiet hours.
 3. Turn that into a chance using the shape of real past moves (fat tails), not a textbook bell curve.
 4. It does NOT guess direction: the lab found no signal that reliably beats a coin flip at these horizons.
 
@@ -67,6 +67,23 @@ def _tail_prob(z_q, z):
     return min(0.997, max(0.003, 1 - cdf))
 
 
+def hour_pattern(hourly):
+    """How jumpy each hour of the day (UTC, by the hour the bar starts) was over the last 365 days, vs the
+    average hour, as variance ratios. Re-measured live because it drifts (the US-open bump grew after 2023)."""
+    last = hourly[-8761:]
+    sums, cnts = [0.0] * 24, [0] * 24
+    for (t0, a), (t1, b) in zip(last, last[1:]):
+        if a > 0 and b > 0 and (t1 - t0).total_seconds() == 3600:
+            h = (t1 - timedelta(hours=1)).hour          # the bar that ended at t1 started an hour earlier
+            sums[h] += math.log(b / a) ** 2
+            cnts[h] += 1
+    if min(cnts) < 200:
+        return None
+    v = [s_ / c for s_, c in zip(sums, cnts)]
+    m = sum(v) / 24
+    return [x / m for x in v]
+
+
 def prob_above(coin, strike, when, hourly=None, daily=None):
     """Chance that `coin` is above `strike` at datetime `when` (UTC). None if data is missing or stale."""
     hourly = hourly if hourly is not None else load_hourly(coin)
@@ -104,7 +121,7 @@ def prob_above(coin, strike, when, hourly=None, daily=None):
     w = p["har_weights"]
     var_bar = w[0] * rv_d + w[1] * rv_w + w[2] * rv_m
     # hour-of-day pattern: the next `hours` hours, relative to an average hour (from the 1-hour study)
-    pat = P.get("1h_1h", {}).get("hour_pattern")
+    pat = hour_pattern(hourly)
     n = max(1, round(hours))
     fac = 1.0
     if pat and n <= 24:

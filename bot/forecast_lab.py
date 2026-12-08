@@ -273,14 +273,31 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
     df = df.iloc[::origin_every]
     cut = test_start - pd.Timedelta(hours=horizon_bars * bar_h)
     tr, te = df[df.index < cut], df[df.index >= test_start]
-    # hour-of-day volatility pattern (only matters for the 1-hour horizon), learned on training data
-    hfac = hour_pattern = None
+    # hour-of-day volatility pattern (only matters for short horizons). It drifts over the years (the US-open
+    # bump grew after 2023), so it is re-measured at the start of each month from the trailing 365 days.
+    hfac = hour_pattern = hf_row = None
     if bar_h == 1 and horizon_bars <= 4:
-        a_tr = (lr[lr.index < cut] ** 2).groupby(lr[lr.index < cut].index.hour).mean()
-        # variance over the next h hours relative to an average h hours
-        hv = np.array([[a_tr[(h + j + 1) % 24] for j in range(horizon_bars)] for h in range(24)]).sum(1)
-        hfac = pd.Series(hv / (a_tr.mean() * horizon_bars), index=range(24))
-        hour_pattern = (a_tr / a_tr.mean()).reindex(range(24)).tolist()   # variance of the hour starting at h, vs average
+        sq = lr ** 2
+        parts = []
+        for m_start, rows in df.groupby(pd.Grouper(freq="MS")):
+            if rows.empty:
+                continue
+            w = sq[(sq.index < m_start) & (sq.index >= m_start - pd.Timedelta(days=365))]
+            if len(w) < 24 * 200:
+                continue
+            a = w.groupby(w.index.hour).mean().reindex(range(24))
+            # variance over the next h hours relative to an average h hours, for a forecast made after hour-bar h
+            hv = np.array([[a[(h + j + 1) % 24] for j in range(horizon_bars)] for h in range(24)]).sum(1)
+            f = pd.Series(hv / (a.mean() * horizon_bars), index=range(24))
+            parts.append(pd.Series(f.reindex(rows["hour"].values).values, index=rows.index))
+        hf_row = pd.concat(parts).reindex(df.index)
+        df = df[hf_row.notna()]
+        hf_row = hf_row[hf_row.notna()]
+        tr, te = df[df.index < cut], df[df.index >= test_start]
+        last = sq[sq.index >= sq.index[-1] - pd.Timedelta(days=365)]
+        a = last.groupby(last.index.hour).mean()
+        hour_pattern = (a / a.mean()).reindex(range(24)).tolist()      # latest year, for the notes
+        hfac = pd.Series([hour_pattern[(h + 1) % 24] for h in range(24)])
     # pick the best EWMA speed and a HAR blend on training data (by how well they size the next move)
     target_var = tr["fwd"] ** 2 / horizon_bars
     scores = {k: float(np.mean(np.log(tr[k]) + target_var / tr[k])) for k in cand}   # Gaussian QLIKE loss
@@ -298,8 +315,8 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
         else:
             v = frame[kind]
         s = np.sqrt(v.values * horizon_bars)
-        if hfac is not None and kind not in ("base", "har_nohour"):
-            s = s * np.sqrt(hfac.reindex(frame["hour"].values).values)
+        if hf_row is not None and kind not in ("base", "har_nohour"):
+            s = s * np.sqrt(hf_row.reindex(frame.index).values)
         return s
 
     # one fixed ladder of strikes per horizon, spaced in "typical moves" (training std of the h-bar return)
@@ -328,7 +345,7 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
         P = 1 - np.searchsorted(z_tr, gaps[None, :] / s[:, None], side="right") / len(z_tr)
         score("Real-tail curve, 60 daily moves" if kind == "base" else nm.replace("Bell curve", "Real-tail curve"), np.clip(P, 0.002, 0.998),
               "training moves rescaled by today's volatility (fat tails, skew, scale fixed automatically)")
-    if hfac is not None:   # how much of the gain is the hour-of-day pattern?
+    if hf_row is not None:   # how much of the gain is the hour-of-day pattern?
         s = sig_of(te, "har_nohour")
         z_tr = np.sort((tr["fwd"] / sig_of(tr, "har_nohour")).values)
         P = 1 - np.searchsorted(z_tr, gaps[None, :] / s[:, None], side="right") / len(z_tr)
@@ -342,7 +359,7 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
         tv = (trd["fwd"] ** 2 / horizon_bars).values
         wd, *_ = np.linalg.lstsq(A, tv, rcond=None)
         wd = np.clip(wd, 0, None)
-        hf = (lambda f: np.sqrt(hfac.reindex(f["hour"].values).values)) if hfac is not None else (lambda f: 1.0)
+        hf = (lambda f: np.sqrt(hf_row.reindex(f.index).values)) if hf_row is not None else (lambda f: 1.0)
         sd_tr = np.sqrt(np.column_stack([trd["rv_d"], trd["rv_w"], trd["rv_m"], trd["dv"]]) @ wd * horizon_bars) * hf(trd)
         z = np.sort((trd["fwd"] / sd_tr).values)
         sd_te = np.sqrt(np.column_stack([ted["rv_d"], ted["rv_w"], ted["rv_m"], ted["dv"]]) @ wd * horizon_bars) * hf(ted)
@@ -425,8 +442,10 @@ def main():
     for coin in COINS:
         extra = daily_extra(coin)
         h1 = load_bars(coin, "1h")
-        # hourly data may be short (Yahoo keeps 2 years); test on the last 12 months, train on the rest
-        h_test = max(h1.index[0] + pd.Timedelta(days=330), h1.index[-1] - pd.Timedelta(days=365)).normalize()
+        # hourly data may be short (Yahoo keeps 2 years): then test on the last 12 months, train on the rest
+        # (with Coinbase history since 2017, use the same split as the 4-hour bars: train 2017-2022, test 2023 on)
+        h_test = TEST_START if h1.index[0] < TEST_START - pd.Timedelta(days=3 * 365) else \
+            max(h1.index[0] + pd.Timedelta(days=330), h1.index[-1] - pd.Timedelta(days=365)).normalize()
         out["notes"][f"{coin}_hourly"] = [str(h1.index[0])[:10], str(h1.index[-1])[:10], str(h_test)[:10]]
         out["direction"].append(direction_study(coin, "1h", 1, "1 hour", h_test, extra))
         out["direction"].append(direction_study(coin, "4h", 1, "4 hours", TEST_START, extra))
