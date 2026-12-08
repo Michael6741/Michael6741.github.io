@@ -8,8 +8,8 @@ Built from the forecast lab (bot/forecast_lab.py, notes in vault/Research/Foreca
 3. Turn that into a chance using the shape of real past moves (fat tails), not a textbook bell curve.
 4. It does NOT guess direction: the lab found no signal that reliably beats a coin flip at these horizons.
 
-For questions more than 2 days away the lab found nothing better than a plain bell curve sized by the
-last 60 daily moves, so the forecaster uses that (it then agrees with the market's opening line).
+For questions more than 2 days away the lab found nothing better than the last 60 daily moves, so the
+forecaster uses those, with the real-tail shape of past weekly moves instead of a bell curve.
 
 Settings are frozen in results/forecast_params.json (written by the lab, on training years only).
 """
@@ -90,6 +90,9 @@ def prob_above(coin, strike, when, hourly=None, daily=None):
             return None
         m = sum(ch) / len(ch)
         sd = math.sqrt(sum((c - m) ** 2 for c in ch) / (len(ch) - 1)) * math.sqrt(hours / 24)
+        z_base = P.get("168h_4h", {}).get("z_base")
+        if z_base:                                    # real-tail shape of past weekly moves
+            return _tail_prob(z_base, gap / sd)
         return min(0.995, max(0.005, 1 - _phi(gap / sd)))
     key = "1h_1h" if hours <= 6 else "24h_1h"
     p = P.get(key)

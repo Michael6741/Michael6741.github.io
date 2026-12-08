@@ -259,9 +259,17 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
     x_last = lr / sd_bar
     x_h = np.log(close / close.shift(horizon_bars)) / (sd_bar * np.sqrt(horizon_bars))
     hour = close.index.hour
+    # options-implied volatility (Deribit DVOL, % a year), as known when each bar closes -> variance per bar
+    dv = pd.Series(np.nan, index=close.index)
+    p_dv = EXTRA / f"dvol_{coin}_1h.csv"
+    if p_dv.exists():
+        d = pd.read_csv(p_dv, parse_dates=["time"], index_col="time")["dvol"].sort_index()
+        d.index = d.index + pd.Timedelta(hours=1)                      # an hourly DVOL candle is known at its end
+        known = d.reindex(close.index + pd.Timedelta(hours=bar_h), method="ffill", tolerance=pd.Timedelta(hours=3))
+        dv = pd.Series(((known.values / 100) ** 2) / (365 * per_day), index=close.index)
     df = pd.DataFrame({"fwd": fwd, "base": sig_base, "rv_d": rv_d, "rv_w": rv_w, "rv_m": rv_m, "hour": hour,
-                       "x_last": x_last, "x_h": x_h,
-                       **{k: v for k, v in cand.items()}}, index=close.index).dropna()
+                       "x_last": x_last, "x_h": x_h, "dv": dv,
+                       **{k: v for k, v in cand.items()}}, index=close.index).dropna(subset=["fwd", "base", "rv_d", "rv_w", "rv_m", "x_last", "x_h"] + list(cand))
     df = df.iloc[::origin_every]
     cut = test_start - pd.Timedelta(hours=horizon_bars * bar_h)
     tr, te = df[df.index < cut], df[df.index >= test_start]
@@ -318,7 +326,7 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
         z_tr = np.sort((tr["fwd"] / sig_of(tr, kind)).values)
         tails[kind] = z_tr
         P = 1 - np.searchsorted(z_tr, gaps[None, :] / s[:, None], side="right") / len(z_tr)
-        score(nm.replace("Bell curve", "Real-tail curve"), np.clip(P, 0.002, 0.998),
+        score("Real-tail curve, 60 daily moves" if kind == "base" else nm.replace("Bell curve", "Real-tail curve"), np.clip(P, 0.002, 0.998),
               "training moves rescaled by today's volatility (fat tails, skew, scale fixed automatically)")
     if hfac is not None:   # how much of the gain is the hour-of-day pattern?
         s = sig_of(te, "har_nohour")
@@ -326,6 +334,35 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
         P = 1 - np.searchsorted(z_tr, gaps[None, :] / s[:, None], side="right") / len(z_tr)
         score("Real-tail curve, HAR blend, ignoring hour of day", np.clip(P, 0.002, 0.998),
               "same as the HAR real-tail curve but without the hour-of-day volatility pattern")
+    # implied volatility: same test window, only where DVOL exists; HAR + DVOL blend fit on training rows with DVOL
+    dv_res = None
+    trd, ted = tr.dropna(subset=["dv"]), te.dropna(subset=["dv"])
+    if len(trd) > 2000 and len(ted) > 0.9 * len(te):
+        A = np.column_stack([trd["rv_d"], trd["rv_w"], trd["rv_m"], trd["dv"]])
+        tv = (trd["fwd"] ** 2 / horizon_bars).values
+        wd, *_ = np.linalg.lstsq(A, tv, rcond=None)
+        wd = np.clip(wd, 0, None)
+        hf = (lambda f: np.sqrt(hfac.reindex(f["hour"].values).values)) if hfac is not None else (lambda f: 1.0)
+        sd_tr = np.sqrt(np.column_stack([trd["rv_d"], trd["rv_w"], trd["rv_m"], trd["dv"]]) @ wd * horizon_bars) * hf(trd)
+        z = np.sort((trd["fwd"] / sd_tr).values)
+        sd_te = np.sqrt(np.column_stack([ted["rv_d"], ted["rv_w"], ted["rv_m"], ted["dv"]]) @ wd * horizon_bars) * hf(ted)
+        keep = te.index.isin(ted.index)
+        Pd = 1 - np.searchsorted(z, gaps[None, :] / sd_te[:, None], side="right") / len(z)
+        # score on the rows that have DVOL, against the yardstick and price-only HAR on the same rows
+        yk = y_te[keep]
+        def bs(P):
+            return brier(P.ravel(), yk.ravel())
+        sp = sig_of(ted, "har")
+        z_h = tails["har"]
+        Ph = 1 - np.searchsorted(z_h, gaps[None, :] / sp[:, None], side="right") / len(z_h)
+        Pb = phi(-(gaps[None, :]) / ted["base"].values[:, None])
+        z_d = np.sort((trd["fwd"] / np.sqrt(trd["dv"] * horizon_bars)).values)
+        Po = 1 - np.searchsorted(z_d, gaps[None, :] / np.sqrt(ted["dv"].values * horizon_bars)[:, None], side="right") / len(z_d)
+        dv_res = dict(rows=int(keep.sum()), train_from=str(trd.index[0])[:10], weights=[round(float(x), 3) for x in wd],
+                      yardstick=round(bs(Pb), 5), price_only_har=round(bs(np.clip(Ph, .002, .998)), 5),
+                      dvol_only=round(bs(np.clip(Po, .002, .998)), 5), har_plus_dvol=round(bs(np.clip(Pd, .002, .998)), 5),
+                      ci_gain_vs_har=(lambda c: None if c is None else [round(-c[1], 6), round(-c[0], 6)])(
+                          block_ci(((np.clip(Pd, .002, .998) - yk) ** 2 - (np.clip(Ph, .002, .998) - yk) ** 2).mean(1), ted.index)))
     # drift tilt: does the last move (bar, and same length as the horizon) shift the centre? fit on training only
     s_tr, s_te = sig_of(tr, "har"), sig_of(te, "har")
     Xtr = np.column_stack([np.ones(len(tr)), tr["x_last"], tr["x_h"]])
@@ -367,7 +404,7 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
     return dict(coin=coin, horizon=label, bars=freq, hours=hours, n_test_origins=int(len(te)),
                 test=[str(te.index[0])[:10], str(te.index[-1])[:10]], strike_unit_pct=round(unit * 100, 3),
                 strikes_pct=[round(float(np.expm1(g)) * 100, 2) for g in gaps],
-                best_ewma=best_ewma, har_weights=[round(float(x), 3) for x in har_w], drift_beta=drift_beta,
+                implied_vol=dv_res, best_ewma=best_ewma, har_weights=[round(float(x), 3) for x in har_w], drift_beta=drift_beta,
                 hour_factor=None if hfac is None else [round(float(x), 3) for x in hfac.values],
                 models=models, best=best,
                 vs_naive_market=dict(trades=n_tr, avg_profit_per_contract=round(float(pnl.sum() / max(n_tr, 1)), 4),
@@ -377,6 +414,7 @@ def ladder_study(coin, freq, horizon_bars, label, test_start, origin_every=1):
                 _params=dict(har_weights=har_w.tolist(), hour_factor=None if hfac is None else hfac.tolist(),
                              drift_beta=beta[1:].tolist(), best=best, hour_pattern=hour_pattern,
                              z_tail=np.percentile(tails["har"], np.linspace(0.5, 99.5, 199)).tolist(),
+                             z_base=np.percentile(tails["base"], np.linspace(0.5, 99.5, 199)).tolist(),
                              z_resid=np.percentile(resid, np.linspace(0.5, 99.5, 199)).tolist()))
 
 
