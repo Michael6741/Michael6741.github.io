@@ -73,9 +73,21 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-11-23 · Peng Liu, Yanyan Zheng · about [[Sharpe ratio]]
 > Although technical analysis remains widely used in practice, the need for manually constructed indicators is increasingly questioned as deep learning models can extract features directly from OHLC price data. This paper examines the standalone economic value of trading volume and manually constructed technical-indicator groups and whether adding these groups to OHLC candlestick charts provides inc...
 
+### [Cleaning correlation matrices with external information: a review and the Maximum Variance estimator](https://arxiv.org/abs/2611.30843v5)
+2026-11-23 · Sébastien Valeyre · about [[Factor investing]] · [[Risk parity]] · [[Sharpe ratio]]
+> Rotationally invariant estimators clean the eigenvalues of an empirical correlation matrix but keep its noisy eigenvectors. The Maximum Variance (MaxVar) estimator corrects the eigenvectors with external information: the leading eigenvectors are restricted to linear combinations of the maximum variance portfolios of predefined groups of assets, and the rest of the spectrum is replaced by a single ...
+
+### [Can AI Reduce Risk in Anticipatory Medium-Term Quantitative Trading?](https://arxiv.org/abs/2612.08107v1)
+2026-11-23 · Yue Deng · about [[Drawdown]]
+> Anticipatory trading aims to buy or sell stocks near potential price turning points to maximize returns or minimize losses in the future, while medium-term holding periods help reduce exposure to unexpected market shocks through timely profit-taking and stop-loss, with lower execution costs than high-frequency trading. However, anticipatory trading is usually riskier because stock prices may conti...
+
 ### [Trust and Lottery-Related Anomalies](https://arxiv.org/abs/2611.27020v1)
 2026-11-20 · Reza Bradrania, Ya Gao
 > We examine whether social trust shapes the pricing of lottery-like stocks by influencing investors' beliefs regarding optimistic information associated with extreme future payoffs. We argue that higher social trust reduces investors' skepticism toward optimistic information associated with extreme future payoffs, increasing demand for lottery-type stocks and leading to overpricing and lower subseq...
+
+### [Novel Physics-Inspired Trading Signals from OHLCV Data: Acceleration, Relative Rebound, Critical Slowing, Consensus, and Volume Propulsion](https://arxiv.org/abs/2612.08094v1)
+2026-11-20 · Wei Hao Khoong · about [[Drawdown]] · [[Sharpe ratio]]
+> This paper defines six causal, long-only trading rules from OHLCV bars, adapting ideas from mechanics, stochastic dynamics, critical transitions, statistical physics, and volume-mediated price models. The rules are Candle Acceleration; an acceleration-gap adaptation of the coefficient-of-restitution (COR) dip indicator; Oscillator Well; Critical Slowing; Spin Consensus; and Volume Propulsion. Each...
 
 ### [Neckpinches in a Positively Curved Market: Ricci Flow with Surgery on the Nikkei-225](https://arxiv.org/abs/2611.25860v1)
 2026-11-19 · Siddharta Laloux, Bhargavi Srinivasan
@@ -156,18 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Aggregate Calibration Can Mask Stress-State Undercoverage: Bounded-Memory Forecast Intervals under Recurrent Financial Stress](https://arxiv.org/abs/2611.04223v1)
 2026-11-03 · Ruihang Han, Li-Hsiang Lin · about [[Volatility]]
 > Sequential forecast intervals are often evaluated by aggregate coverage even when calibration memory is bounded. This can be misleading when economically important states recur after long absences: a recent-only buffer may satisfy its overall coverage target while no longer containing errors from earlier episodes of the returning state. We study this problem in next-day financial range forecasting...
-
-### [PanelGP: A Probabilistic Factor Model for Asset-Return Panels](https://arxiv.org/abs/2611.04040v1)
-2026-11-02 · Andrea Ruglioni, Damir Filipovic · about [[Volatility]] · [[Factor investing]] · [[Sharpe ratio]] · [[Trading costs]]
-> We develop PanelGP, a conditional factor model for large panels of stock returns in which firm characteristics determine the factor loadings and economic conditions determine the expected factors. Both relations are estimated nonparametrically with Gaussian-process priors. The kernel choice nests instrumented principal component analysis (IPCA) as well as smooth nonlinear maps. Asset-specific load...
-
-### [Thinking Fast, Trading Late: System One Decision Models vs the Market](https://arxiv.org/abs/2611.03985v1)
-2026-11-02 · Amir Dehkordi, Alireza Kargarzadeh, Nariman Khaledian, Navid Parvini · about [[Sharpe ratio]] · [[Backtesting]]
-> Large language models (LLMs) read company news at scale, and backtests suggest that their readings predict stock returns. We ask how much of that predictability survives a test that rules out look-ahead, memorization and selection. We propose OLIVIA, a protocol for such tests: point-in-time inputs with company identities masked, selection on validation data only, an analysis plan frozen by cryptog...
-
-### [Penalize the Common Trade: A Collision-Aware Layer for Learned Portfolios](https://arxiv.org/abs/2611.03453v1)
-2026-11-02 · Eric Benhamou, Jean-Jacques Ohana, Beatrice Guez, Ethan Setrouk · about [[Momentum]] · [[Volatility]] · [[Drawdown]] · [[Sharpe ratio]]
-> Different learning systems can make nearly the same trade when they share data, objectives, or representations. The market then sees decision concentration even if the models look diverse. We call exposure to this shared direction a signal collision. A linear-impact game shows the basic externality: each allocator chooses too much common exposure because it does not bear the full price effect impo...
 
 ## Crypto
 ### [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319v1)

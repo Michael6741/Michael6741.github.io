@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-08 01:34 UTC
+updated: 2026-12-08 02:34 UTC
 tags: [feed]
 ---
 # Feed
@@ -9,16 +9,16 @@ What the research crawler found. It runs every hour with the bots, on the Window
 
 ## Economy now ([[Economy now|details]])
 - Fed funds rate: 3.89%
-- 2-year Treasury yield: 4.86%
-- 10-year Treasury yield: 5.08%
+- 2-year Treasury yield: 4.79%
+- 10-year Treasury yield: 5.01%
 - 10-year minus 2-year: 0.22pts
-- VIX: 18.46
+- VIX: 21.67
 - Unemployment rate: 4.00%
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.75 trillion (-0.5% in 24 hours)
-- [[BTC]] dominance: 54.4% · [[ETH]] dominance: 10.1%
+- Total crypto market cap: $1.73 trillion (-2.7% in 24 hours)
+- [[BTC]] dominance: 54.2% · [[ETH]] dominance: 10.1%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-07 · SEC: [SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme](https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme)
@@ -99,23 +99,23 @@ None yet.
 Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 
 ## Research
-- [[Research papers]]: 49 stock and 60 crypto trading papers from arXiv
+- [[Research papers]]: 52 stock and 60 crypto trading papers from arXiv
 
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-08 01:34 | 10 |
-| CNBC Economy | ok | 2026-12-08 01:34 | 30 |
-| CNBC Markets | ok | 2026-12-08 01:34 | 30 |
+| Bitcoin Magazine | ok | 2026-12-08 02:34 | 10 |
+| CNBC Economy | ok | 2026-12-08 02:34 | 30 |
+| CNBC Markets | ok | 2026-12-08 02:34 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
-| CoinGecko | ok | 2026-12-07 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-08 01:34 | 30 |
-| Decrypt | ok | 2026-12-08 01:34 | 36 |
-| FRED economy numbers | failed | 2026-12-07 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-08 01:34 | 15 |
-| Federal Reserve | ok | 2026-12-08 01:34 | 20 |
-| SEC | ok | 2026-12-08 01:34 | 25 |
+| CoinGecko | ok | 2026-12-08 02:34 | 1 |
+| Cointelegraph | ok | 2026-12-08 02:34 | 30 |
+| Decrypt | ok | 2026-12-08 02:34 | 36 |
+| FRED economy numbers | ok | 2026-12-08 02:34 | 7 |
+| Fed speeches | ok | 2026-12-08 02:34 | 15 |
+| Federal Reserve | ok | 2026-12-08 02:34 | 20 |
+| SEC | ok | 2026-12-08 02:34 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-07 14:33 | 0 |
+| arXiv papers | ok | 2026-12-08 02:34 | 3 |
 
 Back to [[Home]]
