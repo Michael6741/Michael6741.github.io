@@ -289,7 +289,7 @@ function kalshi() {
   const best = bs.filter(([, o]) => o.settled).sort((a, b) => b[1].profit - a[1].profit)[0];
   $('kfigs').innerHTML = [
     [tot.bets, 'paper bets placed'], [tot.settled, 'settled by Kalshi'],
-    [`<span class="${tot.profit >= 0 ? 'ok' : 'bad'}">${usd(tot.profit)}</span>`, `profit after fees on ${usd(tot.staked)} staked`],
+    [`<span class="${tot.profit >= 0 ? 'ok' : 'bad'}">${usd(tot.profit)}</span>`, `profit after fees on ${usd(tot.staked)} of settled bets`],
     [best ? esc(best[0]) : '–', 'best bettor so far'],
   ].map(([b, t]) => `<div class="fg"><b>${b}</b><span>${t}</span></div>`).join('');
   $('kbar').innerHTML = (st.error ? `<span class="bad">Kalshi couldn't be reached on the last run (${esc(st.error.slice(0, 90))}).</span> ` : `Last run ${esc((K.updated_utc || '').slice(0, 16).replace('T', ' '))} UTC on ${esc(st.runner)}: looked at ${st.markets_seen} markets, placed ${st.placed}, settled ${st.settled}. `)
@@ -306,8 +306,11 @@ function kalshi() {
   const list = K[kview] || [];
   $('kbets').innerHTML = list.map(b => `<tr><td>${esc(b.placed_utc)}</td><td>${esc(b.bettor)}</td><td>${esc(strikeText(b))}<div class="meta">${esc(b.ticker)}</div></td><td class="${b.side === 'yes' ? 'ok' : 'bad'}">${b.side.toUpperCase()} at ${Math.round(b.price * 100)}¢ × ${b.contracts}</td><td class="n">${pct(+b.our_p)}</td><td class="n">${pct(+b.kalshi_mid)}</td><td class="n">${usd(+b.cost)}</td><td class="n">${b.result ? `${b.result.toUpperCase()} <span class="${+b.profit >= 0 ? 'ok' : 'bad'}">${usd(+b.profit)}</span>` : esc(b.close_utc)}</td></tr>`).join('') || `<tr><td colspan="8" class="meta">${kview === 'open' ? 'No open bets right now.' : 'Nothing settled yet.'}</td></tr>`;
 }
+// opened as predict.html#kalshi (the desktop app's Kalshi tab): jump there once the page above has filled in
+function toKalshi() { if (location.hash === '#kalshi') setTimeout(() => $('kalshi').scrollIntoView(), 400); }
+window.addEventListener('hashchange', toKalshi);
 $('kchips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { kview = b.dataset.k; kalshi(); } });
-fetch('data/kalshi/bets.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { K = d; kalshi(); })
+fetch('data/kalshi/bets.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { K = d; kalshi(); toKalshi(); })
   .catch(e => { $('kfigs').innerHTML = `<div class="fg"><span>No Kalshi bets yet (${esc(e)}). They appear after the next hourly bot run that can reach Kalshi.</span></div>`; });
 </script>
 </body>
