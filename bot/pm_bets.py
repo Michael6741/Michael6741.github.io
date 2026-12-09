@@ -236,18 +236,123 @@ def settle(now, bets, status):
     return n
 
 
+# ------------------------------------------------------------------ Polymarket check (real asks)
+GAMMA = "https://gamma-api.polymarket.com"
+CLOB = "https://clob.polymarket.com"
+POLY_RULE = dict(name="poly-sports-longshot-2-3h", venue="poly", cat="sports", mode="taker", side="any", lo=0.05,
+                 hi=0.30, hmin=2, hmax=3, strict=False,
+                 label="Polymarket sports: buy the side whose real ask is 5-30¢, 2-3h before the game "
+                       "(checks the study's best Polymarket result at real prices)")
+POLY_FEE_SPORTS = 0.05
+
+
+def _pget(url, **params):
+    import requests
+    r = requests.get(url, params=params, timeout=30, headers=K.UA)
+    r.raise_for_status()
+    return r.json()
+
+
+def _jl(x):
+    if isinstance(x, list):
+        return x
+    try:
+        return json.loads(x or "[]")
+    except (TypeError, ValueError):
+        return []
+
+
+def poly_place(now, bets, status):
+    """The study's Polymarket history is one price per hour, not a tradable ask, so its sports-longshot result
+    can't be trusted yet. This bettor writes down the REAL best ask from Polymarket's order book instead."""
+    have = {(b["rule"], b["ticker"]) for b in bets}
+    lo, hi = now + timedelta(hours=POLY_RULE["hmin"] - SLACK), now + timedelta(hours=POLY_RULE["hmax"] + SLACK)
+    evs = _pget(f"{GAMMA}/events", tag_slug="sports", active="true", closed="false", limit=200,
+                end_date_min=lo.strftime("%Y-%m-%dT%H:%M:%SZ"), end_date_max=hi.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    added = 0
+    for ev in evs if isinstance(evs, list) else []:
+        for m in ev.get("markets") or []:
+            end = K.ts(m.get("endDate") or ev.get("endDate"))
+            outs, toks = _jl(m.get("outcomes")), _jl(m.get("clobTokenIds"))
+            if not end or len(outs) != 2 or len(toks) != 2 or m.get("closed"):
+                continue
+            h = (end - now).total_seconds() / 3600
+            if not (POLY_RULE["hmin"] - SLACK <= h <= POLY_RULE["hmax"] + SLACK):
+                continue
+            mid_key = f"poly:{m.get('id')}"
+            if (POLY_RULE["name"], mid_key) in have:
+                continue
+            status["markets_seen"] += 1
+            for k, tok in enumerate(toks):
+                try:
+                    book = _pget(f"{CLOB}/book", token_id=tok)
+                except Exception:       # noqa: BLE001
+                    continue
+                asks = [(float(a["price"]), float(a["size"])) for a in book.get("asks") or []]
+                bids = [float(b["price"]) for b in book.get("bids") or []]
+                if not asks or not bids:
+                    continue
+                ask, size = min(asks)
+                bid = max(bids)
+                if not (POLY_RULE["lo"] <= ask < POLY_RULE["hi"]) or ask - bid > MAX_SPREAD:
+                    continue
+                n = int(STAKE // ask)
+                if n < 1 or size < n:
+                    continue
+                f = round(POLY_FEE_SPORTS * n * ask * (1 - ask), 4)
+                bets.append(dict(placed_utc=fmt(now), rule=POLY_RULE["name"], mode="taker", series=ev.get("slug", "")[:40],
+                                 category="sports", ticker=mid_key, title=f"{(m.get('question') or '')[:80]} — {outs[k]}",
+                                 side=f"o{k}", price=ask, contracts=n, fee=f, cost=round(n * ask + f, 2),
+                                 mid=round((ask + bid) / 2, 4), hours_left=round(h, 1), end_utc=fmt(end), status="filled",
+                                 result="", payout="", profit="", settled_utc=""))
+                have.add((POLY_RULE["name"], mid_key))
+                added += 1
+                break           # one side per market
+    return added
+
+
+def poly_settle(now, bets, status):
+    n = 0
+    for b in bets:
+        if b["rule"] != POLY_RULE["name"] or b["result"] or b["status"] != "filled":
+            continue
+        if parse(b["end_utc"]) > now - timedelta(hours=3):
+            continue
+        try:
+            m = _pget(f"{GAMMA}/markets/{b['ticker'].split(':', 1)[1]}")
+        except Exception as e:      # noqa: BLE001
+            status["error"] = f"poly settle: {e}"
+            continue
+        prices = _jl(m.get("outcomePrices"))
+        if not m.get("closed") or len(prices) != 2:
+            continue
+        k = int(b["side"][1])
+        try:
+            won = float(prices[k]) > 0.98
+            lost = float(prices[k]) < 0.02
+        except ValueError:
+            continue
+        if not (won or lost):
+            res, payout = "void", float(b["cost"])
+        else:
+            res, payout = ("win" if won else "loss"), (float(b["contracts"]) if won else 0.0)
+        b.update(result=res, payout=round(payout, 2), profit=round(payout - float(b["cost"]), 2), settled_utc=fmt(now))
+        n += 1
+    return n
+
+
 def score(bets, rules):
     out = {}
     for r in rules:
         rs = [b for b in bets if b["rule"] == r["name"]]
-        done = [b for b in rs if b["result"] in ("yes", "no")]
+        done = [b for b in rs if b["result"] in ("yes", "no", "win", "loss")]
         staked = sum(float(b["cost"]) for b in done)
         profit = sum(float(b["profit"]) for b in done)
         out[r["name"]] = dict(label=r.get("label", r["name"]), mode=r["mode"], strict=r.get("strict", False),
                               study_test_ret=r.get("test_ret"), bets=len([b for b in rs if b["status"] != "cancelled"]),
                               pending=len([b for b in rs if b["status"] == "pending"]),
                               cancelled=len([b for b in rs if b["status"] == "cancelled"]),
-                              settled=len(done), won=sum(b["result"] == b["side"] for b in done),
+                              settled=len(done), won=sum(b["result"] in (b["side"], "win") for b in done),
                               staked=round(staked, 2), profit=round(profit, 2),
                               roi=round(profit / staked, 4) if staked else None)
     return out
@@ -294,11 +399,17 @@ def run(now=None):
             status["placed"] = place(now, bets, rules, series_by_cat, series_meta(), status)
         except Exception as e:      # noqa: BLE001
             status["error"] = str(e)[:200]
+    try:        # Polymarket check at real asks (always on; paper only)
+        status["settled"] += poly_settle(now, bets, status)
+        status["placed"] += poly_place(now, bets, status)
+    except Exception as e:      # noqa: BLE001
+        status["error"] = (status["error"] or "") + f" poly: {str(e)[:120]}"
+    rules = rules + [POLY_RULE]
     if bets or BETS.exists():
         write_bets(bets)
     recent = sorted(bets, key=lambda b: b["placed_utc"], reverse=True)[:150]
     state = dict(updated_utc=now.strftime("%Y-%m-%dT%H:%M:%S+00:00"), status=status, rules=score(bets, rules),
-                 recent=recent)
+                 recent=recent, bar=dict(settled=300, days=30))
     PD.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(state, indent=1), encoding="utf-8")
     write_note(state)
