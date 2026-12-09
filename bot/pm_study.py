@@ -7,7 +7,7 @@ and results/pm_study.md. Paper research only: nothing here trades.
 How a rule is tested (honest version):
 - Every market is a bet of $10 at one moment: h hours before it is decided, using only prices known then.
 - Kalshi "taker" bets pay the real ask (YES) or 1 - bid (NO) plus Kalshi's fee for that series.
-  Kalshi "maker" bets rest at the bid; they count only if a trade at or through our price happened in the
+  Kalshi "maker" bets rest at the bid; they count only if a trade went strictly through our price in the
   next hour (so we also get the bad fills that make market making hard), and pay the maker fee if the series has one.
 - Polymarket's history is a single price, so a taker pays that price + 1 cent (half a typical spread) + the
   November 2026 taker fee for its category (rates applied to all history, which is cautious).
@@ -187,10 +187,14 @@ def build_bets(df):
         rows.append(r)
         # maker (Kalshi only): rest at the bid for our side; filled if someone traded through it in the next hour
         px_m = d["bid"] if side == "yes" else 1 - d["ask"]
+        # Filled only if a trade went strictly THROUGH our price in the next hour: then every order at our
+        # price, including ours at the back of the queue, must have been filled. (A trade exactly at our price
+        # may have filled only the orders ahead of us.) This also keeps the bad fills: we mostly get filled
+        # when the price moves against us, which is what makes resting orders hard.
         if side == "yes":
-            filled = d["next_lo"].notna() & (d["next_lo"] <= d["bid"]) if "next_lo" in d else False
+            filled = d["next_lo"].notna() & (d["next_lo"] < d["bid"] - 1e-9) if "next_lo" in d else False
         else:
-            filled = d["next_hi"].notna() & (d["next_hi"] >= d["ask"]) if "next_hi" in d else False
+            filled = d["next_hi"].notna() & (d["next_hi"] > d["ask"] + 1e-9) if "next_hi" in d else False
         m = k & filled
         if m.any():
             r = pd.DataFrame(dict(venue=d["venue"][m], cat=d["cat"][m], event=d["event"][m], ticker=d["ticker"][m],
