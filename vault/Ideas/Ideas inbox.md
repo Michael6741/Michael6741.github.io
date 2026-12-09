@@ -13,6 +13,7 @@ Ideas in this folder:
 - [[Similar past markets as a vote]]
 - [[Implied volatility in the forecaster]] (tested: no real gain)
 - [[Kalshi demo bot]] (waiting for Mikey)
+- [[Kalshi vs Polymarket gap logger]] (inbox, from the prediction markets study)
 
 The bot counts ideas with `status: inbox` and lists them as a flag in [[Trade memory]], so they don't get forgotten.
 

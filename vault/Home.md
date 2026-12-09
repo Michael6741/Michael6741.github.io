@@ -14,6 +14,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Forecasting BTC and ETH]]: what predicts Bitcoin and Ether over the next hour, day and week (direction: a coin flip; size of the move: predictable), the [[BTC and ETH forecaster]] and its odds every hour in [[Forecast now]], next to Kalshi's real prices
 - [[Kalshi betting simulation]]: 1,560 betting rules replayed on Kalshi's past Bitcoin/Ether markets at real prices and fees; which would have won (re-run weekly)
 - [[Kalshi paper bets]]: the forecasters' paper bets at Kalshi's real Bitcoin and Ether prices, settled from Kalshi's results (no account, no money)
+- [[Prediction markets study (Dec 2026)]]: 36,000 past Kalshi markets in every category plus Polymarket, the research papers, and 5,208 betting rules tested with fees: long shots lose, a few favourite-buying rules pass; they bet on paper in [[Prediction-market paper bets]]
 - [[Prediction market]]: every agent bets play money on yes/no questions (Bitcoin, stocks, VIX, rates, jobs); who forecasts best, settled from real data every hour
 - [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed and SEC releases, [[Company filings]], [[Economy now]] and new [[Research papers]]
 - [[How the bot learns]] and [[Limits]]: the rules
@@ -36,7 +37,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Ideas/` your inbox
 - `Database/` the trade database summary, the smarter-agents results and a sortable agents table (Agents.base)
 - `Agents/` one memory note per agent, written by the bot
-- `Predictions/` the prediction market and [[Forecast now]], and [[Kalshi paper bets]], rewritten hourly by `bot/predict.py`, `bot/forecast_live.py` and `bot/kalshi_bets.py`
+- `Predictions/` the prediction market and [[Forecast now]], [[Kalshi paper bets]] and [[Prediction-market paper bets]], rewritten hourly by `bot/predict.py`, `bot/forecast_live.py`, `bot/kalshi_bets.py` and `bot/pm_bets.py`
 - `Forecasting/` concepts for short-term forecasting (hand-written)
 - `Concepts/`, `Events/`, `Lessons/` small linked notes
 - `Templates/` Idea and Review templates

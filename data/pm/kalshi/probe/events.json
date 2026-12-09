@@ -1,0 +1,381 @@
+{
+ "events": [
+  {
+   "category": "Science and Technology",
+   "collateral_return_type": "MECNET",
+   "event_ticker": "KXMILLENNIUMNEXT-45",
+   "exchange_index": 0,
+   "last_updated_ts": "2026-10-23T17:58:50.485701Z",
+   "markets": [
+    {
+     "can_close_early": true,
+     "close_time": "2026-11-24T15:07:44Z",
+     "created_time": "2026-09-12T21:52:45.301821Z",
+     "custom_strike": {
+      "Problem": "Birch and Swinnerton-Dyer Conjecture"
+     },
+     "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+     "event_ticker": "KXMILLENNIUMNEXT-45",
+     "exchange_index": 0,
+     "expected_expiration_time": "2045-01-07T15:00:00Z",
+     "expiration_value": "Riemann Hypothesis",
+     "last_price_dollars": "0.0300",
+     "latest_expiration_time": "2045-01-07T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.0000",
+     "no_sub_title": "Birch and Swinnerton-Dyer Conjecture",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2045-01-01T05:00:00Z",
+     "open_interest_fp": "222.05",
+     "open_time": "2026-09-12T22:00:00Z",
+     "previous_price_dollars": "0.0300",
+     "previous_yes_ask_dollars": "1.0000",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "1.0000",
+       "start": "0.0000",
+       "step": "0.0100"
+      }
+     ],
+     "result": "no",
+     "rules_primary": "If Birch and Swinnerton-Dyer Conjecture is the first Millennium Prize Problem solved after Issuance, then the market resolves to Yes.",
+     "rules_secondary": "A Millennium Prize Problem is considered Solved at the earliest time that any of the following occurs:\n\nA complete proof, disproof, or counterexample addressing the problem as officially formulated is published in a peer-reviewed journal.\nThe Clay Mathematics Institute or another recognized authoritative academic body officially recognizes in writing that the problem has been resolved by reference to a specific written work.\nAt least two Source Agencies report that the problem has been proven, disproven, or otherwise resolved by reference to a specific publicly available written work.\n\nIf multiple problems have the same Solution Time, each is treated as the next problem Solved and the market resolves to 1/N, where N is the number of tied problems. A qualifying solution ceases to count if, before Expiration, it is formally retracted, withdrawn, repudiated, rescinded, or found to contain an identified and unaddressed error.",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 1800,
+     "settlement_ts": "2026-11-24T15:37:44.094595Z",
+     "settlement_value_dollars": "0.0000",
+     "status": "finalized",
+     "strike_type": "custom",
+     "ticker": "KXMILLENNIUMNEXT-45-BSD",
+     "title": "Will Birch and Swinnerton-Dyer be solved next before 2045?",
+     "updated_time": "2026-11-24T15:37:44.128662Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "725.56",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "yes_bid_dollars": "0.0000",
+     "yes_bid_size_fp": "0.00",
+     "yes_sub_title": "Birch and Swinnerton-Dyer Conjecture"
+    },
+    {
+     "can_close_early": true,
+     "close_time": "2026-11-24T15:07:44Z",
+     "created_time": "2026-09-12T21:52:45.301821Z",
+     "custom_strike": {
+      "Problem": "Hodge Conjecture"
+     },
+     "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+     "event_ticker": "KXMILLENNIUMNEXT-45",
+     "exchange_index": 0,
+     "expected_expiration_time": "2045-01-07T15:00:00Z",
+     "expiration_value": "Riemann Hypothesis",
+     "last_price_dollars": "0.0200",
+     "latest_expiration_time": "2045-01-07T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.0000",
+     "no_sub_title": "Hodge Conjecture",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2045-01-01T05:00:00Z",
+     "open_interest_fp": "1188.66",
+     "open_time": "2026-09-12T22:00:00Z",
+     "previous_price_dollars": "0.0200",
+     "previous_yes_ask_dollars": "1.0000",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "1.0000",
+       "start": "0.0000",
+       "step": "0.0100"
+      }
+     ],
+     "result": "no",
+     "rules_primary": "If Hodge Conjecture is the first Millennium Prize Problem solved after Issuance, then the market resolves to Yes.",
+     "rules_secondary": "A Millennium Prize Problem is considered Solved at the earliest time that any of the following occurs:\n\nA complete proof, disproof, or counterexample addressing the problem as officially formulated is published in a peer-reviewed journal.\nThe Clay Mathematics Institute or another recognized authoritative academic body officially recognizes in writing that the problem has been resolved by reference to a specific written work.\nAt least two Source Agencies report that the problem has been proven, disproven, or otherwise resolved by reference to a specific publicly available written work.\n\nIf multiple problems have the same Solution Time, each is treated as the next problem Solved and the market resolves to 1/N, where N is the number of tied problems. A qualifying solution ceases to count if, before Expiration, it is formally retracted, withdrawn, repudiated, rescinded, or found to contain an identified and unaddressed error.",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 1800,
+     "settlement_ts": "2026-11-24T15:37:44.094595Z",
+     "settlement_value_dollars": "0.0000",
+     "status": "finalized",
+     "strike_type": "custom",
+     "ticker": "KXMILLENNIUMNEXT-45-HODGE",
+     "title": "Will Hodge be solved next before 2045?",
+     "updated_time": "2026-11-24T15:37:44.128662Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "3331.02",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "yes_bid_dollars": "0.0000",
+     "yes_bid_size_fp": "0.00",
+     "yes_sub_title": "Hodge Conjecture"
+    },
+    {
+     "can_close_early": true,
+     "close_time": "2026-11-24T15:07:44Z",
+     "created_time": "2026-09-12T21:52:45.301821Z",
+     "custom_strike": {
+      "Problem": "P versus NP Problem"
+     },
+     "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+     "event_ticker": "KXMILLENNIUMNEXT-45",
+     "exchange_index": 0,
+     "expected_expiration_time": "2045-01-07T15:00:00Z",
+     "expiration_value": "Riemann Hypothesis",
+     "last_price_dollars": "0.0500",
+     "latest_expiration_time": "2045-01-07T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.0000",
+     "no_sub_title": "P versus NP Problem",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2045-01-01T05:00:00Z",
+     "open_interest_fp": "577.27",
+     "open_time": "2026-09-12T22:00:00Z",
+     "previous_price_dollars": "0.0500",
+     "previous_yes_ask_dollars": "1.0000",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "1.0000",
+       "start": "0.0000",
+       "step": "0.0100"
+      }
+     ],
+     "result": "no",
+     "rules_primary": "If P versus NP Problem is the first Millennium Prize Problem solved after Issuance, then the market resolves to Yes.",
+     "rules_secondary": "A Millennium Prize Problem is considered Solved at the earliest time that any of the following occurs:\n\nA complete proof, disproof, or counterexample addressing the problem as officially formulated is published in a peer-reviewed journal.\nThe Clay Mathematics Institute or another recognized authoritative academic body officially recognizes in writing that the problem has been resolved by reference to a specific written work.\nAt least two Source Agencies report that the problem has been proven, disproven, or otherwise resolved by reference to a specific publicly available written work.\n\nIf multiple problems have the same Solution Time, each is treated as the next problem Solved and the market resolves to 1/N, where N is the number of tied problems. A qualifying solution ceases to count if, before Expiration, it is formally retracted, withdrawn, repudiated, rescinded, or found to contain an identified and unaddressed error.",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 1800,
+     "settlement_ts": "2026-11-24T15:37:44.094595Z",
+     "settlement_value_dollars": "0.0000",
+     "status": "finalized",
+     "strike_type": "custom",
+     "ticker": "KXMILLENNIUMNEXT-45-PNP",
+     "title": "Will P vs NP be solved next before 2045?",
+     "updated_time": "2026-11-24T15:37:44.128662Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "3833.93",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "yes_bid_dollars": "0.0000",
+     "yes_bid_size_fp": "0.00",
+     "yes_sub_title": "P versus NP Problem"
+    },
+    {
+     "can_close_early": true,
+     "close_time": "2026-11-24T15:07:44Z",
+     "created_time": "2026-09-12T21:52:45.301821Z",
+     "custom_strike": {
+      "Problem": "Riemann Hypothesis"
+     },
+     "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+     "event_ticker": "KXMILLENNIUMNEXT-45",
+     "exchange_index": 0,
+     "expected_expiration_time": "2045-01-07T15:00:00Z",
+     "expiration_value": "Riemann Hypothesis",
+     "last_price_dollars": "0.9000",
+     "latest_expiration_time": "2045-01-07T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.0000",
+     "no_sub_title": "Riemann Hypothesis",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2045-01-01T05:00:00Z",
+     "open_interest_fp": "1583.25",
+     "open_time": "2026-09-12T22:00:00Z",
+     "previous_price_dollars": "0.9000",
+     "previous_yes_ask_dollars": "1.0000",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "1.0000",
+       "start": "0.0000",
+       "step": "0.0100"
+      }
+     ],
+     "result": "yes",
+     "rules_primary": "If Riemann Hypothesis is the first Millennium Prize Problem solved after Issuance, then the market resolves to Yes.",
+     "rules_secondary": "A Millennium Prize Problem is considered Solved at the earliest time that any of the following occurs:\n\nA complete proof, disproof, or counterexample addressing the problem as officially formulated is published in a peer-reviewed journal.\nThe Clay Mathematics Institute or another recognized authoritative academic body officially recognizes in writing that the problem has been resolved by reference to a specific written work.\nAt least two Source Agencies report that the problem has been proven, disproven, or otherwise resolved by reference to a specific publicly available written work.\n\nIf multiple problems have the same Solution Time, each is treated as the next problem Solved and the market resolves to 1/N, where N is the number of tied problems. A qualifying solution ceases to count if, before Expiration, it is formally retracted, withdrawn, repudiated, rescinded, or found to contain an identified and unaddressed error.",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 1800,
+     "settlement_ts": "2026-11-24T15:37:44.094595Z",
+     "settlement_value_dollars": "1.0000",
+     "status": "finalized",
+     "strike_type": "custom",
+     "ticker": "KXMILLENNIUMNEXT-45-RIEMANN",
+     "title": "Will Riemann be solved next before 2045?",
+     "updated_time": "2026-11-24T15:37:44.128662Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "2956.77",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "yes_bid_dollars": "0.0000",
+     "yes_bid_size_fp": "0.00",
+     "yes_sub_title": "Riemann Hypothesis"
+    },
+    {
+     "can_close_early": true,
+     "close_time": "2026-11-24T15:07:44Z",
+     "created_time": "2026-09-12T21:52:45.301821Z",
+     "custom_strike": {
+      "Problem": "Yang\u2013Mills Existence and Mass Gap Problem"
+     },
+     "early_close_condition": "If an event described in the Payout Criterion occurs, expiration will be moved to an earlier date and time in accordance with Rule 7.2.",
+     "event_ticker": "KXMILLENNIUMNEXT-45",
+     "exchange_index": 0,
+     "expected_expiration_time": "2045-01-07T15:00:00Z",
+     "expiration_value": "Riemann Hypothesis",
+     "last_price_dollars": "0.0500",
+     "latest_expiration_time": "2045-01-07T15:00:00Z",
+     "market_type": "binary",
+     "no_ask_dollars": "1.0000",
+     "no_bid_dollars": "0.0000",
+     "no_sub_title": "Yang\u2013Mills Existence and Mass Gap Problem",
+     "notional_value_dollars": "1.0000",
+     "occurrence_datetime": "2045-01-01T05:00:00Z",
+     "open_interest_fp": "1186.59",
+     "open_time": "2026-09-12T22:00:00Z",
+     "previous_price_dollars": "0.0500",
+     "previous_yes_ask_dollars": "1.0000",
+     "previous_yes_bid_dollars": "0.0000",
+     "price_level_structure": "linear_cent",
+     "price_ranges": [
+      {
+       "end": "1.0000",
+       "start": "0.0000",
+       "step": "0.0100"
+      }
+     ],
+     "result": "no",
+     "rules_primary": "If Yang\u2013Mills Existence and Mass Gap Problem is the first Millennium Prize Problem solved after Issuance, then the market resolves to Yes.",
+     "rules_secondary": "A Millennium Prize Problem is considered Solved at the earliest time that any of the following occurs:\n\nA complete proof, disproof, or counterexample addressing the problem as officially formulated is published in a peer-reviewed journal.\nThe Clay Mathematics Institute or another recognized authoritative academic body officially recognizes in writing that the problem has been resolved by reference to a specific written work.\nAt least two Source Agencies report that the problem has been proven, disproven, or otherwise resolved by reference to a specific publicly available written work.\n\nIf multiple problems have the same Solution Time, each is treated as the next problem Solved and the market resolves to 1/N, where N is the number of tied problems. A qualifying solution ceases to count if, before Expiration, it is formally retracted, withdrawn, repudiated, rescinded, or found to contain an identified and unaddressed error.",
+     "settlement_bounds_type": "default",
+     "settlement_timer_seconds": 1800,
+     "settlement_ts": "2026-11-24T15:37:44.094595Z",
+     "settlement_value_dollars": "0.0000",
+     "status": "finalized",
+     "strike_type": "custom",
+     "ticker": "KXMILLENNIUMNEXT-45-YANG",
+     "title": "Will Yang\u2013Mills be solved next before 2045?",
+     "updated_time": "2026-11-24T15:37:44.128662Z",
+     "volume_24h_fp": "0.00",
+     "volume_fp": "1481.59",
+     "yes_ask_dollars": "1.0000",
+     "yes_ask_size_fp": "0.00",
+     "yes_bid_dollars": "0.0000",
+     "yes_bid_size_fp": "0.00",
+     "yes_sub_title": "Yang\u2013Mills Existence and Mass Gap Problem"
+    }
+   ],
+   "mutually_exclusive": true,
+   "series_ticker": "KXMILLENNIUMNEXT",
+   "settlement_sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com"
+    },
+    {
+     "name": "National Academy of Sciences of the United States",
+     "url": "https://nasonline.org"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://apnews.com"
+    },
+    {
+     "name": "the Clay Mathematics Institute",
+     "url": "https://www.claymath.org"
+    },
+    {
+     "name": "Science",
+     "url": "https://www.science.org/"
+    },
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com"
+    },
+    {
+     "name": "arXiv preprint repository operated by Cornell University",
+     "url": "https://arxiv.org"
+    },
+    {
+     "name": "Royal Society",
+     "url": "https://royalsociety.org"
+    },
+    {
+     "name": "the American Mathematical Society",
+     "url": "http://www.ams.org/"
+    },
+    {
+     "name": "the International Mathematical Union",
+     "url": "https://www.mathunion.org"
+    },
+    {
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/"
+    },
+    {
+     "name": "the New York Times",
+     "url": "https://www.nytimes.com"
+    },
+    {
+     "name": "Max Planck Society",
+     "url": "https://mpg.de"
+    },
+    {
+     "name": "American Association for the Advancement of Science",
+     "url": "https://aaas.org"
+    },
+    {
+     "name": "British Broadcasting Corporation",
+     "url": "https://bbc.com"
+    },
+    {
+     "name": "Quanta Magazine",
+     "url": "https://quantamagazine.org"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "url": "https://www.wsj.com/"
+    },
+    {
+     "name": "French Academy of Sciences",
+     "url": "https://academie-sciences.fr"
+    },
+    {
+     "name": "Bloomberg News",
+     "url": "https://www.bloomberg.com"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com"
+    },
+    {
+     "name": "Proceedings of the National Academy of Sciences",
+     "url": "https://www.pnas.org/"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com"
+    },
+    {
+     "name": "The Economist",
+     "url": "https://www.economist.com"
+    }
+   ],
+   "strike_period": "custom",
+   "sub_title": "Before 2045",
+   "title": "Which Millennium Prize Problem will be solved next?"
+  }
+ ]
+}

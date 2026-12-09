@@ -1,0 +1,268 @@
+{
+ "series": [
+  {
+   "additional_prohibitions": [
+    "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men\u2019s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+    "Paid employees of the league and league participants",
+    "Owners of teams and the league",
+    "and household members and immediate family of all above",
+    "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+    "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+   ],
+   "categories": [
+    "Sports"
+   ],
+   "category": "Sports",
+   "contract_terms_url": "https://assets.kalshi.com/contract_terms/TABLETENNISFUTURE.pdf",
+   "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/TABLETENNISFUTURE.pdf",
+   "exchange_index": 0,
+   "fee_multiplier": 1,
+   "fee_type": "quadratic",
+   "frequency": "custom",
+   "last_updated_ts": "2026-10-15T08:08:18.921908Z",
+   "settlement_sources": [
+    {
+     "name": "Fox Sports",
+     "url": "https://www.foxsports.com"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/"
+    },
+    {
+     "name": "World Table Tennis",
+     "url": "https://www.worldtabletennis.com/teamseventInfo?selectedTab=Schedule&eventId=3216"
+    }
+   ],
+   "tags": [
+    "Table Tennis"
+   ],
+   "ticker": "KXITTFMEN",
+   "title": "ITTF Men Tournament Winner"
+  },
+  {
+   "additional_prohibitions": [
+    "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men\u2019s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+    "Paid employees of the league and league participants",
+    "Owners of teams and the league",
+    "and household members and immediate family of all above",
+    "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+    "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+   ],
+   "categories": [
+    "Sports"
+   ],
+   "category": "Sports",
+   "contract_terms_url": "https://assets.kalshi.com/contract_terms/NHL.pdf",
+   "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/NHL.pdf",
+   "exchange_index": 0,
+   "fee_multiplier": 1,
+   "fee_type": "quadratic",
+   "frequency": "annual",
+   "last_updated_ts": "2026-10-15T08:08:18.921908Z",
+   "settlement_sources": [
+    {
+     "name": "NHL",
+     "url": "https://www.nhl.com"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/"
+    },
+    {
+     "name": "Fox Sports",
+     "url": "https://www.foxsports.com/"
+    }
+   ],
+   "tags": [
+    "Hockey"
+   ],
+   "ticker": "KXNHLATLANTIC",
+   "title": "NHL Atlantic Division Winner"
+  },
+  {
+   "additional_prohibitions": [
+    "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+    "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract.",
+    "Any candidate currently listed as a market within this event"
+   ],
+   "categories": [
+    "Elections"
+   ],
+   "category": "Elections",
+   "contract_terms_url": "https://assets.kalshi.com/contract_terms/SEATCOUNT.pdf",
+   "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/SEATCOUNT.pdf",
+   "exchange_index": 0,
+   "fee_multiplier": 1,
+   "fee_type": "quadratic",
+   "frequency": "one_off",
+   "last_updated_ts": "2026-12-07T17:42:32.565022Z",
+   "settlement_sources": [
+    {
+     "name": "the New York Times",
+     "url": "https://nytimes.com"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/"
+    },
+    {
+     "name": "Office of the Clerk, U.S. House of Representatives",
+     "url": "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com"
+    },
+    {
+     "name": "the Associated Press",
+     "url": "https://apnews.com/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.go.com"
+    }
+   ],
+   "tags": [
+    "House"
+   ],
+   "ticker": "KXGOPSOLIDD",
+   "title": "Will a Republican win a Solid Democratic House district?"
+  },
+  {
+   "additional_prohibitions": [
+    "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+    "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+   ],
+   "categories": [
+    "Entertainment"
+   ],
+   "category": "Entertainment",
+   "contract_terms_url": "https://assets.kalshi.com/contract_terms/OSCARS.pdf",
+   "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/OSCARS.pdf",
+   "exchange_index": 0,
+   "fee_multiplier": 1,
+   "fee_type": "quadratic",
+   "frequency": "one_off",
+   "last_updated_ts": "2026-11-12T14:25:04.629132Z",
+   "settlement_sources": [
+    {
+     "name": "Academy of Motion Picture Arts and Sciences",
+     "url": "https://www.oscars.org/oscars"
+    }
+   ],
+   "tags": [
+    "Oscars",
+    "Awards"
+   ],
+   "ticker": "KXOSCARS",
+   "title": "who will win oscar"
+  },
+  {
+   "additional_prohibitions": [
+    "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+    "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+   ],
+   "categories": [
+    "Politics"
+   ],
+   "category": "Politics",
+   "contract_terms_url": "https://assets.kalshi.com/contract_terms/JOINADMIN.pdf",
+   "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/JOINADMIN.pdf",
+   "exchange_index": 0,
+   "fee_multiplier": 1,
+   "fee_type": "quadratic",
+   "frequency": "custom",
+   "last_updated_ts": "2026-11-25T21:25:35.962454Z",
+   "settlement_sources": [
+    {
+     "name": "United States Senate",
+     "url": "https://www.senate.gov"
+    },
+    {
+     "name": "ABC",
+     "url": "https://abcnews.go.com/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/"
+    },
+    {
+     "name": "MSNBC",
+     "url": "https://www.msnbc.com/"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "url": "https://www.wsj.com/"
+    },
+    {
+     "name": "Partnership for Public Service Political Appointee Tracker",
+     "url": "https://www.partnershipforpublicservice.org/political-appointee-tracker/"
+    },
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/"
+    },
+    {
+     "name": "CBS",
+     "url": "https://www.cbsnews.com/"
+    },
+    {
+     "name": "Energy Information Administration",
+     "url": "https://www.eia.gov/dnav/ng/NG_PRI_FUT_S1_D.htm"
+    },
+    {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/agencies"
+    },
+    {
+     "name": "the White House",
+     "url": "https://www.whitehouse.gov/"
+    },
+    {
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/"
+    },
+    {
+     "name": "Bloomberg News",
+     "url": "https://www.bloomberg.com"
+    },
+    {
+     "name": "the Associated Press",
+     "url": "https://apnews.com/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/"
+    }
+   ],
+   "tags": null,
+   "ticker": "KXJOINADMINMUSK",
+   "title": "Musk join administration"
+  }
+ ]
+}
