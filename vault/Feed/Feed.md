@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-09 00:19 UTC
+updated: 2026-12-09 01:11 UTC
 tags: [feed]
 ---
 # Feed
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 146 | 1 |
+| [[BTC]] | 147 | 1 |
 | [[ETH]] | 9 | 0 |
 | [[ZEC]] | 4 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -69,7 +69,7 @@ None yet.
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 5 | 0 |
 | [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
-| [[On-chain data]] | 3 | 0 |
+| [[On-chain data]] | 4 | 0 |
 | [[Liquidation]] | 3 | 0 |
 | [[Earnings]] | 2 | 1 |
 | [[Smart contract risk]] | 2 | 0 |
@@ -105,17 +105,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-08 23:50 | 10 |
-| CNBC Economy | ok | 2026-12-08 23:50 | 30 |
-| CNBC Markets | ok | 2026-12-08 23:50 | 30 |
+| Bitcoin Magazine | ok | 2026-12-09 01:11 | 10 |
+| CNBC Economy | ok | 2026-12-09 01:11 | 30 |
+| CNBC Markets | ok | 2026-12-09 01:11 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-08 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-08 23:50 | 30 |
-| Decrypt | ok | 2026-12-08 23:50 | 37 |
+| Cointelegraph | ok | 2026-12-09 01:11 | 30 |
+| Decrypt | ok | 2026-12-09 01:11 | 37 |
 | FRED economy numbers | failed | 2026-12-08 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-08 23:50 | 15 |
-| Federal Reserve | ok | 2026-12-08 23:50 | 20 |
-| SEC | ok | 2026-12-08 23:50 | 25 |
+| Fed speeches | ok | 2026-12-09 01:11 | 15 |
+| Federal Reserve | ok | 2026-12-09 01:11 | 20 |
+| SEC | ok | 2026-12-09 01:11 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-08 14:33 | 1 |
 
