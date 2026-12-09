@@ -24,7 +24,9 @@ import os
 import gzip
 import json
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -40,14 +42,21 @@ SKIP_SERIES_PREFIX = ("KXBTC", "KXETH")     # BTC/ETH already studied in bot/kal
 MCOLS = ["series", "category", "event", "ticker", "title", "sub", "result", "open_utc", "close_utc", "exp_utc",
          "volume", "last", "fee_type", "fee_mult", "src"]
 SCOLS = ["ticker", "h", "ts_utc", "bid", "ask", "last", "vol", "next_lo", "next_hi"]
-_s = requests.Session()
-_s.headers.update(UA)
+_local = threading.local()
+WORKERS = 6           # parallel requests (Kalshi's public limit is well above this)
+
+
+def _session():
+    if not hasattr(_local, "s"):
+        _local.s = requests.Session()
+        _local.s.headers.update(UA)
+    return _local.s
 
 
 def get(path, **params):
     for i in range(6):
         try:
-            r = _s.get(f"{API}{path}", params=params, timeout=40)
+            r = _session().get(f"{API}{path}", params=params, timeout=40)
         except requests.RequestException:
             time.sleep(2 * (i + 1))
             continue
@@ -337,52 +346,61 @@ def collect(chosen, t0, budget, per_series):
                     step = len(todo) / per_series
                     todo = [todo[int(i * step)] for i in range(per_series)]
                 print(f"{st} [{s.get('category')}] {'archive' if hist else 'live'}: {len(evs)} events, {len(todo)} to fetch")
-                for ev in todo:
+                def fetch(ev, hist=hist, st=st):
                     if time.time() - t0 > budget:
-                        print("time budget used up; the next run carries on")
-                        return
-                    group = sorted(evs[ev], key=lambda m: -(num(m.get("volume_fp")) or num(m.get("volume")) or 0))[:15]
+                        return ev, None, None
+                    group = sorted(evs[ev], key=lambda m: -(num(m.get("volume_fp")) or num(m.get("volume")) or 0))[:10]
                     ends = [end_of(m) for m in group]
                     if not all(ends):
-                        continue
+                        return ev, group, {}
                     end = max(ends)
-                    start = end - timedelta(hours=170)
                     last_close = max((ts(m.get("close_time")) or end) for m in group)
-                    op = min((ts(m.get("open_time")) or start) for m in group)
-                    start = max(start, op)
+                    op = min((ts(m.get("open_time")) or end) for m in group)
+                    start = max(end - timedelta(hours=170), op)
+                    stop = min(end, last_close) + timedelta(hours=1)
                     try:
-                        if hist:
-                            cmap = candles_batch([m["ticker"] for m in group], start, min(end, last_close) + timedelta(hours=1))
-                            if not any(cmap.values()):
-                                cmap = {m["ticker"]: candles_market(st, m["ticker"], start, min(end, last_close) + timedelta(hours=1), True)
-                                        for m in group}
+                        if hist:     # archived markets: one call per market (the batch call doesn't serve them)
+                            cmap = {m["ticker"]: candles_market(st, m["ticker"], start, stop, True) for m in group}
                         else:
-                            cmap = candles_event(st, ev, start, min(end, last_close) + timedelta(hours=1))
+                            cmap = candles_event(st, ev, start, stop)
                     except Exception as e:      # noqa: BLE001
                         print(f"{ev}: candles failed ({e})")
-                        continue
-                    for m, me in zip(group, ends):
-                        mo.w.writerow([st, s.get("category", ""), ev, m["ticker"], (m.get("title") or "")[:100],
-                                       (m.get("yes_sub_title") or "")[:60], m["result"], fmt(ts(m.get("open_time"))),
-                                       fmt(ts(m.get("close_time"))), fmt(me),
-                                       round(num(m.get("volume_fp")) or num(m.get("volume")) or 0),
-                                       dollars(m, "last_price") or "", s.get("fee_type", ""), s.get("fee_mult", ""),
-                                       "hist" if hist else "live"])
-                        n_m += 1
-                        for r in snaps_for(m["ticker"], cmap.get(m["ticker"], []), me, sports_game, ts(m.get("close_time"))):
-                            so.w.writerow(r)
-                            n_s += 1
-                    have.add(ev)
-                    n_ev += 1
-                    if n_ev % 100 == 0:
-                        print(f"  {n_ev} events, {n_m} markets, {n_s} snapshots ({time.time() - t0:.0f}s)")
+                        return ev, None, None
+                    return ev, group, cmap
+
+                with ThreadPoolExecutor(WORKERS) as pool:
+                    for ev, group, cmap in pool.map(fetch, todo):
+                        if group is None:
+                            continue
+                        for m in group:
+                            me = end_of(m)
+                            if not me:
+                                continue
+                            mo.w.writerow([st, s.get("category", ""), ev, m["ticker"], (m.get("title") or "")[:100],
+                                           (m.get("yes_sub_title") or "")[:60], m["result"], fmt(ts(m.get("open_time"))),
+                                           fmt(ts(m.get("close_time"))), fmt(me),
+                                           round(num(m.get("volume_fp")) or num(m.get("volume")) or 0),
+                                           dollars(m, "last_price") or "", s.get("fee_type", ""), s.get("fee_mult", ""),
+                                           "hist" if hist else "live"])
+                            n_m += 1
+                            for r in snaps_for(m["ticker"], cmap.get(m["ticker"], []), me, sports_game,
+                                               ts(m.get("close_time"))):
+                                so.w.writerow(r)
+                                n_s += 1
+                        have.add(ev)
+                        n_ev += 1
+                        if n_ev % 200 == 0:
+                            print(f"  {n_ev} events, {n_m} markets, {n_s} snapshots ({time.time() - t0:.0f}s)")
+                if time.time() - t0 > budget:
+                    print("time budget used up; the next run carries on")
+                    return
     finally:
         mo.close()
         so.close()
         print(f"pm_kalshi: +{n_ev} events, +{n_m} markets, +{n_s} snapshots in {time.time() - t0:.0f}s")
 
 
-def main(minutes=150.0, per_series=200):
+def main(minutes=150.0, per_series=120):
     t0, budget = time.time(), minutes * 60
     D.mkdir(parents=True, exist_ok=True)
     try:
@@ -401,4 +419,4 @@ def main(minutes=150.0, per_series=200):
 
 
 if __name__ == "__main__":
-    main(float(sys.argv[1]) if len(sys.argv) > 1 else 150, int(sys.argv[2]) if len(sys.argv) > 2 else 200)
+    main(float(sys.argv[1]) if len(sys.argv) > 1 else 150, int(sys.argv[2]) if len(sys.argv) > 2 else 120)

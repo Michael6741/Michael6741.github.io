@@ -100,7 +100,7 @@ def snaps(mid, hist, end, every_hour, closed=None):
     if not hist:
         return []
     e = int(end.timestamp()) // 3600 * 3600
-    out, j = [], 0
+    out = []
     for h in (range(1, 73) if every_hour else HORIZONS):
         t = e - h * 3600
         if closed is not None and t > closed.timestamp() - 300:

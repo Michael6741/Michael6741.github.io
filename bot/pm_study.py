@@ -22,7 +22,6 @@ Usage: python bot/pm_study.py
 from __future__ import annotations
 
 import json
-import math
 from pathlib import Path
 
 import numpy as np
