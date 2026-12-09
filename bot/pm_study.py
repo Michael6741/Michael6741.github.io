@@ -99,10 +99,10 @@ def load_kalshi():
 
 
 def load_poly():
-    if not (PD / "markets.csv.gz").exists():
+    if not (PD / "markets2.csv.gz").exists():
         return pd.DataFrame()
-    m = pd.read_csv(PD / "markets.csv.gz", dtype=str).drop_duplicates("market")
-    s = pd.read_csv(PD / "snaps.csv.gz", dtype={"market": str}).drop_duplicates(["market", "h"])
+    m = pd.read_csv(PD / "markets2.csv.gz", dtype=str).drop_duplicates("market")
+    s = pd.read_csv(PD / "snaps2.csv.gz", dtype={"market": str}).drop_duplicates(["market", "h"])
     df = s.merge(m, on="market", how="inner")
     df["venue"] = "poly"
     df["cat"] = df["tags"].map(poly_cat)

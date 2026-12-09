@@ -1,8 +1,8 @@
 """Download Polymarket's PAST markets and price history for the prediction-market study (bot/pm_study.py).
 Read only, public data, no account, no wallet.
 
-- data/pm/poly/markets.csv.gz: one row per resolved yes/no market (question, category tags, end time, result)
-- data/pm/poly/snaps.csv.gz: Polymarket's price for YES at fixed hours before the end
+- data/pm/poly/markets2.csv.gz: one row per resolved yes/no market (question, category tags, end time, result)
+- data/pm/poly/snaps2.csv.gz: Polymarket's price for YES at fixed hours before the end
   (1, 2, 3, 6, 12, 24, 48, 72, 168), and every hour of the last 72 for sports games (to compare with Kalshi).
   Polymarket's history is the traded/mid price, not the bid and ask, so the study adds a spread cost.
 
@@ -29,7 +29,8 @@ UA = {"User-Agent": "Mozilla/5.0 (research bot; read only)"}
 HORIZONS = [1, 2, 3, 6, 12, 24, 48, 72, 168]
 SINCE = "2024-01-01"
 MIN_VOL = 5000
-MCOLS = ["event", "slug", "market", "token", "question", "tags", "start_utc", "end_utc", "closed_utc", "volume", "result"]
+MCOLS = ["event", "slug", "market", "token", "question", "outcomes", "tags", "start_utc", "end_utc", "closed_utc", "volume",
+         "result"]
 SCOLS = ["market", "h", "ts_utc", "p"]
 SPORT_TAGS = {"nba", "nfl", "nhl", "mlb", "ncaab", "cfb", "ncaaf", "epl", "soccer", "college-football",
               "college-basketball"}
@@ -86,7 +87,7 @@ def jl(x):
 
 
 def known():
-    p = D / "markets.csv.gz"
+    p = D / "markets2.csv.gz"
     if not p.exists():
         return set(), set()
     with gzip.open(p, "rt", encoding="utf-8", newline="") as f:
@@ -94,7 +95,7 @@ def known():
     return {r["event"] for r in rows}, {r["market"] for r in rows}
 
 
-def snaps(mid, hist, end, every_hour):
+def snaps(mid, hist, end, every_hour, closed=None):
     hist = sorted((int(h["t"]), float(h["p"])) for h in hist if "t" in h and "p" in h)
     if not hist:
         return []
@@ -102,6 +103,8 @@ def snaps(mid, hist, end, every_hour):
     out, j = [], 0
     for h in (range(1, 73) if every_hour else HORIZONS):
         t = e - h * 3600
+        if closed is not None and t > closed.timestamp() - 300:
+            continue          # already closed: that price knew the answer
         before = [p for (x, p) in hist if x <= t and x > t - 3 * 3600]   # a price from the last 3 hours
         if before:
             out.append([mid, h, fmt(datetime.fromtimestamp(t, timezone.utc)), round(before[-1], 4)])
@@ -112,8 +115,8 @@ def main(minutes=60.0, max_events=6000):
     t0, budget = time.time(), minutes * 60
     D.mkdir(parents=True, exist_ok=True)
     have_ev, have_m = known()
-    pm = D / "markets.csv.gz"
-    ps = D / "snaps.csv.gz"
+    pm = D / "markets2.csv.gz"
+    ps = D / "snaps2.csv.gz"
     newm, news = not pm.exists(), not ps.exists()
     fm = gzip.open(pm, "at", encoding="utf-8", newline="")
     fs = gzip.open(ps, "at", encoding="utf-8", newline="")
@@ -163,19 +166,20 @@ def main(minutes=60.0, max_events=6000):
                         res = "no"
                     else:
                         continue      # not cleanly resolved
+                    # count hours back from the SCHEDULED end (known in advance), never from when it actually
+                    # closed, and never use a price from after it closed
                     end, closed = ts(m.get("endDate") or ev.get("endDate")), ts(m.get("closedTime"))
-                    if not end and not closed:
+                    if not end:
                         continue
-                    end = min(x for x in (end, closed) if x)
                     try:
                         h = get(f"{CLOB}/prices-history", market=toks[0], startTs=int(end.timestamp()) - 175 * 3600,
-                                endTs=int(end.timestamp()) + 3600, fidelity=60)
+                                endTs=int(min(end, closed or end).timestamp()) + 3600, fidelity=60)
                     except Exception as e:      # noqa: BLE001
                         print(f"{mid}: history failed ({e})")
                         continue
                     probe("history", h if isinstance(h, dict) else {"h": h})
-                    rows = snaps(mid, (h or {}).get("history") or [], end, sports_game)
-                    wm.writerow([eid, ev.get("slug") or "", mid, toks[0], (m.get("question") or "")[:140],
+                    rows = snaps(mid, (h or {}).get("history") or [], end, sports_game, closed)
+                    wm.writerow([eid, ev.get("slug") or "", mid, toks[0], (m.get("question") or "")[:140], "|".join(outs)[:80],
                                  "|".join(tags)[:200], fmt(ts(m.get("startDate"))), fmt(end), fmt(closed),
                                  round(float(m.get("volumeNum") or m.get("volume") or 0)), res])
                     n_m += 1
