@@ -1,0 +1,376 @@
+"""Download Kalshi's PAST markets in every category (economics, weather, sports, politics, ...) for the
+prediction-market study (bot/pm_study.py). Read only, public data, no account, no key.
+
+Kalshi only answers from the home PC (the cloud sandbox is blocked), so this runs in
+.github/workflows/pm-data.yml, which picks the PC first.
+
+Steps (each run carries on where the last one stopped, inside a time budget):
+1. series.csv: every Kalshi series with its category and fee settings.
+2. rank.csv: for each series, how many settled markets and how much volume one page of recent ones has,
+   so we study the series people actually trade (top N per category).
+3. For the chosen series, settled events from the live API and from Kalshi's archive (/historical/...):
+   - markets.csv.gz: one row per market with Kalshi's result (yes/no) and times
+   - snaps.csv.gz: Kalshi's best YES bid and ask, last trade and volume at fixed times before the end
+     (1, 2, 3, 6, 12, 24, 48, 72, 168 hours), plus the lowest and highest trade in the hour after, which
+     tells us whether a resting order at our price would have been filled (for "maker" strategies).
+     For sports game series we keep every hour of the last 72, to line up with Polymarket.
+
+Usage: python bot/pm_kalshi.py [minutes=150] [events_per_series=250]
+"""
+from __future__ import annotations
+
+import csv
+import gzip
+import json
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+D = ROOT / "data" / "pm" / "kalshi"
+API = "https://api.elections.kalshi.com/trade-api/v2"
+UA = {"User-Agent": "Mozilla/5.0 (research bot; read only)"}
+HORIZONS = [1, 2, 3, 6, 12, 24, 48, 72, 168]
+TOP_PER_CAT = 14            # series studied per category
+SKIP_SERIES_PREFIX = ("KXBTC", "KXETH")     # BTC/ETH already studied in bot/kalshi_sim.py
+MCOLS = ["series", "category", "event", "ticker", "title", "sub", "result", "open_utc", "close_utc", "exp_utc",
+         "volume", "last", "fee_type", "fee_mult", "src"]
+SCOLS = ["ticker", "h", "ts_utc", "bid", "ask", "last", "vol", "next_lo", "next_hi"]
+_s = requests.Session()
+_s.headers.update(UA)
+
+
+def get(path, **params):
+    for i in range(6):
+        try:
+            r = _s.get(f"{API}{path}", params=params, timeout=40)
+        except requests.RequestException:
+            time.sleep(2 * (i + 1))
+            continue
+        if r.status_code == 429 or r.status_code >= 500:
+            time.sleep(3 * (i + 1))
+            continue
+        if r.status_code == 404:
+            return {}
+        r.raise_for_status()
+        time.sleep(0.07)
+        return r.json()
+    raise RuntimeError(f"Kalshi kept failing on {path}")
+
+
+def probe(name, j):
+    """Keep one raw sample of each kind of answer, so the code that reads it can be checked."""
+    p = D / "probe" / f"{name}.json"
+    if not p.exists():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(j, indent=1)[:60000], encoding="utf-8")
+
+
+def num(x):
+    try:
+        return None if x in (None, "") else float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def dollars(d, key):
+    """Kalshi gives prices as cents (int) and as *_dollars strings; take dollars."""
+    if not isinstance(d, dict):
+        return None
+    v = num(d.get(f"{key}_dollars"))
+    if v is None:
+        v = num(d.get(key))
+        if v is not None and v > 1.0001:
+            v /= 100
+    return v
+
+
+def ts(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00")) if s else None
+
+
+def fmt(t):
+    return t.strftime("%Y-%m-%d %H:%M") if t else ""
+
+
+# ---------- 1-2: which series ----------
+def load_series():
+    p = D / "series.csv"
+    if p.exists() and time.time() - p.stat().st_mtime < 7 * 86400:
+        with open(p, encoding="utf-8", newline="") as f:
+            return list(csv.DictReader(f))
+    j = get("/series")
+    probe("series", {"series": (j.get("series") or [])[:5]})
+    rows = []
+    for s in j.get("series") or []:
+        rows.append(dict(ticker=s.get("ticker", ""), title=(s.get("title") or "")[:120], category=s.get("category") or "",
+                         frequency=s.get("frequency") or "", fee_type=s.get("fee_type") or "",
+                         fee_mult=s.get("fee_multiplier") if s.get("fee_multiplier") is not None else ""))
+    D.mkdir(parents=True, exist_ok=True)
+    with open(p, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["ticker", "title", "category", "frequency", "fee_type", "fee_mult"])
+        w.writeheader()
+        w.writerows(rows)
+    print(f"series: {len(rows)}")
+    return rows
+
+
+def rank_series(series, t0, budget):
+    """One page of settled markets per series: count and volume. Saved as we go, so it resumes."""
+    p = D / "rank.csv"
+    have = {}
+    if p.exists():
+        with open(p, encoding="utf-8", newline="") as f:
+            have = {r["ticker"]: r for r in csv.DictReader(f)}
+    new = not p.exists()
+    f = open(p, "a", encoding="utf-8", newline="")
+    w = csv.DictWriter(f, fieldnames=["ticker", "category", "n", "volume", "last_close"])
+    if new:
+        w.writeheader()
+    done = 0
+    try:
+        for s in series:
+            t = s["ticker"]
+            if t in have or not t or t.startswith(SKIP_SERIES_PREFIX):
+                continue
+            if time.time() - t0 > budget:
+                print("ranking: time budget used up; the next run carries on")
+                return have, False
+            j = get("/markets", series_ticker=t, status="settled", limit=200, mve_filter="exclude")
+            ms = j.get("markets") or []
+            if ms:
+                probe("markets_live", {"markets": ms[:3]})
+            vol = sum(num(m.get("volume_fp")) or num(m.get("volume")) or 0 for m in ms)
+            lc = max((m.get("close_time") or "" for m in ms), default="")
+            row = dict(ticker=t, category=s["category"], n=len(ms), volume=round(vol), last_close=lc[:10])
+            w.writerow(row)
+            have[t] = row
+            done += 1
+            if done % 200 == 0:
+                f.flush()
+                print(f"  ranked {done} series ({time.time() - t0:.0f}s)")
+    finally:
+        f.close()
+    return have, True
+
+
+def choose(series, rank):
+    meta = {s["ticker"]: s for s in series}
+    by_cat = {}
+    for t, r in rank.items():
+        if int(r["n"] or 0) < 10:
+            continue
+        by_cat.setdefault(r["category"] or "Other", []).append((float(r["volume"] or 0), t))
+    out = []
+    for cat, xs in sorted(by_cat.items()):
+        for v, t in sorted(xs, reverse=True)[:TOP_PER_CAT]:
+            out.append(meta.get(t, {"ticker": t, "category": cat, "fee_type": "", "fee_mult": ""}))
+    return out
+
+
+# ---------- 3: markets and snapshots ----------
+def end_of(m):
+    """When the market is expected to be decided, as known in advance; else its close time."""
+    for k in ("expected_expiration_time", "close_time"):
+        t = ts(m.get(k))
+        if t:
+            return min(t, ts(m.get("close_time")) or t)
+    return None
+
+
+def settled_markets(series, hist):
+    path = "/historical/markets" if hist else "/markets"
+    out, cursor = [], ""
+    for _ in range(60):
+        p = dict(series_ticker=series, limit=1000, mve_filter="exclude")
+        if not hist:
+            p["status"] = "settled"
+        if cursor:
+            p["cursor"] = cursor
+        j = get(path, **p)
+        ms = j.get("markets") or []
+        if ms and hist:
+            probe("markets_hist", {"markets": ms[:3]})
+        out += ms
+        cursor = j.get("cursor") or ""
+        if not cursor or not ms:
+            break
+    return [m for m in out if m.get("result") in ("yes", "no")]
+
+
+def parse_candle(c):
+    t = int(c.get("end_period_ts") or 0)
+    yb, ya, pr = c.get("yes_bid") or {}, c.get("yes_ask") or {}, c.get("price") or {}
+    return t, dollars(yb, "close"), dollars(ya, "close"), dollars(pr, "close"), dollars(pr, "low"), \
+        dollars(pr, "high"), num(c.get("volume_fp")) or num(c.get("volume")) or 0.0
+
+
+def candles_event(series, event, start, end):
+    out, s, e = {}, int(start.timestamp()), int(end.timestamp())
+    for _ in range(20):
+        j = get(f"/series/{series}/events/{event}/candlesticks", start_ts=s, end_ts=e, period_interval=60)
+        if j:
+            probe("candles_event", {k: (v[:1] if isinstance(v, list) else v) for k, v in j.items()})
+        for t, cs in zip(j.get("market_tickers", []) or [], j.get("market_candlesticks", []) or []):
+            out.setdefault(t, []).extend(parse_candle(c) for c in cs or [])
+        adj = j.get("adjusted_end_ts")
+        if not adj or int(adj) >= e or int(adj) <= s:
+            break
+        s = int(adj)
+    return out
+
+
+def candles_market(series, ticker, start, end, hist):
+    path = f"/historical/markets/{ticker}/candlesticks" if hist else f"/series/{series}/markets/{ticker}/candlesticks"
+    j = get(path, start_ts=int(start.timestamp()), end_ts=int(end.timestamp()), period_interval=60)
+    if j:
+        probe("candles_hist" if hist else "candles_market", {k: (v[:2] if isinstance(v, list) else v) for k, v in j.items()})
+    return [parse_candle(c) for c in (j.get("candlesticks") or [])]
+
+
+def snaps_for(ticker, cs, end, every_hour):
+    """Rows at fixed hours before the end. A candle ending at time T describes the hour before T, so the
+    price 'at' T is that candle's close, and the hour after T is the next candle."""
+    cs = sorted(x for x in cs if x[0])
+    if not cs:
+        return []
+    by_t = {c[0]: i for i, c in enumerate(cs)}
+    e = int(end.timestamp()) // 3600 * 3600
+    hs = range(1, 73) if every_hour else HORIZONS
+    rows = []
+    for h in hs:
+        t = e - h * 3600
+        # latest candle at or before t
+        i = None
+        if t in by_t:
+            i = by_t[t]
+        else:
+            before = [k for k, c in enumerate(cs) if c[0] <= t]
+            i = before[-1] if before else None
+        if i is None:
+            continue
+        _, bid, ask, last, _, _, _ = cs[i]
+        if bid is None and ask is None:
+            continue
+        vol = sum(c[6] for c in cs if t - 86400 < c[0] <= t)
+        nxt = [c for c in cs if t < c[0] <= t + 3600]
+        lo = min((c[4] for c in nxt if c[4] is not None and c[6] > 0), default=None)
+        hi = max((c[5] for c in nxt if c[5] is not None and c[6] > 0), default=None)
+        rows.append([ticker, h, fmt(datetime.fromtimestamp(t, timezone.utc)), bid, ask, last, round(vol),
+                     "" if lo is None else lo, "" if hi is None else hi])
+    return rows
+
+
+class GzOut:
+    def __init__(self, name, cols):
+        p = D / name
+        new = not p.exists()
+        self.f = gzip.open(p, "at", encoding="utf-8", newline="")
+        self.w = csv.writer(self.f)
+        if new:
+            self.w.writerow(cols)
+
+    def close(self):
+        self.f.close()
+
+
+def known_events():
+    p = D / "markets.csv.gz"
+    if not p.exists():
+        return set()
+    with gzip.open(p, "rt", encoding="utf-8", newline="") as f:
+        return {r["event"] for r in csv.DictReader(f)}
+
+
+def collect(chosen, t0, budget, per_series):
+    have = known_events()
+    mo, so = GzOut("markets.csv.gz", MCOLS), GzOut("snaps.csv.gz", SCOLS)
+    n_ev = n_m = n_s = 0
+    try:
+        for s in chosen:
+            st = s["ticker"]
+            sports_game = s.get("category") == "Sports" and "GAME" in st
+            for hist in (False, True):
+                if time.time() - t0 > budget:
+                    print("time budget used up; the next run carries on")
+                    return
+                try:
+                    ms = settled_markets(st, hist)
+                except Exception as e:      # noqa: BLE001
+                    print(f"{st} {'hist' if hist else 'live'}: markets failed ({e})")
+                    continue
+                evs = {}
+                for m in ms:
+                    evs.setdefault(m.get("event_ticker") or m["ticker"], []).append(m)
+                todo = [e for e in evs if e not in have]
+                # spread the sample over time: newest first, then every k-th older event
+                todo.sort(key=lambda e: max(m.get("close_time") or "" for m in evs[e]), reverse=True)
+                if len(todo) > per_series:
+                    step = len(todo) / per_series
+                    todo = [todo[int(i * step)] for i in range(per_series)]
+                print(f"{st} [{s.get('category')}] {'archive' if hist else 'live'}: {len(evs)} events, {len(todo)} to fetch")
+                for ev in todo:
+                    if time.time() - t0 > budget:
+                        print("time budget used up; the next run carries on")
+                        return
+                    group = sorted(evs[ev], key=lambda m: -(num(m.get("volume_fp")) or num(m.get("volume")) or 0))[:15]
+                    ends = [end_of(m) for m in group]
+                    if not all(ends):
+                        continue
+                    end = max(ends)
+                    start = end - timedelta(hours=170)
+                    op = min((ts(m.get("open_time")) or start) for m in group)
+                    start = max(start, op)
+                    try:
+                        if hist:
+                            cmap = {m["ticker"]: candles_market(st, m["ticker"], start, end + timedelta(hours=1), True)
+                                    for m in group}
+                        else:
+                            cmap = candles_event(st, ev, start, end + timedelta(hours=1))
+                    except Exception as e:      # noqa: BLE001
+                        print(f"{ev}: candles failed ({e})")
+                        continue
+                    for m, me in zip(group, ends):
+                        mo.w.writerow([st, s.get("category", ""), ev, m["ticker"], (m.get("title") or "")[:100],
+                                       (m.get("yes_sub_title") or "")[:60], m["result"], fmt(ts(m.get("open_time"))),
+                                       fmt(ts(m.get("close_time"))), fmt(me),
+                                       round(num(m.get("volume_fp")) or num(m.get("volume")) or 0),
+                                       dollars(m, "last_price") or "", s.get("fee_type", ""), s.get("fee_mult", ""),
+                                       "hist" if hist else "live"])
+                        n_m += 1
+                        for r in snaps_for(m["ticker"], cmap.get(m["ticker"], []), me, sports_game):
+                            so.w.writerow(r)
+                            n_s += 1
+                    have.add(ev)
+                    n_ev += 1
+                    if n_ev % 100 == 0:
+                        print(f"  {n_ev} events, {n_m} markets, {n_s} snapshots ({time.time() - t0:.0f}s)")
+    finally:
+        mo.close()
+        so.close()
+        print(f"pm_kalshi: +{n_ev} events, +{n_m} markets, +{n_s} snapshots in {time.time() - t0:.0f}s")
+
+
+def main(minutes=150.0, per_series=250):
+    t0, budget = time.time(), minutes * 60
+    D.mkdir(parents=True, exist_ok=True)
+    try:
+        cut = get("/historical/cutoff")
+        probe("cutoff", cut)
+        print("archive cutoff:", cut)
+    except Exception as e:      # noqa: BLE001
+        print("cutoff failed:", e)
+    series = load_series()
+    rank, complete = rank_series(series, t0, budget * 0.9)
+    chosen = choose(series, rank)
+    with open(D / "chosen.json", "w", encoding="utf-8") as f:
+        json.dump([s["ticker"] for s in chosen], f, indent=0)
+    print(f"chosen series ({'final' if complete else 'partial ranking'}): {len(chosen)}")
+    collect(chosen, t0, budget, per_series)
+
+
+if __name__ == "__main__":
+    main(float(sys.argv[1]) if len(sys.argv) > 1 else 150, int(sys.argv[2]) if len(sys.argv) > 2 else 250)
