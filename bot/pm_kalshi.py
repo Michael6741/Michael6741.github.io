@@ -20,6 +20,7 @@ Usage: python bot/pm_kalshi.py [minutes=150] [events_per_series=250]
 from __future__ import annotations
 
 import csv
+import faulthandler
 import os
 import gzip
 import json
@@ -57,7 +58,7 @@ def _session():
 def get(path, **params):
     for i in range(6):
         try:
-            r = _session().get(f"{API}{path}", params=params, timeout=40)
+            r = _session().get(f"{API}{path}", params=params, timeout=(10, 30))
         except requests.RequestException:
             time.sleep(2 * (i + 1))
             continue
@@ -302,16 +303,55 @@ def snaps_for(ticker, cs, end, every_hour, closed=None):
 
 
 class GzOut:
+    """Rows are kept in memory and appended as one gzip block per flush (after every series), so a run that is
+    stopped half-way loses at most the series it was on."""
     def __init__(self, name, cols):
-        p = D / name
-        new = not p.exists()
-        self.f = gzip.open(p, "at", encoding="utf-8", newline="")
-        self.w = csv.writer(self.f)
-        if new:
-            self.w.writerow(cols)
+        self.p = D / name
+        self.cols = cols
+        self.rows = []
+        self.w = self
+
+    def writerow(self, r):
+        self.rows.append(r)
+
+    def flush(self):
+        if not self.rows:
+            return
+        new = not self.p.exists()
+        with gzip.open(self.p, "at", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(self.cols)
+            w.writerows(self.rows)
+        self.rows = []
 
     def close(self):
-        self.f.close()
+        self.flush()
+
+
+def repair(path):
+    """If a run was killed while appending, the file ends in a broken gzip block: keep everything before it."""
+    if not path.exists():
+        return
+    import zlib
+    raw = path.read_bytes()
+    out, pos = [], 0
+    while pos < len(raw):
+        d = zlib.decompressobj(zlib.MAX_WBITS | 16)
+        try:
+            chunk = d.decompress(raw[pos:])
+        except zlib.error:
+            break
+        if not d.eof:
+            break
+        out.append(chunk)
+        pos = len(raw) - len(d.unused_data)
+    if pos < len(raw):
+        text = b"".join(out)
+        text = text[:text.rfind(b"\n") + 1]
+        print(f"repaired {path.name}: dropped {len(raw) - pos} broken bytes")
+        with gzip.open(path, "wb") as f:
+            f.write(text)
 
 
 def known_events():
@@ -371,6 +411,8 @@ def collect(chosen, t0, budget, per_series):
                     op = min((ts(m.get("open_time")) or end) for m in group)
                     start = max(end - timedelta(hours=170), op)
                     stop = min(end, last_close) + timedelta(hours=1)
+                    if stop <= start + timedelta(hours=1):
+                        return ev, group, {}      # closed before our window starts: nothing to look at
                     try:
                         if hist:     # archived markets: one call per market (the batch call doesn't serve them)
                             cmap = {m["ticker"]: candles_market(st, m["ticker"], start, stop, True) for m in group}
@@ -403,7 +445,9 @@ def collect(chosen, t0, budget, per_series):
                         have.add(ev)
                         n_ev += 1
                         if n_ev % 200 == 0:
-                            print(f"  {n_ev} events, {n_m} markets, {n_s} snapshots ({time.time() - t0:.0f}s)")
+                            print(f"  {n_ev} events, {n_m} markets, {n_s} snapshots ({time.time() - t0:.0f}s)", flush=True)
+                mo.flush()
+                so.flush()
                 if time.time() - t0 > budget:
                     print("time budget used up; the next run carries on")
                     return
@@ -417,6 +461,10 @@ def collect(chosen, t0, budget, per_series):
 def main(minutes=150.0, per_series=100):
     t0, budget = time.time(), minutes * 60
     D.mkdir(parents=True, exist_ok=True)
+    # if anything hangs, print where and stop well before the job's own time limit (the data so far is kept)
+    faulthandler.dump_traceback_later(budget + 240, exit=True)
+    for name in ("markets.csv.gz", "snaps.csv.gz"):
+        repair(D / name)
     try:
         cut = get("/historical/cutoff")
         probe("cutoff", cut)
