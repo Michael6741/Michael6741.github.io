@@ -67,8 +67,6 @@ summary{color:var(--hot)}
 .panel h3{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--mut);display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}
 .panel h3 b{color:var(--ink);font-weight:600}
 .p-tick{grid-column:span 6}.p-book{grid-column:span 4}.p-feed{grid-column:span 4}.p-log{grid-column:span 4}
-.p-w15{grid-column:span 6}.p-w15 .cv{height:200px}
-.w15n{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 12px;margin-bottom:10px;font:12px var(--mono)}.w15n span{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.w15n b{font:700 16px var(--mono);white-space:nowrap}
 .cv{position:relative;height:170px}.cv canvas{position:absolute;inset:0;width:100%;height:100%}
 .p-book .cv{height:190px}
 .feed,.log{height:190px;overflow:hidden;font:12px/1.55 var(--mono);mask-image:linear-gradient(#000 70%,transparent)}
@@ -80,8 +78,8 @@ summary{color:var(--hot)}
 .stats{display:flex;gap:14px;flex-wrap:wrap;font:12px var(--mono);color:var(--mut);margin-top:6px}.stats b{color:var(--ink);font-weight:600}
 .draw path.ln{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease-out forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-@media(max-width:980px){.p-tick,.p-w15{grid-column:span 12}.p-book,.p-feed,.p-log{grid-column:span 6}.p-log{grid-column:span 12}}
-@media(max-width:640px){.w15n{grid-template-columns:repeat(2,minmax(0,1fr))}.p-book,.p-feed,.p-log{grid-column:span 12}body{font-size:14px}.fg b{font-size:18px!important}}
+@media(max-width:980px){.p-tick{grid-column:span 12}.p-book,.p-feed,.p-log{grid-column:span 6}.p-log{grid-column:span 12}}
+@media(max-width:640px){.p-book,.p-feed,.p-log{grid-column:span 12}body{font-size:14px}.fg b{font-size:18px!important}}
 @media(prefers-reduced-motion:reduce){.tape .track,h1::before,.feed div,.log div,.draw path.ln{animation:none!important}.draw path.ln{stroke-dashoffset:0}}
 
 /* agent network: HUD command core (net.js draws the canvas) */
