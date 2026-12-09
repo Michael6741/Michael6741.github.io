@@ -13,6 +13,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-12-07 · Khizar Qureshi, Jose Blanchet
 > Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival's from observed orders. Public forecasts of index mem...
 
+### [Fractional distributions and polynomially tilted stable law](https://arxiv.org/abs/2612.12082v1)
+2026-12-07 · Stephen H. Lihn · about [[Market regime]]
+> Fractional distribution families can be organized around the polynomially tilted positive stable variable. We give an explicit parameter mapping for fractional gamma and fractional chi variables, relating degrees of freedom to the polynomial tilt exponent. A reciprocal transformation yields the characteristic branch with negative degrees of freedom. Under a joint parameter limit in which the magni...
+
 ### [Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors](https://arxiv.org/abs/2612.04096v1)
 2026-12-02 · Sebastien Valeyre · about [[Volatility]]
 > Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the grow...
@@ -164,10 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Mitigating Return Drag and Regime Whipsaws in Sector Rotation: An Asymmetric Downside-Aware Nested Clustered Optimization Framework](https://arxiv.org/abs/2611.05310v1)
 2026-11-03 ·  Supriadi · about [[Momentum]] · [[Drawdown]] · [[Market regime]] · [[Backtesting]]
 > Hierarchical clustering and Nested Clustered Optimization (NCO) mitigate the mathematical ill-conditioning of classical Markowitz covariance matrices. However, two structural vulnerabilities persist in equity markets: (1) symmetric variance penalizes upside and downside return dispersion identically, inducing acute return drag against soaring momentum sectors; and (2) unconstrained Hidden Markov M...
-
-### [Safe Portfolio Learning from Untrusted Predictions: Signed Trust, Abstention, and Cross-Universe Polarity Failure](https://arxiv.org/abs/2611.04826v1)
-2026-11-03 · Amirhossein MohammadpourAzari, Mohammad Zarei, MohammadAmin Fazli
-> Portfolio use of machine predictions must often proceed while the predictions' economic direction, reliability, and timing remain untrusted, and while feedback from overlapping multi-period positions arrives with delay. A controller chooses among Safe, Follow, and Reverse portfolio actions, so signal orientation is learned rather than assumed. A share-adaptive master updates action probabilities f...
 
 ## Crypto
 ### [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319v1)

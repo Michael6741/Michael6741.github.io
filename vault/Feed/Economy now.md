@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-09 01:34 UTC
+updated: 2026-12-09 02:37 UTC
 tags: [feed, stocks, macro]
 ---
 # Economy now
@@ -11,11 +11,11 @@ The yield curve is **normal** (long rates above short ones). The [[VIX]] is a li
 
 | Number | Latest | A month ago | A year ago | As of | How to read it |
 |---|---|---|---|---|---|
-| [[Fed funds rate\|Fed funds rate]] | **3.89%** | 3.88% | 3.89% | 2026-12-04 | the overnight rate the Fed sets |
-| [[Treasury bonds\|2-year Treasury yield]] | **4.79%** | 4.58% | 3.52% | 2026-12-04 | follows where markets think the Fed is heading |
-| [[Interest rates\|10-year Treasury yield]] | **5.01%** | 4.90% | 4.11% | 2026-12-04 | the anchor for mortgages and stock valuations |
-| [[Yield curve\|10-year minus 2-year]] | **0.22pts** | 0.35pts | 0.58pts | 2026-12-07 | below 0 means the curve is inverted |
-| [[VIX\|VIX]] | **21.67** | 16.61 | 15.78 | 2026-12-04 | the stock market's fear gauge; 12-20 is calm |
+| [[Fed funds rate\|Fed funds rate]] | **3.89%** | 3.88% | 3.89% | 2026-12-07 | the overnight rate the Fed sets |
+| [[Treasury bonds\|2-year Treasury yield]] | **4.79%** | 4.51% | 3.56% | 2026-12-07 | follows where markets think the Fed is heading |
+| [[Interest rates\|10-year Treasury yield]] | **5.01%** | 4.86% | 4.14% | 2026-12-07 | the anchor for mortgages and stock valuations |
+| [[Yield curve\|10-year minus 2-year]] | **0.18pts** | 0.35pts | 0.60pts | 2026-12-08 | below 0 means the curve is inverted |
+| [[VIX\|VIX]] | **23.26** | 25.64 | 15.41 | 2026-12-07 | the stock market's fear gauge; 12-20 is calm |
 | [[Recession\|Unemployment rate]] | **4.00%** | 4.10% | 4.50% | 2026-11-01 | a quick rise has come with every recession |
 | [[Inflation\|Inflation (CPI, past 12 months)]] | **4.08%** | 4.02% | 3.02% | 2026-10-01 | the Fed aims for about 2% |
 

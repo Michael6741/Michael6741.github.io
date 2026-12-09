@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-09 01:34 UTC
+updated: 2026-12-09 02:37 UTC
 tags: [feed]
 ---
 # Feed
@@ -11,14 +11,14 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Fed funds rate: 3.89%
 - 2-year Treasury yield: 4.79%
 - 10-year Treasury yield: 5.01%
-- 10-year minus 2-year: 0.22pts
-- VIX: 21.67
+- 10-year minus 2-year: 0.18pts
+- VIX: 23.26
 - Unemployment rate: 4.00%
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.76 trillion (-2.9% in 24 hours)
-- [[BTC]] dominance: 54.4% · [[ETH]] dominance: 10.0%
+- Total crypto market cap: $1.75 trillion (-2.2% in 24 hours)
+- [[BTC]] dominance: 54.4% · [[ETH]] dominance: 9.9%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
@@ -64,8 +64,8 @@ None yet.
 | [[Regulatory risk]] | 21 | 0 |
 | [[Exchange risk]] | 9 | 0 |
 | [[Stablecoins]] | 7 | 0 |
+| [[Federal Reserve]] | 7 | 3 |
 | [[Market sentiment]] | 6 | 0 |
-| [[Federal Reserve]] | 6 | 3 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 5 | 0 |
 | [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
@@ -82,6 +82,7 @@ None yet.
 | [[Nasdaq-100]] | 1 | 0 |
 
 ## Daily news notes
+- [[News 2026-12-09]]
 - [[News 2026-12-08]]
 - [[News 2026-12-07]]
 - [[News 2026-12-06]]
@@ -95,28 +96,27 @@ None yet.
 - [[News 2026-11-27]]
 - [[News 2026-11-26]]
 - [[News 2026-11-25]]
-- [[News 2026-11-24]]
 
 Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 
 ## Research
-- [[Research papers]]: 53 stock and 60 crypto trading papers from arXiv
+- [[Research papers]]: 55 stock and 60 crypto trading papers from arXiv
 
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-09 01:11 | 10 |
-| CNBC Economy | ok | 2026-12-09 01:11 | 30 |
-| CNBC Markets | ok | 2026-12-09 01:11 | 30 |
+| Bitcoin Magazine | ok | 2026-12-09 02:37 | 10 |
+| CNBC Economy | ok | 2026-12-09 02:37 | 30 |
+| CNBC Markets | ok | 2026-12-09 02:37 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
-| CoinGecko | ok | 2026-12-08 20:34 | 1 |
-| Cointelegraph | ok | 2026-12-09 01:11 | 30 |
-| Decrypt | ok | 2026-12-09 01:11 | 37 |
-| FRED economy numbers | failed | 2026-12-08 02:34 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-09 01:11 | 15 |
-| Federal Reserve | ok | 2026-12-09 01:11 | 20 |
-| SEC | ok | 2026-12-09 01:11 | 25 |
+| CoinGecko | ok | 2026-12-09 02:37 | 1 |
+| Cointelegraph | ok | 2026-12-09 02:37 | 30 |
+| Decrypt | ok | 2026-12-09 02:37 | 37 |
+| FRED economy numbers | ok | 2026-12-09 02:37 | 7 |
+| Fed speeches | ok | 2026-12-09 02:37 | 15 |
+| Federal Reserve | ok | 2026-12-09 02:37 | 20 |
+| SEC | ok | 2026-12-09 02:37 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-08 14:33 | 1 |
+| arXiv papers | ok | 2026-12-09 02:37 | 2 |
 
 Back to [[Home]]
