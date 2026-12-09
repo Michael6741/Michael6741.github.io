@@ -29,6 +29,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import forecaster as F  # noqa: E402
+import kalshi_rules as KR  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 KDIR = ROOT / "data" / "kalshi"
@@ -133,6 +134,15 @@ BETTORS = {
     "Forecaster": bet_forecaster,
     "Forecaster + agents' lean": bet_agents_lean,
 }
+SIM_RULES = KDIR / "sim_rules.json"
+
+
+def sim_bettors():
+    """Rules picked by the betting simulation (bot/kalshi_sim.py -> data/kalshi/sim_rules.json): {name: rule}."""
+    try:
+        return {f"{x['name']} ({x['status']})": x["rule"] for x in json.loads(SIM_RULES.read_text(encoding="utf-8"))}
+    except (OSError, ValueError, KeyError):
+        return {}
 
 
 def agents_lean():
@@ -248,6 +258,7 @@ def place_bets(now, bets, ctx, markets):
         yb, ya, na = prices(m)
         if yb is None or ya is None:
             continue
+        calls = []
         for name, fn in BETTORS.items():
             if (name, m["ticker"]) in have:
                 continue
@@ -256,7 +267,21 @@ def place_bets(now, bets, ctx, markets):
             except Exception as e:
                 print(f"{name} failed on {m['ticker']}: {e}")
                 p = None
-            d = decide(p, yb, ya, na)
+            calls.append((name, p, decide(p, yb, ya, na)))
+        sims = {n: r for n, r in ctx.get("sims", {}).items() if (n, m["ticker"]) not in have}
+        if sims:
+            try:
+                pf = bet_forecaster(coin, m, ct, ctx)
+            except Exception:
+                pf = None
+            h = ctx["hourly"]
+            r1 = h[-1][1] / h[-2][1] - 1 if len(h) > 2 else 0.0
+            r4 = h[-1][1] / h[-5][1] - 1 if len(h) > 5 else 0.0
+            hours = (ct - now).total_seconds() / 3600
+            for name, rule in sims.items():
+                sd = int(KR.decide(rule, math.nan if pf is None else pf, yb, ya, hours, kind_of(m), r1, r4))
+                calls.append((name, pf, ("yes", ya) if sd > 0 else ("no", na) if sd < 0 else None))
+        for name, p, d in calls:
             if not d:
                 continue
             side, px = d
@@ -268,7 +293,7 @@ def place_bets(now, bets, ctx, markets):
             bets.append(dict(placed_utc=now.strftime("%Y-%m-%d %H:%M"), bettor=name, coin=coin, series=series,
                              ticker=m["ticker"], kind=k, floor=m.get("floor_strike") or "", cap=m.get("cap_strike") or "",
                              close_utc=ct.strftime("%Y-%m-%d %H:%M"), hours_left=round((ct - now).total_seconds() / 3600, 2),
-                             spot=round(ctx["spot"][coin], 2), our_p=round(p, 4), kalshi_mid=round((yb + ya) / 2, 4),
+                             spot=round(ctx["spot"][coin], 2), our_p="" if p is None else round(p, 4), kalshi_mid=round((yb + ya) / 2, 4),
                              side=side, price=px, contracts=n, fee=fe, cost=round(n * px + fe, 2),
                              result="", payout="", profit="", settled_utc=""))
             have.add((name, m["ticker"]))
@@ -328,12 +353,14 @@ def score(bets, now=None):
                  staked=round(st, 2), profit=round(pr, 2), roi=round(pr / st, 4) if st else None,
                  fees=round(sum(float(b["fee"]) for b in rs), 2))
         if rs:
-            o["brier_ours"] = round(sum((float(b["our_p"]) - _yes(b)) ** 2 for b in rs) / len(rs), 4)
+            wp = [b for b in rs if b["our_p"] not in ("", None)]
+            if wp:
+                o["brier_ours"] = round(sum((float(b["our_p"]) - _yes(b)) ** 2 for b in wp) / len(wp), 4)
             o["brier_kalshi"] = round(sum((float(b["kalshi_mid"]) - _yes(b)) ** 2 for b in rs) / len(rs), 4)
         return o
 
     out = {"bettors": {}}
-    for name in sorted({b["bettor"] for b in bets} | set(BETTORS)):
+    for name in sorted({b["bettor"] for b in bets} | set(BETTORS) | set(sim_bettors())):
         all_rs = [b for b in bets if b["bettor"] == name]
         rs = [b for b in done if b["bettor"] == name]
         o = agg(rs, all_rs)
@@ -349,7 +376,7 @@ def score(bets, now=None):
         # calibration: when we said 0-10%, 10-20%... how often did it happen? (vs Kalshi's price for the same bets)
         cal = []
         for i in range(10):
-            ours = [b for b in rs if min(int(float(b["our_p"]) * 10), 9) == i]
+            ours = [b for b in rs if b["our_p"] not in ("", None) and min(int(float(b["our_p"]) * 10), 9) == i]
             ks = [b for b in rs if min(int(float(b["kalshi_mid"]) * 10), 9) == i]
             cal.append(dict(bin=f"{i * 10}-{i * 10 + 10}%",
                             ours_n=len(ours), ours_said=round(sum(float(b["our_p"]) for b in ours) / len(ours), 3) if ours else None,
@@ -391,8 +418,9 @@ def write_note(state):
          "*Rewritten every hour by `bot/kalshi_bets.py`: hand edits here are lost.*", "",
          "Our forecasters' **paper** bets against Kalshi's real prices for Bitcoin and Ether. No account, no money: "
          "each bet is written down at the price Kalshi was really showing (the ask, plus Kalshi's fee) and settled "
-         "from Kalshi's own result. A winning contract pays $1. Bets are P$10 each, only when our chance beats the "
-         "price plus the fee by at least 3 cents.", ""]
+         "from Kalshi's own result. A winning contract pays $1. Bets are P$10 each. The forecaster bettors bet only "
+         "when their chance beats the price plus the fee by at least 3 cents; the \"Sim\" bettors follow rules picked "
+         "by the [[Kalshi betting simulation]] on Kalshi's past markets.", ""]
     s = state.get("status", {})
     if s.get("error"):
         L.append(f"- Kalshi could not be reached on the last run ({s['error'][:90]}).")
@@ -415,7 +443,7 @@ def write_note(state):
           "better). \"Brier Kalshi\" scores Kalshi's own mid price on the same bets, so it is the number to beat. "
           "Many markets share the same price move (one day's ladder all moves together), so a few hundred bets are "
           "far fewer independent tests than they look.", "",
-          "See also: [[Forecast now]] · [[BTC and ETH forecaster]] · [[Kalshi crypto markets]] · [[Kalshi demo bot]] · "
+          "See also: [[Kalshi betting simulation]] · [[Forecast now]] · [[BTC and ETH forecaster]] · [[Kalshi crypto markets]] · [[Kalshi demo bot]] · "
           "[[Prediction market]] · [[Home]]", ""]
     NOTE.parent.mkdir(parents=True, exist_ok=True)
     NOTE.write_text("\n".join(L), encoding="utf-8")
@@ -431,7 +459,7 @@ def run(now=None, fetch=open_markets, spot_fn=live_spot):
     except Exception as e:
         status["error"] = f"settle: {e}"
     hourly = {c: F.load_hourly(c) for c in ("BTC", "ETH")}
-    ctx = dict(hourly=None, lean=agents_lean(), spot={}, hour_vol={})
+    ctx = dict(hourly=None, lean=agents_lean(), spot={}, hour_vol={}, sims=sim_bettors())
     markets = []
     for coin, series_list in SERIES.items():
         h = hourly.get(coin)

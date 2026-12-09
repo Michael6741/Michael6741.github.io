@@ -95,6 +95,7 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
   <div class="panel"><h3 style="margin-bottom:8px">Calibration (settled bets)</h3><div class="scroll"><table><thead><tr><th>Said</th><th class="n">Ours: bets</th><th class="n">Ours: came true</th><th class="n">Kalshi: bets</th><th class="n">Kalshi: came true</th></tr></thead><tbody id="kcal"></tbody></table></div>
    <p class="meta">A well-calibrated forecaster's "30%" comes true about 30% of the time.</p></div>
  </div>
+ <div class="panel" style="margin-top:18px" id="ksim"><h3 style="margin-bottom:8px">Simulation: which betting rules would have won on Kalshi's past markets?</h3><p class="meta">Loading…</p></div>
  <div class="chips" id="kchips" style="margin-top:16px"></div>
  <div class="scroll"><table><thead><tr><th>Placed (UTC)</th><th>Bettor</th><th>Market</th><th>Bet</th><th class="n">Our chance</th><th class="n">Kalshi</th><th class="n">Paid</th><th class="n">Closes / result</th></tr></thead><tbody id="kbets"></tbody></table></div>
 </div></section>
@@ -304,7 +305,7 @@ function kalshi() {
   $('kcal').innerHTML = rows.map(([bin, a]) => `<tr><td>${bin}</td><td class="n">${a.on}</td><td class="n">${a.on ? pct(a.oh / a.on) : '–'}</td><td class="n">${a.kn}</td><td class="n">${a.kn ? pct(a.kh / a.kn) : '–'}</td></tr>`).join('') || '<tr><td colspan="5" class="meta">Fills in once bets settle.</td></tr>';
   $('kchips').innerHTML = [['open', `Open bets (${(K.open || []).length})`], ['recent', 'Recently settled']].map(([k, v]) => `<button data-k="${k}" aria-pressed="${k === kview}">${v}</button>`).join('');
   const list = K[kview] || [];
-  $('kbets').innerHTML = list.map(b => `<tr><td>${esc(b.placed_utc)}</td><td>${esc(b.bettor)}</td><td>${esc(strikeText(b))}<div class="meta">${esc(b.ticker)}</div></td><td class="${b.side === 'yes' ? 'ok' : 'bad'}">${b.side.toUpperCase()} at ${Math.round(b.price * 100)}¢ × ${b.contracts}</td><td class="n">${pct(+b.our_p)}</td><td class="n">${pct(+b.kalshi_mid)}</td><td class="n">${usd(+b.cost)}</td><td class="n">${b.result ? `${b.result.toUpperCase()} <span class="${+b.profit >= 0 ? 'ok' : 'bad'}">${usd(+b.profit)}</span>` : esc(b.close_utc)}</td></tr>`).join('') || `<tr><td colspan="8" class="meta">${kview === 'open' ? 'No open bets right now.' : 'Nothing settled yet.'}</td></tr>`;
+  $('kbets').innerHTML = list.map(b => `<tr><td>${esc(b.placed_utc)}</td><td>${esc(b.bettor)}</td><td>${esc(strikeText(b))}<div class="meta">${esc(b.ticker)}</div></td><td class="${b.side === 'yes' ? 'ok' : 'bad'}">${b.side.toUpperCase()} at ${Math.round(b.price * 100)}¢ × ${b.contracts}</td><td class="n">${b.our_p === '' ? '–' : pct(+b.our_p)}</td><td class="n">${pct(+b.kalshi_mid)}</td><td class="n">${usd(+b.cost)}</td><td class="n">${b.result ? `${b.result.toUpperCase()} <span class="${+b.profit >= 0 ? 'ok' : 'bad'}">${usd(+b.profit)}</span>` : esc(b.close_utc)}</td></tr>`).join('') || `<tr><td colspan="8" class="meta">${kview === 'open' ? 'No open bets right now.' : 'Nothing settled yet.'}</td></tr>`;
 }
 // opened as predict.html#kalshi (the desktop app's Kalshi tab): jump there once the page above has filled in
 function toKalshi() { if (location.hash === '#kalshi') setTimeout(() => $('kalshi').scrollIntoView(), 400); }
@@ -312,6 +313,28 @@ window.addEventListener('hashchange', toKalshi);
 $('kchips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { kview = b.dataset.k; kalshi(); } });
 fetch('data/kalshi/bets.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { K = d; kalshi(); toKalshi(); })
   .catch(e => { $('kfigs').innerHTML = `<div class="fg"><span>No Kalshi bets yet (${esc(e)}). They appear after the next hourly bot run that can reach Kalshi.</span></div>`; });
+
+// ---- the betting simulation (data/kalshi/sim.json, from bot/kalshi_sim.py)
+function simRes(s) {
+  if (!s || !s.bets) return '<span class="meta">no bets</span>';
+  return `${s.bets} bets on ${s.events} settle times · ${pct(s.hit)} won · <b class="${s.roi >= 0 ? 'ok' : 'bad'}">${s.roi >= 0 ? '+' : '−'}${Math.abs(s.roi * 100).toFixed(1)}%</b>`;
+}
+function ksim(S) {
+  const D = S.data, b = S.brier_all_snapshots;
+  const verdict = S.passed.length
+    ? `<b class="ok">${S.passed.length} rule${S.passed.length > 1 ? 's' : ''} passed</b>: made money on the newer days ${esc(D.test_from)} onward, which it was never tuned on, with enough bets to be more than luck. With ${S.rules_tried.toLocaleString()} rules tried, a few can still pass by chance, so the picks now bet on paper live to prove it.`
+    : `<b class="bad">No rule passed.</b> Nothing made money reliably on the newer days (${esc(D.test_from)} onward) once Kalshi's fee and spread were paid.`;
+  const rows = [[S.live_rule.label, S.live_rule]].concat(S.top_on_train.slice(0, 8).map(x => [x.label, x]));
+  $('ksim').innerHTML = `<h3 style="margin-bottom:8px">Simulation: which betting rules would have won on Kalshi's past markets?</h3>
+   <p class="note" style="margin:0 0 8px">Replayed ${D.markets.toLocaleString()} settled Kalshi markets (${esc(D.first_day)} to ${esc(D.last_day)}) at Kalshi's real prices with fees, trying ${S.rules_tried.toLocaleString()} betting rules. Rules were chosen on the older days and judged on the newer ones. ${verdict}</p>
+   <p class="meta">${S.rules_positive_on_test} of ${S.rules_with_test_bets} rules made money on the newer days. Without fees, luck alone would give about half; Kalshi's fee and spread push most rules below zero. On every price snapshot, Brier: Kalshi ${b.kalshi}, our forecaster ${b.forecaster} (lower is better).</p>
+   <div class="scroll"><table><thead><tr><th>Rule</th><th>Older days (chosen on)</th><th>Newer days (judged on)</th></tr></thead><tbody>
+   ${rows.map(([l, x], i) => `<tr${i === 0 ? ' class="you"' : ''}><td>${esc(l)}</td><td>${simRes(x.train)}</td><td>${simRes(x.test)}</td></tr>`).join('')}</tbody></table></div>
+   <p class="meta">The first row is the rule our live Forecaster bettor uses. The others looked best on the older days. A big return from only a few settle times usually means a few crash days, not a lasting edge: to pass, a rule needs ${S.pass_bar.min_test_bets}+ bets on ${S.pass_bar.min_test_events}+ settle times and a steady profit on the newer days.</p>
+   <p class="meta">${S.picks.length ? 'Now betting on paper with the others: ' + S.picks.map(p => `<b>${esc(p.name)}</b> (${esc(p.status)}): ${esc(p.label)}`).join(' · ') : 'No rule is betting live: none did well enough on the newer days.'}</p>`;
+}
+fetch('data/kalshi/sim.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(ksim)
+  .catch(() => { $('ksim').querySelector('.meta').textContent = 'The simulation has not run yet.'; });
 </script>
 </body>
 </html>

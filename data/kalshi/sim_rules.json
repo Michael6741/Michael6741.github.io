@@ -1,0 +1,23 @@
+[
+ {
+  "name": "Sim candidate",
+  "status": "unproven",
+  "label": "buy NO when YES costs 85-95\u00a2, 12-30h, above+below",
+  "rule": {
+   "family": "longshot",
+   "hmin": 12,
+   "hmax": 30,
+   "kinds": [
+    "above",
+    "below"
+   ],
+   "plo": 0.85,
+   "phi": 0.95,
+   "dir": "no",
+   "lo": 0.0,
+   "hi": 1.0,
+   "side": "both",
+   "id": 722
+  }
+ }
+]
