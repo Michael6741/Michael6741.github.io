@@ -43,7 +43,8 @@ MCOLS = ["series", "category", "event", "ticker", "title", "sub", "result", "ope
          "volume", "last", "fee_type", "fee_mult", "src"]
 SCOLS = ["ticker", "h", "ts_utc", "bid", "ask", "last", "vol", "next_lo", "next_hi"]
 _local = threading.local()
-WORKERS = 6           # parallel requests (Kalshi's public limit is well above this)
+STATS = {"calls": 0, "retry": 0}
+WORKERS = 8           # parallel requests (Kalshi's public limit is well above this)
 
 
 def _session():
@@ -61,8 +62,10 @@ def get(path, **params):
             time.sleep(2 * (i + 1))
             continue
         if r.status_code == 429 or r.status_code >= 500:
+            STATS["retry"] += 1
             time.sleep(3 * (i + 1))
             continue
+        STATS["calls"] += 1
         if r.status_code == 404:
             return {}
         r.raise_for_status()
@@ -312,15 +315,22 @@ class GzOut:
 
 
 def known_events():
+    """Events already saved, and how many per (series, live/archive), so each series stops at its quota."""
     p = D / "markets.csv.gz"
     if not p.exists():
-        return set()
+        return set(), {}
+    seen, count = set(), {}
     with gzip.open(p, "rt", encoding="utf-8", newline="") as f:
-        return {r["event"] for r in csv.DictReader(f)}
+        for r in csv.DictReader(f):
+            if r["event"] not in seen:
+                seen.add(r["event"])
+                k = (r["series"], r["src"] == "hist")
+                count[k] = count.get(k, 0) + 1
+    return seen, count
 
 
 def collect(chosen, t0, budget, per_series):
-    have = known_events()
+    have, count = known_events()
     mo, so = GzOut("markets.csv.gz", MCOLS), GzOut("snaps.csv.gz", SCOLS)
     n_ev = n_m = n_s = 0
     try:
@@ -339,17 +349,20 @@ def collect(chosen, t0, budget, per_series):
                 evs = {}
                 for m in ms:
                     evs.setdefault(m.get("event_ticker") or m["ticker"], []).append(m)
-                todo = [e for e in evs if e not in have]
-                # spread the sample over time: newest first, then every k-th older event
-                todo.sort(key=lambda e: max(m.get("close_time") or "" for m in evs[e]), reverse=True)
-                if len(todo) > per_series:
-                    step = len(todo) / per_series
-                    todo = [todo[int(i * step)] for i in range(per_series)]
+                # spread the sample over time (newest first, then every k-th older event), the same pick each run,
+                # and stop once this series has its quota
+                allev = sorted(evs, key=lambda e: max(m.get("close_time") or "" for m in evs[e]), reverse=True)
+                if len(allev) > per_series:
+                    step = len(allev) / per_series
+                    allev = [allev[int(i * step)] for i in range(per_series)]
+                quota = per_series - count.get((st, hist), 0)
+                todo = [e for e in allev if e not in have][:max(quota, 0)]
                 print(f"{st} [{s.get('category')}] {'archive' if hist else 'live'}: {len(evs)} events, {len(todo)} to fetch")
                 def fetch(ev, hist=hist, st=st):
                     if time.time() - t0 > budget:
                         return ev, None, None
-                    group = sorted(evs[ev], key=lambda m: -(num(m.get("volume_fp")) or num(m.get("volume")) or 0))[:10]
+                    # the busiest markets of the event (fewer for the archive, which costs one call per market)
+                    group = sorted(evs[ev], key=lambda m: -(num(m.get("volume_fp")) or num(m.get("volume")) or 0))[:5 if hist else 10]
                     ends = [end_of(m) for m in group]
                     if not all(ends):
                         return ev, group, {}
@@ -397,10 +410,11 @@ def collect(chosen, t0, budget, per_series):
     finally:
         mo.close()
         so.close()
+        print(f"Kalshi calls: {STATS['calls']}, rate-limit retries: {STATS['retry']}")
         print(f"pm_kalshi: +{n_ev} events, +{n_m} markets, +{n_s} snapshots in {time.time() - t0:.0f}s")
 
 
-def main(minutes=150.0, per_series=120):
+def main(minutes=150.0, per_series=100):
     t0, budget = time.time(), minutes * 60
     D.mkdir(parents=True, exist_ok=True)
     try:
@@ -419,4 +433,4 @@ def main(minutes=150.0, per_series=120):
 
 
 if __name__ == "__main__":
-    main(float(sys.argv[1]) if len(sys.argv) > 1 else 150, int(sys.argv[2]) if len(sys.argv) > 2 else 120)
+    main(float(sys.argv[1]) if len(sys.argv) > 1 else 150, int(sys.argv[2]) if len(sys.argv) > 2 else 100)
