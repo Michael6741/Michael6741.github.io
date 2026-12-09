@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-09 13:33 UTC
+updated: 2026-12-09 14:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.74 trillion (-2.4% in 24 hours)
-- [[BTC]] dominance: 55.6% · [[ETH]] dominance: 10.1%
+- Total crypto market cap: $1.82 trillion (+0.1% in 24 hours)
+- [[BTC]] dominance: 55.1% · [[ETH]] dominance: 10.0%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
@@ -39,7 +39,7 @@ None yet.
 | Company | Last 7 days | 7 days before |
 |---|---|---|
 | [[Nvidia]] | 5 | 1 |
-| [[Alphabet (Google)]] | 3 | 0 |
+| [[Alphabet (Google)]] | 4 | 0 |
 | [[Tesla]] | 3 | 0 |
 | [[Amazon]] | 2 | 0 |
 | [[Microsoft]] | 2 | 0 |
@@ -48,8 +48,8 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 151 | 1 |
-| [[ETH]] | 11 | 0 |
+| [[BTC]] | 156 | 1 |
+| [[ETH]] | 12 | 0 |
 | [[ZEC]] | 4 | 0 |
 | [[XRP]] | 2 | 0 |
 | [[ALGO]] | 1 | 0 |
@@ -61,21 +61,21 @@ None yet.
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
 | [[Bear market]] | 30 | 0 |
-| [[Regulatory risk]] | 21 | 0 |
+| [[Regulatory risk]] | 22 | 0 |
 | [[Exchange risk]] | 10 | 0 |
+| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 8 | 0 |
 | [[Federal Reserve]] | 8 | 3 |
 | [[Stablecoins]] | 7 | 0 |
 | [[Market sentiment]] | 6 | 0 |
-| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 6 | 0 |
 | [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
 | [[On-chain data]] | 4 | 0 |
 | [[Liquidation]] | 3 | 0 |
+| [[DeFi]] | 3 | 0 |
 | [[Earnings]] | 2 | 1 |
 | [[Smart contract risk]] | 2 | 0 |
 | [[Inflation]] | 2 | 3 |
 | [[AI boom (2023-)]] | 2 | 2 |
-| [[DeFi]] | 2 | 0 |
 | [[Warren Buffett]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
 | [[Rate hikes and cuts]] | 1 | 3 |
@@ -100,23 +100,23 @@ None yet.
 Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 
 ## Research
-- [[Research papers]]: 55 stock and 60 crypto trading papers from arXiv
+- [[Research papers]]: 58 stock and 60 crypto trading papers from arXiv
 
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-09 13:33 | 10 |
-| CNBC Economy | ok | 2026-12-09 13:33 | 30 |
-| CNBC Markets | ok | 2026-12-09 13:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-09 14:33 | 10 |
+| CNBC Economy | ok | 2026-12-09 14:33 | 30 |
+| CNBC Markets | ok | 2026-12-09 14:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
-| CoinGecko | ok | 2026-12-09 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-09 13:33 | 30 |
-| Decrypt | ok | 2026-12-09 13:33 | 38 |
-| FRED economy numbers | ok | 2026-12-09 02:37 | 7 |
-| Fed speeches | ok | 2026-12-09 13:33 | 15 |
-| Federal Reserve | ok | 2026-12-09 13:33 | 20 |
-| SEC | ok | 2026-12-09 13:33 | 25 |
+| CoinGecko | ok | 2026-12-09 14:33 | 1 |
+| Cointelegraph | ok | 2026-12-09 14:33 | 30 |
+| Decrypt | ok | 2026-12-09 14:33 | 38 |
+| FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
+| Fed speeches | ok | 2026-12-09 14:33 | 15 |
+| Federal Reserve | ok | 2026-12-09 14:33 | 20 |
+| SEC | ok | 2026-12-09 14:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-09 02:37 | 2 |
+| arXiv papers | ok | 2026-12-09 14:33 | 3 |
 
 Back to [[Home]]
