@@ -440,6 +440,10 @@ def main():
           f"(won {r['win'] * 100:.0f}% at avg {r['price'] * 100:.0f}¢, n={r['n']})" for r in base]
     L += ["", "## Cross-venue", "", json.dumps(xv, indent=1)]
     OUT_M.write_text("\n".join(L) + "\n", encoding="utf-8")
+    (ROOT / "data" / "pm" / "study.json").write_text(json.dumps(dict(
+        summary=summary, rules_tried=tried, calibration_all=whole,
+        passed_kalshi=len([r for r in passed if r["venue"] == "kalshi"]),
+        passed_poly=len([r for r in passed if r["venue"] == "poly"])), indent=1, default=str), encoding="utf-8")
     print("\n".join(L[:40]))
 
 
