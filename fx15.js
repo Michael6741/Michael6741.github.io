@@ -25,7 +25,16 @@
    const r = await fetch(`https://api.kraken.com/0/public/OHLC?pair=${k === 'BTC' ? 'XBTUSD' : 'ETHUSD'}&interval=15`); if (!r.ok) throw 0;
    const j = await r.json(), key = Object.keys(j.result || {}).find(x => x !== 'last');
    const rows = (j.result?.[key] || []).map(c => [c[0] * 1000, +c[1], +c[2], +c[3], +c[4]]);
-   if (rows.length) C[k] = rows.slice(-N);
+   if (rows.length) { C[k] = rows.slice(-N); return; }
+  } catch (e) {}
+  try {   // last resort: CoinGecko's 5-minute prices for the last day, grouped into 15-minute windows
+   const r = await fetch(`https://api.coingecko.com/api/v3/coins/${k === 'BTC' ? 'bitcoin' : 'ethereum'}/market_chart?vs_currency=usd&days=1`); if (!r.ok) throw 0;
+   const G = new Map();
+   for (const [t, v] of (await r.json()).prices || []) { const s = Math.floor(t / W15) * W15, c = G.get(s);
+    if (!c) G.set(s, [s, v, v, v, v]); else { c[2] = Math.max(c[2], v); c[3] = Math.min(c[3], v); c[4] = v; } }
+   const rows = [...G.values()].sort((a, b) => a[0] - b[0]);
+   if (rows.length) { C[k] = rows.slice(-N); return; }
+   throw 0;
   } catch (e) {
    const el = $('w15C-' + k); if (el && !C[k].length) el.dataset.wait = '15-minute candles unavailable right now. Retrying…';
   }
