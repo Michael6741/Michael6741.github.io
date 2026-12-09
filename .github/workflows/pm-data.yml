@@ -126,7 +126,7 @@ jobs:
 
   poly:
     needs: kalshi       # one after the other, so the two commits never race
-    if: always()
+    if: always() && github.event_name != 'push'      # on pushes only Kalshi tops up (Polymarket is quick to refill)
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
