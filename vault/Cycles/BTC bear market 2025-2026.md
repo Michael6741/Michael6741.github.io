@@ -2,15 +2,15 @@
 type: "cycle"
 kind: "bear"
 start: "2025-10-06"
-end: "2026-12-07"
-btc_move: -0.62
-days: 427
+end: "2026-12-08"
+btc_move: -0.621
+days: 428
 tags: [cycle, bear]
 ---
 # BTC bear market 2025-2026 (still going)
 
-A [[Bear market]] in [[BTC]]: from a high of $124,824 on 2025-10-06 to a low of $47,399 on 2026-12-07 (latest close): **-62%** in 427 days.
-- [[ETH]] over the same dates: -69%
+A [[Bear market]] in [[BTC]]: from a high of $124,824 on 2025-10-06 to a low of $47,284 on 2026-12-08 (latest close): **-62%** in 428 days.
+- [[ETH]] over the same dates: -70%
 
 ## How the agents did (rules replayed after costs)
 - [[Twin Trend]]: +12% vs holding BTC -62%

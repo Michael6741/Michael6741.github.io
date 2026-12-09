@@ -4,12 +4,12 @@ family: "Volatility"
 signal: "out"
 paper_value: 9441.34
 paper_return: -0.0559
-last_365d_return: -0.3656
+last_365d_return: -0.3699
 tests_passed: 1
 smart: "no"
 db_trades: 63288
 db_win_rate: 0.389
-updated: "2026-12-08 06:32 UTC"
+updated: "2026-12-09 05:32 UTC"
 tags: [agent, volatility, out]
 ---
 # Low-volatility regime agent
@@ -18,10 +18,10 @@ tags: [agent, volatility, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] only when 30-day volatility is below 1.2x its 1-year median. Strategy note: [[Low-volatility regime]]
 
-## Right now (2026-12-07 close)
+## Right now (2026-12-08 close)
 - Signal: **in cash** (all cash)
 - Paper account: $9,441.34 from $10,000 (-5.6%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -36.6%, worst drop -41.1%, invested 81% of days
+- Same rules over the last 365 days, after costs: -37.0%, worst drop -41.1%, invested 81% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -57,4 +57,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-03 | in → out | $52,753 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-07]]
+Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-08]]
