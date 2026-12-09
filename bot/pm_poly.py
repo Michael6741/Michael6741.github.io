@@ -1,8 +1,8 @@
 """Download Polymarket's PAST markets and price history for the prediction-market study (bot/pm_study.py).
 Read only, public data, no account, no wallet.
 
-- data/pm/poly/markets2.csv.gz: one row per resolved yes/no market (question, category tags, end time, result)
-- data/pm/poly/snaps2.csv.gz: Polymarket's price for YES at fixed hours before the end
+- data/pm/poly/markets3.csv.gz: one row per resolved yes/no market (question, category tags, end time, result)
+- data/pm/poly/snaps3.csv.gz: Polymarket's price for YES at fixed hours before the end
   (1, 2, 3, 6, 12, 24, 48, 72, 168), and every hour of the last 72 for sports games (to compare with Kalshi).
   Polymarket's history is the traded/mid price, not the bid and ask, so the study adds a spread cost.
 
@@ -16,6 +16,7 @@ import gzip
 import json
 import sys
 import time
+import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -28,7 +29,6 @@ CLOB = "https://clob.polymarket.com"
 UA = {"User-Agent": "Mozilla/5.0 (research bot; read only)"}
 HORIZONS = [1, 2, 3, 6, 12, 24, 48, 72, 168]
 SINCE = "2024-01-01"
-MIN_VOL = 5000
 MCOLS = ["event", "slug", "market", "token", "question", "outcomes", "tags", "start_utc", "end_utc", "closed_utc", "volume",
          "result"]
 SCOLS = ["market", "h", "ts_utc", "p"]
@@ -87,7 +87,7 @@ def jl(x):
 
 
 def known():
-    p = D / "markets2.csv.gz"
+    p = D / "markets3.csv.gz"
     if not p.exists():
         return set(), set()
     with gzip.open(p, "rt", encoding="utf-8", newline="") as f:
@@ -115,8 +115,8 @@ def main(minutes=60.0, max_events=6000):
     t0, budget = time.time(), minutes * 60
     D.mkdir(parents=True, exist_ok=True)
     have_ev, have_m = known()
-    pm = D / "markets2.csv.gz"
-    ps = D / "snaps2.csv.gz"
+    pm = D / "markets3.csv.gz"
+    ps = D / "snaps3.csv.gz"
     newm, news = not pm.exists(), not ps.exists()
     fm = gzip.open(pm, "at", encoding="utf-8", newline="")
     fs = gzip.open(ps, "at", encoding="utf-8", newline="")
@@ -147,8 +147,10 @@ def main(minutes=60.0, max_events=6000):
                 tags = [t.get("slug") or t.get("label") or "" for t in ev.get("tags") or [] if isinstance(t, dict)]
                 tagset = {t.lower() for t in tags}
                 sports_game = bool(tagset & SPORT_TAGS) and " vs" in (ev.get("title") or "").lower()
-                ms = [m for m in ev.get("markets") or [] if float(m.get("volumeNum") or m.get("volume") or 0) >= MIN_VOL]
-                ms = sorted(ms, key=lambda m: -float(m.get("volumeNum") or m.get("volume") or 0))[:15]
+                # NOT the busiest markets of the event: in a ladder (exact scores, spreads, price ranges) the ones near
+                # the final answer get the most trading, so picking by volume peeks at the result and makes long
+                # shots look like winners. A fixed pseudo-random 15, chosen by a hash of the market id.
+                ms = sorted(ev.get("markets") or [], key=lambda m: zlib.crc32(str(m.get("id")).encode()))[:15]
                 for m in ms:
                     mid = str(m.get("id"))
                     if mid in have_m:

@@ -27,6 +27,7 @@ import json
 import sys
 import threading
 import time
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -38,10 +39,11 @@ D = ROOT / "data" / "pm" / "kalshi"
 API = "https://api.elections.kalshi.com/trade-api/v2"
 UA = {"User-Agent": "Mozilla/5.0 (research bot; read only)"}
 HORIZONS = [1, 2, 3, 6, 12, 24, 48, 72, 168]
+ARCHIVE_PICK = 6       # markets per archived event (one call each)
 TOP_PER_CAT = 8             # series studied per category (by volume, last 45 days)
 SKIP_SERIES_PREFIX = ("KXBTC", "KXETH")     # BTC/ETH already studied in bot/kalshi_sim.py
 MCOLS = ["series", "category", "event", "ticker", "title", "sub", "result", "open_utc", "close_utc", "exp_utc",
-         "volume", "last", "fee_type", "fee_mult", "src"]
+         "volume", "last", "fee_type", "fee_mult", "src", "event_markets"]
 SCOLS = ["ticker", "h", "ts_utc", "bid", "ask", "last", "vol", "next_lo", "next_hi"]
 _local = threading.local()
 STATS = {"calls": 0, "retry": 0}
@@ -257,6 +259,16 @@ def candles_market(series, ticker, start, end, hist):
     return [parse_candle(c) for c in (j.get("candlesticks") or [])]
 
 
+def pick_markets(ms, hist):
+    """Which markets of an event to study. NOT the busiest ones: in a ladder (temperatures, prices, point spreads)
+    the strikes near the final answer get the most trading, so picking by volume quietly peeks at the result and
+    makes long shots look like winners. Live events: every market (one call fetches them all). Archived events
+    cost one call per market, so a fixed pseudo-random 6, chosen by a hash of the ticker (no peeking)."""
+    if not hist or len(ms) <= ARCHIVE_PICK:
+        return list(ms)
+    return sorted(ms, key=lambda m: zlib.crc32(m["ticker"].encode()))[:ARCHIVE_PICK]
+
+
 def candles_batch(tickers, start, end):
     j = get("/markets/candlesticks", market_tickers=",".join(tickers), start_ts=int(start.timestamp()),
             end_ts=int(end.timestamp()), period_interval=60)
@@ -401,8 +413,7 @@ def collect(chosen, t0, budget, per_series):
                 def fetch(ev, hist=hist, st=st):
                     if time.time() - t0 > budget:
                         return ev, None, None
-                    # the busiest markets of the event (fewer for the archive, which costs one call per market)
-                    group = sorted(evs[ev], key=lambda m: -(num(m.get("volume_fp")) or num(m.get("volume")) or 0))[:5 if hist else 10]
+                    group = pick_markets(evs[ev], hist)
                     ends = [end_of(m) for m in group]
                     if not all(ends):
                         return ev, group, {}
@@ -436,7 +447,7 @@ def collect(chosen, t0, budget, per_series):
                                            fmt(ts(m.get("close_time"))), fmt(me),
                                            round(num(m.get("volume_fp")) or num(m.get("volume")) or 0),
                                            dollars(m, "last_price") or "", s.get("fee_type", ""), s.get("fee_mult", ""),
-                                           "hist" if hist else "live"])
+                                           "hist" if hist else "live", len(evs[ev])])
                             n_m += 1
                             for r in snaps_for(m["ticker"], cmap.get(m["ticker"], []), me, sports_game,
                                                ts(m.get("close_time"))):

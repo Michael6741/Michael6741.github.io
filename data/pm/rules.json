@@ -1,0 +1,139 @@
+{
+ "note": "Written by bot/pm_study.py; read by bot/pm_bets.py. Paper only.",
+ "rules": [
+  {
+   "name": "commodities-taker-no-95-99-1h",
+   "label": "kalshi commodities: buy NO priced 95-99\u00a2, 1h before, pay the ask (taker)",
+   "venue": "kalshi",
+   "cat": "commodities",
+   "mode": "taker",
+   "side": "no",
+   "lo": 0.95,
+   "hi": 0.99,
+   "hmin": 1,
+   "hmax": 1,
+   "test_ret": 0.0101,
+   "test_low": 0.0042,
+   "test_n": 635,
+   "strict": true
+  },
+  {
+   "name": "commodities-taker-any-95-99-1h",
+   "label": "kalshi commodities: buy either side priced 95-99\u00a2, 1h before, pay the ask (taker)",
+   "venue": "kalshi",
+   "cat": "commodities",
+   "mode": "taker",
+   "side": "any",
+   "lo": 0.95,
+   "hi": 0.99,
+   "hmin": 1,
+   "hmax": 1,
+   "test_ret": 0.0085,
+   "test_low": 0.0041,
+   "test_n": 1349,
+   "strict": true
+  }
+ ],
+ "series": {
+  "commodities": [
+   "KXWTI",
+   "KXGOLDD",
+   "KXBRENTD",
+   "KXNATGASD",
+   "KXBRENTW",
+   "KXSILVERD",
+   "KXCOPPERD",
+   "KXGOLDW"
+  ],
+  "crypto": [
+   "KXSHIBA",
+   "KXSHIBAD",
+   "KXSOLEVENT",
+   "KXHYPEEVENT"
+  ],
+  "culture": [
+   "KXRT",
+   "KXTRUMPMENTION",
+   "KXTRUMPSAY",
+   "KXBERNIEMENTION",
+   "KXVANCEMENTION",
+   "KXDWTSELIMINATION",
+   "KXLASTWORDMENTION",
+   "KXYTVIEWSW",
+   "KXWORLDNEWSMENTION",
+   "KXMC",
+   "KXGGNOM",
+   "KXGAMEAWARDS",
+   "KXYTVIEWSHIGH",
+   "KXPSAKIMENTION",
+   "KXTHEWEEKNIGHTMENTION",
+   "KXCRITICSCHOICENOM"
+  ],
+  "economics": [
+   "KXAAAGASW",
+   "KXAAAGASD",
+   "KXDIESELD",
+   "KXDIESELW",
+   "KXAAAGASDSC",
+   "KX30YMORTW",
+   "KXTXERCOTPEAKD",
+   "KXAAAGASDWI"
+  ],
+  "finance": [
+   "KXINX",
+   "KXNASDAQ100",
+   "KXINXDUD",
+   "KXUST10AD",
+   "KXFEAR",
+   "KXUST30A",
+   "KXRTX5090MS",
+   "KXUSDMXNEVENT"
+  ],
+  "politics": [
+   "KXTRUMPAPPROVE",
+   "KXHORMUZWEEKLY",
+   "KXTRUTHSOCIAL",
+   "KXBABELMANDEBWEEKLY",
+   "KXSTATELEG",
+   "KXTRUMPACT",
+   "KXSUEZWEEKLY",
+   "KXMIDTERMMOV",
+   "KXHORMUZPEAK",
+   "KXPANAMAWEEKLY",
+   "KXCAELECTION",
+   "KXSTATEBALLOTMEASURE",
+   "KXVOTEGENERAL",
+   "KXMIDTERMVOTETURN"
+  ],
+  "sports": [
+   "KXNFLGAME",
+   "KXNBAGAME",
+   "KXNFLSPREAD",
+   "KXNCAAFGAME",
+   "KXNCAAMBGAME",
+   "KXATPCHALLENGERMATCH",
+   "KXITFWMATCH",
+   "KXITFMATCH"
+  ],
+  "tech": [
+   "KXLLM1",
+   "KXOPENSHARE",
+   "KXGOOGSHARE",
+   "KXDEEPSHARE",
+   "KXOPENSOURCESHARE",
+   "KXANTHSHARE",
+   "KXTOKENUSE",
+   "KXCLAUDE"
+  ],
+  "weather": [
+   "KXHIGHLAX",
+   "KXRAIN",
+   "KXHIGHNY",
+   "KXHIGHMIA",
+   "KXHIGHCHI",
+   "KXHIGHTSFO",
+   "KXHIGHAUS",
+   "KXHIGHPHIL"
+  ]
+ }
+}
