@@ -45,7 +45,7 @@ MCOLS = ["series", "category", "event", "ticker", "title", "sub", "result", "ope
 SCOLS = ["ticker", "h", "ts_utc", "bid", "ask", "last", "vol", "next_lo", "next_hi"]
 _local = threading.local()
 STATS = {"calls": 0, "retry": 0}
-WORKERS = 8           # parallel requests (Kalshi's public limit is well above this)
+WORKERS = 4           # parallel requests; more just hits Kalshi's rate limit
 
 
 def _session():
