@@ -59,3 +59,4 @@ placed_utc,bettor,coin,series,ticker,kind,floor,cap,close_utc,hours_left,spot,ou
 2026-12-09 01:11,Sim candidate (unproven),ETH,KXETHD,KXETHD-26DEC0917-T1319.99,above,1319.99,,2026-12-09 22:00,20.8,1427.86,0.9658,0.945,no,0.06,166,0.66,10.62,,,,
 2026-12-09 01:11,Forecaster + agents' lean,ETH,KXETH,KXETH-26DEC0821-B1432,range,1430,1434.99,2026-12-09 02:00,0.8,1427.86,0.119,0.205,no,0.82,12,0.13,9.97,,,,
 2026-12-09 01:11,Forecaster + agents' lean,ETH,KXETH,KXETH-26DEC0821-B1417,range,1415,1419.99,2026-12-09 02:00,0.8,1427.86,0.1616,0.1,yes,0.12,83,0.62,10.58,,,,
+2026-12-09 01:34,Forecaster + agents' lean,ETH,KXETH,KXETH-26DEC0821-B1422,range,1420,1424.99,2026-12-09 02:00,0.43,1428.89,0.2683,0.185,yes,0.2,49,0.55,10.35,,,,
