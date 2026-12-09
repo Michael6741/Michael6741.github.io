@@ -12,6 +12,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Market data]]: bull and bear markets, crashes, volatility, signal stats, halvings
 - [[Ideas inbox]]: things to test next
 - [[Forecasting BTC and ETH]]: what predicts Bitcoin and Ether over the next hour, day and week (direction: a coin flip; size of the move: predictable), the [[BTC and ETH forecaster]] and its odds every hour in [[Forecast now]], next to Kalshi's real prices
+- [[Kalshi betting simulation]]: 1,560 betting rules replayed on Kalshi's past Bitcoin/Ether markets at real prices and fees; which would have won (re-run weekly)
 - [[Kalshi paper bets]]: the forecasters' paper bets at Kalshi's real Bitcoin and Ether prices, settled from Kalshi's results (no account, no money)
 - [[Prediction market]]: every agent bets play money on yes/no questions (Bitcoin, stocks, VIX, rates, jobs); who forecasts best, settled from real data every hour
 - [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed and SEC releases, [[Company filings]], [[Economy now]] and new [[Research papers]]

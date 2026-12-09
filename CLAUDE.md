@@ -30,7 +30,9 @@ survey of options, and ask before anything hard to undo. Paper money only: there
 
 ## Kalshi
 `bot/forecast_live.py` only READS Kalshi's public prices (no account, no key) into `data/kalshi/`; `bot/kalshi_bets.py`
-logs PAPER bets at those prices (`data/kalshi/bets.csv`, `bets.json`, shown on predict.html) and never places orders. Kalshi trading,
+logs PAPER bets at those prices (`data/kalshi/bets.csv`, `bets.json`, shown on predict.html) and never places orders.
+`bot/kalshi_sim.py` replays past markets (`data/kalshi/history/`, downloaded on the PC by `kalshi_history.py`) weekly
+and rewrites `data/kalshi/sim*.json` and `vault/Research/Kalshi betting simulation.md`. Kalshi trading,
 even on the demo exchange, needs the bar in `vault/Ideas/Kalshi demo bot.md` and the owner's yes.
 
 ## Changing the real bot
