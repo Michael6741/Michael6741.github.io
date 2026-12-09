@@ -1,13 +1,13 @@
 ---
 type: "market"
-updated: "2026-12-08 23:49 UTC"
+updated: "2026-12-09 00:19 UTC"
 tags: [market]
 ---
 # Market now
 
 > Rebuilt by the bot every hour. Context only: [[Twin Trend]]'s rules make every trade, and this note can't change them.
 
-- Crypto [[Fear and Greed index]]: **7 (Extreme Fear)**. 0 is extreme fear, 100 extreme greed.
+- Crypto [[Fear and Greed index]]: **5 (Extreme Fear)**. 0 is extreme fear, 100 extreme greed.
 
 ## [[BTC]] on 2026-12-07: [[Bear market]], [[2025-26 bear market]]
 | Measure | Now | Higher than this share of past days |

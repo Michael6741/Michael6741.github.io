@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-08 23:50 UTC
+updated: 2026-12-09 00:19 UTC
 tags: [feed]
 ---
 # Feed
@@ -38,18 +38,17 @@ None yet.
 ## Companies in the news (headline count)
 | Company | Last 7 days | 7 days before |
 |---|---|---|
-| [[Nvidia]] | 5 | 2 |
+| [[Nvidia]] | 5 | 1 |
 | [[Tesla]] | 3 | 0 |
 | [[Amazon]] | 2 | 0 |
 | [[Alphabet (Google)]] | 2 | 0 |
 | [[Microsoft]] | 2 | 0 |
-| [[Morgan Stanley]] | 1 | 0 |
 | [[Meta Platforms (Facebook)]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 147 | 0 |
+| [[BTC]] | 146 | 1 |
 | [[ETH]] | 9 | 0 |
 | [[ZEC]] | 4 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -64,22 +63,22 @@ None yet.
 | [[Bear market]] | 29 | 0 |
 | [[Regulatory risk]] | 21 | 0 |
 | [[Exchange risk]] | 9 | 0 |
-| [[Federal Reserve]] | 7 | 2 |
 | [[Stablecoins]] | 7 | 0 |
 | [[Market sentiment]] | 6 | 0 |
+| [[Federal Reserve]] | 6 | 3 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 5 | 0 |
 | [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
-| [[Inflation]] | 3 | 3 |
-| [[AI boom (2023-)]] | 3 | 2 |
 | [[On-chain data]] | 3 | 0 |
 | [[Liquidation]] | 3 | 0 |
-| [[Rate hikes and cuts]] | 2 | 2 |
 | [[Earnings]] | 2 | 1 |
 | [[Smart contract risk]] | 2 | 0 |
+| [[Inflation]] | 2 | 3 |
+| [[AI boom (2023-)]] | 2 | 2 |
 | [[DeFi]] | 2 | 0 |
 | [[Warren Buffett]] | 1 | 0 |
 | [[Markets and the economy]] | 1 | 0 |
+| [[Rate hikes and cuts]] | 1 | 3 |
 | [[Nasdaq-100]] | 1 | 0 |
 
 ## Daily news notes
