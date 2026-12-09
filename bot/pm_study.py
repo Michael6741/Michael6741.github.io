@@ -12,9 +12,10 @@ How a rule is tested (honest version):
 - Polymarket's history is a single price, so a taker pays that price + 1 cent (half a typical spread) + the
   November 2026 taker fee for its category (rates applied to all history, which is cautious).
 - Markets are split by date: the older 65% picks rules ("train"), the newest 35% checks them ("test").
-- A rule passes only if on the test markets it made money with a 95% confidence band above zero (bootstrap
-  over whole events, since markets in one event move together), still made money with fees doubled,
-  had 150+ test bets on 30+ different days, and was also profitable in train.
+- A rule passes only if, on BOTH the train and the test markets, it made money with a 95% confidence band above
+  zero (bootstrap over whole days, since markets decided the same day move together), still made money with fees
+  doubled, and had 150+ test bets on 30+ different days. Only Kalshi rules can pass (real bid/ask); Polymarket
+  rules that would pass are listed for a live check at real asks.
 - We count how many rules were tried and how many would pass by luck alone.
 
 Usage: python bot/pm_study.py
@@ -269,8 +270,9 @@ def pick(b, r, moves):
 
 
 def boot_low(x, pct=5):
-    """Lower bound of the mean return (5th percentile = 95% band), resampling whole events."""
-    g = x.groupby("event")["ret"].agg(["sum", "count"])
+    """Lower bound of the mean return (5th percentile = 95% band), resampling whole DAYS: markets decided on the
+    same day move together (one big gold move settles every gold and silver ladder at once)."""
+    g = x.groupby("day")["ret"].agg(["sum", "count"])
     if len(g) < 5:
         return -1.0
     s, c = g["sum"].values, g["count"].values
@@ -312,11 +314,16 @@ def evaluate(b, moves):
                    test_days=int(te["day"].nunique()), test_events=int(te["event"].nunique()),
                    test_win=round(float(te["win"].mean()), 3) if len(te) else None,
                    test_price=round(float(te["price"].mean()), 3) if len(te) else None)
-        row["train_low"] = round(boot_low(tr), 4) if row["train_ret"] > 0 else None
+        row["train_low"] = round(boot_low(tr), 4) if row["train_ret"] > 0 and len(tr) >= 30 else None
         row["test_low"] = round(boot_low(te), 4) if len(te) >= 30 and (row["test_ret"] or 0) > 0 else None
         row["test_low_strict"] = round(boot_low(te, 0.5), 4) if row["test_low"] is not None else None
-        row["passed"] = bool(row["train_ret"] > 0 and row["test_n"] >= 150 and row["test_days"] >= 30
-                             and (row["test_low"] or -1) > 0 and (row["test_ret_2x"] or -1) > 0)
+        # both halves must stand on their own (95% band above zero), so a rule that only worked in one
+        # stretch of time (a metal that went up every day) doesn't pass. Polymarket can't pass: its history is
+        # one price per hour, not a price you could really buy at, so those rules go to a live check instead.
+        row["passed"] = bool(r["venue"] == "kalshi" and (row["train_low"] or -1) > 0 and row["test_n"] >= 150
+                             and row["test_days"] >= 30 and (row["test_low"] or -1) > 0 and (row["test_ret_2x"] or -1) > 0)
+        row["poly_would_pass"] = bool(r["venue"] == "poly" and (row["train_low"] or -1) > 0 and row["test_n"] >= 150
+                                      and row["test_days"] >= 30 and (row["test_low"] or -1) > 0)
         res.append(row)
     return res, len(rules), {v: str(c)[:10] for v, c in cut.items()}
 
@@ -402,6 +409,7 @@ def main():
     moves = momentum(df)
     res, tried, cut = evaluate(b, moves)
     passed = [r for r in res if r["passed"]]
+    poly_maybe = [r for r in res if r.get("poly_would_pass")]
     for r in passed:      # with ~1,500 rules tried, a few pass by luck; "strict" asks for a 99.5% band instead
         r["strict"] = bool((r.get("test_low_strict") or -1) > 0)
     # baseline: average return of every taker bet, by venue/category/price (the favourite-longshot picture)
@@ -416,6 +424,7 @@ def main():
     xv = cross_venue(k, p)
     best_test = sorted([r for r in res if r["test_n"] >= 150], key=lambda r: -(r["test_ret"] or -9))[:25]
     out = dict(summary=summary, split_day=cut, rules_tried=tried, rules_scored=len(res), passed=passed,
+               poly_would_pass=poly_maybe,
                expected_by_luck=round(len(res) * 0.05 * 0.5, 1), best_test=best_test, baseline=base,
                calibration_all=whole, calibration=cal, cross_venue=xv)
     write_rules(passed, k)
@@ -429,6 +438,9 @@ def main():
           "## Passed", ""]
     L += [f"- {r['rule']}: test {r['test_ret'] * 100:+.1f}% on {r['test_n']} bets (low {r['test_low'] * 100:+.1f}%), "
           f"2x fees {r['test_ret_2x'] * 100:+.1f}%, train {r['train_ret'] * 100:+.1f}%{' STRICT' if r['strict'] else ''}" for r in passed] or ["- none"]
+    L += ["", f"## Polymarket rules that would pass if its prices were tradable ({len(poly_maybe)})", ""]
+    L += [f"- {r['rule']}: test {r['test_ret'] * 100:+.1f}% n={r['test_n']}, train {r['train_ret'] * 100:+.1f}%"
+          for r in poly_maybe[:20]]
     L += ["", "## Best on test (any)", ""]
     L += [f"- {r['rule']}: test {r['test_ret'] * 100:+.1f}% n={r['test_n']} days={r['test_days']}, train "
           f"{r['train_ret'] * 100:+.1f}% n={r['train_n']}" for r in best_test]
