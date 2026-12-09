@@ -137,8 +137,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install -q requests
-      - run: python bot/pm_poly.py ${{ (github.event_name == 'schedule' && '15') || '45' }}
+      - name: Download (whatever it saved is committed below even if it fails)
+        continue-on-error: true
+        timeout-minutes: 50
+        run: python bot/pm_poly.py ${{ (github.event_name == 'schedule' && '15') || '45' }}
       - name: Commit the data
+        if: always()
         run: |
           git config user.name "twin-trend-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

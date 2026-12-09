@@ -48,7 +48,7 @@ def get(url, **params):
         if r.status_code == 429 or r.status_code >= 500:
             time.sleep(3 * (i + 1))
             continue
-        if r.status_code in (400, 404):
+        if r.status_code in (400, 404, 422):
             return {}
         r.raise_for_status()
         time.sleep(0.05)
@@ -131,8 +131,12 @@ def main(minutes=60.0, max_events=6000):
             if time.time() - t0 > budget:
                 print("time budget used up; the next run carries on")
                 break
-            evs = get(f"{GAMMA}/events", closed="true", order="volume", ascending="false", limit=100, offset=off,
-                      end_date_min=SINCE)
+            try:
+                evs = get(f"{GAMMA}/events", closed="true", order="volume", ascending="false", limit=100, offset=off,
+                          end_date_min=SINCE)
+            except Exception as e:      # noqa: BLE001  (Polymarket refuses offsets past ~2,000)
+                print(f"events page at offset {off} failed ({e}); stopping here")
+                break
             if isinstance(evs, dict):
                 evs = evs.get("data") or evs.get("events") or []
             if not evs:
