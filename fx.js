@@ -230,6 +230,7 @@
  if (reduce) setInterval(() => { COINS.forEach(k => { drawTick(k); tickStats(k); }); drawBook(); }, 1000); else requestAnimationFrame(frame);
  addEventListener('resize', () => { COINS.forEach(drawTick); drawBook(); });
 
+ window.FX = {last: k => T[k].at(-1)?.[1]};   // live price for other panels (the 15-minute windows)
  log('<b>boot</b> terminal online');
  seed(); connect(); pollBook(); setInterval(pollBook, 4000); loadBot(); setInterval(loadBot, 5 * 60e3);
 })();

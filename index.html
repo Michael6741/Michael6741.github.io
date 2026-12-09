@@ -149,7 +149,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 
 <section class="band"><div class="wrap">
  <div class="head">
-  <div><h1>Twin Trend Terminal</h1><p class="note" style="margin:6px 0 0">Paper trading with pretend money. Prices and account value update live from Coinbase; the bot makes its one decision a day within the hour after the 00:00 UTC close (about 5 PM Pacific). <a href="agents.html" style="color:var(--hot)">See the agents →</a> · <a href="stocks.html" style="color:var(--hot)">Stocks →</a> · <a href="research.html" style="color:var(--hot)">Research feed →</a> · <a href="predict.html" style="color:var(--hot)">Prediction market →</a></p></div>
+  <div><h1>Twin Trend Terminal</h1><p class="note" style="margin:6px 0 0">Paper trading with pretend money. Prices and account value update live from Coinbase; the bot makes its one decision a day within the hour after the 00:00 UTC close (about 5 PM Pacific). <a href="agents.html" style="color:var(--hot)">See the agents →</a> · <a href="stocks.html" style="color:var(--hot)">Stocks →</a> · <a href="research.html" style="color:var(--hot)">Research feed →</a> · <a href="predict.html" style="color:var(--hot)">Prediction market →</a> · <a href="#w15" style="color:var(--hot)">15-minute windows ↓</a></p></div>
   <div class="status" style="flex-direction:column;align-items:flex-end;gap:4px"><span style="display:flex;align-items:center;gap:8px"><i class="dot" id="dot"></i><span id="upd">Connecting to the bot's data…</span></span><span class="live" id="livetag" hidden><i></i><span id="livetxt">Live prices</span></span></div>
  </div>
  <div class="figs" id="figs"></div>
@@ -164,6 +164,14 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
   <div class="panel p-book"><h3 id="fxBookH">BTC order book depth</h3><div class="cv" id="fxBook"><canvas></canvas></div></div>
   <div class="panel p-feed"><h3>Market trades <b><span id="fxSrc">…</span> · BTC · ETH</b></h3><div class="feed" id="fxFeed"></div></div>
   <div class="panel p-log"><h3>System console</h3><div class="log" id="fxLog"></div></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0" id="w15"><div class="wrap">
+ <div class="head" style="margin-bottom:14px"><div><h2>15-minute windows</h2><p class="note" style="margin:6px 0 0">Bitcoin and Ether cut into 15-minute windows (on the :00, :15, :30 and :45, shown in your time). Each bar is one window: green if the price ended higher than it started, red if lower, and the outlined bar is the window happening now. "Chance it ends up" uses how much the price has been moving over the last day, not a guess about direction, because our forecast lab found 15-minute to hourly direction is close to a coin flip. Kalshi runs up/down bets on windows like these; this is for watching only, no bets are placed.</p></div></div>
+ <div class="pulse">
+  <div class="panel p-w15"><h3 id="w15H-BTC">BTC · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-BTC"></div><div class="cv" id="w15C-BTC"><canvas aria-label="Bitcoin 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-BTC"></div></div>
+  <div class="panel p-w15"><h3 id="w15H-ETH">ETH · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-ETH"></div><div class="cv" id="w15C-ETH"><canvas aria-label="Ether 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-ETH"></div></div>
  </div>
 </div></section>
 
@@ -372,6 +380,7 @@ load(); setInterval(load, 5*60e3);
 </script>
 
 <script src="fx.js"></script>
+<script src="fx15.js"></script>
 <script src="net.js"></script>
 <script src="deck.js"></script>
 <script>
