@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-09 18:33 UTC
+updated: 2026-12-09 19:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 55.1% · [[ETH]] dominance: 10.0%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-09 · Federal Reserve: [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- 2026-12-09 · Federal Reserve: [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
 - 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
 - 2026-12-08 · SEC: [SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets](https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american)
 - 2026-12-07 · SEC: [SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme](https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme)
@@ -29,8 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-04 · SEC: [SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications](https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications)
 - 2026-12-04 · SEC: [SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
 - 2026-12-02 · SEC: [SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers](https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)
-- 2026-12-01 · Federal Reserve: [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
-- 2026-12-01 · SEC: [SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations](https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 160 | 1 |
+| [[BTC]] | 161 | 1 |
 | [[ETH]] | 12 | 0 |
 | [[ZEC]] | 4 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -62,10 +62,10 @@ None yet.
 |---|---|---|
 | [[Bear market]] | 30 | 0 |
 | [[Regulatory risk]] | 23 | 0 |
+| [[Federal Reserve]] | 11 | 3 |
 | [[Exchange risk]] | 10 | 0 |
+| [[Stablecoins]] | 8 | 0 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 8 | 0 |
-| [[Federal Reserve]] | 8 | 3 |
-| [[Stablecoins]] | 7 | 0 |
 | [[Market sentiment]] | 6 | 0 |
 | [[Bull market]] | 5 | 0 |
 | [[Leverage]] | 5 | 0 |
@@ -105,17 +105,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-09 18:33 | 10 |
-| CNBC Economy | ok | 2026-12-09 18:33 | 30 |
-| CNBC Markets | ok | 2026-12-09 18:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-09 19:33 | 10 |
+| CNBC Economy | ok | 2026-12-09 19:33 | 30 |
+| CNBC Markets | ok | 2026-12-09 19:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-09 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-09 18:33 | 30 |
-| Decrypt | ok | 2026-12-09 18:33 | 37 |
+| Cointelegraph | ok | 2026-12-09 19:33 | 30 |
+| Decrypt | ok | 2026-12-09 19:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-09 18:33 | 15 |
-| Federal Reserve | ok | 2026-12-09 18:33 | 20 |
-| SEC | ok | 2026-12-09 18:33 | 25 |
+| Fed speeches | ok | 2026-12-09 19:33 | 15 |
+| Federal Reserve | ok | 2026-12-09 19:33 | 20 |
+| SEC | ok | 2026-12-09 19:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-09 14:33 | 3 |
 
