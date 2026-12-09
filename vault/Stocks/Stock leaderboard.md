@@ -1,6 +1,6 @@
 ---
 type: "leaderboard"
-updated: "2026-12-08T22:36+00:00"
+updated: "2026-12-09T22:34+00:00"
 tags: ['stocks']
 ---
 # Stock leaderboard
@@ -12,7 +12,7 @@ Self-tuned out-of-sample records since 2008 (includes the 2008 crash), after 0.1
 | 1 | [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | 1.18 | +24.3% | -46% | 0 | sleeve=0.15,ma=100 |
 | 2 | [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | 0.85 | +11.3% | -24% | 0 | ma=200,u=126,drop=0.08,vol=0.3 |
 | 3 | [[Two of three alarms (stock agent)\|Two of three alarms]] | 0.82 | +10.2% | -19% | 0 | ma=200,u=126,vol=0.25 |
-| 4 | [[All-weather mix (stock agent)\|All-weather mix]] | 0.72 | +4.9% | -24% | 43 | win=63,trend=0 |
+| 4 | [[All-weather mix (stock agent)\|All-weather mix]] | 0.73 | +4.9% | -24% | 43 | win=63,trend=0 |
 | 5 | [[Jobs + trend (stock agent)\|Jobs + trend]] | 0.72 | +10.6% | -34% | 0 | ma=150,u=126,lev=1.0 |
 | 6 | [[Calm Compounder (stock agent)\|Calm Compounder]] | 0.70 | +6.7% | -16% | 0 | n=25,vw=126,filt=200 |
 | 7 | [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | 0.68 | +7.4% | -23% | 0 | n=50,filt=200 |

@@ -2,7 +2,7 @@
 type: "company"
 ticker: "LIN"
 sector: "Materials"
-cagr: 0.1398
+cagr: 0.1401
 worst_drop: -0.518
 beta: 0.94
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Industrial gases (oxygen, nitrogen, hydrogen) for hospitals, factories and chip makers. Merged with Praxair in 2018.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $176,329: +14.0% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $177,202: +14.0% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.66 vs 0.62 · [[Volatility]] 25% · [[Beta]] 0.94 · [[Correlation]] with the market 0.72
 - Worst drop -52% (Jun 23, 2008 to Nov 20, 2008), back to the old high on Dec 3, 2010
 - Best year 2007 +52% · worst year [[Stocks in 2008|2008]] -32%

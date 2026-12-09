@@ -2,7 +2,7 @@
 type: "company"
 ticker: "GOOGL"
 sector: "Communication services"
-cagr: 0.2022
+cagr: 0.2017
 worst_drop: -0.653
 beta: 1.03
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Google Search, YouTube, Android, Google Cloud and the Waymo self-driving unit. Ads pay for almost everything. Renamed its parent company Alphabet in 2015.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $566,705: +20.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $562,701: +20.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.76 vs 0.62 · [[Volatility]] 30% · [[Beta]] 1.03 · [[Correlation]] with the market 0.64
 - Worst drop -65% (Nov 6, 2007 to Nov 24, 2008), back to the old high on Sep 24, 2012
 - Best year 2005 +105% · worst year [[Stocks in 2008|2008]] -56%

@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Investment bank turned wealth manager. Nearly failed in September 2008 and was saved by a Mitsubishi UFJ investment and a bank charter.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $58,174: +8.4% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $58,153: +8.4% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.39 vs 0.62 · [[Volatility]] 46% · [[Beta]] 1.77 · [[Correlation]] with the market 0.72
 - Worst drop -87% (Jun 14, 2007 to Nov 20, 2008), back to the old high on Nov 16, 2020
 - Best year [[Stocks in 2009|2009]] +88% · worst year [[Stocks in 2008|2008]] -69%

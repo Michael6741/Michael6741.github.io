@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Cross-asset"
 champion: "no"
 setting: "sleeve=0.15,ma=100"
-paper_value: 9830.16
+paper_value: 9834.82
 sharpe_since_2008: 1.1791
-updated: "2026-12-08T22:36+00:00"
+updated: "2026-12-09T22:34+00:00"
 tags: ['agent', 'stocks', 'cross-asset']
 ---
 # S&P 500 + Bitcoin trend slice (stock agent)
 
 **Rule:** Holds the S&P 500 with 5-15% in [[Bitcoin]] while Bitcoin is above its moving average (T-bills otherwise). Research only: never the champion, because the stock trader can't buy Bitcoin.
 
-## Right now (2026-12-08 close)
+## Right now (2026-12-09 close)
 - Settings in use: `sleeve=0.15,ma=100` (picked from 6 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,830.16 from $10,000 since 2026-12-03 (-1.7%)
-- Last 12 months: +2.4%, worst drop -13%
+- Paper account: $9,834.82 from $10,000 since 2026-12-03 (-1.7%)
+- Last 12 months: +2.7%, worst drop -13%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

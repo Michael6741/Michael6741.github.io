@@ -2,7 +2,7 @@
 type: "company"
 ticker: "PEP"
 sector: "Consumer staples"
-cagr: 0.0759
+cagr: 0.0757
 worst_drop: -0.404
 beta: 0.52
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Pepsi plus snacks (Frito-Lay, Doritos) and Quaker oats. Steady, slow, defensive.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $49,759: +7.6% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $49,526: +7.6% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.49 vs 0.62 · [[Volatility]] 18% · [[Beta]] 0.52 · [[Correlation]] with the market 0.54
 - Worst drop -40% (Jan 10, 2008 to Mar 9, 2009), back to the old high on Jun 18, 2012
 - Best year [[Stocks in 2019|2019]] +27% · worst year [[Stocks in 2008|2008]] -26%

@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=50,lb=126,filt=200"
-paper_value: 10070.92
-sharpe_since_2008: 0.5087
-updated: "2026-12-08T22:36+00:00"
+paper_value: 10016.89
+sharpe_since_2008: 0.5068
+updated: "2026-12-09T22:34+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Steady momentum (stock agent)
 
 **Rule:** Momentum per unit of risk: best smooth risers that are above their 200-day average.
 
-## Right now (2026-12-08 close)
+## Right now (2026-12-09 close)
 - Settings in use: `n=50,lb=126,filt=200` (picked from 8 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,070.92 from $10,000 since 2026-12-03 (+0.7%)
-- Last 12 months: +3.9%, worst drop -19%
+- Paper account: $10,016.89 from $10,000 since 2026-12-03 (+0.2%)
+- Last 12 months: +3.2%, worst drop -19%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
@@ -32,7 +32,7 @@ Did not pass: Sharpe not high enough, lost most single years, fails with triple 
 - 2008-04-01: `n=50,lb=126,filt=200` (Sharpe 0.86 on the history before)
 
 ## By year
-[[Stocks in 2008\|2008]] -9% · [[Stocks in 2009\|2009]] +25% · [[Stocks in 2010\|2010]] +2% · [[Stocks in 2011\|2011]] -1% · [[Stocks in 2012\|2012]] +10% · [[Stocks in 2013\|2013]] +39% · [[Stocks in 2014\|2014]] +13% · [[Stocks in 2015\|2015]] -6% · [[Stocks in 2016\|2016]] +0% · [[Stocks in 2017\|2017]] +23% · [[Stocks in 2018\|2018]] -4% · [[Stocks in 2019\|2019]] +2% · [[Stocks in 2020\|2020]] +10% · [[Stocks in 2021\|2021]] +32% · [[Stocks in 2022\|2022]] -19% · [[Stocks in 2023\|2023]] +1% · [[Stocks in 2024\|2024]] +16% · [[Stocks in 2025\|2025]] +9% · [[Stocks in 2026\|2026]] +4%
+[[Stocks in 2008\|2008]] -9% · [[Stocks in 2009\|2009]] +25% · [[Stocks in 2010\|2010]] +2% · [[Stocks in 2011\|2011]] -1% · [[Stocks in 2012\|2012]] +10% · [[Stocks in 2013\|2013]] +39% · [[Stocks in 2014\|2014]] +13% · [[Stocks in 2015\|2015]] -6% · [[Stocks in 2016\|2016]] +0% · [[Stocks in 2017\|2017]] +23% · [[Stocks in 2018\|2018]] -4% · [[Stocks in 2019\|2019]] +2% · [[Stocks in 2020\|2020]] +10% · [[Stocks in 2021\|2021]] +32% · [[Stocks in 2022\|2022]] -19% · [[Stocks in 2023\|2023]] +1% · [[Stocks in 2024\|2024]] +16% · [[Stocks in 2025\|2025]] +9% · [[Stocks in 2026\|2026]] +3%
 
 [[Stock brain]] · [[Stock leaderboard]]
 

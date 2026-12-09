@@ -11,24 +11,24 @@ tags: ['stocks', 'year']
 
 | Agent (self-tuned) | Return |
 |---|---|
-| [[Sector rotation (stock agent)\|Sector rotation]] | +23.1% |
-| [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | +13.6% |
-| [[Calm Compounder (stock agent)\|Calm Compounder]] | +12.3% |
+| [[Sector rotation (stock agent)\|Sector rotation]] | +23.2% |
+| [[Stock Twin Trend (stock agent)\|Stock Twin Trend]] | +13.7% |
+| [[Calm Compounder (stock agent)\|Calm Compounder]] | +11.9% |
 | [[Nasdaq trend switch (stock agent)\|Nasdaq trend switch]] | +11.8% |
-| [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +9.2% |
-| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +8.1% |
+| [[Equal-weight S&P 500 (stock agent)\|Equal-weight S&P 500]] | +9.5% |
+| [[Momentum + calm blend (stock agent)\|Momentum + calm blend]] | +7.5% |
 | [[S&P 500 buy and hold (stock agent)\|S&P 500 buy and hold]] | +7.1% |
-| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | +6.1% |
-| [[Jobs + trend (stock agent)\|Jobs + trend]] | +5.8% |
-| [[Dual momentum (stock agent)\|Dual momentum]] | +5.6% |
-| [[Steady momentum (stock agent)\|Steady momentum]] | +3.9% |
-| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | +3.1% |
-| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | +2.6% |
-| [[Two of three alarms (stock agent)\|Two of three alarms]] | -0.2% |
-| [[Dip buyer (stock agent)\|Dip buyer]] | -0.3% |
+| [[Jobs + trend 1.5x (stock agent)\|Jobs + trend 1.5x]] | +6.2% |
+| [[Dual momentum (stock agent)\|Dual momentum]] | +6.0% |
+| [[Jobs + trend (stock agent)\|Jobs + trend]] | +5.9% |
+| [[Steady momentum (stock agent)\|Steady momentum]] | +3.3% |
+| [[Jobs + trend + crash brake (stock agent)\|Jobs + trend + crash brake]] | +3.2% |
+| [[S&P 500 + Bitcoin trend slice (stock agent)\|S&P 500 + Bitcoin trend slice]] | +2.7% |
+| [[Dip buyer (stock agent)\|Dip buyer]] | +0.0% |
+| [[Two of three alarms (stock agent)\|Two of three alarms]] | -0.1% |
 | [[S&P 500 trend switch (stock agent)\|S&P 500 trend switch]] | -0.6% |
-| [[All-weather mix (stock agent)\|All-weather mix]] | -2.0% |
-| [[Momentum leaders (stock agent)\|Momentum leaders]] | -10.3% |
+| [[All-weather mix (stock agent)\|All-weather mix]] | -1.3% |
+| [[Momentum leaders (stock agent)\|Momentum leaders]] | -10.9% |
 
 ← [[Stocks in 2025]] · [[Stocks in 2027]] → · [[Stock years]]
 
@@ -36,6 +36,6 @@ tags: ['stocks', 'year']
 ## What happened
 - S&P 500 (SPY, with dividends): +7.1% so far
 - Market: [[S&P 500 bull market since 2022]]
-- Best sector [[Energy]] +43%, worst [[Consumer discretionary]] -1%
-- Best big companies: [[Advanced Micro Devices]] +96%, [[Cisco]] +55%, [[Intel]] +50%; worst: [[Oracle]] -49%, [[Nike]] -44%, [[Netflix]] -37%
+- Best sector [[Energy]] +43%, worst [[Consumer discretionary]] -2%
+- Best big companies: [[Advanced Micro Devices]] +104%, [[Cisco]] +59%, [[Intel]] +56%; worst: [[Oracle]] -48%, [[Nike]] -43%, [[Netflix]] -36%
 <!-- /stockweb -->

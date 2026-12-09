@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLE"
 tags: [stocks, sector]
-cagr: 0.0901
+cagr: 0.0902
 worst_drop: -0.713
 ---
 # Energy
 
 Oil and gas producers, refiners and service firms. Moves with the oil price: the worst sector of the 2014-2020 stretch and the best of 2021-2022.
 
-## Measured (XLE fund, 2005 to 2026-12-08)
+## Measured (XLE fund, 2005 to 2026-12-09)
 - +9.0% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.44 · [[Volatility]] 30% · [[Beta]] 1.10
 - Worst drop -71% (Jun 23, 2014 to Mar 18, 2020), back to the old high on Mar 4, 2022

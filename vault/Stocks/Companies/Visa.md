@@ -2,7 +2,7 @@
 type: "company"
 ticker: "V"
 sector: "Financials"
-cagr: 0.2098
+cagr: 0.2101
 worst_drop: -0.519
 beta: 0.96
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The largest card-payment network. It doesn't lend money; it takes a small cut of each payment, which makes it one of the steadiest profit machines in the market. Listed in March 2008, the largest US IPO up to then.
 
-## Measured (2008 to 2026-12-08, dividends reinvested)
-- $10,000 became $353,647: +21.0% a year vs +11.6% for the [[S&P 500]] over the same years (beat it)
+## Measured (2008 to 2026-12-09, dividends reinvested)
+- $10,000 became $355,466: +21.0% a year vs +11.6% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.82 vs 0.66 · [[Volatility]] 28% · [[Beta]] 0.96 · [[Correlation]] with the market 0.67
 - Worst drop -52% (May 7, 2008 to Jan 20, 2009), back to the old high on Dec 18, 2009
 - Best year [[Stocks in 2009|2009]] +68% · worst year [[Stocks in 2010|2010]] -19%

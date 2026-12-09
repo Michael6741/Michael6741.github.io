@@ -22,7 +22,7 @@ Do calendar patterns show up in the S&P 500 since 2005?
 | December | +0.6% | 64% |
 
 - 'Sell in May': November-April months averaged +1.08%, May-October +0.79% a month.
-- Turn of the month (last day + first 3 days): +0.061% a day on average vs +0.044% on other days.
+- Turn of the month (last day + first 3 days): +0.060% a day on average vs +0.044% on other days.
 - With about 20 of each month in the sample, one bad year moves a month's average a lot. The crypto tests found calendar rules were noise ([[Lesson - Calendar effects are noise]]), and these gaps are small next to the market's normal swings.
 
 Related: [[Findings - Turn of the month]] · [[Turn of the month]] · [[Base rate]] · [[Lesson - Few independent cases]]

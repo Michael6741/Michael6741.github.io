@@ -28,7 +28,7 @@ The best and worst of the 10 sector funds each year (the [[Communication service
 | [[Stocks in 2023\|2023]] | [[Technology]] +56% | [[Utilities]] -7% | 63% |
 | [[Stocks in 2024\|2024]] | [[Financials]] +31% | [[Materials]] +0% | 30% |
 | [[Stocks in 2025\|2025]] | [[Technology]] +25% | [[Consumer staples]] +2% | 23% |
-| [[Stocks in 2026\|2026]] | [[Energy]] +43% | [[Consumer discretionary]] -1% | 44% |
+| [[Stocks in 2026\|2026]] | [[Energy]] +43% | [[Consumer discretionary]] -2% | 45% |
 
 - Last year's best sector was the best again 2 times in 20 years, and in the next year's top three only 2 times (chance alone would give about 6).
 - On average last year's winner did +1.3% against the median sector the next year: calendar-year leadership mostly did not carry over. [[Sector rotation (stock agent)|Sector rotation]] looks at the last 3 to 12 months instead.

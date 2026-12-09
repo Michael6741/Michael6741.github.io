@@ -2,7 +2,7 @@
 type: "company"
 ticker: "AMZN"
 sector: "Consumer discretionary"
-cagr: 0.2423
+cagr: 0.2419
 worst_drop: -0.653
 beta: 1.15
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Online store, logistics network and Amazon Web Services, the largest cloud business, which earns most of its profit. Founded by Jeff Bezos.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $1,165,453: +24.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $1,157,007: +24.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.76 vs 0.62 · [[Volatility]] 38% · [[Beta]] 1.15 · [[Correlation]] with the market 0.58
 - Worst drop -65% (Oct 23, 2007 to Nov 20, 2008), back to the old high on Oct 23, 2009
 - Best year [[Stocks in 2009|2009]] +162% · worst year [[Stocks in 2022|2022]] -50%

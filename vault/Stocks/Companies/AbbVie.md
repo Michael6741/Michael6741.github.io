@@ -2,7 +2,7 @@
 type: "company"
 ticker: "ABBV"
 sector: "Health care"
-cagr: 0.2106
+cagr: 0.2108
 worst_drop: -0.451
 beta: 0.65
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Drug maker built on Humira, once the world's top-selling drug. Joined the market in January 2013.
 
-## Measured (2013 to 2026-12-08, dividends reinvested)
-- $10,000 became $143,368: +21.1% a year vs +14.1% for the [[S&P 500]] over the same years (beat it)
+## Measured (2013 to 2026-12-09, dividends reinvested)
+- $10,000 became $143,678: +21.1% a year vs +14.1% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.86 vs 0.87 · [[Volatility]] 26% · [[Beta]] 0.65 · [[Correlation]] with the market 0.42
 - Worst drop -45% (Jan 26, 2018 to Aug 15, 2019), back to the old high on Dec 4, 2020
 - Best year [[Stocks in 2017|2017]] +60% · worst year [[Stocks in 2015|2015]] -7%

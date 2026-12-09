@@ -2,7 +2,7 @@
 type: "company"
 ticker: "PG"
 sector: "Consumer staples"
-cagr: 0.0843
+cagr: 0.0841
 worst_drop: -0.39
 beta: 0.52
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Tide, Pampers, Gillette and other household brands. A classic defensive stock that has raised its dividend every year for decades.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $58,993: +8.4% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $58,810: +8.4% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.54 vs 0.62 · [[Volatility]] 18% · [[Beta]] 0.52 · [[Correlation]] with the market 0.54
 - Worst drop -39% (Dec 12, 2007 to Mar 9, 2009), back to the old high on Dec 23, 2011
 - Best year [[Stocks in 2019|2019]] +40% · worst year [[Stocks in 2008|2008]] -14%

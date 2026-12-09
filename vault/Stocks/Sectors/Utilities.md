@@ -9,7 +9,7 @@ worst_drop: -0.465
 
 Electric, gas and water companies. Regulated, steady, high dividends, and sensitive to interest rates because investors treat them like bonds. Recently a power-for-data-centers play too.
 
-## Measured (XLU fund, 2005 to 2026-12-08)
+## Measured (XLU fund, 2005 to 2026-12-09)
 - +9.1% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.56 · [[Volatility]] 19% · [[Beta]] 0.62
 - Worst drop -46% (Dec 10, 2007 to Mar 9, 2009), back to the old high on Jun 14, 2012

@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Large US consumer bank. Its fake-accounts scandal (2016) led the Fed to cap its size from 2018 until 2025.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $46,817: +7.3% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $46,799: +7.3% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.37 vs 0.62 · [[Volatility]] 39% · [[Beta]] 1.37 · [[Correlation]] with the market 0.66
 - Worst drop -79% (Sep 19, 2008 to Mar 5, 2009), back to the old high on Mar 7, 2013
 - Best year [[Stocks in 2021|2021]] +61% · worst year [[Stocks in 2020|2020]] -42%

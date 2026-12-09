@@ -2,7 +2,7 @@
 type: "company"
 ticker: "AIG"
 sector: "Financials"
-cagr: -0.0987
+cagr: -0.099
 worst_drop: -0.995
 beta: 1.47
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Insurance giant that sold credit-default swaps on mortgage bonds and was rescued by the government in September 2008 for up to about $180 billion. Its shareholders were almost wiped out.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $1,023: -9.9% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $1,017: -9.9% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.11 vs 0.62 · [[Volatility]] 57% · [[Beta]] 1.47 · [[Correlation]] with the market 0.49
 - Worst drop -100% (Jun 1, 2007 to Mar 5, 2009), still below that old high
 - Best year [[Stocks in 2010|2010]] +92% · worst year [[Stocks in 2008|2008]] -97%

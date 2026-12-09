@@ -2,7 +2,7 @@
 type: "company"
 ticker: "MRK"
 sector: "Health care"
-cagr: 0.1131
+cagr: 0.1124
 worst_drop: -0.633
 beta: 0.66
 tags: [stocks, company]
@@ -13,14 +13,14 @@ tags: [stocks, company]
 
 Drug maker; its cancer drug Keytruda became one of the best-selling medicines in the world.
 
-## Measured (2005 to 2026-12-08, dividends reinvested)
-- $10,000 became $104,755: +11.3% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.56 vs 0.62 · [[Volatility]] 25% · [[Beta]] 0.66 · [[Correlation]] with the market 0.50
+## Measured (2005 to 2026-12-09, dividends reinvested)
+- $10,000 became $103,342: +11.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.55 vs 0.62 · [[Volatility]] 25% · [[Beta]] 0.66 · [[Correlation]] with the market 0.50
 - Worst drop -63% (Dec 10, 2007 to Mar 9, 2009), back to the old high on Apr 23, 2013
 - Best year [[Stocks in 2022|2022]] +49% · worst year [[Stocks in 2008|2008]] -45%
 - Up in 17 of 22 calendar years; beat the S&P 500 in 10
 
 ## By year
-2005 +7% · 2006 +43% · 2007 +37% · [[Stocks in 2008|2008]] -45% · [[Stocks in 2009|2009]] +27% · [[Stocks in 2010|2010]] +3% · [[Stocks in 2011|2011]] +10% · [[Stocks in 2012|2012]] +13% · [[Stocks in 2013|2013]] +27% · [[Stocks in 2014|2014]] +17% · [[Stocks in 2015|2015]] -4% · [[Stocks in 2016|2016]] +15% · [[Stocks in 2017|2017]] -1% · [[Stocks in 2018|2018]] +40% · [[Stocks in 2019|2019]] +22% · [[Stocks in 2020|2020]] -7% · [[Stocks in 2021|2021]] +2% · [[Stocks in 2022|2022]] +49% · [[Stocks in 2023|2023]] +1% · [[Stocks in 2024|2024]] -6% · [[Stocks in 2025|2025]] +10% · [[Stocks in 2026|2026]] +39%
+2005 +7% · 2006 +43% · 2007 +37% · [[Stocks in 2008|2008]] -45% · [[Stocks in 2009|2009]] +27% · [[Stocks in 2010|2010]] +3% · [[Stocks in 2011|2011]] +10% · [[Stocks in 2012|2012]] +13% · [[Stocks in 2013|2013]] +27% · [[Stocks in 2014|2014]] +17% · [[Stocks in 2015|2015]] -4% · [[Stocks in 2016|2016]] +15% · [[Stocks in 2017|2017]] -1% · [[Stocks in 2018|2018]] +40% · [[Stocks in 2019|2019]] +22% · [[Stocks in 2020|2020]] -7% · [[Stocks in 2021|2021]] +2% · [[Stocks in 2022|2022]] +49% · [[Stocks in 2023|2023]] +1% · [[Stocks in 2024|2024]] -6% · [[Stocks in 2025|2025]] +10% · [[Stocks in 2026|2026]] +38%
 
 Related: [[Defensive sectors]] · Sector fund: XLV ([[Health care]]) · All companies: [[Major companies]]

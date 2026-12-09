@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Macro"
 champion: "no"
 setting: "ma=150,u=126,lev=1.5"
-paper_value: 9695.92
-sharpe_since_2008: 0.6783
-updated: "2026-12-08T22:36+00:00"
+paper_value: 9703.04
+sharpe_since_2008: 0.6784
+updated: "2026-12-09T22:34+00:00"
 tags: ['agent', 'stocks', 'macro']
 ---
 # Jobs + trend 1.5x (stock agent)
 
 **Rule:** Jobs + trend, scaled to the market's own swings with a 2x S&P 500 fund (half SPY, half SSO when in). The only stock rule that beat the S&P 500 on return AND risk in the 1990-2026 test.
 
-## Right now (2026-12-08 close)
+## Right now (2026-12-09 close)
 - Settings in use: `ma=150,u=126,lev=1.5` (picked from 9 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,695.92 from $10,000 since 2026-12-03 (-3.0%)
-- Last 12 months: +5.5%, worst drop -15%
+- Paper account: $9,703.04 from $10,000 since 2026-12-03 (-3.0%)
+- Last 12 months: +6.1%, worst drop -15%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
 | 2008 | +14.1% | 0.68 | -47% |
-| 2011 | +15.2% | 0.70 | -47% |
+| 2011 | +15.3% | 0.70 | -47% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker.
