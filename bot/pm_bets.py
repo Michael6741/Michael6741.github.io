@@ -239,10 +239,10 @@ def settle(now, bets, status):
 # ------------------------------------------------------------------ Polymarket check (real asks)
 GAMMA = "https://gamma-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
-POLY_RULE = dict(name="poly-sports-longshot-2-3h", venue="poly", cat="sports", mode="taker", side="any", lo=0.05,
-                 hi=0.30, hmin=2, hmax=3, strict=False,
-                 label="Polymarket sports: buy the side whose real ask is 5-30¢, 2-3h before the game "
-                       "(checks the study's best Polymarket result at real prices)")
+POLY_RULE = dict(name="poly-sports-second-outcome-50-70-2-3d", venue="poly", cat="sports", mode="taker", side="o1",
+                 lo=0.50, hi=0.70, hmin=48, hmax=72, strict=False,
+                 label="Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is "
+                       "50-70¢, 2-3 days before (checks the study's best Polymarket result at real prices)")
 POLY_FEE_SPORTS = 0.05
 
 
@@ -263,7 +263,7 @@ def _jl(x):
 
 
 def poly_place(now, bets, status):
-    """The study's Polymarket history is one price per hour, not a tradable ask, so its sports-longshot result
+    """The study's Polymarket history is one price per hour, not a tradable ask, so its best Polymarket result
     can't be trusted yet. This bettor writes down the REAL best ask from Polymarket's order book instead."""
     have = {(b["rule"], b["ticker"]) for b in bets}
     lo, hi = now + timedelta(hours=POLY_RULE["hmin"] - SLACK), now + timedelta(hours=POLY_RULE["hmax"] + SLACK)
@@ -284,6 +284,8 @@ def poly_place(now, bets, status):
                 continue
             status["markets_seen"] += 1
             for k, tok in enumerate(toks):
+                if POLY_RULE["side"] != "any" and f"o{k}" != POLY_RULE["side"]:
+                    continue
                 try:
                     book = _pget(f"{CLOB}/book", token_id=tok)
                 except Exception:       # noqa: BLE001
