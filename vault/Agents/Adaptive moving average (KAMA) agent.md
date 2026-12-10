@@ -4,12 +4,12 @@ family: "Trend"
 signal: "out"
 paper_value: 10000.0
 paper_return: 0.0000
-last_365d_return: -0.1412
+last_365d_return: -0.1399
 tests_passed: 2
 smart: "no"
 db_trades: 128928
 db_win_rate: 0.223
-updated: "2026-12-10 06:34 UTC"
+updated: "2026-12-10 07:34 UTC"
 tags: [agent, trend, out]
 ---
 # Adaptive moving average (KAMA) agent
@@ -18,10 +18,10 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while it is above an average that speeds up in trends and slows in chop. Strategy note: [[Adaptive moving average (KAMA)]]
 
-## Right now (2026-12-08 close)
+## Right now (2026-12-09 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -14.1%, worst drop -22.6%, invested 40% of days
+- Same rules over the last 365 days, after costs: -14.0%, worst drop -22.6%, invested 39% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-08]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-09]]
