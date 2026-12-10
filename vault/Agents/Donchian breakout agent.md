@@ -9,7 +9,7 @@ tests_passed: 3
 smart: "no"
 db_trades: 79196
 db_win_rate: 0.391
-updated: "2026-12-10 00:33 UTC"
+updated: "2026-12-10 06:34 UTC"
 tags: [agent, trend, out]
 ---
 # Donchian breakout agent
@@ -18,7 +18,7 @@ tags: [agent, trend, out]
 
 **Rule:** Buys [[Bitcoin|BTC]] on a 100-day high, sells on a 20-day low. (Was 20/10 until Dec 2026: the simulation lab found the fast version failed in made-up markets, and the slower one also did better on real 2019-2026 data.) Strategy note: [[Donchian breakout]]
 
-## Right now (2026-12-09 close)
+## Right now (2026-12-08 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -16.9%, worst drop -16.9%, invested 14% of days
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-09]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-08]]

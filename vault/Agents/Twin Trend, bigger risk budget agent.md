@@ -9,7 +9,7 @@ tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-10 00:33 UTC"
+updated: "2026-12-10 06:34 UTC"
 tags: [agent, simulation-tested, out]
 ---
 # Twin Trend, bigger risk budget agent
@@ -18,7 +18,7 @@ tags: [agent, simulation-tested, out]
 
 **Rule:** Twin Trend's exact rules with a 100% volatility budget instead of 40%, so it holds full positions far more often. In 800 simulated crypto histories it beat holding [[Bitcoin|BTC]] on risk in 99% of them and made about twice Twin Trend's return, but fell more than 60% at some point in about two out of three of them (Twin Trend: about 1 in 14). The aggressive option. Strategy note: [[Twin Trend, bigger risk budget]]
 
-## Right now (2026-12-09 close)
+## Right now (2026-12-08 close)
 - Signal: **in cash** (all cash)
 - Paper account: $10,000.00 from $10,000 (+0.0%) since 2026-12-04
 - Same rules over the last 365 days, after costs: +21.1%, worst drop -21.3%, invested 52% of days
@@ -51,4 +51,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Simulation lab (Dec 2026)]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-09]]
+Family: [[Simulation lab (Dec 2026)]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-08]]
