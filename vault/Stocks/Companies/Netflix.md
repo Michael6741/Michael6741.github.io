@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Started mailing DVDs, became the largest streaming service. Famous for huge swings: it fell about 75% in 2011 and again in 2022 before recovering.
 
-## Measured (2005 to 2026-12-09, dividends reinvested)
-- $10,000 became $3,519,961: +30.7% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-10, dividends reinvested)
+- $10,000 became $3,522,896: +30.7% a year vs +10.4% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.79 vs 0.62 · [[Volatility]] 49% · [[Beta]] 0.98 · [[Correlation]] with the market 0.38
 - Worst drop -82% (Jul 13, 2011 to Sep 25, 2012), back to the old high on Sep 10, 2013
 - Best year [[Stocks in 2013|2013]] +298% · worst year [[Stocks in 2011|2011]] -61%

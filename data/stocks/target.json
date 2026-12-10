@@ -1,5 +1,5 @@
 {
- "as_of_close": "2026-12-09",
+ "as_of_close": "2026-12-10",
  "decision_date": "2026-11-30",
  "agent": "spy",
  "agent_name": "S&P 500 buy and hold",
@@ -10,9 +10,9 @@
  "cash_weight": 0.0,
  "champion": "spy",
  "learning_check": {
-  "system_sharpe_10y": 0.763,
-  "spy_sharpe_10y": 0.824,
+  "system_sharpe_10y": 0.743,
+  "spy_sharpe_10y": 0.803,
   "trusted": false
  },
- "generated_utc": "2026-12-09T22:34:27+00:00"
+ "generated_utc": "2026-12-10T22:34:18+00:00"
 }

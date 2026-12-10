@@ -2,15 +2,15 @@
 type: "sector"
 fund: "XLY"
 tags: [stocks, sector]
-cagr: 0.1036
+cagr: 0.1026
 worst_drop: -0.59
 ---
 # Consumer discretionary
 
 Things people buy when they feel rich: cars, online shopping, restaurants, home improvement, travel. Amazon and Tesla dominate it. Swings with the economy.
 
-## Measured (XLY fund, 2005 to 2026-12-09)
-- +10.4% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
+## Measured (XLY fund, 2005 to 2026-12-10)
+- +10.3% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.56 · [[Volatility]] 22% · [[Beta]] 1.03
 - Worst drop -59% (Jun 4, 2007 to Mar 9, 2009), back to the old high on Jan 27, 2011
 - Best year [[Stocks in 2013|2013]] +43%, worst [[Stocks in 2022|2022]] -36%
@@ -38,7 +38,7 @@ Things people buy when they feel rich: cars, online shopping, restaurants, home 
 | [[Stocks in 2023\|2023]] | +40% | +26% | +13% |
 | [[Stocks in 2024\|2024]] | +27% | +25% | +2% |
 | [[Stocks in 2025\|2025]] | +7% | +18% | -10% |
-| [[Stocks in 2026\|2026]] | -2% | +7% | -9% |
+| [[Stocks in 2026\|2026]] | -4% | +4% | -8% |
 
 ## Big companies
 [[Amazon]] · [[Tesla]] · [[Home Depot]] · [[McDonald's]] · [[Nike]] · [[Starbucks]] · LOW

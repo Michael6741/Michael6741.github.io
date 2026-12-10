@@ -2,16 +2,16 @@
 type: "sector"
 fund: "XLK"
 tags: [stocks, sector]
-cagr: 0.1467
+cagr: 0.1444
 worst_drop: -0.53
 ---
 # Technology
 
 Companies that make software, chips, computers and phones. The biggest sector of the S&P 500 and the engine of the 2010s and the AI boom; also the one that fell hardest in the 2000-2002 dot-com bust (before our data starts).
 
-## Measured (XLK fund, 2005 to 2026-12-09)
-- +14.7% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
-- [[Sharpe ratio]] 0.71 · [[Volatility]] 23% · [[Beta]] 1.10
+## Measured (XLK fund, 2005 to 2026-12-10)
+- +14.4% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
+- [[Sharpe ratio]] 0.70 · [[Volatility]] 23% · [[Beta]] 1.10
 - Worst drop -53% (Oct 31, 2007 to Nov 20, 2008), back to the old high on Jan 19, 2012
 - Best year [[Stocks in 2023|2023]] +56%, worst [[Stocks in 2008|2008]] -42%
 
@@ -38,7 +38,7 @@ Companies that make software, chips, computers and phones. The biggest sector of
 | [[Stocks in 2023\|2023]] | +56% | +26% | +30% |
 | [[Stocks in 2024\|2024]] | +22% | +25% | -3% |
 | [[Stocks in 2025\|2025]] | +25% | +18% | +7% |
-| [[Stocks in 2026\|2026]] | +12% | +7% | +5% |
+| [[Stocks in 2026\|2026]] | +7% | +4% | +4% |
 
 ## Big companies
 [[Apple]] · [[Microsoft]] · [[Nvidia]] · [[Broadcom]] · [[Oracle]] · ADBE · CRM · [[Cisco]] · [[Advanced Micro Devices]] · [[Intel]] · QCOM · TXN · [[IBM]]

@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Rotation"
 champion: "no"
 setting: "lb=126"
-paper_value: 10071.41
-sharpe_since_2008: 0.4514
-updated: "2026-12-09T22:34+00:00"
+paper_value: 10090.31
+sharpe_since_2008: 0.452
+updated: "2026-12-10T22:34+00:00"
 tags: ['agent', 'stocks', 'rotation']
 ---
 # Dual momentum (stock agent)
 
 **Rule:** US stocks or international stocks, whichever is stronger, or bonds when neither beats T-bills.
 
-## Right now (2026-12-09 close)
+## Right now (2026-12-10 close)
 - Settings in use: `lb=126` (picked from 3 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,071.41 from $10,000 since 2026-12-03 (+0.7%)
-- Last 12 months: +6.1%, worst drop -11%
+- Paper account: $10,090.31 from $10,000 since 2026-12-03 (+0.9%)
+- Last 12 months: +6.4%, worst drop -11%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

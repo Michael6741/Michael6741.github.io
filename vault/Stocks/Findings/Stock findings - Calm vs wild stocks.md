@@ -8,13 +8,13 @@ Each month, S&P 500 members (as listed at the time) were split into five equal g
 
 | Group | Per year | Volatility | Sharpe | Worst drop |
 |---|---|---|---|---|
-| Calmest fifth | +10.1% | 12% | 0.88 | -35% |
-| Calm fifth | +10.0% | 15% | 0.73 | -45% |
-| Middle fifth | +11.0% | 17% | 0.70 | -52% |
-| Wild fifth | +10.5% | 20% | 0.60 | -59% |
-| Wildest fifth | +12.1% | 27% | 0.56 | -70% |
+| Calmest fifth | +10.0% | 12% | 0.87 | -35% |
+| Calm fifth | +9.9% | 15% | 0.72 | -45% |
+| Middle fifth | +10.9% | 17% | 0.69 | -52% |
+| Wild fifth | +10.4% | 20% | 0.59 | -59% |
+| Wildest fifth | +11.8% | 27% | 0.55 | -70% |
 
-- The calmest fifth made +10.1% a year against +12.1% for the wildest, with a worst drop of -35% against -70%: Sharpe 0.88 vs 0.56. Return per unit of risk fell steadily from calm to wild: the [[Low-volatility anomaly]].
+- The calmest fifth made +10.0% a year against +11.8% for the wildest, with a worst drop of -35% against -70%: Sharpe 0.87 vs 0.55. Return per unit of risk fell steadily from calm to wild: the [[Low-volatility anomaly]].
 - Wild stocks did not pay enough extra to make up for their bigger swings and deeper falls.
 
 Agents: [[Calm Compounder (stock agent)|Calm Compounder]] · [[Momentum + calm blend (stock agent)|Momentum + calm blend]] · Related: [[Factor investing]] · [[Defensive sectors]] · [[Survivorship bias]]

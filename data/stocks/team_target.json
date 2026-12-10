@@ -1,5 +1,5 @@
 {
- "as_of_close": "2026-12-09",
+ "as_of_close": "2026-12-10",
  "agent_count": 18,
  "weights": {
   "SPY": 0.249953,
@@ -1293,5 +1293,5 @@
    "cash_weight": 0.0
   }
  },
- "generated_utc": "2026-12-09T22:34:27+00:00"
+ "generated_utc": "2026-12-10T22:34:18+00:00"
 }

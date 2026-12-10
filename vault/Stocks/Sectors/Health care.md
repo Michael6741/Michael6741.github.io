@@ -2,16 +2,16 @@
 type: "sector"
 fund: "XLV"
 tags: [stocks, sector]
-cagr: 0.1048
+cagr: 0.1036
 worst_drop: -0.392
 ---
 # Health care
 
 Drug makers, insurers, hospitals and medical-device firms. People need health care in good times and bad, so it usually falls less in recessions.
 
-## Measured (XLV fund, 2005 to 2026-12-09)
-- +10.5% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
-- [[Sharpe ratio]] 0.68 · [[Volatility]] 17% · [[Beta]] 0.69
+## Measured (XLV fund, 2005 to 2026-12-10)
+- +10.4% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
+- [[Sharpe ratio]] 0.67 · [[Volatility]] 17% · [[Beta]] 0.69
 - Worst drop -39% (Dec 10, 2007 to Mar 9, 2009), back to the old high on Apr 26, 2011
 - Best year [[Stocks in 2013|2013]] +41%, worst [[Stocks in 2008|2008]] -23%
 
@@ -38,7 +38,7 @@ Drug makers, insurers, hospitals and medical-device firms. People need health ca
 | [[Stocks in 2023\|2023]] | +2% | +26% | -24% |
 | [[Stocks in 2024\|2024]] | +2% | +25% | -22% |
 | [[Stocks in 2025\|2025]] | +15% | +18% | -3% |
-| [[Stocks in 2026\|2026]] | +20% | +7% | +13% |
+| [[Stocks in 2026\|2026]] | +17% | +4% | +14% |
 
 ## Big companies
 [[Eli Lilly]] · [[UnitedHealth]] · [[Johnson & Johnson]] · [[AbbVie]] · [[Merck]] · [[Pfizer]] · TMO · ABT

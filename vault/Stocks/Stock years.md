@@ -22,6 +22,6 @@ tags: ['stocks', 'year']
 - [[Stocks in 2023]]: S&P 500 +26%, best Nasdaq trend switch
 - [[Stocks in 2024]]: S&P 500 +25%, best Jobs + trend 1.5x
 - [[Stocks in 2025]]: S&P 500 +18%, best S&P 500 buy and hold
-- [[Stocks in 2026]]: S&P 500 +7%, best Sector rotation
+- [[Stocks in 2026]]: S&P 500 +4%, best Sector rotation
 
 [[Stock brain]]

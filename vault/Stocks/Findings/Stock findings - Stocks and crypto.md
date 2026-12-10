@@ -23,7 +23,7 @@ How [[Bitcoin]] moved with the S&P 500 (days both markets traded).
 | [[Stocks in 2023\|2023]] | +0.19 | +26% | +155% |
 | [[Stocks in 2024\|2024]] | +0.38 | +25% | +121% |
 | [[Stocks in 2025\|2025]] | +0.40 | +18% | -6% |
-| [[Stocks in 2026\|2026]] | +0.44 | +7% | -46% |
+| [[Stocks in 2026\|2026]] | +0.43 | +4% | -42% |
 
 - 2011-2019: average daily correlation +0.00, so Bitcoin moved on its own. 2020 onward: +0.39. Since the [[Covid stock crash (2020)]] it has traded more like a high-[[Beta]] tech stock.
 - On the S&P 500's 20 worst days in this overlap, Bitcoin averaged -4.2% and fell on 14 of them: no safe haven in a panic ([[Lesson - Everything is correlated in a crash]]).

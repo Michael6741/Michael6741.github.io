@@ -2,16 +2,16 @@
 type: "sector"
 fund: "XLB"
 tags: [stocks, sector]
-cagr: 0.0821
+cagr: 0.0801
 worst_drop: -0.598
 ---
 # Materials
 
 Chemicals, mining, steel, paper and packaging. Smallest sector; moves with factories and commodity prices.
 
-## Measured (XLB fund, 2005 to 2026-12-09)
-- +8.2% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.5% for the [[S&P 500]]
-- [[Sharpe ratio]] 0.46 · [[Volatility]] 23% · [[Beta]] 1.04
+## Measured (XLB fund, 2005 to 2026-12-10)
+- +8.0% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
+- [[Sharpe ratio]] 0.45 · [[Volatility]] 23% · [[Beta]] 1.04
 - Worst drop -60% (May 20, 2008 to Mar 2, 2009), back to the old high on May 8, 2013
 - Best year [[Stocks in 2009|2009]] +48%, worst [[Stocks in 2008|2008]] -44%
 
@@ -38,7 +38,7 @@ Chemicals, mining, steel, paper and packaging. Smallest sector; moves with facto
 | [[Stocks in 2023\|2023]] | +12% | +26% | -14% |
 | [[Stocks in 2024\|2024]] | +0% | +25% | -25% |
 | [[Stocks in 2025\|2025]] | +10% | +18% | -8% |
-| [[Stocks in 2026\|2026]] | +16% | +7% | +9% |
+| [[Stocks in 2026\|2026]] | +11% | +4% | +7% |
 
 ## Big companies
 [[Linde]] · SHW · FCX · NEM · DOW

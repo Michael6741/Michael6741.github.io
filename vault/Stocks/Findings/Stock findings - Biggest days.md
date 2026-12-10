@@ -34,7 +34,7 @@ The S&P 500's (SPY's) 10 best and 10 worst days since 2005, with the event aroun
 | 2008-11-13 | +6.2% |  |
 | 2008-10-20 | +6.0% |  |
 
-Days with a move bigger than 2% by year (calm vs wild years): 2005 0 · 2006 2 · 2007 14 · [[Stocks in 2008|2008]] 69 · [[Stocks in 2009|2009]] 51 · [[Stocks in 2010|2010]] 22 · [[Stocks in 2011|2011]] 33 · [[Stocks in 2012|2012]] 7 · [[Stocks in 2013|2013]] 4 · [[Stocks in 2014|2014]] 4 · [[Stocks in 2015|2015]] 9 · [[Stocks in 2016|2016]] 10 · [[Stocks in 2017|2017]] 0 · [[Stocks in 2018|2018]] 19 · [[Stocks in 2019|2019]] 7 · [[Stocks in 2020|2020]] 42 · [[Stocks in 2021|2021]] 8 · [[Stocks in 2022|2022]] 46 · [[Stocks in 2023|2023]] 2 · [[Stocks in 2024|2024]] 7 · [[Stocks in 2025|2025]] 14 · [[Stocks in 2026|2026]] 8
+Days with a move bigger than 2% by year (calm vs wild years): 2005 0 · 2006 2 · 2007 14 · [[Stocks in 2008|2008]] 69 · [[Stocks in 2009|2009]] 51 · [[Stocks in 2010|2010]] 22 · [[Stocks in 2011|2011]] 33 · [[Stocks in 2012|2012]] 7 · [[Stocks in 2013|2013]] 4 · [[Stocks in 2014|2014]] 4 · [[Stocks in 2015|2015]] 9 · [[Stocks in 2016|2016]] 10 · [[Stocks in 2017|2017]] 0 · [[Stocks in 2018|2018]] 19 · [[Stocks in 2019|2019]] 7 · [[Stocks in 2020|2020]] 42 · [[Stocks in 2021|2021]] 8 · [[Stocks in 2022|2022]] 46 · [[Stocks in 2023|2023]] 2 · [[Stocks in 2024|2024]] 7 · [[Stocks in 2025|2025]] 14 · [[Stocks in 2026|2026]] 9
 
 Related: [[VIX]] · [[Volatility]] · [[Tail risk]] · [[US market events]]
 
