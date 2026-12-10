@@ -1,32 +1,32 @@
 {
- "n": 602,
+ "n": 616,
  "all": {
-  "n": 602,
-  "kalshi_brier": 0.1272,
-  "forecaster_brier": 0.1768,
-  "paper_trades": 513,
-  "paper_profit_per_trade": 0.0094
+  "n": 616,
+  "kalshi_brier": 0.1251,
+  "forecaster_brier": 0.1783,
+  "paper_trades": 527,
+  "paper_profit_per_trade": 0.0064
  },
  "BTC": {
-  "n": 301,
-  "kalshi_brier": 0.1583,
-  "forecaster_brier": 0.2068,
-  "paper_trades": 261,
-  "paper_profit_per_trade": 0.0411
+  "n": 308,
+  "kalshi_brier": 0.1554,
+  "forecaster_brier": 0.2083,
+  "paper_trades": 268,
+  "paper_profit_per_trade": 0.0366
  },
  "ETH": {
-  "n": 301,
-  "kalshi_brier": 0.0961,
-  "forecaster_brier": 0.1468,
-  "paper_trades": 252,
-  "paper_profit_per_trade": -0.0234
+  "n": 308,
+  "kalshi_brier": 0.0948,
+  "forecaster_brier": 0.1483,
+  "paper_trades": 259,
+  "paper_profit_per_trade": -0.0248
  },
  "under_2h": {
-  "n": 406,
-  "kalshi_brier": 0.0837,
-  "forecaster_brier": 0.1647,
-  "paper_trades": 377,
-  "paper_profit_per_trade": -0.0516
+  "n": 420,
+  "kalshi_brier": 0.0821,
+  "forecaster_brier": 0.1673,
+  "paper_trades": 391,
+  "paper_profit_per_trade": -0.0534
  },
  "over_12h": {
   "n": 196,
