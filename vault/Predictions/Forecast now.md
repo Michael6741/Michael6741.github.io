@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-09T23:33:38+00:00
+updated: 2026-12-10T00:33:45+00:00
 ---
 # Forecast now
 
@@ -23,9 +23,9 @@ The [[BTC and ETH forecaster]]'s chances that Bitcoin and Ether finish above eac
 **one week** (2026-12-16 23:00 UTC): $1,080: 100% · $1,200: 98% · $1,320: 94% · $1,440: 77% · $1,560: 36% · $1,680: 14% · $1,800: 5% · $1,920: 3% · $2,040: 2%
 
 ## Against Kalshi's real prices (read-only watch)
-- Kalshi could not be reached this hour (dict contains fields not in fieldnames: 'price', 'floor', 'profit', 'placed_utc').
-- 588 settled Kalshi markets logged. Brier (lower is better): Kalshi's price 0.1290, forecaster 0.1790.
-- If the forecaster had bought whenever it disagreed by more than the fee: 500 trades, +1.4 cents per $1 contract (paper only).
+- Kalshi could not be reached this hour (dict contains fields not in fieldnames: 'fee', 'cost', 'price', 'bettor', 'kind').
+- 602 settled Kalshi markets logged. Brier (lower is better): Kalshi's price 0.1272, forecaster 0.1768.
+- If the forecaster had bought whenever it disagreed by more than the fee: 513 trades, +0.9 cents per $1 contract (paper only).
 - Hundreds of settled markets are needed before this means anything, and many hourly markets share the same price path, so they are not independent.
 
 See also: [[Prediction market]] · [[Forecast lab (Dec 2026)]] · [[Home]]
