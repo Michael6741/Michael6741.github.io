@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-10 14:33 UTC
+updated: 2026-12-10 15:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.5% · [[ETH]] dominance: 10.1%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-10 · SEC: [SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel)
 - 2026-12-09 · Federal Reserve: [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
 - 2026-12-09 · Federal Reserve: [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
 - 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
 - 2026-12-04 · SEC: [SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications](https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications)
 - 2026-12-04 · SEC: [SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
-- 2026-12-02 · SEC: [SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers](https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -106,17 +106,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-10 14:33 | 10 |
-| CNBC Economy | ok | 2026-12-10 14:33 | 30 |
-| CNBC Markets | ok | 2026-12-10 14:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-10 15:33 | 10 |
+| CNBC Economy | ok | 2026-12-10 15:33 | 30 |
+| CNBC Markets | ok | 2026-12-10 15:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-10 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-10 14:33 | 30 |
-| Decrypt | ok | 2026-12-10 14:33 | 37 |
+| Cointelegraph | ok | 2026-12-10 15:33 | 30 |
+| Decrypt | ok | 2026-12-10 15:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-10 14:33 | 15 |
-| Federal Reserve | ok | 2026-12-10 14:33 | 20 |
-| SEC | ok | 2026-12-10 14:33 | 25 |
+| Fed speeches | ok | 2026-12-10 15:33 | 15 |
+| Federal Reserve | ok | 2026-12-10 15:33 | 20 |
+| SEC | ok | 2026-12-10 15:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-10 14:33 | 1 |
 
