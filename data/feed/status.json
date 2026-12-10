@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-10T03:33:05+00:00",
+ "updated": "2026-12-10T04:33:26+00:00",
  "sources": {
   "_feeds": {
-   "tried": "2026-12-10T03:33:05+00:00"
+   "tried": "2026-12-10T04:33:26+00:00"
   },
   "CoinDesk": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": false,
    "last_ok": "2026-12-07T03:34:19+00:00",
    "items": 25,
    "error": "429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
   },
   "Cointelegraph": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 30
   },
   "Decrypt": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 37
   },
   "Bitcoin Magazine": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 10
   },
   "CNBC Markets": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 30
   },
   "CNBC Economy": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 30
   },
   "Federal Reserve": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 20
   },
   "Fed speeches": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 15
   },
   "SEC": {
-   "tried": "2026-12-10T03:33:05+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": true,
-   "last_ok": "2026-12-10T03:33:05+00:00",
+   "last_ok": "2026-12-10T04:33:26+00:00",
    "items": 25
   },
   "SEC EDGAR filings": {
-   "tried": "2026-12-10T01:33:23+00:00",
+   "tried": "2026-12-10T04:33:26+00:00",
    "ok": false,
    "error": "off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)"
   },
