@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-10 16:33 UTC
+updated: 2026-12-10 17:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.5% · [[ETH]] dominance: 10.1%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-10 · Federal Reserve: [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - 2026-12-10 · SEC: [SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel)
 - 2026-12-09 · Federal Reserve: [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
 - 2026-12-09 · Federal Reserve: [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-07 · SEC: [SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors](https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently)
 - 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
 - 2026-12-04 · SEC: [SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications](https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications)
-- 2026-12-04 · SEC: [SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -49,7 +49,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 162 | 8 |
+| [[BTC]] | 164 | 8 |
 | [[ETH]] | 14 | 0 |
 | [[ZEC]] | 4 | 0 |
 | [[XRP]] | 2 | 0 |
@@ -62,7 +62,7 @@ None yet.
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
 | [[Bear market]] | 30 | 0 |
-| [[Regulatory risk]] | 21 | 5 |
+| [[Regulatory risk]] | 22 | 5 |
 | [[Federal Reserve]] | 11 | 2 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 8 | 1 |
 | [[Stablecoins]] | 6 | 2 |
@@ -106,17 +106,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-10 16:33 | 10 |
-| CNBC Economy | ok | 2026-12-10 16:33 | 30 |
-| CNBC Markets | ok | 2026-12-10 16:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-10 17:33 | 10 |
+| CNBC Economy | ok | 2026-12-10 17:33 | 30 |
+| CNBC Markets | ok | 2026-12-10 17:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-10 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-10 16:33 | 30 |
-| Decrypt | ok | 2026-12-10 16:33 | 37 |
+| Cointelegraph | ok | 2026-12-10 17:33 | 30 |
+| Decrypt | ok | 2026-12-10 17:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-10 16:33 | 15 |
-| Federal Reserve | ok | 2026-12-10 16:33 | 20 |
-| SEC | ok | 2026-12-10 16:33 | 25 |
+| Fed speeches | ok | 2026-12-10 17:33 | 15 |
+| Federal Reserve | ok | 2026-12-10 17:33 | 20 |
+| SEC | ok | 2026-12-10 17:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-10 14:33 | 1 |
 
