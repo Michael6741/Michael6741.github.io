@@ -17,6 +17,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-12-08 · Huijia Wang, Angelos Stefanidis, Zhengyong Jiang, Jionglong Su · about [[Sharpe ratio]]
 > End-to-end portfolio optimization trains on a decision loss, so training should decide a portfolio's tilt intensity and direction. The former is how far it tilts from reference weights; the latter, which stocks it overweights. However, if the network outputs only a return signal, which the allocation layer standardizes across stocks with fixed scaling, training cannot set either directly. We show ...
 
+### [Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions](https://arxiv.org/abs/2612.14020v1)
+2026-12-08 · Pierpaolo Luchetti, Roy Cerqueti
+> Earnings conference calls are an important channel through which firms can reduce information asymmetry between managers and investors. However, managers may not always use these calls to provide a clear and transparent representation of the firm's current situation, particularly when disclosing unfavorable news. In this context, not only the content of the information disclosed matters, but also ...
+
 ### [Forecasting Index Rebalancing with Private Inventories](https://arxiv.org/abs/2612.11507v1)
 2026-12-07 · Khizar Qureshi, Jose Blanchet
 > Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival's from observed orders. Public forecasts of index mem...
@@ -164,10 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Objective Diversification of Dynamic Hedging](https://arxiv.org/abs/2611.10333v1)
 2026-11-07 · Brian Sing Fan Chan, Carlin Chun Fai Chu
 > A hedging objective reflects the risk preference of the hedger, so the conventional approach is to estimate the hedge ratio directly under the chosen objective. This paper asks whether that estimate should be used alone. We construct five objective-specific rolling hedge-ratio estimators---minimum variance, least absolute deviation (LAD), downside semivariance, lower-tail quantile, and Expected Sh...
-
-### [The Logic of Factor Portfolios: Boolean Rules, Interactions, and Trading Costs](https://arxiv.org/abs/2611.09834v1)
-2026-11-06 · Ziyao Wang, Svetlozar T. Rachev, Frank J. Fabozzi · about [[Momentum]] · [[Volatility]] · [[Factor investing]] · [[Sharpe ratio]] · [[Trading costs]]
-> Investors turn signals into holdings through decision rules: buy the top decile, hold stocks with high momentum and low volatility, exclude stocks that fail a screen. Many such rules are Boolean functions of threshold statements about signal ranks, and writing them this way shows both what a rule holds and how often it trades. A Walsh decomposition splits the return of any rule into exposures to i...
 
 ## Crypto
 ### [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319v1)
