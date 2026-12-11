@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-11 20:59 UTC
+updated: 2026-12-11 21:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -22,6 +22,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-11 · Fed speeches: [Cook, Continuous Improvement in Financial Stability Analysis](https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm)
+- 2026-12-11 · SEC: [SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions](https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions)
 - 2026-12-11 · SEC: [SEC Seeks Candidates for Membership on the Investor Advisory Committee](https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee)
 - 2026-12-11 · SEC: [SEC Appoints Steven D. Laughton to Second Term on PCAOB](https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob)
 - 2026-12-11 · Federal Reserve: [Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-10 · SEC: [SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel)
 - 2026-12-09 · Federal Reserve: [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
 - 2026-12-09 · Federal Reserve: [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
-- 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -107,17 +107,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-11 20:33 | 10 |
-| CNBC Economy | ok | 2026-12-11 20:33 | 30 |
-| CNBC Markets | ok | 2026-12-11 20:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-11 21:33 | 10 |
+| CNBC Economy | ok | 2026-12-11 21:33 | 30 |
+| CNBC Markets | ok | 2026-12-11 21:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-11 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-11 20:33 | 30 |
-| Decrypt | ok | 2026-12-11 20:33 | 37 |
+| Cointelegraph | ok | 2026-12-11 21:33 | 30 |
+| Decrypt | ok | 2026-12-11 21:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-11 20:33 | 15 |
-| Federal Reserve | ok | 2026-12-11 20:33 | 20 |
-| SEC | ok | 2026-12-11 20:33 | 25 |
+| Fed speeches | ok | 2026-12-11 21:33 | 15 |
+| Federal Reserve | ok | 2026-12-11 21:33 | 20 |
+| SEC | ok | 2026-12-11 21:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-11 14:33 | 0 |
 
