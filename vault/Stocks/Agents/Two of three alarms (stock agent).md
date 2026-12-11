@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Simulation-tested"
 champion: "no"
 setting: "ma=200,u=126,vol=0.25"
-paper_value: 9749.28
-sharpe_since_2008: 0.8238
-updated: "2026-12-10T22:34+00:00"
+paper_value: 9752.48
+sharpe_since_2008: 0.8239
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'simulation-tested']
 ---
 # Two of three alarms (stock agent)
 
 **Rule:** Holds the S&P 500 unless two of three alarms ring: price below its moving average, unemployment rising, volatility above 20-25%. The steadiest rule across simulated economies (smallest drops); trails the market on return. Paper trial only.
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `ma=200,u=126,vol=0.25` (picked from 4 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,749.28 from $10,000 since 2026-12-03 (-2.5%)
-- Last 12 months: -0.0%, worst drop -11%
+- Paper account: $9,752.48 from $10,000 since 2026-12-03 (-2.5%)
+- Last 12 months: -0.6%, worst drop -11%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

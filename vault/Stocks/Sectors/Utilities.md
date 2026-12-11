@@ -2,16 +2,16 @@
 type: "sector"
 fund: "XLU"
 tags: [stocks, sector]
-cagr: 0.0896
+cagr: 0.0883
 worst_drop: -0.465
 ---
 # Utilities
 
 Electric, gas and water companies. Regulated, steady, high dividends, and sensitive to interest rates because investors treat them like bonds. Recently a power-for-data-centers play too.
 
-## Measured (XLU fund, 2005 to 2026-12-10)
-- +9.0% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
-- [[Sharpe ratio]] 0.56 · [[Volatility]] 19% · [[Beta]] 0.62
+## Measured (XLU fund, 2005 to 2026-12-11)
+- +8.8% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
+- [[Sharpe ratio]] 0.55 · [[Volatility]] 19% · [[Beta]] 0.62
 - Worst drop -46% (Dec 10, 2007 to Mar 9, 2009), back to the old high on Jun 14, 2012
 - Best year [[Stocks in 2014|2014]] +29%, worst [[Stocks in 2008|2008]] -29%
 
@@ -38,7 +38,7 @@ Electric, gas and water companies. Regulated, steady, high dividends, and sensit
 | [[Stocks in 2023\|2023]] | -7% | +26% | -33% |
 | [[Stocks in 2024\|2024]] | +23% | +25% | -2% |
 | [[Stocks in 2025\|2025]] | +16% | +18% | -2% |
-| [[Stocks in 2026\|2026]] | +3% | +4% | -1% |
+| [[Stocks in 2026\|2026]] | -0% | +4% | -4% |
 
 ## Big companies
 [[NextEra Energy]] · DUK · SO · D

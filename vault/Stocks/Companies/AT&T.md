@@ -2,7 +2,7 @@
 type: "company"
 ticker: "T"
 sector: "Communication services"
-cagr: 0.0795
+cagr: 0.0797
 worst_drop: -0.444
 beta: 0.66
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Phone and internet company. Expensive media deals (DirecTV 2015, Time Warner 2018) were later undone at large losses.
 
-## Measured (2005 to 2026-12-10, dividends reinvested)
-- $10,000 became $53,585: +8.0% a year vs +10.4% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-11, dividends reinvested)
+- $10,000 became $53,728: +8.0% a year vs +10.4% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.45 vs 0.62 · [[Volatility]] 23% · [[Beta]] 0.66 · [[Correlation]] with the market 0.55
 - Worst drop -44% (Dec 28, 2007 to Mar 9, 2009), back to the old high on Mar 2, 2012
 - Best year 2006 +56% · worst year [[Stocks in 2008|2008]] -27%

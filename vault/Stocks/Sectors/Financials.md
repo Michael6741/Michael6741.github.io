@@ -2,15 +2,15 @@
 type: "sector"
 fund: "XLF"
 tags: [stocks, sector]
-cagr: 0.0575
+cagr: 0.0572
 worst_drop: -0.827
 ---
 # Financials
 
 Banks, insurers, brokers, payment networks and Berkshire Hathaway. The center of the 2008 crisis. Banks earn more when interest rates are higher and the yield curve is steep. Visa and Mastercard moved here from Technology in 2023.
 
-## Measured (XLF fund, 2005 to 2026-12-10)
-- +5.8% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
+## Measured (XLF fund, 2005 to 2026-12-11)
+- +5.7% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.34 · [[Volatility]] 29% · [[Beta]] 1.27
 - Worst drop -83% (Jun 1, 2007 to Mar 6, 2009), back to the old high on Jul 5, 2017
 - Best year [[Stocks in 2013|2013]] +36%, worst [[Stocks in 2008|2008]] -55%
@@ -38,7 +38,7 @@ Banks, insurers, brokers, payment networks and Berkshire Hathaway. The center of
 | [[Stocks in 2023\|2023]] | +12% | +26% | -14% |
 | [[Stocks in 2024\|2024]] | +31% | +25% | +6% |
 | [[Stocks in 2025\|2025]] | +15% | +18% | -3% |
-| [[Stocks in 2026\|2026]] | +1% | +4% | -3% |
+| [[Stocks in 2026\|2026]] | +0% | +4% | -4% |
 
 ## Big companies
 [[JPMorgan Chase]] · [[Berkshire Hathaway]] · [[Visa]] · [[Mastercard]] · [[Bank of America]] · [[Wells Fargo]] · [[Goldman Sachs]] · [[Morgan Stanley]] · [[Citigroup]] · [[AIG]]

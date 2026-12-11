@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Macro"
 champion: "no"
 setting: "ma=150,u=126,lev=1.5"
-paper_value: 9275.27
-sharpe_since_2008: 0.6678
-updated: "2026-12-10T22:34+00:00"
+paper_value: 9308.84
+sharpe_since_2008: 0.6685
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'macro']
 ---
 # Jobs + trend 1.5x (stock agent)
 
 **Rule:** Jobs + trend, scaled to the market's own swings with a 2x S&P 500 fund (half SPY, half SSO when in). The only stock rule that beat the S&P 500 on return AND risk in the 1990-2026 test.
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `ma=150,u=126,lev=1.5` (picked from 9 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,275.27 from $10,000 since 2026-12-03 (-7.2%)
-- Last 12 months: +1.6%, worst drop -15%
+- Paper account: $9,308.84 from $10,000 since 2026-12-03 (-6.9%)
+- Last 12 months: +0.9%, worst drop -15%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

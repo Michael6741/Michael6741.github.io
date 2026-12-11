@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Trend"
 champion: "no"
 setting: "ma=100,vt=0.18"
-paper_value: 10007.64
+paper_value: 10010.92
 sharpe_since_2008: 0.618
-updated: "2026-12-10T22:34+00:00"
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'trend']
 ---
 # Stock Twin Trend (stock agent)
 
 **Rule:** The crypto bot's Twin Trend rule moved to stocks: S&P 500 + Nasdaq 100, trend filter, volatility target, 75/25 tilt.
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `ma=100,vt=0.18` (picked from 6 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,007.64 from $10,000 since 2026-12-03 (+0.1%)
-- Last 12 months: +12.1%, worst drop -7%
+- Paper account: $10,010.92 from $10,000 since 2026-12-03 (+0.1%)
+- Last 12 months: +11.6%, worst drop -7%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

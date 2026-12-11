@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLB"
 tags: [stocks, sector]
-cagr: 0.0801
+cagr: 0.0802
 worst_drop: -0.598
 ---
 # Materials
 
 Chemicals, mining, steel, paper and packaging. Smallest sector; moves with factories and commodity prices.
 
-## Measured (XLB fund, 2005 to 2026-12-10)
+## Measured (XLB fund, 2005 to 2026-12-11)
 - +8.0% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.45 · [[Volatility]] 23% · [[Beta]] 1.04
 - Worst drop -60% (May 20, 2008 to Mar 2, 2009), back to the old high on May 8, 2013

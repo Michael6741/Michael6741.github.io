@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Macro"
 champion: "no"
 setting: "ma=150,u=126,lev=1.0"
-paper_value: 9517.3
-sharpe_since_2008: 0.7096
-updated: "2026-12-10T22:34+00:00"
+paper_value: 9541.51
+sharpe_since_2008: 0.7104
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'macro']
 ---
 # Jobs + trend (stock agent)
 
 **Rule:** Holds the S&P 500, stepping into T-bills only when its price is below its moving average AND unemployment is rising. Found in the Dec 2026 'beat the S&P 500' study (1990-2026 test).
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `ma=150,u=126,lev=1.0` (picked from 9 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,517.30 from $10,000 since 2026-12-03 (-4.8%)
-- Last 12 months: +2.9%, worst drop -10%
+- Paper account: $9,541.51 from $10,000 since 2026-12-03 (-4.6%)
+- Last 12 months: +2.5%, worst drop -10%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

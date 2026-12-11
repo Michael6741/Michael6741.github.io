@@ -2,14 +2,14 @@
 type: "sector"
 fund: "XLI"
 tags: [stocks, sector]
-cagr: 0.0991
+cagr: 0.0994
 worst_drop: -0.623
 ---
 # Industrials
 
 Planes, trains, machinery, defense, shipping and building companies. Tracks the business cycle closely.
 
-## Measured (XLI fund, 2005 to 2026-12-10)
+## Measured (XLI fund, 2005 to 2026-12-11)
 - +9.9% a year ([[Yearly return (CAGR)|CAGR]]) vs +10.4% for the [[S&P 500]]
 - [[Sharpe ratio]] 0.56 · [[Volatility]] 21% · [[Beta]] 0.99
 - Worst drop -62% (Oct 9, 2007 to Mar 9, 2009), back to the old high on Apr 29, 2011

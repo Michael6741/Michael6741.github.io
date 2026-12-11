@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Trend"
 champion: "no"
 setting: "ma=150,freq=M"
-paper_value: 10007.64
+paper_value: 10010.92
 sharpe_since_2008: 0.6652
-updated: "2026-12-10T22:34+00:00"
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'trend']
 ---
 # S&P 500 trend switch (stock agent)
 
 **Rule:** Holds the S&P 500 while it is above its moving average, T-bills when below.
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `ma=150,freq=M` (picked from 8 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,007.64 from $10,000 since 2026-12-03 (+0.1%)
-- Last 12 months: -0.5%, worst drop -11%
+- Paper account: $10,010.92 from $10,000 since 2026-12-03 (+0.1%)
+- Last 12 months: -1.1%, worst drop -11%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

@@ -3,25 +3,25 @@ type: "stock-agent"
 family: "Diversified"
 champion: "no"
 setting: "win=63,trend=0"
-paper_value: 10026.4
-sharpe_since_2008: 0.7237
-updated: "2026-12-10T22:34+00:00"
+paper_value: 10057.65
+sharpe_since_2008: 0.726
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'diversified']
 ---
 # All-weather mix (stock agent)
 
 **Rule:** Stocks, long bonds, gold and medium bonds sized so each carries equal risk; optional trend filter.
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `win=63,trend=0` (picked from 4 by [[How the stock side learns|self-tuning]])
-- Paper account: $10,026.40 from $10,000 since 2026-12-03 (+0.3%)
-- Last 12 months: -1.7%, worst drop -7%
+- Paper account: $10,057.65 from $10,000 since 2026-12-03 (+0.6%)
+- Last 12 months: -1.8%, worst drop -7%
 - Quarters as champion since 2011: 43
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +4.9% | 0.72 | -24% |
+| 2008 | +4.9% | 0.73 | -24% |
 | 2011 | +4.1% | 0.64 | -24% |
 
 ## Latest review ([[Stock review 2026 Q4]])

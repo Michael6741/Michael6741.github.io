@@ -3,25 +3,25 @@ type: "stock-agent"
 family: "Benchmark"
 champion: "yes"
 setting: "default"
-paper_value: 9517.3
-sharpe_since_2008: 0.6108
-updated: "2026-12-10T22:34+00:00"
+paper_value: 9541.51
+sharpe_since_2008: 0.6114
+updated: "2026-12-11T22:34+00:00"
 tags: ['agent', 'stocks', 'benchmark']
 ---
 # S&P 500 buy and hold (stock agent)
 
 **Rule:** Always holds the S&P 500 (SPY). The bar every other agent has to beat.
 
-## Right now (2026-12-10 close)
+## Right now (2026-12-11 close)
 - Settings in use: `default` (picked from 1 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,517.30 from $10,000 since 2026-12-03 (-4.8%)
-- Last 12 months: +4.1%, worst drop -11%
+- Paper account: $9,541.51 from $10,000 since 2026-12-03 (-4.6%)
+- Last 12 months: +3.7%, worst drop -11%
 - Quarters as champion since 2011: 21
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +10.6% | 0.61 | -52% |
+| 2008 | +10.7% | 0.61 | -52% |
 | 2011 | +13.4% | 0.82 | -34% |
 
 ## Latest review ([[Stock review 2026 Q4]])

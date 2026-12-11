@@ -2,7 +2,7 @@
 type: "company"
 ticker: "VZ"
 sector: "Communication services"
-cagr: 0.0661
+cagr: 0.066
 worst_drop: -0.425
 beta: 0.55
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The largest US wireless carrier by revenue; a slow-growing, high-dividend stock.
 
-## Measured (2005 to 2026-12-10, dividends reinvested)
-- $10,000 became $40,728: +6.6% a year vs +10.4% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-11, dividends reinvested)
+- $10,000 became $40,660: +6.6% a year vs +10.4% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.41 vs 0.62 · [[Volatility]] 21% · [[Beta]] 0.55 · [[Correlation]] with the market 0.50
 - Worst drop -43% (Oct 31, 2007 to Oct 24, 2008), back to the old high on Jan 3, 2011
 - Best year 2006 +35% · worst year 2005 -22%

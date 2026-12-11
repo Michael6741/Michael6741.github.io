@@ -10,8 +10,8 @@ Each month, S&P 500 members were split into five groups by their return over the
 |---|---|---|---|---|
 | Biggest losers | +10.2% | 26% | 0.51 | -68% |
 | Losers | +12.2% | 18% | 0.73 | -53% |
-| Middle | +11.6% | 15% | 0.80 | -45% |
-| Winners | +9.7% | 15% | 0.69 | -48% |
+| Middle | +11.6% | 15% | 0.79 | -45% |
+| Winners | +9.6% | 15% | 0.69 | -48% |
 | Biggest winners | +9.5% | 17% | 0.63 | -52% |
 
 - The biggest winners made +9.5% a year against +10.2% for the biggest losers and +11.6% for the middle group: in large US stocks since 2005, buying last year's winners did not pay. Momentum has a long record in older data; it can vanish for years and suffers sudden reversals ([[Momentum crash]]).
