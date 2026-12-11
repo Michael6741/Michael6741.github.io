@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-11 15:33 UTC
+updated: 2026-12-11 16:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.1% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-11 · SEC: [SEC Appoints Steven D. Laughton to Second Term on PCAOB](https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob)
+- 2026-12-11 · Federal Reserve: [Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
 - 2026-12-11 · SEC: [SEC Publishes Staff Report on Capital-Raising Dynamics](https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics)
 - 2026-12-10 · Federal Reserve: [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - 2026-12-10 · SEC: [SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel)
@@ -29,8 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-08 · SEC: [SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets)
 - 2026-12-08 · SEC: [SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets](https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american)
 - 2026-12-07 · SEC: [SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme](https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme)
-- 2026-12-07 · SEC: [SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors](https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently)
-- 2026-12-04 · Federal Reserve: [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -49,7 +49,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 150 | 40 |
+| [[BTC]] | 151 | 40 |
 | [[ETH]] | 14 | 1 |
 | [[ZEC]] | 4 | 2 |
 | [[XRP]] | 2 | 0 |
@@ -62,8 +62,8 @@ None yet.
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
 | [[Regulatory risk]] | 23 | 7 |
-| [[Bear market]] | 19 | 11 |
-| [[Federal Reserve]] | 10 | 3 |
+| [[Bear market]] | 20 | 11 |
+| [[Federal Reserve]] | 11 | 3 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 9 | 1 |
 | [[Market sentiment]] | 6 | 1 |
 | [[Leverage]] | 6 | 0 |
@@ -106,17 +106,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-11 15:33 | 10 |
-| CNBC Economy | ok | 2026-12-11 15:33 | 30 |
-| CNBC Markets | ok | 2026-12-11 15:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-11 16:33 | 10 |
+| CNBC Economy | ok | 2026-12-11 16:33 | 30 |
+| CNBC Markets | ok | 2026-12-11 16:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-11 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-11 15:33 | 30 |
-| Decrypt | ok | 2026-12-11 15:33 | 37 |
+| Cointelegraph | ok | 2026-12-11 16:33 | 30 |
+| Decrypt | ok | 2026-12-11 16:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-11 15:33 | 15 |
-| Federal Reserve | ok | 2026-12-11 15:33 | 20 |
-| SEC | ok | 2026-12-11 15:33 | 25 |
+| Fed speeches | ok | 2026-12-11 16:33 | 15 |
+| Federal Reserve | ok | 2026-12-11 16:33 | 20 |
+| SEC | ok | 2026-12-11 16:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-11 14:33 | 0 |
 
