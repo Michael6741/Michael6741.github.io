@@ -1,6 +1,6 @@
 ---
 type: index
-updated: "2026-12-10 07:34 UTC"
+updated: "2026-12-11 00:33 UTC"
 tags: [agent, hub]
 ---
 # Agent leaderboard
@@ -13,35 +13,35 @@ All 20 methods from the [[Strategy shootout (Dec 2026)]], plus six newer [[Team 
 |---|---|---|---|---|---|---|---|
 | [[Twin Trend, bigger risk budget agent\|Twin Trend, bigger risk budget]] | Simulation-tested | out | 7/20 | +0.0% | +21.1% | -21.3% | lost to Twin Trend |
 | [[Funding-rate guard agent\|Funding-rate guard]] | New data | out | 2/11 | +0.0% | +14.9% | -19.2% | lost to Twin Trend |
-| [[Time-series momentum agent\|Time-series momentum]] | Trend | out | 7/21 | +0.0% | +12.5% | -17.6% | 4/6 |
+| [[Time-series momentum agent\|Time-series momentum]] | Trend | out | 7/21 | +0.0% | +13.4% | -17.6% | 4/6 |
 | [[Fear & Greed trend agent\|Fear & Greed trend]] | New data | out | 2/10 | +0.0% | +12.4% | -19.2% | lost to Twin Trend |
-| [[MVRV valuation bands agent\|MVRV valuation bands]] | On-chain | in | 0/0 | +8.1% | +10.8% | -5.5% | 5/6 |
 | [[Twin Trend + halving filter agent\|Twin Trend + halving filter]] | Candidate | out | 7/20 | +0.0% | +10.5% | -8.6% | beat Twin Trend |
 | [[Moving-average filter agent\|Moving-average filter]] | Trend | out | 3/13 | +0.0% | +8.6% | -16.9% | 1/6 |
+| [[MVRV valuation bands agent\|MVRV valuation bands]] | On-chain | in | 0/0 | +4.3% | +3.0% | -7.0% | 5/6 |
 | [[Buy after deep crashes agent\|Buy after deep crashes]] | Mean reversion | out | 1/1 | -2.9% | +1.9% | -17.6% | 0/6 |
 | [[Moving-average crossover agent\|Moving-average crossover]] | Trend | out | 2/5 | +0.0% | +1.5% | -19.8% | 5/6 |
-| [[Multi-length trend vote agent\|Multi-length trend vote]] | Trend | out | 3/23 | +0.0% | +0.5% | -17.1% | 5/6 |
+| [[Multi-length trend vote agent\|Multi-length trend vote]] | Trend | out | 3/23 | +0.0% | +1.0% | -17.1% | 5/6 |
 | [[Halving cycle agent\|Halving cycle]] | Calendar | out | 0/0 | +0.0% | +0.0% | +0.0% | 5/6 |
 | [[Majority vote agent\|Majority vote]] | Team | out | 4/17 | +0.0% | -0.9% | -9.5% | lost to Twin Trend |
-| [[Conviction sizing agent\|Conviction sizing]] | Team | in | 4/24 | -1.8% | -2.0% | -13.0% | lost to Twin Trend |
+| [[Conviction sizing agent\|Conviction sizing]] | Team | in | 4/24 | -1.9% | -1.9% | -13.0% | lost to Twin Trend |
 | [[Twin Trend + bubble brake agent\|Twin Trend + bubble brake]] | Simulation-tested | out | 3/13 | +0.0% | -2.7% | -17.0% | lost to Twin Trend |
 | [[Stablecoin liquidity trend agent\|Stablecoin liquidity trend]] | New data | out | 2/7 | +0.0% | -4.9% | -19.2% | lost to Twin Trend |
-| [[Market mood switch agent\|Market mood switch]] | Team | out | 2/9 | -4.5% | -8.5% | -18.5% | lost to Twin Trend |
+| [[Market mood switch agent\|Market mood switch]] | Team | out | 2/9 | -4.5% | -8.3% | -18.5% | lost to Twin Trend |
 | [[RSI dip-buying in uptrends agent\|RSI dip-buying in uptrends]] | Mean reversion | out | 0/1 | +0.0% | -8.6% | -11.4% | 1/6 |
-| [[Team vote agent\|Team vote]] | Team | out | 2/5 | -2.6% | -11.6% | -13.8% | lost to Twin Trend |
+| [[Team vote agent\|Team vote]] | Team | out | 2/5 | -2.6% | -11.4% | -13.8% | lost to Twin Trend |
 | [[ETH-BTC rotation agent\|ETH-BTC rotation]] | Cross-asset | out | 3/10 | -2.9% | -12.8% | -21.4% | 1/6 |
-| [[Adaptive moving average (KAMA) agent\|Adaptive moving average (KAMA)]] | Trend | out | 4/22 | +0.0% | -14.0% | -22.6% | 2/6 |
+| [[Adaptive moving average (KAMA) agent\|Adaptive moving average (KAMA)]] | Trend | out | 4/21 | +0.0% | -13.3% | -22.6% | 2/6 |
 | [[Donchian breakout agent\|Donchian breakout]] | Trend | out | 0/3 | +0.0% | -16.9% | -16.9% | 3/6 |
-| [[Bollinger band reversion agent\|Bollinger band reversion]] | Mean reversion | in | 2/3 | -10.7% | -22.0% | -40.1% | 1/6 |
-| [[MACD agent\|MACD]] | Trend | out | 4/13 | -17.7% | -23.0% | -31.5% | 3/6 |
-| [[Active-address momentum agent\|Active-address momentum]] | On-chain | in | 5/11 | -10.7% | -25.5% | -45.9% | 1/6 |
+| [[MACD agent\|MACD]] | Trend | out | 4/13 | -17.7% | -22.4% | -31.5% | 3/6 |
 | [[Hash-rate ribbon agent\|Hash-rate ribbon]] | On-chain | out | 5/11 | +0.0% | -26.3% | -33.9% | 0/6 |
-| [[Low-volatility regime agent\|Low-volatility regime]] | Volatility | out | 2/4 | -5.6% | -38.4% | -41.1% | 1/6 |
-| [[Volatility targeting agent\|Volatility targeting]] | Volatility | in | 0/0 | -8.0% | -38.8% | -45.6% | 1/6 |
-| [[Fear & Greed contrarian agent\|Fear & Greed contrarian]] | New data | in | 0/0 | -9.9% | -45.7% | -55.7% | lost to Twin Trend |
-| [[Turn of the month agent\|Turn of the month]] | Calendar | in | 5/11 | -10.7% | -48.8% | -58.4% | 4/6 |
-| [[Exchange net flows agent\|Exchange net flows]] | On-chain | in | 0/0 | -10.7% | -51.3% | -60.3% | 1/6 |
-| [[Day-of-week agent\|Day-of-week]] | Calendar | in | 20/51 | -18.9% | -57.0% | -62.0% | 0/6 |
+| [[Bollinger band reversion agent\|Bollinger band reversion]] | Mean reversion | in | 2/3 | -13.9% | -27.5% | -40.1% | 1/6 |
+| [[Active-address momentum agent\|Active-address momentum]] | On-chain | in | 5/11 | -13.9% | -30.7% | -45.9% | 1/6 |
+| [[Low-volatility regime agent\|Low-volatility regime]] | Volatility | out | 2/4 | -5.6% | -38.0% | -41.1% | 1/6 |
+| [[Volatility targeting agent\|Volatility targeting]] | Volatility | in | 0/0 | -9.1% | -39.9% | -45.6% | 1/6 |
+| [[Fear & Greed contrarian agent\|Fear & Greed contrarian]] | New data | in | 0/0 | -13.1% | -49.1% | -55.7% | lost to Twin Trend |
+| [[Turn of the month agent\|Turn of the month]] | Calendar | out | 5/12 | -14.0% | -52.1% | -58.4% | 4/6 |
+| [[Exchange net flows agent\|Exchange net flows]] | On-chain | in | 0/0 | -13.9% | -54.4% | -60.3% | 1/6 |
+| [[Day-of-week agent\|Day-of-week]] | Calendar | in | 20/51 | -21.7% | -59.7% | -62.0% | 0/6 |
 
 "Last 365 days" replays each agent's exact rules over the past year with costs, so it means something from day one; "paper since start" is the live record. A year is short: don't crown a winner from this table alone ([[Lesson - Few independent cases]], [[Overfitting]]).
 

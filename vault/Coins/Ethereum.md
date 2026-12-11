@@ -7,8 +7,8 @@ launched: "2015"
 data_from: "2015-08-08"
 all_time_high: 4831.104977
 ath_date: "2025-08-22"
-last_close: 1510.08
-below_ath: -0.687
+last_close: 1448.06
+below_ath: -0.7
 corr_btc: 0.6
 tags: [coin, smart-contract-platform]
 ---
@@ -17,9 +17,9 @@ tags: [coin, smart-contract-platform]
 The main smart-contract chain, proposed by [[Vitalik Buterin]] and launched in July 2015. Most [[DeFi]], [[Stablecoins|stablecoins]] and tokens live on it. Switched from mining to [[Proof of stake]] in [[The Merge (2022)]].
 
 - Sector: [[Sector - Smart-contract platform]] · Launched: 2015
-- Price data from 2015-08-08 (4,142 days)
-- All-time high $4,831 on 2025-08-22; last close $1,510 (-69% from the high)
-- Yearly volatility now 83%; typical 101% ([[Volatility]])
+- Price data from 2015-08-08 (4,143 days)
+- All-time high $4,831 on 2025-08-22; last close $1,448 (-70% from the high)
+- Yearly volatility now 82%; typical 101% ([[Volatility]])
 - Daily moves vs [[BTC]]: correlation 0.60 over its whole history, 0.90 over the last year ([[Correlation]])
 
 Market history and today's numbers: [[ETH]] · [[Market now]]
@@ -46,7 +46,7 @@ Market history and today's numbers: [[ETH]] · [[Market now]]
 | [[Crypto in 2023\|2023]] | +91% | -27% | $2,279 |
 | [[Crypto in 2024\|2024]] | +46% | -45% | $3,332 |
 | [[Crypto in 2025\|2025]] | -11% | -60% | $2,968 |
-| [[Crypto in 2026\|2026]] | -49% | -60% | $1,510 |
+| [[Crypto in 2026\|2026]] | -51% | -60% | $1,448 |
 
 ## In the trade database
 51,485 completed simulated trades on ETH across all agents and settings ([[Trade database]]). Overall 42% made money; in [[Bear market|bear markets]] 26% of 21,492 trades won, in [[Bull market|bull markets]] 53% of 29,993 trades won.
