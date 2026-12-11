@@ -1,48 +1,48 @@
 {
- "updated_utc": "2026-12-11T13:33:57+00:00",
+ "updated_utc": "2026-12-11T14:35:27+00:00",
  "ladders": {
   "BTC": {
-   "price": 46727.3906,
-   "as_of": "2026-12-11 13:00 UTC",
+   "price": 46552.9492,
+   "as_of": "2026-12-11 14:00 UTC",
    "ladders": {
     "next hour": {
-     "when": "2026-12-11 14:00 UTC",
+     "when": "2026-12-11 15:00 UTC",
      "rows": [
       {
+       "strike": 45500.0,
+       "p_above": 0.9804
+      },
+      {
        "strike": 45750.0,
-       "p_above": 0.9791
+       "p_above": 0.9631
       },
       {
        "strike": 46000.0,
-       "p_above": 0.9586
+       "p_above": 0.9234
       },
       {
        "strike": 46250.0,
-       "p_above": 0.9096
+       "p_above": 0.8201
       },
       {
        "strike": 46500.0,
-       "p_above": 0.7726
+       "p_above": 0.5758
       },
       {
        "strike": 46750.0,
-       "p_above": 0.4822
+       "p_above": 0.2811
       },
       {
        "strike": 47000.0,
-       "p_above": 0.208
+       "p_above": 0.1178
       },
       {
        "strike": 47250.0,
-       "p_above": 0.0829
+       "p_above": 0.0533
       },
       {
        "strike": 47500.0,
-       "p_above": 0.0398
-      },
-      {
-       "strike": 47750.0,
-       "p_above": 0.0221
+       "p_above": 0.029
       }
      ]
     },
@@ -51,127 +51,127 @@
      "rows": [
       {
        "strike": 43000.0,
-       "p_above": 0.9889
+       "p_above": 0.989
       },
       {
        "strike": 44000.0,
-       "p_above": 0.9711
+       "p_above": 0.9699
       },
       {
        "strike": 45000.0,
-       "p_above": 0.924
+       "p_above": 0.9161
       },
       {
        "strike": 46000.0,
-       "p_above": 0.7749
+       "p_above": 0.7398
       },
       {
        "strike": 47000.0,
-       "p_above": 0.4163
+       "p_above": 0.3443
       },
       {
        "strike": 48000.0,
-       "p_above": 0.1528
+       "p_above": 0.117
       },
       {
        "strike": 49000.0,
-       "p_above": 0.0552
+       "p_above": 0.0403
       },
       {
        "strike": 50000.0,
-       "p_above": 0.0218
+       "p_above": 0.0168
       },
       {
        "strike": 51000.0,
-       "p_above": 0.0116
+       "p_above": 0.0095
       }
      ]
     },
     "one week": {
-     "when": "2026-12-18 13:00 UTC",
+     "when": "2026-12-18 14:00 UTC",
      "rows": [
       {
-       "strike": 30000.0,
-       "p_above": 0.997
+       "strike": 31500.0,
+       "p_above": 0.995
       },
       {
-       "strike": 33750.0,
-       "p_above": 0.9914
+       "strike": 35000.0,
+       "p_above": 0.9876
       },
       {
-       "strike": 37500.0,
-       "p_above": 0.9788
+       "strike": 38500.0,
+       "p_above": 0.9697
       },
       {
-       "strike": 41250.0,
-       "p_above": 0.9266
+       "strike": 42000.0,
+       "p_above": 0.8991
       },
       {
-       "strike": 45000.0,
-       "p_above": 0.7343
+       "strike": 45500.0,
+       "p_above": 0.6802
       },
       {
-       "strike": 48750.0,
-       "p_above": 0.3272
+       "strike": 49000.0,
+       "p_above": 0.291
       },
       {
        "strike": 52500.0,
-       "p_above": 0.1208
+       "p_above": 0.1153
       },
       {
-       "strike": 56250.0,
-       "p_above": 0.0422
+       "strike": 56000.0,
+       "p_above": 0.0426
       },
       {
-       "strike": 60000.0,
-       "p_above": 0.0183
+       "strike": 59500.0,
+       "p_above": 0.0193
       }
      ]
     }
    }
   },
   "ETH": {
-   "price": 1451.91,
-   "as_of": "2026-12-11 13:00 UTC",
+   "price": 1442.78,
+   "as_of": "2026-12-11 14:00 UTC",
    "ladders": {
     "next hour": {
-     "when": "2026-12-11 14:00 UTC",
+     "when": "2026-12-11 15:00 UTC",
      "rows": [
       {
+       "strike": 1400.0,
+       "p_above": 0.9904
+      },
+      {
        "strike": 1410.0,
-       "p_above": 0.9907
+       "p_above": 0.9789
       },
       {
        "strike": 1420.0,
-       "p_above": 0.9791
+       "p_above": 0.9488
       },
       {
        "strike": 1430.0,
-       "p_above": 0.9478
+       "p_above": 0.8659
       },
       {
        "strike": 1440.0,
-       "p_above": 0.8582
+       "p_above": 0.6136
       },
       {
        "strike": 1450.0,
-       "p_above": 0.5837
+       "p_above": 0.2637
       },
       {
        "strike": 1460.0,
-       "p_above": 0.2354
+       "p_above": 0.0917
       },
       {
        "strike": 1470.0,
-       "p_above": 0.08
+       "p_above": 0.0378
       },
       {
        "strike": 1480.0,
-       "p_above": 0.0332
-      },
-      {
-       "strike": 1490.0,
-       "p_above": 0.0169
+       "p_above": 0.0193
       }
      ]
     },
@@ -180,44 +180,44 @@
      "rows": [
       {
        "strike": 1320.0,
-       "p_above": 0.9926
+       "p_above": 0.9919
       },
       {
        "strike": 1350.0,
-       "p_above": 0.9813
+       "p_above": 0.979
       },
       {
        "strike": 1380.0,
-       "p_above": 0.9554
+       "p_above": 0.9472
       },
       {
        "strike": 1410.0,
-       "p_above": 0.8845
+       "p_above": 0.8509
       },
       {
        "strike": 1440.0,
-       "p_above": 0.675
+       "p_above": 0.5648
       },
       {
        "strike": 1470.0,
-       "p_above": 0.3086
+       "p_above": 0.2244
       },
       {
        "strike": 1500.0,
-       "p_above": 0.1223
+       "p_above": 0.0825
       },
       {
        "strike": 1530.0,
-       "p_above": 0.0464
+       "p_above": 0.0299
       },
       {
        "strike": 1560.0,
-       "p_above": 0.0191
+       "p_above": 0.0138
       }
      ]
     },
     "one week": {
-     "when": "2026-12-18 13:00 UTC",
+     "when": "2026-12-18 14:00 UTC",
      "rows": [
       {
        "strike": 990.0,
@@ -225,35 +225,35 @@
       },
       {
        "strike": 1100.0,
-       "p_above": 0.9871
+       "p_above": 0.9861
       },
       {
        "strike": 1210.0,
-       "p_above": 0.966
+       "p_above": 0.9635
       },
       {
        "strike": 1320.0,
-       "p_above": 0.8877
+       "p_above": 0.8784
       },
       {
        "strike": 1430.0,
-       "p_above": 0.6272
+       "p_above": 0.5918
       },
       {
        "strike": 1540.0,
-       "p_above": 0.258
+       "p_above": 0.2381
       },
       {
        "strike": 1650.0,
-       "p_above": 0.1056
+       "p_above": 0.0999
       },
       {
        "strike": 1760.0,
-       "p_above": 0.0455
+       "p_above": 0.042
       },
       {
        "strike": 1870.0,
-       "p_above": 0.0268
+       "p_above": 0.0256
       }
      ]
     }
@@ -261,34 +261,34 @@
   }
  },
  "kalshi": {
-  "n": 1274,
+  "n": 1288,
   "all": {
-   "n": 1274,
-   "kalshi_brier": 0.1336,
+   "n": 1288,
+   "kalshi_brier": 0.133,
    "forecaster_brier": 0.1674,
-   "paper_trades": 1071,
-   "paper_profit_per_trade": -0.0068
+   "paper_trades": 1084,
+   "paper_profit_per_trade": -0.0093
   },
   "BTC": {
-   "n": 637,
-   "kalshi_brier": 0.1696,
-   "forecaster_brier": 0.2054,
-   "paper_trades": 544,
-   "paper_profit_per_trade": 0.0015
+   "n": 644,
+   "kalshi_brier": 0.1686,
+   "forecaster_brier": 0.2049,
+   "paper_trades": 550,
+   "paper_profit_per_trade": -0.0012
   },
   "ETH": {
-   "n": 637,
-   "kalshi_brier": 0.0976,
-   "forecaster_brier": 0.1295,
-   "paper_trades": 527,
-   "paper_profit_per_trade": -0.0154
+   "n": 644,
+   "kalshi_brier": 0.0974,
+   "forecaster_brier": 0.1299,
+   "paper_trades": 534,
+   "paper_profit_per_trade": -0.0177
   },
   "under_2h": {
-   "n": 868,
-   "kalshi_brier": 0.1026,
-   "forecaster_brier": 0.1584,
-   "paper_trades": 816,
-   "paper_profit_per_trade": -0.0147
+   "n": 882,
+   "kalshi_brier": 0.1023,
+   "forecaster_brier": 0.1585,
+   "paper_trades": 829,
+   "paper_profit_per_trade": -0.0178
   },
   "over_12h": {
    "n": 406,
