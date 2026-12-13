@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Trend"
-signal: "out"
-paper_value: 8233.62
-paper_return: -0.1766
-last_365d_return: -0.2285
+signal: "in"
+paper_value: 8221.27
+paper_return: -0.1779
+last_365d_return: -0.2101
 tests_passed: 3
 smart: "no"
 db_trades: 53130
 db_win_rate: 0.335
-updated: "2026-12-12 00:33 UTC"
-tags: [agent, trend, out]
+updated: "2026-12-13 00:33 UTC"
+tags: [agent, trend, in]
 ---
 # MACD agent
 
@@ -18,10 +18,10 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while the MACD line (12/26) is above its 9-day signal line. Strategy note: [[MACD]]
 
-## Right now (2026-12-11 close)
-- Signal: **in cash** (all cash)
-- Paper account: $8,233.62 from $10,000 (-17.7%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -22.8%, worst drop -31.5%, invested 49% of days
+## Right now (2026-12-12 close)
+- Signal: **invested** (BTC 100%)
+- Paper account: $8,221.27 from $10,000 (-17.8%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -21.0%, worst drop -31.6%, invested 49% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -44,7 +44,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: **4 of 13** made money (31%), average win +9.1%, average loss -5.4%
 - Since 2019: **38 of 103** made money (37%), average win +16.9%, average loss -5.2%
-- Live paper: 0 of 1 closed votes made money
+- Live paper: 0 of 1 closed votes made money (one open since 2026-12-12)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 3 of 6 tests · 2019-2026: +37.1%/yr, Sharpe 0.96, worst drop -53.1%
@@ -52,7 +52,8 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-12 | out → in | $47,606 |
 | 2026-12-04 | in → out | $45,443 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-11]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-12]]

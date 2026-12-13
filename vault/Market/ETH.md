@@ -2,17 +2,17 @@
 type: "market"
 coin: "ETH"
 data_from: "2015-08-08"
-data_to: "2026-12-11"
+data_to: "2026-12-12"
 tags: [market]
 ---
 # ETH
 
-Daily closes from 2015-08-08 to 2026-12-11 (4,144 days).
+Daily closes from 2015-08-08 to 2026-12-12 (4,145 days).
 
 ## Where it stands
-- Last close $1,449, -23% from its 50-day average (below, trend off)
+- Last close $1,458, -22% from its 50-day average (below, trend off)
 - -70% from its all-time high of $4,831 (2025-08-22)
-- 90-day change -43%; 30-day volatility 80% a year
+- 90-day change -41%; 30-day volatility 77% a year
 - Live view: [[Market now]]
 
 ## Character
@@ -34,7 +34,7 @@ Daily closes from 2015-08-08 to 2026-12-11 (4,144 days).
 | 2023 | +91% | -27% | $2,279 |
 | 2024 | +46% | -45% | $3,332 |
 | 2025 | -11% | -60% | $2,968 |
-| 2026 | -51% | -60% | $1,449 |
+| 2026 | -51% | -60% | $1,458 |
 
 See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility history]] · [[Market events]]
 Concepts: [[Volatility]] · [[Drawdown]] · [[All-time high]] · [[50-day moving average]] · [[Market regime]]

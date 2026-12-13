@@ -2,21 +2,21 @@
 type: "market"
 coin: "BTC"
 data_from: "2010-07-18"
-data_to: "2026-12-11"
+data_to: "2026-12-12"
 tags: [market]
 ---
 # BTC
 
-Daily closes from 2010-07-18 to 2026-12-11 (5,991 days).
+Daily closes from 2010-07-18 to 2026-12-12 (5,992 days).
 
 ## Where it stands
-- Last close $46,935, -29% from its 50-day average (below, trend off)
+- Last close $47,606, -27% from its 50-day average (below, trend off)
 - -62% from its all-time high of $124,824 (2025-10-06)
-- 90-day change -39%; 30-day volatility 93% a year
+- 90-day change -38%; 30-day volatility 90% a year
 - Live view: [[Market now]]
 
 ## Character
-- Above its 50-day average 57% of all days. That's the share of time [[Twin Trend]] could hold it.
+- Above its 50-day average 56% of all days. That's the share of time [[Twin Trend]] could hold it.
 - Typical yearly volatility 60% (calm 10% of days under 33%, wild 10% over 132%). The S&P 500 is usually 15 to 20%.
 - Worst fall from a high: -93%. Big falls are listed in [[Crashes and recoveries]].
 
@@ -39,7 +39,7 @@ Daily closes from 2010-07-18 to 2026-12-11 (5,991 days).
 | 2023 | +155% | -20% | $42,217 |
 | 2024 | +121% | -26% | $93,390 |
 | 2025 | -6% | -32% | $87,517 |
-| 2026 | -46% | -56% | $46,935 |
+| 2026 | -46% | -56% | $47,606 |
 
 See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility history]] · [[Market events]]
 Concepts: [[Volatility]] · [[Drawdown]] · [[All-time high]] · [[50-day moving average]] · [[Market regime]]
