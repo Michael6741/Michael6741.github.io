@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-14 22:34 UTC
+updated: 2026-12-14 23:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 119 | 96 |
+| [[BTC]] | 123 | 96 |
 | [[ETH]] | 12 | 4 |
 | [[ZEC]] | 3 | 3 |
 | [[SOL]] | 2 | 1 |
@@ -59,9 +59,9 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Regulatory risk]] | 19 | 14 |
+| [[Regulatory risk]] | 20 | 14 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 12 | 2 |
-| [[Bear market]] | 9 | 23 |
+| [[Bear market]] | 11 | 23 |
 | [[Stablecoins]] | 9 | 4 |
 | [[Exchange risk]] | 9 | 6 |
 | [[Federal Reserve]] | 9 | 6 |
@@ -101,17 +101,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-14 22:34 | 10 |
-| CNBC Economy | ok | 2026-12-14 22:34 | 30 |
-| CNBC Markets | ok | 2026-12-14 22:34 | 30 |
+| Bitcoin Magazine | ok | 2026-12-14 23:33 | 10 |
+| CNBC Economy | ok | 2026-12-14 23:33 | 30 |
+| CNBC Markets | ok | 2026-12-14 23:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-14 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-14 22:34 | 30 |
-| Decrypt | ok | 2026-12-14 22:34 | 38 |
+| Cointelegraph | ok | 2026-12-14 23:33 | 30 |
+| Decrypt | ok | 2026-12-14 23:33 | 38 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-14 22:34 | 15 |
-| Federal Reserve | ok | 2026-12-14 22:34 | 20 |
-| SEC | ok | 2026-12-14 22:34 | 25 |
+| Fed speeches | ok | 2026-12-14 23:33 | 15 |
+| Federal Reserve | ok | 2026-12-14 23:33 | 20 |
+| SEC | ok | 2026-12-14 23:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-14 14:33 | 1 |
 
