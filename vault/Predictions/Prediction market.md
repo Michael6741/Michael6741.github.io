@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-14T01:33:55+00:00
+updated: 2026-12-14T02:36:45+00:00
 ---
 # Prediction market
 
@@ -28,8 +28,8 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will the VIX fear gauge be above 21.5 on Tue Dec 15? | 47% | 51% | 2026-12-15 |
 | Will the 10-year Treasury yield be above 5.01% on Tue Dec 22? | 50% | 50% | 2026-12-22 |
 | Will the next unemployment rate be above 4.0%? | 25% | 33% | next report |
-| Will Bitcoin close above $47,500 on Tue Dec 15? (1-day, Kalshi-style) | 56% | 51% | 2026-12-15 |
-| Will Ether close above $1,470 on Tue Dec 15? (1-day, Kalshi-style) | 52% | 49% | 2026-12-15 |
+| Will Bitcoin close above $47,500 on Tue Dec 15? (1-day, Kalshi-style) | 44% | 51% | 2026-12-15 |
+| Will Ether close above $1,470 on Tue Dec 15? (1-day, Kalshi-style) | 44% | 49% | 2026-12-15 |
 
 ## Recently resolved
 | Question | Answer | Final crowd chance | Actual |
@@ -44,19 +44,19 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,471 | +471 | 6 | 0.073 | +0.129 |
-| Market baseline | P$1,258 | +258 | 6 | 0.202 |  |
-| [[Active-address momentum agent|Active-address momentum]] | P$1,144 | +144 | 6 | 0.217 | -0.015 |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,448 | +448 | 6 | 0.073 | +0.129 |
+| Market baseline | P$1,255 | +255 | 6 | 0.202 |  |
+| [[Active-address momentum agent|Active-address momentum]] | P$1,138 | +138 | 6 | 0.217 | -0.015 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,122 | +122 | 0 |  |  |
 | [[All-weather mix (stock agent)|All-weather mix]] | P$1,113 | +113 | 0 |  |  |
-| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,109 | +109 | 6 | 0.217 | -0.015 |
 | [[S&P 500 trend switch (stock agent)|S&P 500 trend switch]] | P$1,107 | +107 | 0 |  |  |
 | [[Nasdaq trend switch (stock agent)|Nasdaq trend switch]] | P$1,107 | +107 | 0 |  |  |
-| [[Exchange net flows agent|Exchange net flows]] | P$1,098 | +98 | 6 | 0.217 | -0.015 |
+| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,103 | +103 | 6 | 0.217 | -0.015 |
 | [[Day-of-week agent|Day-of-week]] | P$1,095 | +95 | 6 | 0.233 | -0.031 |
+| [[Exchange net flows agent|Exchange net flows]] | P$1,090 | +90 | 6 | 0.217 | -0.015 |
 
 ## Every agent's record
-Linked here so each agent's memory note shows it: [[BTC and ETH forecaster]] · [[Active-address momentum agent]] · [[Two of three alarms (stock agent)]] · [[All-weather mix (stock agent)]] · [[MVRV valuation bands agent]] · [[S&P 500 trend switch (stock agent)]] · [[Nasdaq trend switch (stock agent)]] · [[Exchange net flows agent]] · [[Day-of-week agent]] · [[Fear & Greed contrarian agent]] · [[Stock Twin Trend (stock agent)]] · [[Dual momentum (stock agent)]] · [[Volatility targeting agent]] · [[MACD agent]] · [[Bollinger band reversion agent]] · [[Twin Trend, bigger risk budget agent]] · [[Moving-average crossover agent]] · [[Fear & Greed trend agent]] · [[Jobs + trend (stock agent)]] · [[Buy after deep crashes agent]] · [[Halving cycle agent]] · [[Turn of the month agent]] · [[Moving-average filter agent]] · [[Jobs + trend 1.5x (stock agent)]] · [[ETH-BTC rotation agent]] · [[Team vote agent]] · [[S&P 500 buy and hold (stock agent)]] · [[Sector rotation (stock agent)]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Hash-rate ribbon agent]] · [[Jobs + trend + crash brake (stock agent)]] · [[RSI dip-buying in uptrends agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Conviction sizing agent]] · [[Majority vote agent]] · [[Dip buyer (stock agent)]] · [[Time-series momentum agent]] · [[Multi-length trend vote agent]] · [[Momentum + calm blend (stock agent)]] · [[Steady momentum (stock agent)]] · [[Market mood switch agent]] · [[Stablecoin liquidity trend agent]] · [[Calm Compounder (stock agent)]] · [[Twin Trend + halving filter agent]] · [[Donchian breakout agent]] · [[Funding-rate guard agent]] · [[Momentum leaders (stock agent)]] · [[Twin Trend + bubble brake agent]] · [[Adaptive moving average (KAMA) agent]] · [[Low-volatility regime agent]]
+Linked here so each agent's memory note shows it: [[BTC and ETH forecaster]] · [[Active-address momentum agent]] · [[Two of three alarms (stock agent)]] · [[All-weather mix (stock agent)]] · [[S&P 500 trend switch (stock agent)]] · [[Nasdaq trend switch (stock agent)]] · [[MVRV valuation bands agent]] · [[Day-of-week agent]] · [[Exchange net flows agent]] · [[Fear & Greed contrarian agent]] · [[Stock Twin Trend (stock agent)]] · [[Dual momentum (stock agent)]] · [[Volatility targeting agent]] · [[MACD agent]] · [[Bollinger band reversion agent]] · [[Twin Trend, bigger risk budget agent]] · [[Moving-average crossover agent]] · [[Fear & Greed trend agent]] · [[Buy after deep crashes agent]] · [[Jobs + trend (stock agent)]] · [[Turn of the month agent]] · [[Halving cycle agent]] · [[Moving-average filter agent]] · [[Jobs + trend 1.5x (stock agent)]] · [[ETH-BTC rotation agent]] · [[S&P 500 buy and hold (stock agent)]] · [[Team vote agent]] · [[Sector rotation (stock agent)]] · [[Hash-rate ribbon agent]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[RSI dip-buying in uptrends agent]] · [[Jobs + trend + crash brake (stock agent)]] · [[Equal-weight S&P 500 (stock agent)]] · [[Majority vote agent]] · [[Dip buyer (stock agent)]] · [[Time-series momentum agent]] · [[Conviction sizing agent]] · [[Stablecoin liquidity trend agent]] · [[Momentum + calm blend (stock agent)]] · [[Multi-length trend vote agent]] · [[Steady momentum (stock agent)]] · [[Market mood switch agent]] · [[Funding-rate guard agent]] · [[Calm Compounder (stock agent)]] · [[Twin Trend + halving filter agent]] · [[Donchian breakout agent]] · [[Momentum leaders (stock agent)]] · [[Twin Trend + bubble brake agent]] · [[Adaptive moving average (KAMA) agent]] · [[Low-volatility regime agent]]
 
 ## How it works
 - Market maker: LMSR with liquidity 120; it opens each question at the baseline chance.

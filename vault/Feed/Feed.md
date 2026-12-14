@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-14 01:33 UTC
+updated: 2026-12-14 02:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.74 trillion (-3.9% in 24 hours)
-- [[BTC]] dominance: 55.3% · [[ETH]] dominance: 10.3%
+- Total crypto market cap: $1.74 trillion (-4.4% in 24 hours)
+- [[BTC]] dominance: 55.1% · [[ETH]] dominance: 10.4%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-11 · Fed speeches: [Cook, Continuous Improvement in Financial Stability Analysis](https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm)
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 103 | 96 |
+| [[BTC]] | 104 | 96 |
 | [[ETH]] | 11 | 4 |
 | [[ZEC]] | 3 | 3 |
 | [[SOL]] | 2 | 1 |
@@ -66,8 +66,8 @@ None yet.
 | [[Exchange risk]] | 6 | 6 |
 | [[Market sentiment]] | 4 | 3 |
 | [[Stablecoins]] | 4 | 4 |
+| [[Smart contract risk]] | 4 | 1 |
 | [[On-chain data]] | 3 | 2 |
-| [[Smart contract risk]] | 3 | 1 |
 | [[Inflation]] | 3 | 3 |
 | [[DeFi]] | 2 | 1 |
 | [[Liquidation]] | 1 | 2 |
@@ -101,18 +101,18 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-14 01:33 | 10 |
-| CNBC Economy | ok | 2026-12-14 01:33 | 30 |
-| CNBC Markets | ok | 2026-12-14 01:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-14 02:33 | 10 |
+| CNBC Economy | ok | 2026-12-14 02:33 | 30 |
+| CNBC Markets | ok | 2026-12-14 02:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
-| CoinGecko | ok | 2026-12-13 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-14 01:33 | 30 |
-| Decrypt | ok | 2026-12-14 01:33 | 37 |
+| CoinGecko | ok | 2026-12-14 02:33 | 1 |
+| Cointelegraph | ok | 2026-12-14 02:33 | 30 |
+| Decrypt | ok | 2026-12-14 02:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-14 01:33 | 15 |
-| Federal Reserve | ok | 2026-12-14 01:33 | 20 |
-| SEC | ok | 2026-12-14 01:33 | 25 |
+| Fed speeches | ok | 2026-12-14 02:33 | 15 |
+| Federal Reserve | ok | 2026-12-14 02:33 | 20 |
+| SEC | ok | 2026-12-14 02:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-13 14:33 | 0 |
+| arXiv papers | failed | 2026-12-13 14:33 | 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?sortBy=submitt |
 
 Back to [[Home]]
