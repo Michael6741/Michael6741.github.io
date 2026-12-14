@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Calendar"
-signal: "out"
-paper_value: 7970.2
-paper_return: -0.2030
-last_365d_return: -0.5839
+signal: "in"
+paper_value: 7958.25
+paper_return: -0.2042
+last_365d_return: -0.5835
 tests_passed: 0
 smart: "no"
 db_trades: 195411
 db_win_rate: 0.465
-updated: "2026-12-13 00:33 UTC"
-tags: [agent, calendar, out]
+updated: "2026-12-14 00:33 UTC"
+tags: [agent, calendar, in]
 ---
 # Day-of-week agent
 
@@ -18,10 +18,10 @@ tags: [agent, calendar, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] every day except Sunday. Strategy note: [[Day-of-week]]
 
-## Right now (2026-12-12 close)
-- Signal: **in cash** (all cash)
-- Paper account: $7,970.20 from $10,000 (-20.3%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -58.4%, worst drop -62.0%, invested 85% of days
+## Right now (2026-12-13 close)
+- Signal: **invested** (BTC 100%)
+- Paper account: $7,958.25 from $10,000 (-20.4%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -58.3%, worst drop -62.0%, invested 86% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Calendar effects are noise]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -44,7 +44,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: **21 of 52** made money (40%), average win +4.1%, average loss -5.1%
 - Since 2019: **209 of 414** made money (50%), average win +6.4%, average loss -5.3%
-- Live paper: 0 of 2 closed votes made money
+- Live paper: 0 of 2 closed votes made money (one open since 2026-12-13)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 0 of 6 tests · 2019-2026: +28.1%/yr, Sharpe 0.72, worst drop -81.9%
@@ -52,9 +52,10 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-13 | out → in | $47,568 |
 | 2026-12-12 | in → out | $47,606 |
 | 2026-12-06 | out → in | $46,391 |
 | 2026-12-05 | in → out | $43,018 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-12]]
+Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-13]]

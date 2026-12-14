@@ -2,14 +2,14 @@
 type: agent
 family: "Volatility"
 signal: "in"
-paper_value: 9151.81
-paper_return: -0.0848
-last_365d_return: -0.3876
+paper_value: 9154.85
+paper_return: -0.0845
+last_365d_return: -0.3874
 tests_passed: 1
 smart: "no"
 db_trades: 17076
 db_win_rate: 0.158
-updated: "2026-12-13 00:33 UTC"
+updated: "2026-12-14 00:33 UTC"
 tags: [agent, volatility, in]
 ---
 # Volatility targeting agent
@@ -18,10 +18,10 @@ tags: [agent, volatility, in]
 
 **Rule:** Always in [[Bitcoin|BTC]], sized to about 30% yearly volatility. Strategy note: [[Volatility targeting]]
 
-## Right now (2026-12-12 close)
-- Signal: **invested** (BTC 33%)
-- Paper account: $9,151.81 from $10,000 (-8.5%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -38.8%, worst drop -45.6%, invested 100% of days
+## Right now (2026-12-13 close)
+- Signal: **invested** (BTC 34%)
+- Paper account: $9,154.85 from $10,000 (-8.5%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -38.7%, worst drop -45.6%, invested 100% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Calm markets were better to hold]] · [[Lesson - Volatility sizing was the most useful add-on]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -41,8 +41,8 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes (holding since 2010-07-20, +60880.5%)
-- Since 2019: no completed votes (holding since 2010-07-20, +60880.5%)
+- Last 365 days: no completed votes (holding since 2010-07-20, +60863.3%)
+- Since 2019: no completed votes (holding since 2010-07-20, +60863.3%)
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
@@ -53,4 +53,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-12]]
+Family: [[Volatility]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-13]]
