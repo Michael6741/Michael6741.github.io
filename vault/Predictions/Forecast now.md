@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-14T08:33:40+00:00
+updated: 2026-12-14T09:34:29+00:00
 ---
 # Forecast now
 
@@ -8,24 +8,24 @@ updated: 2026-12-14T08:33:40+00:00
 
 The [[BTC and ETH forecaster]]'s chances that Bitcoin and Ether finish above each price. It forecasts how far the price can move, not which way (see [[Forecast lab (Dec 2026)]] for why).
 
-## Bitcoin: $47,292.42 at 2026-12-14 08:00 UTC
-**next hour** (2026-12-14 09:00 UTC): $46,250: 99% · $46,500: 99% · $46,750: 97% · $47,000: 89% · $47,250: 59% · $47,500: 18% · $47,750: 5% · $48,000: 2% · $48,250: 1%
+## Bitcoin: $47,007.58 at 2026-12-14 09:00 UTC
+**next hour** (2026-12-14 10:00 UTC): $46,000: 99% · $46,250: 99% · $46,500: 97% · $46,750: 88% · $47,000: 53% · $47,250: 14% · $47,500: 4% · $47,750: 2% · $48,000: 1%
 
-**next 00:00 UTC close** (2026-12-15 00:00 UTC): $42,500: 99% · $43,750: 98% · $45,000: 95% · $46,250: 83% · $47,500: 45% · $48,750: 14% · $50,000: 4% · $51,250: 2% · $52,500: 1%
+**next 00:00 UTC close** (2026-12-15 00:00 UTC): $43,000: 99% · $44,000: 98% · $45,000: 94% · $46,000: 83% · $47,000: 53% · $48,000: 21% · $49,000: 8% · $50,000: 3% · $51,000: 1%
 
-**one week** (2026-12-21 08:00 UTC): $33,750: 99% · $37,500: 98% · $41,250: 94% · $45,000: 78% · $48,750: 38% · $52,500: 14% · $56,250: 5% · $60,000: 2% · $63,750: 1%
+**one week** (2026-12-21 09:00 UTC): $33,750: 99% · $37,500: 98% · $41,250: 93% · $45,000: 76% · $48,750: 35% · $52,500: 13% · $56,250: 5% · $60,000: 2% · $63,750: 1%
 
-## Ether: $1,485.07 at 2026-12-14 08:00 UTC
-**next hour** (2026-12-14 09:00 UTC): $1,450: 100% · $1,460: 99% · $1,470: 96% · $1,480: 78% · $1,490: 24% · $1,500: 5% · $1,510: 2% · $1,520: 0% · $1,530: 0%
+## Ether: $1,471.19 at 2026-12-14 09:00 UTC
+**next hour** (2026-12-14 10:00 UTC): $1,430: 100% · $1,440: 100% · $1,450: 99% · $1,460: 94% · $1,470: 59% · $1,480: 10% · $1,490: 2% · $1,500: 1% · $1,510: 0%
 
-**next 00:00 UTC close** (2026-12-15 00:00 UTC): $1,320: 99% · $1,360: 98% · $1,400: 95% · $1,440: 86% · $1,480: 58% · $1,520: 23% · $1,560: 8% · $1,600: 3% · $1,640: 1%
+**next 00:00 UTC close** (2026-12-15 00:00 UTC): $1,350: 98% · $1,380: 96% · $1,410: 92% · $1,440: 80% · $1,470: 54% · $1,500: 26% · $1,530: 12% · $1,560: 5% · $1,590: 2%
 
-**one week** (2026-12-21 08:00 UTC): $960: 100% · $1,080: 99% · $1,200: 97% · $1,320: 92% · $1,440: 71% · $1,560: 29% · $1,680: 11% · $1,800: 4% · $1,920: 3%
+**one week** (2026-12-21 09:00 UTC): $990: 100% · $1,100: 99% · $1,210: 97% · $1,320: 91% · $1,430: 70% · $1,540: 31% · $1,650: 12% · $1,760: 5% · $1,870: 3%
 
 ## Against Kalshi's real prices (read-only watch)
-- Kalshi could not be reached this hour (dict contains fields not in fieldnames: 'cap', 'bettor', 'our_p', 'kalshi_mid', ).
-- 3136 settled Kalshi markets logged. Brier (lower is better): Kalshi's price 0.1020, forecaster 0.1412.
-- If the forecaster had bought whenever it disagreed by more than the fee: 2722 trades, -2.8 cents per $1 contract (paper only).
+- Kalshi could not be reached this hour (dict contains fields not in fieldnames: 'side', 'contracts', 'placed_utc', 'payo).
+- 3150 settled Kalshi markets logged. Brier (lower is better): Kalshi's price 0.1018, forecaster 0.1416.
+- If the forecaster had bought whenever it disagreed by more than the fee: 2736 trades, -2.8 cents per $1 contract (paper only).
 - Hundreds of settled markets are needed before this means anything, and many hourly markets share the same price path, so they are not independent.
 
 See also: [[Prediction market]] · [[Forecast lab (Dec 2026)]] · [[Home]]
