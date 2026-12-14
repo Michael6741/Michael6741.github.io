@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=50,filt=200"
-paper_value: 9548.8
-sharpe_since_2008: 0.6616
-updated: "2026-12-11T22:34+00:00"
+paper_value: 9492.52
+sharpe_since_2008: 0.6588
+updated: "2026-12-14T22:34+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Momentum + calm blend (stock agent)
 
 **Rule:** Ranks stocks half on 12-month momentum, half on calmness; buys the best mix.
 
-## Right now (2026-12-11 close)
+## Right now (2026-12-14 close)
 - Settings in use: `n=50,filt=200` (picked from 4 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,548.80 from $10,000 since 2026-12-03 (-4.5%)
-- Last 12 months: +4.4%, worst drop -9%
+- Paper account: $9,492.52 from $10,000 since 2026-12-03 (-5.1%)
+- Last 12 months: +3.2%, worst drop -9%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +7.2% | 0.66 | -23% |
-| 2011 | +7.5% | 0.68 | -23% |
+| 2008 | +7.1% | 0.66 | -23% |
+| 2011 | +7.5% | 0.67 | -23% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker.

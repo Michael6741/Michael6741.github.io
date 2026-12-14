@@ -1,6 +1,6 @@
 ---
 type: "stock-finding"
-cagr_all: 0.1037
+cagr_all: 0.1031
 tags: [stocks, finding]
 ---
 # Stock findings - Missing the best days
@@ -9,14 +9,14 @@ What happens to 2005-2026 S&P 500 returns (SPY with dividends) if you were out o
 
 | Case | Per year |
 |---|---|
-| Stayed in every day | +10.4% |
+| Stayed in every day | +10.3% |
 | Missed the best 5 days | +7.8% |
 | Missed the best 10 days | +6.2% |
 | Missed the best 20 days | +3.8% |
-| Missed the best 40 days | +0.2% |
-| Missed the worst 10 days | +14.8% |
-| Missed the worst 20 days | +17.7% |
-| Missed both the best and worst 20 | +10.7% |
+| Missed the best 40 days | +0.1% |
+| Missed the worst 10 days | +14.7% |
+| Missed the worst 20 days | +17.6% |
+| Missed both the best and worst 20 | +10.6% |
 
 - 8 of the 10 best days came within a month of one of the 10 worst days: the biggest up days happen in panics, not calm markets.
 - 20 of the 20 best days came when the S&P 500 was below its [[200-day moving average]], when a trend rule like [[S&P 500 trend switch (stock agent)|S&P 500 trend switch]] is usually out.

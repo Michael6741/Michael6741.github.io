@@ -2,7 +2,7 @@
 type: "company"
 ticker: "ORCL"
 sector: "Technology"
-cagr: 0.1062
+cagr: 0.1069
 worst_drop: -0.707
 beta: 1.05
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Database and business software, now a fast-growing cloud and AI data-center provider. Co-founded by Larry Ellison.
 
-## Measured (2005 to 2026-12-11, dividends reinvested)
-- $10,000 became $91,608: +10.6% a year vs +10.4% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.47 vs 0.62 · [[Volatility]] 33% · [[Beta]] 1.05 · [[Correlation]] with the market 0.60
+## Measured (2005 to 2026-12-14, dividends reinvested)
+- $10,000 became $92,947: +10.7% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.47 vs 0.61 · [[Volatility]] 33% · [[Beta]] 1.05 · [[Correlation]] with the market 0.60
 - Worst drop -71% (Sep 10, 2025 to Dec 7, 2026), still below that old high
 - Best year [[Stocks in 2024|2024]] +60% · worst year [[Stocks in 2026|2026]] -49%
 - Up in 15 of 22 calendar years; beat the S&P 500 in 15

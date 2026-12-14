@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Warren Buffett's holding company: insurance (GEICO), the BNSF railroad, utilities and a huge stock portfolio led by Apple. Buffett said in May 2025 he would hand the CEO job to Greg Abel at the end of 2025.
 
-## Measured (2005 to 2026-12-11, dividends reinvested)
-- $10,000 became $96,709: +10.9% a year vs +10.4% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.60 vs 0.62 · [[Volatility]] 21% · [[Beta]] 0.73 · [[Correlation]] with the market 0.66
+## Measured (2005 to 2026-12-14, dividends reinvested)
+- $10,000 became $96,823: +10.9% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.60 vs 0.61 · [[Volatility]] 21% · [[Beta]] 0.73 · [[Correlation]] with the market 0.66
 - Worst drop -54% (Dec 10, 2007 to Mar 5, 2009), back to the old high on Feb 15, 2013
 - Best year [[Stocks in 2013|2013]] +32% · worst year [[Stocks in 2008|2008]] -32%
 - Up in 19 of 22 calendar years; beat the S&P 500 in 12

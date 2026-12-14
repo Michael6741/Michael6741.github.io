@@ -2,7 +2,7 @@
 type: "company"
 ticker: "DIS"
 sector: "Communication services"
-cagr: 0.0852
+cagr: 0.0853
 worst_drop: -0.607
 beta: 1.02
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Theme parks, films (Marvel, Pixar, Star Wars), ESPN and Disney+. The pandemic closed its parks in 2020.
 
-## Measured (2005 to 2026-12-11, dividends reinvested)
-- $10,000 became $60,072: +8.5% a year vs +10.4% for the [[S&P 500]] over the same years (trailed it)
-- [[Sharpe ratio]] 0.43 vs 0.62 · [[Volatility]] 28% · [[Beta]] 1.02 · [[Correlation]] with the market 0.69
+## Measured (2005 to 2026-12-14, dividends reinvested)
+- $10,000 became $60,304: +8.5% a year vs +10.3% for the [[S&P 500]] over the same years (trailed it)
+- [[Sharpe ratio]] 0.43 vs 0.61 · [[Volatility]] 28% · [[Beta]] 1.02 · [[Correlation]] with the market 0.69
 - Worst drop -61% (Mar 8, 2021 to Oct 4, 2023), still below that old high
 - Best year [[Stocks in 2013|2013]] +55% · worst year [[Stocks in 2022|2022]] -44%
 - Up in 17 of 22 calendar years; beat the S&P 500 in 12
