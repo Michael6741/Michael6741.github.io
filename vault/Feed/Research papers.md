@@ -170,6 +170,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 > If the right token-creation teams had been known, how much could following them have returned, and what is left when only information available before each launch is used? We study ten separately recorded Pumpfun windows (April 2024 to September 2026), each reconstructed independently from real-SOL reserve states and finite-capital accounts that start with one SOL. Teams are directed funding group...
 
 ## Crypto
+### [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](https://arxiv.org/abs/2612.18797v1)
+2026-12-11 · Wirachapong Suwanphibun, Shivesh Prakash, Xin Yang Soo · about [[Momentum]] · [[Volatility]]
+> We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalm...
+
 ### [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319v1)
 2026-12-01 · Henry Zhang
 > Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type...
@@ -325,9 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Methodology for Modelling Token Economies and Performing Event Impact Analysis with DeTEcT](https://arxiv.org/abs/2608.02475v1)
 2026-08-03 · Rem Sadykhov, Geoffrey Goodell, Philip Treleaven
 > The objective of this paper is to provide a methodology for applying the DeTEcT framework to modelling token economies, to formalise the configuration of the simulation environment, and to introduce an event analysis framework. A token economy is an economic system that has a unique mechanism for controlling its monetary supply, and a medium, in the form of a token or currency, for the valuation o...
-
-### [Bootstrapping autoregressive duration models](https://arxiv.org/abs/2607.28294v2)
-2026-07-30 · Giuseppe Cavaliere, Anders Rahbek, Frederik Vilandt
-> This paper develops bootstrap methods for likelihood-based inference in autoregressive conditional duration (ACD) models, where the sample size is endogenously determined by durations observed over a fixed time span. This feature fundamentally shapes the asymptotic framework, particularly so when the durations do not have finite expectation. Building on recent limit theory for heavy-tailed and int...
 
 Back to [[Feed]]
