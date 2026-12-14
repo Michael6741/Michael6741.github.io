@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-14 16:33 UTC
+updated: 2026-12-14 17:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.0% · [[ETH]] dominance: 10.2%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-14 · SEC: [SEC Approves 2027 PCAOB Budget and Accounting Support Fee](https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee)
 - 2026-12-11 · Fed speeches: [Cook, Continuous Improvement in Financial Stability Analysis](https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm)
 - 2026-12-11 · SEC: [SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions](https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions)
 - 2026-12-11 · SEC: [SEC Seeks Candidates for Membership on the Investor Advisory Committee](https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-10 · Federal Reserve: [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - 2026-12-10 · SEC: [SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel)
 - 2026-12-09 · Federal Reserve: [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
-- 2026-12-09 · Federal Reserve: [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -41,14 +41,14 @@ None yet.
 | [[Nvidia]] | 5 | 2 |
 | [[Alphabet (Google)]] | 4 | 1 |
 | [[Tesla]] | 3 | 0 |
-| [[Microsoft]] | 2 | 0 |
+| [[Microsoft]] | 3 | 0 |
 | [[Goldman Sachs]] | 2 | 0 |
 | [[Mastercard]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 114 | 96 |
+| [[BTC]] | 115 | 96 |
 | [[ETH]] | 11 | 4 |
 | [[ZEC]] | 3 | 3 |
 | [[SOL]] | 2 | 1 |
@@ -63,11 +63,11 @@ None yet.
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 12 | 2 |
 | [[Federal Reserve]] | 9 | 6 |
 | [[Bear market]] | 8 | 23 |
-| [[Exchange risk]] | 7 | 6 |
+| [[Exchange risk]] | 8 | 6 |
 | [[Stablecoins]] | 6 | 4 |
+| [[Smart contract risk]] | 5 | 1 |
 | [[On-chain data]] | 4 | 2 |
 | [[Market sentiment]] | 4 | 3 |
-| [[Smart contract risk]] | 4 | 1 |
 | [[Inflation]] | 4 | 3 |
 | [[DeFi]] | 2 | 1 |
 | [[Liquidation]] | 1 | 2 |
@@ -101,17 +101,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-14 16:33 | 10 |
-| CNBC Economy | ok | 2026-12-14 16:33 | 30 |
-| CNBC Markets | ok | 2026-12-14 16:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-14 17:33 | 10 |
+| CNBC Economy | ok | 2026-12-14 17:33 | 30 |
+| CNBC Markets | ok | 2026-12-14 17:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-14 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-14 16:33 | 30 |
-| Decrypt | ok | 2026-12-14 16:33 | 37 |
+| Cointelegraph | ok | 2026-12-14 17:33 | 30 |
+| Decrypt | ok | 2026-12-14 17:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-14 16:33 | 15 |
-| Federal Reserve | ok | 2026-12-14 16:33 | 20 |
-| SEC | ok | 2026-12-14 16:33 | 25 |
+| Fed speeches | ok | 2026-12-14 17:33 | 15 |
+| Federal Reserve | ok | 2026-12-14 17:33 | 20 |
+| SEC | ok | 2026-12-14 17:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-14 14:33 | 1 |
 
