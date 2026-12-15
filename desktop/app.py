@@ -18,6 +18,7 @@ import sys
 import threading
 import time
 import urllib.parse
+import urllib.request
 import webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -242,6 +243,65 @@ document.addEventListener('click', e => {
 }, true);</script>"""
 
 
+# ---- Kalshi 15-minute BTC/ETH markets, read only (shown live on the home page's 15-minute panel).
+# Browsers can't ask Kalshi themselves (Kalshi refuses requests that come from another website), so the
+# page asks this app, which asks Kalshi's public API on demand. No account, no key, no orders, no loop:
+# nothing is fetched unless a page is open and asking.
+KALSHI = "https://api.elections.kalshi.com/trade-api/v2/markets"
+K15 = {"BTC": "KXBTC15M", "ETH": "KXETH15M"}
+k15_cache = {"open": (0, None), "settled": (0, None)}
+k15_lock = threading.Lock()
+
+
+def _kalshi(series, status, limit):
+    q = urllib.parse.urlencode({"series_ticker": series, "status": status, "limit": limit})
+    req = urllib.request.Request(f"{KALSHI}?{q}", headers={"User-Agent": "Mozilla/5.0 (Twin Trend Desktop; read only)"})
+    with urllib.request.urlopen(req, timeout=8) as r:
+        return json.loads(r.read().decode("utf-8")).get("markets") or []
+
+
+def kalshi15():
+    """The open 15-minute market per coin (cached 2 s) and the last 96 settled ones (cached 60 s)."""
+    now = time.time()
+    out = {"source": "Kalshi live (via the desktop app)", "fetched": now, "coins": {}}
+    with k15_lock:
+        t_open, opened = k15_cache["open"]
+        t_set, settled = k15_cache["settled"]
+    try:
+        if opened is None or now - t_open > 2:
+            opened = {c: sorted(_kalshi(s, "open", 5), key=lambda m: m.get("close_time") or "")[:1] for c, s in K15.items()}
+            with k15_lock:
+                k15_cache["open"] = (now, opened)
+        if settled is None or now - t_set > 60:
+            settled = {c: sorted((m for m in _kalshi(s, "settled", 100) if m.get("result") in ("yes", "no")),
+                                 key=lambda m: m.get("close_time") or "")[-96:] for c, s in K15.items()}
+            with k15_lock:
+                k15_cache["settled"] = (now, settled)
+    except Exception as e:   # offline, Kalshi down: the page falls back to the hourly snapshot
+        if opened is None:
+            return {"error": f"Kalshi unreachable: {e}"}
+    for c in K15:
+        out["coins"][c] = {"series": K15[c], "open": [_k15row(m) for m in (opened or {}).get(c, [])],
+                           "settled": [_k15row(m) for m in (settled or {}).get(c, [])]}
+    return out
+
+
+def _k15row(m):
+    def f(*keys):
+        for k in keys:
+            try:
+                if m.get(k) not in (None, ""):
+                    return float(m[k])
+            except (TypeError, ValueError):
+                pass
+        return None
+    return {"ticker": m.get("ticker"), "open": m.get("open_time"), "close": m.get("close_time"),
+            "target": f("floor_strike"), "final": f("expiration_value"), "result": m.get("result") or "",
+            "status": m.get("status"), "yes_bid": f("yes_bid_dollars"), "yes_ask": f("yes_ask_dollars"),
+            "no_bid": f("no_bid_dollars"), "no_ask": f("no_ask_dollars"), "last": f("last_price_dollars"),
+            "volume": f("volume_fp", "volume")}
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=str(SITE), **kw)
@@ -311,6 +371,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json(runner_services())
         if name == "vault":
             return self.send_json(vault_index())
+        if name == "kalshi15":
+            return self.send_json(kalshi15())
         return self.send_error(404)
 
     def do_POST(self):

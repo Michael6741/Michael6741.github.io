@@ -1,14 +1,25 @@
-name: kalshi probe (temporary)
+name: kalshi 15m backfill (temporary)
 on:
   push:
     branches: [claude/project-thread-xtmk7b]
     paths: ['.github/workflows/kalshi-probe-tmp.yml']
+permissions:
+  contents: write
 jobs:
-  probe:
+  backfill:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
+      - uses: actions/checkout@v4
+        with: {ref: claude/project-thread-xtmk7b}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python -m pip install -q requests
+      - run: python bot/kalshi15_history.py --days 45
+      - run: python bot/kalshi15.py
       - run: |
-          U='https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXETH15M&status=open&limit=1'
-          curl -s -D - -o body.json -H 'Origin: https://michael6741.github.io' "$U"; head -c 600 body.json; echo
-          echo ---- preflight; curl -s -D - -o /dev/null -X OPTIONS -H 'Origin: https://michael6741.github.io' -H 'Access-Control-Request-Method: GET' "$U"
-          echo ---- events; curl -s 'https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBTC15M&status=settled&limit=2' | head -c 1500
+          git config user.name "twin-trend-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/kalshi vault
+          git commit -m "Kalshi 15-minute history backfill" || exit 0
+          git pull --rebase origin claude/project-thread-xtmk7b && git push origin HEAD:claude/project-thread-xtmk7b
