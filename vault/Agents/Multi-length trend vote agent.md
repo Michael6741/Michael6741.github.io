@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Trend"
-signal: "in"
-paper_value: 9998.76
-paper_return: -0.0001
-last_365d_return: 0.0236
+signal: "out"
+paper_value: 9852.15
+paper_return: -0.0148
+last_365d_return: 0.0097
 tests_passed: 5
 smart: "no"
 db_trades: 100596
 db_win_rate: 0.146
-updated: "2026-12-14 00:33 UTC"
-tags: [agent, trend, in]
+updated: "2026-12-15 00:33 UTC"
+tags: [agent, trend, out]
 ---
 # Multi-length trend vote agent
 
@@ -18,10 +18,10 @@ tags: [agent, trend, in]
 
 **Rule:** Holds a third of the account in [[Bitcoin|BTC]] for each of its 10, 20 and 50-day averages it is above. Strategy note: [[Multi-length trend vote]]
 
-## Right now (2026-12-13 close)
-- Signal: **invested** (BTC 33%)
-- Paper account: $9,998.76 from $10,000 (-0.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +2.4%, worst drop -17.1%, invested 61% of days
+## Right now (2026-12-14 close)
+- Signal: **in cash** (all cash)
+- Paper account: $9,852.15 from $10,000 (-1.5%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +1.0%, worst drop -17.1%, invested 61% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -42,9 +42,9 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **3 of 23** made money (13%), average win +10.2%, average loss -1.3%
-- Since 2019: **26 of 160** made money (16%), average win +31.2%, average loss -2.0%
-- Live paper: 0 of 0 closed votes made money (one open since 2026-12-12)
+- Last 365 days: **3 of 24** made money (12%), average win +10.2%, average loss -1.3%
+- Since 2019: **26 of 161** made money (16%), average win +31.2%, average loss -2.0%
+- Live paper: 0 of 1 closed votes made money
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 5 of 6 tests · 2019-2026: +38.8%/yr, Sharpe 1.01, worst drop -61.3%
@@ -52,7 +52,8 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-14 | in → out | $45,703 |
 | 2026-12-12 | out → in | $47,606 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-13]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-14]]

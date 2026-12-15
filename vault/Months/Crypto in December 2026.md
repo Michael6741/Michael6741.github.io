@@ -1,18 +1,18 @@
 ---
 type: "month"
 month: "2026-12"
-btc_return: -0.201
+btc_return: -0.2323
 mood_end: "bear"
 tags: [month, market]
 ---
 # Crypto in December 2026
 
-- [[BTC]] -20% to $47,568 (range $43,018 to $59,622, worst drop -28%)
-- [[ETH]] -12%
+- [[BTC]] -23% to $45,703 (range $43,018 to $59,622, worst drop -28%)
+- [[ETH]] -17%
 - [[Twin Trend]] (replayed): +0.0%
 - Mood at month end: [[Bear market|bear]]
-- Best coins: [[ETH]] -12%, [[BTC]] -20%
-- Worst coins: [[BTC]] -20%, [[ETH]] -12%
+- Best coins: [[ETH]] -17%, [[BTC]] -23%
+- Worst coins: [[BTC]] -23%, [[ETH]] -17%
 - Events: [[2025-26 bear market]]
 - Cycle: [[BTC bear market 2025-2026]]
 
