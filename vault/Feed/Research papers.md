@@ -9,6 +9,10 @@ The newest papers on trading and markets from [arXiv](https://arxiv.org) (quanti
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
 ## Stocks
+### [Probabilistic mid-price forecasting with relative order book representations](https://arxiv.org/abs/2612.21695v1)
+2026-12-14 · Peiguang Zhang, Heping Fang, Peng Yang · about [[Market regime]]
+> Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relat...
+
 ### [Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach](https://arxiv.org/abs/2612.16128v1)
 2026-12-10 · Yuan Zhao, Atah Abdi, Ali Abdi
 > Informed trading, where some participants act on private information unavailable to others, creates information asymmetries that undermine fairness in financial markets. Several models have been developed to estimate the probability of informed trading (PIN) from trading data. While PIN quantifies the fraction of trades based on private information, it does not offer detailed insights on daily inf...
@@ -72,6 +76,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [When Does Learning Improve Correlation Mixtures for Value-at-Risk and Expected Shortfall?](https://arxiv.org/abs/2611.39301v1)
 2026-11-29 · Yifan He, Svetlozar T. Rachev
 > Does learning the weights of two correlation estimators improve one-day Value-at-Risk and Expected Shortfall forecasts over equal mixing? Using a retrospective evaluation of four portfolios of exchange-traded funds over 3,772 dates, we find that the incremental improvement from learning mixture weights over equal mixing is statistically inconclusive, even for the stock--bond portfolio, where the l...
+
+### [Portfolio Optimisation with Causal Networks](https://arxiv.org/abs/2611.39911v2)
+2026-11-29 · Joshua Muthu · about [[Risk parity]] · [[Sharpe ratio]]
+> Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation ma...
 
 ### [Conditional Extreme Market Risk Forecasting from Intraday Return Curves](https://arxiv.org/abs/2611.38974v1)
 2026-11-28 · Mohamed Chaouch, Amina Angelika Bouchentouf · about [[Volatility]]
@@ -161,15 +169,11 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-11-11 · Andrew Butler, Maciej Zawadzki, Adam Butler · about [[Momentum]] · [[Factor investing]]
 > Time series momentum is a pervasive explanatory factor in financial markets whereby a market's recent historical average return positively predicts future returns. Recent applications of statistical learning augment the traditional linear model definition with a more descriptive global nonlinear factor model. We extend the work of \citet{MoskowitzNonlinear} and demonstrate that models fit at the i...
 
-### [Making sense of rule 605](https://arxiv.org/abs/2611.13365v1)
-2026-11-09 · Peter B. Lerner
-> The paper analyzes monthly reports of two companies: one market maker, Virtu, and one broker-dealer, SoHo, in the period between January 2021 and March 2024. The predictive power of standard methods for the probability laws of stock orders- linear regression and LSTM- is poor, despite their probability laws being relatively stable. However, the month-to-month correlations are highly stable and pre...
-
-### [Retrospective Analysis of Team-Following Trading Profitability in Pumpfun Meme Coins Using Funding Networks](https://arxiv.org/abs/2611.11436v1)
-2026-11-08 · Fail Gafarov
-> If the right token-creation teams had been known, how much could following them have returned, and what is left when only information available before each launch is used? We study ten separately recorded Pumpfun windows (April 2024 to September 2026), each reconstructed independently from real-SOL reserve states and finite-capital accounts that start with one SOL. Teams are directed funding group...
-
 ## Crypto
+### [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974v1)
+2026-12-12 ·  Supriadi · about [[Drawdown]] · [[Sharpe ratio]]
+> Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for next-period variance or Sharpe ratios often face compounding drag in bull markets or sequence-of-returns vulnerability nea...
+
 ### [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](https://arxiv.org/abs/2612.18797v1)
 2026-12-11 · Wirachapong Suwanphibun, Shivesh Prakash, Xin Yang Soo · about [[Momentum]] · [[Volatility]]
 > We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalm...
@@ -325,9 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles](https://arxiv.org/abs/2608.09188v1)
 2026-08-10 · Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee
 > Crypto-listed equity perpetuals trade while the primary cash market is closed, yet still need a mark for margin, funding, and liquidation. We model the closed-window mark as the fixed point of an oracle operator with two blocks: external anchoring and self/peer derivative reference. From marks and proxies alone the two are observationally equivalent: every reduced form admits infinitely many topol...
-
-### [Measuring the engine of a liquidation cascade: subcritical branching inside a first-order transition](https://arxiv.org/abs/2608.03616v1)
-2026-08-04 · Ramon Marc Garcia Seuma
-> We study seven major crypto-perpetual liquidation cascades (2022-2025), and in the largest of them we can watch the mechanism directly. From the on-chain fill log of a fully transparent venue we measure the branching ratio of that event -- the October 2025 crash, the largest on record -- in flight, with both of its factors observed and no free constants. It ran deeply subcritical: the structural r...
 
 Back to [[Feed]]

@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-15 13:33 UTC
+updated: 2026-12-15 14:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.66 trillion (-7.0% in 24 hours)
-- [[BTC]] dominance: 53.2% · [[ETH]] dominance: 10.0%
+- Total crypto market cap: $1.69 trillion (-5.7% in 24 hours)
+- [[BTC]] dominance: 53.6% · [[ETH]] dominance: 10.0%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-15 · Fed speeches: [Bowman, Introductory Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm)
@@ -47,7 +47,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 100 | 122 |
+| [[BTC]] | 102 | 122 |
 | [[ETH]] | 12 | 6 |
 | [[ZEC]] | 3 | 3 |
 | [[SOL]] | 2 | 1 |
@@ -59,11 +59,11 @@ None yet.
 |---|---|---|
 | [[Regulatory risk]] | 20 | 16 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 12 | 3 |
+| [[Exchange risk]] | 10 | 7 |
 | [[Federal Reserve]] | 9 | 5 |
-| [[Exchange risk]] | 9 | 7 |
+| [[Smart contract risk]] | 8 | 1 |
 | [[Stablecoins]] | 8 | 5 |
 | [[Bear market]] | 7 | 28 |
-| [[Smart contract risk]] | 7 | 1 |
 | [[Inflation]] | 4 | 2 |
 | [[On-chain data]] | 3 | 3 |
 | [[DeFi]] | 2 | 1 |
@@ -91,23 +91,23 @@ None yet.
 Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 
 ## Research
-- [[Research papers]]: 60 stock and 62 crypto trading papers from arXiv
+- [[Research papers]]: 62 stock and 63 crypto trading papers from arXiv
 
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-15 13:33 | 10 |
-| CNBC Economy | ok | 2026-12-15 13:33 | 30 |
-| CNBC Markets | ok | 2026-12-15 13:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-15 14:33 | 10 |
+| CNBC Economy | ok | 2026-12-15 14:33 | 30 |
+| CNBC Markets | ok | 2026-12-15 14:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
-| CoinGecko | ok | 2026-12-15 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-15 13:33 | 30 |
-| Decrypt | ok | 2026-12-15 13:33 | 36 |
+| CoinGecko | ok | 2026-12-15 14:33 | 1 |
+| Cointelegraph | ok | 2026-12-15 14:33 | 30 |
+| Decrypt | ok | 2026-12-15 14:33 | 36 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-15 13:33 | 15 |
-| Federal Reserve | ok | 2026-12-15 13:33 | 20 |
-| SEC | ok | 2026-12-15 13:33 | 25 |
+| Fed speeches | ok | 2026-12-15 14:33 | 15 |
+| Federal Reserve | ok | 2026-12-15 14:33 | 20 |
+| SEC | ok | 2026-12-15 14:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
-| arXiv papers | ok | 2026-12-15 02:33 | 1 |
+| arXiv papers | ok | 2026-12-15 14:33 | 3 |
 
 Back to [[Home]]
