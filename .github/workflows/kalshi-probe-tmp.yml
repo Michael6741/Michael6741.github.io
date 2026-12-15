@@ -1,0 +1,14 @@
+name: kalshi probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-xtmk7b]
+    paths: ['.github/workflows/kalshi-probe-tmp.yml']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          U='https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXETH15M&status=open&limit=1'
+          curl -s -D - -o body.json -H 'Origin: https://michael6741.github.io' "$U"; head -c 600 body.json; echo
+          echo ---- preflight; curl -s -D - -o /dev/null -X OPTIONS -H 'Origin: https://michael6741.github.io' -H 'Access-Control-Request-Method: GET' "$U"
+          echo ---- events; curl -s 'https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXBTC15M&status=settled&limit=2' | head -c 1500
