@@ -100,6 +100,19 @@ details summary{cursor:pointer;color:var(--mut);font-size:13px}
  <div class="scroll"><table><thead><tr><th>Placed (UTC)</th><th>Bettor</th><th>Market</th><th>Bet</th><th class="n">Our chance</th><th class="n">Kalshi</th><th class="n">Paid</th><th class="n">Closes / result</th></tr></thead><tbody id="kbets"></tbody></table></div>
 </div></section>
 
+<section class="band" style="padding-top:0" id="pm"><div class="wrap">
+ <h2>Every Kalshi category, and Polymarket: what works? (paper)</h2>
+ <p class="note">A study of thousands of past Kalshi markets (weather, commodities, stocks, economics, politics, culture, sports) and Polymarket markets: are the prices right, and does any simple betting rule make money after fees on markets it was never picked on? The rules that passed now bet on paper here every hour at Kalshi's real prices. No account, no real money. Full write-up: <a href="https://github.com/Michael6741/michael6741.github.io/blob/main/vault/Research/Prediction%20markets%20study%20(Dec%202026).md">Prediction markets study</a>.</p>
+ <div class="figs" id="pmfigs"><div class="fg"><span>Loading…</span></div></div>
+ <div class="two" style="margin-top:14px">
+  <div class="panel"><h3 style="margin-bottom:8px">Are the prices right? (price vs how often it happened)</h3><p class="meta" style="margin-top:0">One row per market and look-back time (1 hour to 1 week before), so a market counts several times.</p><div class="scroll"><table><thead><tr><th>Price</th><th class="n">Kalshi: prices</th><th class="n">happened</th><th class="n">Polymarket: prices</th><th class="n">happened</th></tr></thead><tbody id="pmcal"></tbody></table></div>
+   <p class="meta">If a 10¢ contract happens 10% of the time, the price is fair. Cheap contracts that happen less often than their price are the "favourite-longshot bias": buying them loses money.</p></div>
+  <div class="panel"><h3 style="margin-bottom:8px">Paper bettors (rules that passed)</h3><div class="scroll"><table><thead><tr><th>Rule</th><th class="n">Bets</th><th class="n">Settled</th><th class="n">Won</th><th class="n">Profit</th><th class="n">Return</th><th class="n">In the study</th></tr></thead><tbody id="pmrules"></tbody></table></div>
+   <p class="meta" id="pmstatus"></p></div>
+ </div>
+ <div class="scroll" style="margin-top:16px"><table><thead><tr><th>Placed (UTC)</th><th>Rule</th><th>Market</th><th>Bet</th><th class="n">Paid</th><th class="n">Result</th></tr></thead><tbody id="pmbets"></tbody></table></div>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="wrap">
  <h2>Leaderboard</h2>
  <p class="note">Money = cash plus open bets at today's prices. Brier score = the average squared gap between a forecast and what happened (0 is perfect, 0.25 is a coin flip). "vs baseline" is how much better (+) or worse (−) than the no-opinion Market baseline on the same questions. Give it a few dozen questions before reading much into it.</p>
@@ -335,6 +348,31 @@ function ksim(S) {
 }
 fetch('data/kalshi/sim.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(ksim)
   .catch(() => { $('ksim').querySelector('.meta').textContent = 'The simulation has not run yet.'; });
+
+// ---- every category: the prediction-market study (data/pm/study.json) and its paper bettors (data/pm/paper_bets.json)
+function pmStudy(S) {
+  const k = S.summary.kalshi || {}, p = S.summary.poly || {};
+  $('pmfigs').innerHTML = [
+    [(k.markets || 0).toLocaleString(), 'past Kalshi markets studied'], [(p.markets || 0).toLocaleString(), 'past Polymarket markets'],
+    [S.rules_tried.toLocaleString(), 'betting rules tried'],
+    [`<span class="${S.passed_kalshi ? 'ok' : 'bad'}">${S.passed_kalshi}</span>`, 'passed on unseen markets (Kalshi, real prices, fees)'],
+  ].map(([b, t]) => `<div class="fg"><b>${b}</b><span>${t}</span></div>`).join('');
+  const kc = S.calibration_all.kalshi || [], pc = S.calibration_all.poly || [];
+  const keys = [...new Set(kc.concat(pc).map(r => r.lo + '-' + r.hi))].sort((a, b) => parseFloat(a) - parseFloat(b));
+  const f = (rows, key) => rows.find(r => r.lo + '-' + r.hi === key);
+  $('pmcal').innerHTML = keys.map(key => { const a = f(kc, key), b = f(pc, key), [lo, hi] = key.split('-').map(Number);
+    return `<tr><td>${Math.round(lo * 100)}–${Math.round(hi * 100)}¢</td><td class="n">${a ? a.n.toLocaleString() : '–'}</td><td class="n">${a ? (a.won * 100).toFixed(1) + "%" : "–"}</td><td class="n">${b ? b.n.toLocaleString() : '–'}</td><td class="n">${b ? (b.won * 100).toFixed(1) + "%" : "–"}</td></tr>`; }).join('');
+}
+function pmBets(B) {
+  const rs = Object.entries(B.rules || {}), st = B.status || {};
+  $('pmrules').innerHTML = rs.map(([, o]) => `<tr><td>${esc(o.label)}${o.strict ? ' <span class="ok">(strong)</span>' : ''}</td><td class="n">${o.bets}</td><td class="n">${o.settled}</td><td class="n">${o.won}</td><td class="n ${o.profit >= 0 ? 'ok' : 'bad'}">${usd(o.profit)}</td><td class="n">${o.roi == null ? '–' : (o.roi * 100).toFixed(1) + '%'}</td><td class="n">${o.study_test_ret == null ? 'check' : (o.study_test_ret * 100).toFixed(1) + '%'}</td></tr>`).join('') || '<tr><td colspan="7" class="meta">No rule passed, so nothing bets.</td></tr>';
+  $('pmstatus').innerHTML = `Last run ${esc((B.updated_utc || '').slice(0, 16).replace('T', ' '))} UTC on ${esc(st.runner || '?')}: looked at ${st.markets_seen || 0} markets, placed ${st.placed || 0}, settled ${st.settled || 0}.` + (st.error ? ` <span class="bad">${esc(st.error.slice(0, 90))}</span>` : '') + ' Bar before anything beyond paper: 300+ settled bets over 30+ days, still in profit after fees, then Mikey decides.';
+  $('pmbets').innerHTML = (B.recent || []).slice(0, 60).map(b => `<tr><td>${esc(b.placed_utc)}</td><td>${esc(b.rule)}</td><td>${esc(b.title)}<div class="meta">${esc(b.ticker)}</div></td><td>${esc(b.side.toUpperCase())} at ${Math.round(b.price * 100)}¢ × ${b.contracts}${b.mode === 'maker' ? ` <span class="meta">(resting: ${esc(b.status)})</span>` : ''}</td><td class="n">${usd(+b.cost)}</td><td class="n">${b.result ? `${esc(b.result.toUpperCase())} <span class="${+b.profit >= 0 ? 'ok' : 'bad'}">${usd(+b.profit)}</span>` : esc(b.end_utc)}</td></tr>`).join('') || '<tr><td colspan="6" class="meta">No paper bets yet.</td></tr>';
+}
+fetch('data/pm/study.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(pmStudy)
+  .catch(() => { $('pmfigs').innerHTML = '<div class="fg"><span>The study has not been published yet.</span></div>'; });
+fetch('data/pm/paper_bets.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(pmBets)
+  .catch(() => { $('pmrules').innerHTML = '<tr><td colspan="7" class="meta">No paper bets yet: they start after the next hourly bot run on the PC.</td></tr>'; });
 </script>
 </body>
 </html>

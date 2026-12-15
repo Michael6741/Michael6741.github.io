@@ -1,0 +1,55 @@
+{
+ "candlesticks": [
+  {
+   "end_period_ts": 1790676000,
+   "open_interest": "0.00",
+   "price": {
+    "close": null,
+    "high": null,
+    "low": null,
+    "mean": null,
+    "open": null,
+    "previous": null
+   },
+   "volume": "0.00",
+   "yes_ask": {
+    "close": "0.5600",
+    "high": "0.9900",
+    "low": "0.5600",
+    "open": "0.9900"
+   },
+   "yes_bid": {
+    "close": "0.3300",
+    "high": "0.6100",
+    "low": "0.0000",
+    "open": "0.0000"
+   }
+  },
+  {
+   "end_period_ts": 1790679600,
+   "open_interest": "143.75",
+   "price": {
+    "close": "0.3800",
+    "high": "0.5200",
+    "low": "0.3800",
+    "mean": "0.4797",
+    "open": "0.4800",
+    "previous": null
+   },
+   "volume": "143.75",
+   "yes_ask": {
+    "close": "0.6100",
+    "high": "0.6400",
+    "low": "0.4700",
+    "open": "0.5600"
+   },
+   "yes_bid": {
+    "close": "0.4100",
+    "high": "0.6100",
+    "low": "0.3200",
+    "open": "0.3300"
+   }
+  }
+ ],
+ "ticker": "KXRAIN-26SEP30-SATX"
+}

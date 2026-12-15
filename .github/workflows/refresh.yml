@@ -136,6 +136,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 5
         run: python bot/kalshi_bets.py
+      - name: Paper bets in every Kalshi category, from rules that passed the prediction-market study (no account, no orders)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python bot/pm_bets.py
       - name: Prediction market (agents bet play money on yes/no questions; settles them from the data above)
         continue-on-error: true
         run: python bot/predict.py

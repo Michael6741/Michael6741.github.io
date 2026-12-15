@@ -44,6 +44,8 @@ See also: [[Concepts]] · [[Trade memory]]
 - [[Lesson - Similar past days were a coin flip]]
 - [[Lesson - Cycle timing cut drawdowns but cost return]]
 - [[Lesson - Fees eat fast trading]]
+- [[Lesson - Long shots lose, favourites barely break even]]
+- [[Lesson - Picking the busiest strikes peeks at the answer]]
 
 <!-- stockweb -->
 ## From the stock data
