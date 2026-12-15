@@ -1,0 +1,156 @@
+name: Prediction-market data (Kalshi all categories + Polymarket, read only)
+
+# Downloads past markets and prices from Kalshi (every category, not just BTC/ETH) and Polymarket for the
+# prediction-market study (bot/pm_study.py). Public data, no account, no keys, never trades.
+# Kalshi only answers from Mikey's PC, so that job picks the PC first (in ~40-minute chunks so the hourly bot
+# isn't held up); Polymarket runs on GitHub's own servers. Each run carries on where the last one stopped.
+on:
+  workflow_dispatch:
+    inputs:
+      where:
+        description: "auto = PC if it is on, else GitHub. cloud / home force one."
+        default: auto
+        type: choice
+        options: [auto, cloud, home]
+      minutes:
+        description: "Kalshi minutes this run"
+        default: "40"
+  schedule:
+    - cron: "41 7 * * *"     # once a day, early morning US time, a small top-up
+  push:
+    branches: ["claude/**"]
+    paths: ["bot/pm_kalshi.py", "bot/pm_poly.py", ".github/workflows/pm-data.yml", "data/pm/.kick"]
+
+concurrency:
+  group: pm-data-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write   # lets "pick" cancel a run that is stuck waiting for a PC that fell asleep
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      runner: ${{ steps.pick.outputs.runner }}
+      home: ${{ steps.pick.outputs.home }}
+    steps:
+      - name: Cancel older runs stuck waiting for the PC
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          wf=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .workflow_id)
+          cutoff=$(date -u -d '-20 minutes' +%s)
+          for st in queued in_progress; do
+            for id in $(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$wf/runs?status=$st&per_page=50" \
+                         --jq ".workflow_runs[] | select(.id != $GITHUB_RUN_ID) | select((.run_started_at|fromdateiso8601) < $cutoff) | .id"); do
+              stuck=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" \
+                       --jq '[.jobs[] | select(.status=="queued" and (.labels|index("home-pc")))] | length')
+              if [ "$stuck" -gt 0 ]; then
+                echo "Run $id has waited over 20 minutes for the PC; cancelling it so this run can go ahead."
+                gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/cancel" || true
+              fi
+            done
+          done
+      - name: Pick the PC or GitHub
+        id: pick
+        env:
+          WHERE: ${{ inputs.where || vars.RUNNER_MODE || 'auto' }}
+          CHECK_TOKEN: ${{ secrets.RUNNER_CHECK_TOKEN }}
+        run: |
+          where="$WHERE"
+          CHECK_TOKEN=$(printf '%s' "$CHECK_TOKEN" | tr -d '[:space:]')   # a pasted token can carry a stray newline
+          if [ "$where" = auto ]; then
+            where=cloud
+            if [ -n "$CHECK_TOKEN" ]; then
+              online=$(GH_TOKEN="$CHECK_TOKEN" gh api "repos/$GITHUB_REPOSITORY/actions/runners" \
+                --jq '[.runners[] | select(.status=="online" and ([.labels[].name]|index("home-pc")))] | length' || echo 0)
+              [ "${online:-0}" -gt 0 ] && where=home
+            else
+              echo "No RUNNER_CHECK_TOKEN secret, so the PC can't be seen; using GitHub."
+            fi
+          fi
+          echo "Running on: $where"
+          case "$where" in
+            home) echo 'runner=["self-hosted","home-pc"]' >> "$GITHUB_OUTPUT"; echo home=true >> "$GITHUB_OUTPUT" ;;
+            *)    echo 'runner="ubuntu-latest"'           >> "$GITHUB_OUTPUT"; echo home=false >> "$GITHUB_OUTPUT" ;;
+          esac
+          echo "### Ran on: $where" >> "$GITHUB_STEP_SUMMARY"
+
+  kalshi:
+    needs: pick
+    runs-on: ${{ fromJSON(needs.pick.outputs.runner) }}
+    timeout-minutes: 55
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - name: Windows line endings and long paths
+        if: runner.os == 'Windows'
+        run: |
+          git config --global core.autocrlf true
+          git config --global core.longpaths true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: needs.pick.outputs.home != 'true'
+        with:
+          python-version: "3.12"
+      - name: Python on the PC (kept between runs)
+        if: needs.pick.outputs.home == 'true'
+        run: |
+          venv="$RUNNER_WORKSPACE/.venv"
+          [ -d "$venv" ] || py -3 -m venv "$venv"
+          if [ -d "$venv/Scripts" ]; then cygpath -w "$venv/Scripts" >> "$GITHUB_PATH"; else echo "$venv/bin" >> "$GITHUB_PATH"; fi
+      - run: python -m pip install -q pandas requests
+      - name: Download (stops itself in time; whatever it saved is committed below even if it fails)
+        continue-on-error: true
+        timeout-minutes: 47
+        run: python bot/pm_kalshi.py ${{ inputs.minutes || (github.event_name == 'schedule' && '20') || '40' }}
+      - name: Commit the data
+        if: always()
+        run: |
+          git config user.name "twin-trend-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pm
+          git diff --cached --quiet && exit 0
+          git commit -m "Prediction-market data: Kalshi past markets"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
+
+  poly:
+    needs: kalshi       # one after the other, so the two commits never race
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q requests
+      - name: Download (whatever it saved is committed below even if it fails)
+        continue-on-error: true
+        timeout-minutes: 50
+        run: python bot/pm_poly.py ${{ (github.event_name == 'schedule' && '15') || '45' }}
+      - name: Commit the data
+        if: always()
+        run: |
+          git config user.name "twin-trend-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pm
+          git diff --cached --quiet && exit 0
+          git commit -m "Prediction-market data: Polymarket past markets"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

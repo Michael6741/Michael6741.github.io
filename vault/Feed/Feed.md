@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-15 20:33 UTC
+updated: 2026-12-15 21:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -50,11 +50,12 @@ None yet.
 |---|---|---|
 | [[BTC]] | 110 | 122 |
 | [[ETH]] | 14 | 6 |
-| [[ZEC]] | 3 | 3 |
+| [[ZEC]] | 4 | 3 |
 | [[SOL]] | 2 | 1 |
 | [[UNI]] | 1 | 0 |
 | [[XTZ]] | 1 | 0 |
 | [[NEAR]] | 1 | 0 |
+| [[AAVE]] | 1 | 0 |
 
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
@@ -62,9 +63,9 @@ None yet.
 | [[Regulatory risk]] | 21 | 16 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 13 | 3 |
 | [[Exchange risk]] | 10 | 7 |
+| [[Stablecoins]] | 10 | 5 |
 | [[Federal Reserve]] | 9 | 5 |
 | [[Smart contract risk]] | 9 | 1 |
-| [[Stablecoins]] | 9 | 5 |
 | [[Bear market]] | 7 | 28 |
 | [[Inflation]] | 4 | 2 |
 | [[On-chain data]] | 3 | 3 |
@@ -98,17 +99,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-15 20:33 | 10 |
-| CNBC Economy | ok | 2026-12-15 20:33 | 30 |
-| CNBC Markets | ok | 2026-12-15 20:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-15 21:33 | 10 |
+| CNBC Economy | ok | 2026-12-15 21:33 | 30 |
+| CNBC Markets | ok | 2026-12-15 21:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-15 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-15 20:33 | 30 |
-| Decrypt | ok | 2026-12-15 20:33 | 37 |
+| Cointelegraph | ok | 2026-12-15 21:33 | 30 |
+| Decrypt | ok | 2026-12-15 21:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-15 20:33 | 15 |
-| Federal Reserve | ok | 2026-12-15 20:33 | 20 |
-| SEC | ok | 2026-12-15 20:33 | 25 |
+| Fed speeches | ok | 2026-12-15 21:33 | 15 |
+| Federal Reserve | ok | 2026-12-15 21:33 | 20 |
+| SEC | ok | 2026-12-15 21:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-15 14:33 | 3 |
 
