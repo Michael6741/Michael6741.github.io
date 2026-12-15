@@ -45,6 +45,7 @@ See also: [[Concepts]] · [[Trade memory]]
 - [[Lesson - Cycle timing cut drawdowns but cost return]]
 - [[Lesson - Fees eat fast trading]]
 - [[Lesson - Long shots lose, favourites barely break even]]
+- [[Lesson - Kalshi's 15-minute prices beat our model]]
 - [[Lesson - Picking the busiest strikes peeks at the answer]]
 
 <!-- stockweb -->
