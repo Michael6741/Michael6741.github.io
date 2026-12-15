@@ -2,7 +2,7 @@
 type: "company"
 ticker: "CSCO"
 sector: "Technology"
-cagr: 0.1088
+cagr: 0.1085
 worst_drop: -0.6
 beta: 1.02
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Internet routers and switches. Briefly the most valuable company in the world in March 2000; its share price then spent more than two decades well below that peak, a lesson in buying at bubble prices.
 
-## Measured (2005 to 2026-12-14, dividends reinvested)
-- $10,000 became $96,446: +10.9% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-15, dividends reinvested)
+- $10,000 became $95,985: +10.9% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.51 vs 0.61 · [[Volatility]] 28% · [[Beta]] 1.02 · [[Correlation]] with the market 0.68
 - Worst drop -60% (Nov 6, 2007 to Mar 9, 2009), back to the old high on Jul 11, 2016
 - Best year 2006 +60% · worst year [[Stocks in 2008|2008]] -40%

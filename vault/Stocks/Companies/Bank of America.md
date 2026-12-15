@@ -2,7 +2,7 @@
 type: "company"
 ticker: "BAC"
 sector: "Financials"
-cagr: 0.0205
+cagr: 0.0204
 worst_drop: -0.934
 beta: 1.57
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Second-largest US bank. Bought Countrywide and Merrill Lynch in 2008 and needed a bailout; Berkshire Hathaway invested in 2011.
 
-## Measured (2005 to 2026-12-14, dividends reinvested)
-- $10,000 became $15,602: +2.0% a year vs +10.3% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-15, dividends reinvested)
+- $10,000 became $15,584: +2.0% a year vs +10.2% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.27 vs 0.61 · [[Volatility]] 45% · [[Beta]] 1.57 · [[Correlation]] with the market 0.66
 - Worst drop -93% (Oct 5, 2007 to Mar 6, 2009), back to the old high on May 6, 2021
 - Best year [[Stocks in 2012|2012]] +110% · worst year [[Stocks in 2008|2008]] -63%

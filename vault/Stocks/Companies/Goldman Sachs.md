@@ -2,7 +2,7 @@
 type: "company"
 ticker: "GS"
 sector: "Financials"
-cagr: 0.1131
+cagr: 0.1127
 worst_drop: -0.788
 beta: 1.34
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The best-known Wall Street investment bank. Became a bank holding company in September 2008 to survive the crisis.
 
-## Measured (2005 to 2026-12-14, dividends reinvested)
-- $10,000 became $104,895: +11.3% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-15, dividends reinvested)
+- $10,000 became $104,280: +11.3% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.48 vs 0.61 · [[Volatility]] 35% · [[Beta]] 1.34 · [[Correlation]] with the market 0.73
 - Worst drop -79% (Oct 31, 2007 to Nov 20, 2008), back to the old high on Dec 1, 2016
 - Best year [[Stocks in 2009|2009]] +103% · worst year [[Stocks in 2008|2008]] -60%

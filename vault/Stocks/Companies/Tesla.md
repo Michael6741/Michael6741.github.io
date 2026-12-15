@@ -2,7 +2,7 @@
 type: "company"
 ticker: "TSLA"
 sector: "Consumer discretionary"
-cagr: 0.3906
+cagr: 0.3914
 worst_drop: -0.736
 beta: 1.55
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Electric cars, batteries and solar, led by Elon Musk. Listed in 2010 and joined the S&P 500 in December 2020 as one of the largest companies ever added. One of the most volatile big stocks.
 
-## Measured (2010 to 2026-12-14, dividends reinvested)
-- $10,000 became $2,276,496: +39.1% a year vs +14.2% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.86 vs 0.87 · [[Volatility]] 57% · [[Beta]] 1.55 · [[Correlation]] with the market 0.46
+## Measured (2010 to 2026-12-15, dividends reinvested)
+- $10,000 became $2,299,163: +39.1% a year vs +14.1% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.86 vs 0.86 · [[Volatility]] 57% · [[Beta]] 1.55 · [[Correlation]] with the market 0.46
 - Worst drop -74% (Nov 4, 2021 to Jan 3, 2023), back to the old high on Dec 11, 2024
 - Best year [[Stocks in 2020|2020]] +743% · worst year [[Stocks in 2022|2022]] -65%
 - Up in 14 of 17 calendar years; beat the S&P 500 in 11

@@ -2,7 +2,7 @@
 type: "company"
 ticker: "KO"
 sector: "Consumer staples"
-cagr: 0.1036
+cagr: 0.1035
 worst_drop: -0.406
 beta: 0.53
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Soft drinks sold in over 200 countries; a Berkshire Hathaway holding since 1988 and a textbook low-volatility dividend stock.
 
-## Measured (2005 to 2026-12-14, dividends reinvested)
-- $10,000 became $86,936: +10.4% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-15, dividends reinvested)
+- $10,000 became $86,843: +10.4% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.63 vs 0.61 · [[Volatility]] 18% · [[Beta]] 0.53 · [[Correlation]] with the market 0.56
 - Worst drop -41% (Jan 10, 2008 to Mar 5, 2009), back to the old high on Oct 19, 2010
 - Best year [[Stocks in 2026|2026]] +37% · worst year [[Stocks in 2008|2008]] -24%
