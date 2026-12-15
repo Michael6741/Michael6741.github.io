@@ -79,9 +79,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 /* 15-minute windows: kept here, not in theme.css, so the layout arrives with the HTML even when a browser has an older theme.css cached */
 .p-w15{grid-column:span 6}.p-w15 .cv{position:relative;height:200px}.p-w15 .cv canvas{position:absolute;inset:0;width:100%;height:100%}
 .w15n{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 12px;margin-bottom:10px;font:12px var(--mono)}.w15n span{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.w15n b{font:700 16px var(--mono);white-space:nowrap}
+.fresh{font:11px var(--mono);color:var(--mut);margin-top:6px;letter-spacing:.03em}.fresh::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:6px;vertical-align:middle}.fresh.old::before{background:var(--bad)}.fresh.old{color:var(--bad)}
+.w15mode{display:flex;border:1px solid var(--rule);border-radius:3px;overflow:hidden;align-self:flex-end}.w15mode button{font:600 13px var(--mono);padding:7px 14px;border:0;background:transparent;color:var(--mut);cursor:pointer}.w15mode button[aria-pressed=true]{background:var(--hot);color:#fff}
 @media(max-width:980px){.p-w15{grid-column:span 12}}@media(max-width:640px){.w15n{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<link rel="stylesheet" href="theme.css?v=20261209b">
+<link rel="stylesheet" href="theme.css?v=20261210">
 <style>
 /* Agent ops window (deck.js). Every blip and number is real; motion is decoration. */
 .deck{position:relative;margin-top:16px;border:1px solid var(--hot);background:rgba(3,10,18,.82);box-shadow:0 0 40px -10px rgba(33,230,255,.55),inset 0 0 60px -30px rgba(33,230,255,.6);overflow:hidden;font-family:var(--mono)}
@@ -163,8 +165,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 <section class="band" style="padding-top:0" id="pulse"><div class="wrap">
  <div class="head" style="margin-bottom:14px"><div><h2>Market pulse</h2><p class="note" style="margin:6px 0 0">Real-time exchange data: every trade, the order book and the last hour of prices, streaming as they happen. Source: <b id="fxSrc2">connecting…</b></p></div></div>
  <div class="pulse">
-  <div class="panel p-tick"><h3>BTC/USD · last 60 min <b class="tick-px" id="fxP-BTC">…</b></h3><div class="cv" id="fxT-BTC"><canvas></canvas></div><div class="stats" id="fxS-BTC"></div></div>
-  <div class="panel p-tick"><h3>ETH/USD · last 60 min <b class="tick-px" id="fxP-ETH">…</b></h3><div class="cv" id="fxT-ETH"><canvas></canvas></div><div class="stats" id="fxS-ETH"></div></div>
+  <div class="panel p-tick"><h3>BTC/USD · last 60 min <b class="tick-px" id="fxP-BTC">…</b></h3><div class="cv" id="fxT-BTC"><canvas></canvas></div><div class="stats" id="fxS-BTC"></div><div class="fresh" id="fxU-BTC"></div></div>
+  <div class="panel p-tick"><h3>ETH/USD · last 60 min <b class="tick-px" id="fxP-ETH">…</b></h3><div class="cv" id="fxT-ETH"><canvas></canvas></div><div class="stats" id="fxS-ETH"></div><div class="fresh" id="fxU-ETH"></div></div>
   <div class="panel p-book"><h3 id="fxBookH">BTC order book depth</h3><div class="cv" id="fxBook"><canvas></canvas></div></div>
   <div class="panel p-feed"><h3>Market trades <b><span id="fxSrc">…</span> · BTC · ETH</b></h3><div class="feed" id="fxFeed"></div></div>
   <div class="panel p-log"><h3>System console</h3><div class="log" id="fxLog"></div></div>
@@ -172,10 +174,11 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 </div></section>
 
 <section class="band" style="padding-top:0" id="w15"><div class="wrap">
- <div class="head" style="margin-bottom:14px"><div><h2>15-minute windows</h2><p class="note" style="margin:6px 0 0">Bitcoin and Ether cut into 15-minute windows (on the :00, :15, :30 and :45, shown in your time). Each bar is one window: green if the price ended higher than it started, red if lower, and the outlined bar is the window happening now. "Chance it ends up" uses how much the price has been moving over the last day, not a guess about direction, because our forecast lab found 15-minute to hourly direction is close to a coin flip. Kalshi runs up/down bets on windows like these; this is for watching only, no bets are placed.</p></div></div>
+ <div class="head" style="margin-bottom:14px"><div><h2 id="w15T">15-minute windows</h2><p class="note" style="margin:6px 0 0">Bitcoin and Ether cut into time windows: 15 minutes (starting on the :00, :15, :30 and :45) or 1 hour, shown in your time. Each bar is one window: green if the price ended higher than it started, red if lower, and the outlined bar is the window happening now, moving with the live price every second. "Chance it ends up" uses how much the price has been moving lately, not a guess about direction, because our forecast lab found short-term direction is close to a coin flip. Kalshi runs up/down bets on windows like these; this is for watching only, no bets are placed.</p></div>
+  <div class="w15mode" id="w15Mode" role="group" aria-label="Window length"><button type="button" data-m="15">15 min</button><button type="button" data-m="60">1 hour</button></div></div>
  <div class="pulse">
-  <div class="panel p-w15"><h3 id="w15H-BTC">BTC · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-BTC"></div><div class="cv" id="w15C-BTC"><canvas aria-label="Bitcoin 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-BTC"></div></div>
-  <div class="panel p-w15"><h3 id="w15H-ETH">ETH · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-ETH"></div><div class="cv" id="w15C-ETH"><canvas aria-label="Ether 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-ETH"></div></div>
+  <div class="panel p-w15"><h3 id="w15H-BTC">BTC · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-BTC"></div><div class="cv" id="w15C-BTC"><canvas aria-label="Bitcoin 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-BTC"></div><div class="fresh" id="w15U-BTC"></div></div>
+  <div class="panel p-w15"><h3 id="w15H-ETH">ETH · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-ETH"></div><div class="cv" id="w15C-ETH"><canvas aria-label="Ether 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-ETH"></div><div class="fresh" id="w15U-ETH"></div></div>
  </div>
 </div></section>
 
@@ -383,8 +386,8 @@ load(); setInterval(load, 5*60e3);
 }
 </script>
 
-<script src="fx.js?v=20261209b"></script>
-<script src="fx15.js?v=20261209b"></script>
+<script src="fx.js?v=20261210"></script>
+<script src="fx15.js?v=20261210"></script>
 <script src="net.js"></script>
 <script src="deck.js"></script>
 <script>

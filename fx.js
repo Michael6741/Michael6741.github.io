@@ -43,7 +43,7 @@
   const hot = css('--hot'), rule = css('--rule'), mut = css('--mut');
   g.font = '11px "JetBrains Mono", monospace'; g.textBaseline = 'middle';
   for (let i = 0; i <= 3; i++) { const v = lo + (hi - lo) * i / 3, yy = y(v); g.strokeStyle = rule; g.lineWidth = 1; g.beginPath(); g.moveTo(L, yy); g.lineTo(W - R, yy); g.stroke(); g.fillStyle = mut; g.fillText(f2(v), W - R + 6, yy); }
-  for (let m = 0; m < 60; m += 15) { const xx = x(now - m * 60e3); g.fillStyle = mut; g.textAlign = 'center'; g.fillText(m ? `-${m}m` : 'now', Math.min(xx, W - R - 14), H - 7); }
+  for (let q = Math.ceil(t0 / 9e5) * 9e5; q <= now; q += 9e5) { const xx = x(q); if (xx < L + 22 || xx > W - R - 22) continue; g.fillStyle = mut; g.textAlign = 'center'; g.fillText(new Date(q).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}), xx, H - 7); g.strokeStyle = rule; g.beginPath(); g.moveTo(xx, TP); g.lineTo(xx, H - B); g.stroke(); }
   g.textAlign = 'left';
   // area
   const grd = g.createLinearGradient(0, TP, 0, H - B); grd.addColorStop(0, 'rgba(33,230,255,.28)'); grd.addColorStop(1, 'rgba(33,230,255,0)');
@@ -64,6 +64,8 @@
   const q = Q[k], el = $('fxS-' + k), px = $('fxP-' + k); if (!el) return;
   const last = T[k].length ? T[k][T[k].length - 1][1] : null;
   if (px && last) px.textContent = '$' + f2(last);
+  const up = $('fxU-' + k), at = T[k].at(-1)?.[0];
+  if (up && at) { const age = Math.max(0, Math.round((Date.now() - at) / 1000)); up.className = 'fresh' + (age > 30 ? ' old' : ''); up.textContent = `Updated ${new Date(at).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit', second: '2-digit'})} · ${age}s ago · ${wsUp ? src + ' live stream' : 'Coinbase, every 5s'}`; }
   if (!q) return;
   const ch = last / +q.open_24h - 1;
   el.innerHTML = `<span>24h <b class="${ch >= 0 ? 'pos' : 'neg'}">${pct(ch)}</b></span><span>High <b>$${f2(q.high_24h)}</b></span><span>Low <b>$${f2(q.low_24h)}</b></span><span>Vol <b>${(+q.volume_24h).toLocaleString('en-US', {maximumFractionDigits: 0})} ${k}</b></span><span>Spread <b>$${f2(Math.max(0, q.best_ask - q.best_bid))}</b></span>`;
@@ -162,7 +164,8 @@
    try { const r = await fetch(`https://api.coinbase.com/v2/prices/${k}-USD/spot`); if (r.ok) { const j = await r.json(); T[k].push([Date.now(), +j.data.amount]); dirty.add(k); } } catch (e) {}
   }
  }
- setInterval(() => { if (!wsUp || !T.BTC.length) pollTicker(); }, 10000); pollTicker();
+ // if the stream drops or goes quiet for 10s, ask Coinbase's REST API every 5s so prices never sit stale
+ setInterval(() => { if (!wsUp || COINS.some(k => !T[k].length || Date.now() - T[k].at(-1)[0] > 10e3)) pollTicker(); }, 5000); pollTicker();
 
  // seed the last hour with real 1-minute candles so the charts are full on load
  async function seed(){
@@ -219,7 +222,7 @@
 
  // ---------- loop ----------
  let lastRate = Date.now(), beat = 0;
- setInterval(() => { rate = Math.round(msgs * 1000 / (Date.now() - lastRate)); msgs = 0; lastRate = Date.now(); tape();
+ setInterval(() => { rate = Math.round(msgs * 1000 / (Date.now() - lastRate)); msgs = 0; lastRate = Date.now(); tape(); COINS.forEach(tickStats);
   if (++beat % 30 === 0 && wsUp) log(`<b>heartbeat</b> feed ${rate} msg/s · BTC ${T.BTC.length} ticks · ETH ${T.ETH.length} ticks buffered`); }, 1000);
  function frame(){
   for (const k of COINS) { drawTick(k); if (dirty.has(k)) tickStats(k); }   // redraw every frame for the pulsing marker
@@ -230,7 +233,8 @@
  if (reduce) setInterval(() => { COINS.forEach(k => { drawTick(k); tickStats(k); }); drawBook(); }, 1000); else requestAnimationFrame(frame);
  addEventListener('resize', () => { COINS.forEach(drawTick); drawBook(); });
 
- window.FX = {last: k => T[k].at(-1)?.[1]};   // live price for other panels (the 15-minute windows)
+ window.FX = {last: k => T[k].at(-1)?.[1], at: k => T[k].at(-1)?.[0] || 0, live: () => wsUp, src: () => src};   // live price + its time, for the time-window panels
+ document.addEventListener('visibilitychange', () => { if (!document.hidden) pollTicker(); });   // catch up after a background tab
  log('<b>boot</b> terminal online');
  seed(); connect(); pollBook(); setInterval(pollBook, 4000); loadBot(); setInterval(loadBot, 5 * 60e3);
 })();
