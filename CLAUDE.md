@@ -26,6 +26,8 @@ survey of options, and ask before anything hard to undo. Paper money only: there
   Only the tiny "pick" job always runs on GitHub (it has to check whether the PC is online).
 - The desktop app (`desktop/`, installed by `setup/desktop-app.ps1`) only displays the repo and dispatches workflows;
   never give it its own bot loop. It hard-resets its own copy in `%LOCALAPPDATA%\TwinTrendDesktop`, so don't edit there.
+- Hermes Agent (`setup/hermes.ps1`, `setup/HERMES.md`) is a read-only chat assistant on the PC with its own push-disabled
+  clone in `%USERPROFILE%\HermesWorkspace`; never give it keys or let it commit.
 - On the Mac, the GitHub CLI is at `~/.local/bin/gh` and system Python has no pandas: use a virtualenv.
 
 ## Kalshi
