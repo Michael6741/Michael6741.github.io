@@ -258,6 +258,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-10-12 · Francesco Cesarone, Massimiliano Corradini, Nicolò Giunta, Serena Rocci
 > Within the framework of non-extensive statistical mechanics, $q$-Gaussian distributions arise as maximum-entropy solutions of Tsallis entropy under suitable escort moment constraints. Although widely used in physics, biology, geology, finance, and related fields, standard $q$-Gaussians are intrinsically symmetric and cannot capture asymmetric fluctuations often observed in empirical data. We ask w...
 
+### [Implementing Topological Data Analysis to Optimize Forecasting of Short-Horizon Volatility in High Frequency Cryptocurrency Markets](https://arxiv.org/abs/2612.19077v1)
+2026-10-06 · Matt Koffman · about [[Volatility]] · [[Market regime]]
+> This paper builds upon the novel introduction of Topological Data Analysis as a feature in machine learning models used to trade equities. Specifically, we aim to improve upon current industry-standard realized-volatility models within high-frequency cryptocurrency markets. We do this by adding various topological features derived from persistent homology, in an aim to improve forecasting performa...
+
 ### [Exchange Rate Determination for Cryptocurrency Mergers: A Formal Framework](https://arxiv.org/abs/2609.39264v1)
 2026-09-30 · Massimiliano Sala, Daniela Visetti
 > Many of the thousands of existing cryptocurrencies suffer from declining adoption, low liquidity and weak security, and merging two of them into a single ecosystem is a natural alternative to abandonment. No rigorous framework exists, however, for determining a fair exchange rate in such a merger. Unlike that of a corporation, the value of a cryptocurrency is driven by network effects, so the exch...
@@ -325,9 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Measuring the engine of a liquidation cascade: subcritical branching inside a first-order transition](https://arxiv.org/abs/2608.03616v1)
 2026-08-04 · Ramon Marc Garcia Seuma
 > We study seven major crypto-perpetual liquidation cascades (2022-2025), and in the largest of them we can watch the mechanism directly. From the on-chain fill log of a fully transparent venue we measure the branching ratio of that event -- the October 2025 crash, the largest on record -- in flight, with both of its factors observed and no free constants. It ran deeply subcritical: the structural r...
-
-### [Methodology for Modelling Token Economies and Performing Event Impact Analysis with DeTEcT](https://arxiv.org/abs/2608.02475v1)
-2026-08-03 · Rem Sadykhov, Geoffrey Goodell, Philip Treleaven
-> The objective of this paper is to provide a methodology for applying the DeTEcT framework to modelling token economies, to formalise the configuration of the simulation environment, and to introduce an event analysis framework. A token economy is an economic system that has a unique mechanism for controlling its monetary supply, and a medium, in the form of a token or currency, for the valuation o...
 
 Back to [[Feed]]
