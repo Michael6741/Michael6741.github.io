@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9410.79
-paper_return: -0.0589
-last_365d_return: -0.0821
+paper_value: 9336.95
+paper_return: -0.0663
+last_365d_return: -0.0859
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-15 00:33 UTC"
+updated: "2026-12-16 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Market mood switch agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Each January, learns which 3 agents did best in bull, bear and sideways markets; each day follows the ones that suit today's mood. Strategy note: [[Market mood switch]]
 
-## Right now (2026-12-14 close)
+## Right now (2026-12-15 close)
 - Signal: **invested** ([[Bitcoin|BTC]] 33%)
-- Paper account: $9,410.79 from $10,000 (-5.9%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -8.2%, worst drop -19.6%, invested 75% of days
+- Paper account: $9,336.95 from $10,000 (-6.6%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -8.6%, worst drop -20.5%, invested 75% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]] · [[Prediction market]]
@@ -56,4 +56,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-03 | out → in | $52,753 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-14]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-15]]

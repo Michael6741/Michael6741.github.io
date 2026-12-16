@@ -2,20 +2,20 @@
 type: "cycle"
 kind: "bear"
 start: "2025-10-06"
-end: "2026-12-14"
-btc_move: -0.634
-days: 434
+end: "2026-12-15"
+btc_move: -0.646
+days: 435
 tags: [cycle, bear]
 ---
 # BTC bear market 2025-2026 (still going)
 
-A [[Bear market]] in [[BTC]]: from a high of $124,824 on 2025-10-06 to a low of $45,703 on 2026-12-14 (latest close): **-63%** in 434 days.
+A [[Bear market]] in [[BTC]]: from a high of $124,824 on 2025-10-06 to a low of $44,238 on 2026-12-15 (latest close): **-65%** in 435 days.
 - [[ETH]] over the same dates: -71%
 
 ## How the agents did (rules replayed after costs)
-- [[Twin Trend]]: +12% vs holding BTC -63%
+- [[Twin Trend]]: +12% vs holding BTC -65%
 - Best: [[Time-series momentum agent|Time-series momentum]] +1%, [[Halving cycle agent|Halving cycle]] +0%, [[Moving-average filter agent|Moving-average filter]] -11%
-- Worst: [[Day-of-week agent|Day-of-week]] -75%, [[ETH-BTC rotation agent|ETH-BTC rotation]] -68%, [[MVRV valuation bands agent|MVRV valuation bands]] -63%
+- Worst: [[Day-of-week agent|Day-of-week]] -76%, [[ETH-BTC rotation agent|ETH-BTC rotation]] -68%, [[MVRV valuation bands agent|MVRV valuation bands]] -64%
 
 ## Coins
 Best: [[ZEC]] +392%, [[XMR]] +25%, [[NEAR]] +3%
