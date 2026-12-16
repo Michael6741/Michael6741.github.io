@@ -13,6 +13,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-12-14 · Peiguang Zhang, Heping Fang, Peng Yang · about [[Market regime]]
 > Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relat...
 
+### [LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction](https://arxiv.org/abs/2612.23417v1)
+2026-12-14 · Namhyoung Kim, Jiwon Park, Yosep Na, Jae Wook Song · about [[Factor investing]] · [[Sharpe ratio]]
+> Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language proposit...
+
 ### [Asymmetric Information-Based Stock Trading Statistical Modeling and Data Analysis: An Information Transmission Approach](https://arxiv.org/abs/2612.16128v1)
 2026-12-10 · Yuan Zhao, Atah Abdi, Ali Abdi
 > Informed trading, where some participants act on private information unavailable to others, creates information asymmetries that undermine fairness in financial markets. Several models have been developed to estimate the probability of informed trading (PIN) from trading data. While PIN quantifies the fraction of trades based on private information, it does not offer detailed insights on daily inf...
@@ -165,10 +169,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-11-11 · Andrew Butler, Adam Butler, Maciej Zawadzki · about [[Momentum]] · [[Sharpe ratio]] · [[Trading costs]]
 > We study seasonality as a factor for predicting risk-adjusted returns across global futures markets. We document five seasonality anomalies that, in aggregate, are pervasive across bond, commodity and equity markets. We demonstrate that each seasonality factor produces excess returns that are not reasonably explained by established global time series carry, momentum and skewness factors. We apply ...
 
-### [Idiosyncratic Market Effects in Global Time Series Momentum](https://arxiv.org/abs/2611.15646v1)
-2026-11-11 · Andrew Butler, Maciej Zawadzki, Adam Butler · about [[Momentum]] · [[Factor investing]]
-> Time series momentum is a pervasive explanatory factor in financial markets whereby a market's recent historical average return positively predicts future returns. Recent applications of statistical learning augment the traditional linear model definition with a more descriptive global nonlinear factor model. We extend the work of \citet{MoskowitzNonlinear} and demonstrate that models fit at the i...
-
 ## Crypto
 ### [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974v1)
 2026-12-12 ·  Supriadi · about [[Drawdown]] · [[Sharpe ratio]]
@@ -258,9 +258,17 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-10-14 · Jiwon Jung, Kiseop Lee
 > Multivariate Hawkes models are widely used to measure endogenous interactions in event data, but latent common signals can generate apparent excitation even without structural interaction. We characterize the resulting linear projection and construct stable, nonnegative Hawkes processes that share the mean intensity and Bartlett spectrum of common-signal models despite having different excitation ...
 
+### [PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance](https://arxiv.org/abs/2612.23048v1)
+2026-10-13 · Ke Wang, Yangyang Liang
+> Forecasting leaderboards rank predictive performance, but model selection for cost-bearing decisions also depends on how predictions become actions. We introduce PEG-Bench, a protocol that compares predictive rankings with post-cost proxy performance and evaluates action mappings while holding forecasts fixed. We study 90 days of cryptocurrency limit-order-book data from two assets and two venues,...
+
 ### [Asymmetric $q$-Gaussian Distributions from Tsallis Maximum Entropy](https://arxiv.org/abs/2610.16663v1)
 2026-10-12 · Francesco Cesarone, Massimiliano Corradini, Nicolò Giunta, Serena Rocci
 > Within the framework of non-extensive statistical mechanics, $q$-Gaussian distributions arise as maximum-entropy solutions of Tsallis entropy under suitable escort moment constraints. Although widely used in physics, biology, geology, finance, and related fields, standard $q$-Gaussians are intrinsically symmetric and cannot capture asymmetric fluctuations often observed in empirical data. We ask w...
+
+### [Public warnings elicit little precaution against Bitcoin's quantum vulnerability](https://arxiv.org/abs/2612.23015v1)
+2026-10-07 · Yulin Liu · about [[On-chain data]]
+> Many major risks require large numbers of individuals to act on their own before disaster strikes, yet whether warnings lead to action is hard to observe directly. Once a quantum computer can break Bitcoin's signatures, coins whose public keys are already on the ledger can be stolen. As of September 2026 about 7.16 million coins, 36% of the supply, were in this position, while moving them to a new...
 
 ### [Implementing Topological Data Analysis to Optimize Forecasting of Short-Horizon Volatility in High Frequency Cryptocurrency Markets](https://arxiv.org/abs/2612.19077v1)
 2026-10-06 · Matt Koffman · about [[Volatility]] · [[Market regime]]
@@ -321,13 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Universality and Heterogeneity of Stylized Facts in Cryptocurrency and Equity Markets](https://arxiv.org/abs/2608.10852v2)
 2026-08-11 · Jaesung Kim, Changhee Cho, Jae Woo Lee
 > This study investigates whether the macroscopic statistical maturity of cryptocurrencies implies dynamical equivalence with an equity-market benchmark. We analyze one-minute data (2020--2025) for Bitcoin, Ethereum, XRP, and E-mini S\&P~500 futures using the Complexity--Entropy Causality Plane (CECP) and directed horizontal visibility graphs (DHVG). While conventional stylized facts overlap across ...
-
-### [The Triadic Stress Index in Financial Markets](https://arxiv.org/abs/2608.10788v1)
-2026-08-11 · Alberto Acedo
-> The Triadic Stress Index (TSI) takes a network index whose four factors were first observed in soil microbiome co-occurrence networks and applies it, without alteration, to the correlation network of financial assets. We test it on five markets spanning 2006-2026 (equities including banking crises and the AI sector, cryptocurrencies, commodities, foreign exchange and sovereign debt), against three...
-
-### [When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles](https://arxiv.org/abs/2608.09188v1)
-2026-08-10 · Donghwa Seo, Doohwi Cha, Seunghan Son, Juyeong Lee
-> Crypto-listed equity perpetuals trade while the primary cash market is closed, yet still need a mark for margin, funding, and liquidation. We model the closed-window mark as the fixed point of an oracle operator with two blocks: external anchoring and self/peer derivative reference. From marks and proxies alone the two are observationally equivalent: every reduced form admits infinitely many topol...
 
 Back to [[Feed]]
