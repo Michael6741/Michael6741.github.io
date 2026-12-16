@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-16T22:15:39+00:00",
+ "updated_utc": "2026-12-16T22:33:37+00:00",
  "status": {
-  "runner": "GitHub Actions 1000002616",
+  "runner": "GitHub Actions 1000002621",
   "markets_seen": 64,
-  "placed": 19,
-  "settled": 44,
+  "placed": 10,
+  "settled": 0,
   "error": null
  },
  "lean": {
@@ -21,9 +21,9 @@
  },
  "bettors": {
   "Forecaster": {
-   "bets": 154,
+   "bets": 160,
    "settled": 117,
-   "open": 37,
+   "open": 43,
    "wins": 72,
    "hit_rate": 0.615,
    "staked": 1172.08,
@@ -34,9 +34,9 @@
    "brier_kalshi": 0.1687,
    "by_kind": {
     "above": {
-     "bets": 97,
+     "bets": 101,
      "settled": 71,
-     "open": 26,
+     "open": 30,
      "wins": 49,
      "hit_rate": 0.69,
      "staked": 705.92,
@@ -47,9 +47,9 @@
      "brier_kalshi": 0.1554
     },
     "range": {
-     "bets": 57,
+     "bets": 59,
      "settled": 46,
-     "open": 11,
+     "open": 13,
      "wins": 23,
      "hit_rate": 0.5,
      "staked": 466.16,
@@ -62,9 +62,9 @@
    },
    "by_coin": {
     "BTC": {
-     "bets": 86,
+     "bets": 88,
      "settled": 66,
-     "open": 20,
+     "open": 22,
      "wins": 39,
      "hit_rate": 0.591,
      "staked": 663.62,
@@ -75,9 +75,9 @@
      "brier_kalshi": 0.1839
     },
     "ETH": {
-     "bets": 68,
+     "bets": 72,
      "settled": 51,
-     "open": 17,
+     "open": 21,
      "wins": 33,
      "hit_rate": 0.647,
      "staked": 508.46,
@@ -90,9 +90,9 @@
    },
    "by_horizon": {
     "under 2 hours": {
-     "bets": 104,
+     "bets": 109,
      "settled": 97,
-     "open": 7,
+     "open": 12,
      "wins": 60,
      "hit_rate": 0.619,
      "staked": 973.02,
@@ -103,9 +103,9 @@
      "brier_kalshi": 0.1588
     },
     "2 to 30 hours": {
-     "bets": 24,
+     "bets": 25,
      "settled": 20,
-     "open": 4,
+     "open": 5,
      "wins": 12,
      "hit_rate": 0.6,
      "staked": 199.06,
@@ -227,9 +227,9 @@
    ]
   },
   "Forecaster + agents' lean": {
-   "bets": 267,
+   "bets": 271,
    "settled": 224,
-   "open": 43,
+   "open": 47,
    "wins": 125,
    "hit_rate": 0.558,
    "staked": 2255.54,
@@ -240,9 +240,9 @@
    "brier_kalshi": 0.1588,
    "by_kind": {
     "above": {
-     "bets": 157,
+     "bets": 159,
      "settled": 131,
-     "open": 26,
+     "open": 28,
      "wins": 77,
      "hit_rate": 0.588,
      "staked": 1315.0,
@@ -253,9 +253,9 @@
      "brier_kalshi": 0.1727
     },
     "range": {
-     "bets": 110,
+     "bets": 112,
      "settled": 93,
-     "open": 17,
+     "open": 19,
      "wins": 48,
      "hit_rate": 0.516,
      "staked": 940.54,
@@ -268,9 +268,9 @@
    },
    "by_coin": {
     "BTC": {
-     "bets": 117,
+     "bets": 118,
      "settled": 98,
-     "open": 19,
+     "open": 20,
      "wins": 59,
      "hit_rate": 0.602,
      "staked": 986.04,
@@ -281,9 +281,9 @@
      "brier_kalshi": 0.1853
     },
     "ETH": {
-     "bets": 150,
+     "bets": 153,
      "settled": 126,
-     "open": 24,
+     "open": 27,
      "wins": 66,
      "hit_rate": 0.524,
      "staked": 1269.5,
@@ -296,9 +296,9 @@
    },
    "by_horizon": {
     "under 2 hours": {
-     "bets": 211,
+     "bets": 214,
      "settled": 203,
-     "open": 8,
+     "open": 11,
      "wins": 108,
      "hit_rate": 0.532,
      "staked": 2042.97,
@@ -309,9 +309,9 @@
      "brier_kalshi": 0.152
     },
     "2 to 30 hours": {
-     "bets": 30,
+     "bets": 31,
      "settled": 21,
-     "open": 9,
+     "open": 10,
      "wins": 17,
      "hit_rate": 0.81,
      "staked": 212.57,
@@ -603,17 +603,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1618-T43999.99",
    "kind": "above",
-   "floor": 43999.99,
+   "floor": "43999.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 44043.38,
-   "our_p": 0.5305,
-   "kalshi_mid": 0.585,
+   "hours_left": "0.74",
+   "spot": "44043.38",
+   "our_p": "0.5305",
+   "kalshi_mid": "0.585",
    "side": "no",
-   "price": 0.42,
-   "contracts": 23,
-   "cost": 10.06,
+   "price": "0.42",
+   "contracts": "23",
+   "cost": "10.06",
    "result": "",
    "profit": ""
   },
@@ -623,17 +623,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1618-T44199.99",
    "kind": "above",
-   "floor": 44199.99,
+   "floor": "44199.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 44043.38,
-   "our_p": 0.2413,
-   "kalshi_mid": 0.185,
+   "hours_left": "0.74",
+   "spot": "44043.38",
+   "our_p": "0.2413",
+   "kalshi_mid": "0.185",
    "side": "yes",
-   "price": 0.19,
-   "contracts": 52,
-   "cost": 10.45,
+   "price": "0.19",
+   "contracts": "52",
+   "cost": "10.45",
    "result": "",
    "profit": ""
   },
@@ -643,17 +643,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1618-T43799.99",
    "kind": "above",
-   "floor": 43799.99,
+   "floor": "43799.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 44043.38,
-   "our_p": 0.8328,
-   "kalshi_mid": 0.885,
+   "hours_left": "0.74",
+   "spot": "44043.38",
+   "our_p": "0.8328",
+   "kalshi_mid": "0.885",
    "side": "no",
-   "price": 0.12,
-   "contracts": 83,
-   "cost": 10.58,
+   "price": "0.12",
+   "contracts": "83",
+   "cost": "10.58",
    "result": "",
    "profit": ""
   },
@@ -663,17 +663,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1618-T44299.99",
    "kind": "above",
-   "floor": 44299.99,
+   "floor": "44299.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 44043.38,
-   "our_p": 0.1407,
-   "kalshi_mid": 0.095,
+   "hours_left": "0.74",
+   "spot": "44043.38",
+   "our_p": "0.1407",
+   "kalshi_mid": "0.095",
    "side": "yes",
-   "price": 0.1,
-   "contracts": 99,
-   "cost": 10.53,
+   "price": "0.1",
+   "contracts": "99",
+   "cost": "10.53",
    "result": "",
    "profit": ""
   },
@@ -683,17 +683,17 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1618-T1354.99",
    "kind": "above",
-   "floor": 1354.99,
+   "floor": "1354.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.4048,
-   "kalshi_mid": 0.275,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.4048",
+   "kalshi_mid": "0.275",
    "side": "yes",
-   "price": 0.28,
-   "contracts": 35,
-   "cost": 10.3,
+   "price": "0.28",
+   "contracts": "35",
+   "cost": "10.3",
    "result": "",
    "profit": ""
   },
@@ -703,17 +703,17 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1618-T1349.99",
    "kind": "above",
-   "floor": 1349.99,
+   "floor": "1349.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.4723,
-   "kalshi_mid": 0.625,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.4723",
+   "kalshi_mid": "0.625",
    "side": "no",
-   "price": 0.38,
-   "contracts": 26,
-   "cost": 10.31,
+   "price": "0.38",
+   "contracts": "26",
+   "cost": "10.31",
    "result": "",
    "profit": ""
   },
@@ -723,17 +723,17 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1618-T1359.99",
    "kind": "above",
-   "floor": 1359.99,
+   "floor": "1359.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.2269,
-   "kalshi_mid": 0.085,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.2269",
+   "kalshi_mid": "0.085",
    "side": "yes",
-   "price": 0.09,
-   "contracts": 111,
-   "cost": 10.63,
+   "price": "0.09",
+   "contracts": "111",
+   "cost": "10.63",
    "result": "",
    "profit": ""
   },
@@ -743,17 +743,17 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1618-T1359.99",
    "kind": "above",
-   "floor": 1359.99,
+   "floor": "1359.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.1446,
-   "kalshi_mid": 0.085,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.1446",
+   "kalshi_mid": "0.085",
    "side": "yes",
-   "price": 0.09,
-   "contracts": 111,
-   "cost": 10.63,
+   "price": "0.09",
+   "contracts": "111",
+   "cost": "10.63",
    "result": "",
    "profit": ""
   },
@@ -763,17 +763,17 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1618-T1344.99",
    "kind": "above",
-   "floor": 1344.99,
+   "floor": "1344.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.7923,
-   "kalshi_mid": 0.895,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.7923",
+   "kalshi_mid": "0.895",
    "side": "no",
-   "price": 0.11,
-   "contracts": 90,
-   "cost": 10.52,
+   "price": "0.11",
+   "contracts": "90",
+   "cost": "10.52",
    "result": "",
    "profit": ""
   },
@@ -783,17 +783,17 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1618-T1344.99",
    "kind": "above",
-   "floor": 1344.99,
+   "floor": "1344.99",
    "cap": "",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.684,
-   "kalshi_mid": 0.895,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.684",
+   "kalshi_mid": "0.895",
    "side": "no",
-   "price": 0.11,
-   "contracts": 90,
-   "cost": 10.52,
+   "price": "0.11",
+   "contracts": "90",
+   "cost": "10.52",
    "result": "",
    "profit": ""
   },
@@ -803,17 +803,17 @@
    "coin": "ETH",
    "ticker": "KXETH-26DEC1618-B1352",
    "kind": "range",
-   "floor": 1350,
-   "cap": 1354.99,
+   "floor": "1350",
+   "cap": "1354.99",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.2173,
-   "kalshi_mid": 0.345,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.2173",
+   "kalshi_mid": "0.345",
    "side": "no",
-   "price": 0.66,
-   "contracts": 15,
-   "cost": 10.14,
+   "price": "0.66",
+   "contracts": "15",
+   "cost": "10.14",
    "result": "",
    "profit": ""
   },
@@ -823,17 +823,17 @@
    "coin": "ETH",
    "ticker": "KXETH-26DEC1618-B1352",
    "kind": "range",
-   "floor": 1350,
-   "cap": 1354.99,
+   "floor": "1350",
+   "cap": "1354.99",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.1991,
-   "kalshi_mid": 0.345,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.1991",
+   "kalshi_mid": "0.345",
    "side": "no",
-   "price": 0.66,
-   "contracts": 15,
-   "cost": 10.14,
+   "price": "0.66",
+   "contracts": "15",
+   "cost": "10.14",
    "result": "",
    "profit": ""
   },
@@ -843,17 +843,17 @@
    "coin": "ETH",
    "ticker": "KXETH-26DEC1618-B1357",
    "kind": "range",
-   "floor": 1355,
-   "cap": 1359.99,
+   "floor": "1355",
+   "cap": "1359.99",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.1278,
-   "kalshi_mid": 0.2,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.1278",
+   "kalshi_mid": "0.2",
    "side": "no",
-   "price": 0.81,
-   "contracts": 12,
-   "cost": 9.85,
+   "price": "0.81",
+   "contracts": "12",
+   "cost": "9.85",
    "result": "",
    "profit": ""
   },
@@ -863,17 +863,17 @@
    "coin": "ETH",
    "ticker": "KXETH-26DEC1618-B1347",
    "kind": "range",
-   "floor": 1345,
-   "cap": 1349.99,
+   "floor": "1345",
+   "cap": "1349.99",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.1696,
-   "kalshi_mid": 0.24,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.1696",
+   "kalshi_mid": "0.24",
    "side": "no",
-   "price": 0.77,
-   "contracts": 12,
-   "cost": 9.39,
+   "price": "0.77",
+   "contracts": "12",
+   "cost": "9.39",
    "result": "",
    "profit": ""
   },
@@ -883,17 +883,177 @@
    "coin": "ETH",
    "ticker": "KXETH-26DEC1618-B1342",
    "kind": "range",
-   "floor": 1340,
-   "cap": 1344.99,
+   "floor": "1340",
+   "cap": "1344.99",
    "close_utc": "2026-12-16 23:00",
-   "hours_left": 0.74,
-   "spot": 1352.58,
-   "our_p": 0.1483,
-   "kalshi_mid": 0.075,
+   "hours_left": "0.74",
+   "spot": "1352.58",
+   "our_p": "0.1483",
+   "kalshi_mid": "0.075",
    "side": "yes",
-   "price": 0.09,
-   "contracts": 111,
-   "cost": 10.63,
+   "price": "0.09",
+   "contracts": "111",
+   "cost": "10.63",
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster",
+   "coin": "BTC",
+   "ticker": "KXBTCD-26DEC1618-T44099.99",
+   "kind": "above",
+   "floor": 44099.99,
+   "cap": "",
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 44169.42,
+   "our_p": 0.6757,
+   "kalshi_mid": 0.575,
+   "side": "yes",
+   "price": 0.58,
+   "contracts": 17,
+   "cost": 10.15,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster",
+   "coin": "BTC",
+   "ticker": "KXBTC-26DEC1618-B43950",
+   "kind": "range",
+   "floor": 43900,
+   "cap": 43999.99,
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 44169.42,
+   "our_p": 0.0789,
+   "kalshi_mid": 0.125,
+   "side": "no",
+   "price": 0.88,
+   "contracts": 11,
+   "cost": 9.77,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETHD-26DEC1618-T1354.99",
+   "kind": "above",
+   "floor": 1354.99,
+   "cap": "",
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 1356.99,
+   "our_p": 0.4725,
+   "kalshi_mid": 0.625,
+   "side": "no",
+   "price": 0.38,
+   "contracts": 26,
+   "cost": 10.31,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster",
+   "coin": "ETH",
+   "ticker": "KXETHD-26DEC1618-T1349.99",
+   "kind": "above",
+   "floor": 1349.99,
+   "cap": "",
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 1356.99,
+   "our_p": 0.8283,
+   "kalshi_mid": 0.885,
+   "side": "no",
+   "price": 0.12,
+   "contracts": 83,
+   "cost": 10.58,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster",
+   "coin": "ETH",
+   "ticker": "KXETHD-26DEC1618-T1364.99",
+   "kind": "above",
+   "floor": 1364.99,
+   "cap": "",
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 1356.99,
+   "our_p": 0.1563,
+   "kalshi_mid": 0.095,
+   "side": "yes",
+   "price": 0.1,
+   "contracts": 99,
+   "cost": 10.53,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster",
+   "coin": "ETH",
+   "ticker": "KXETH-26DEC1618-B1357",
+   "kind": "range",
+   "floor": 1355,
+   "cap": 1359.99,
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 1356.99,
+   "our_p": 0.2765,
+   "kalshi_mid": 0.35,
+   "side": "no",
+   "price": 0.66,
+   "contracts": 15,
+   "cost": 10.14,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETH-26DEC1618-B1362",
+   "kind": "range",
+   "floor": 1360,
+   "cap": 1364.99,
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 1356.99,
+   "our_p": 0.1274,
+   "kalshi_mid": 0.22,
+   "side": "no",
+   "price": 0.8,
+   "contracts": 12,
+   "cost": 9.74,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETH-26DEC1618-B1347",
+   "kind": "range",
+   "floor": 1345,
+   "cap": 1349.99,
+   "close_utc": "2026-12-16 23:00",
+   "hours_left": 0.44,
+   "spot": 1356.99,
+   "our_p": 0.1494,
+   "kalshi_mid": 0.065,
+   "side": "yes",
+   "price": 0.08,
+   "contracts": 124,
+   "cost": 10.56,
    "result": "",
    "profit": ""
   },
@@ -1103,17 +1263,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1717-T43749.99",
    "kind": "above",
-   "floor": 43749.99,
+   "floor": "43749.99",
    "cap": "",
    "close_utc": "2026-12-17 22:00",
-   "hours_left": 23.74,
-   "spot": 44043.38,
-   "our_p": 0.6295,
-   "kalshi_mid": 0.565,
+   "hours_left": "23.74",
+   "spot": "44043.38",
+   "our_p": "0.6295",
+   "kalshi_mid": "0.565",
    "side": "yes",
-   "price": 0.57,
-   "contracts": 17,
-   "cost": 9.99,
+   "price": "0.57",
+   "contracts": "17",
+   "cost": "9.99",
    "result": "",
    "profit": ""
   },
@@ -1123,17 +1283,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1717-T43499.99",
    "kind": "above",
-   "floor": 43499.99,
+   "floor": "43499.99",
    "cap": "",
    "close_utc": "2026-12-17 22:00",
-   "hours_left": 23.74,
-   "spot": 44043.38,
-   "our_p": 0.6995,
-   "kalshi_mid": 0.615,
+   "hours_left": "23.74",
+   "spot": "44043.38",
+   "our_p": "0.6995",
+   "kalshi_mid": "0.615",
    "side": "yes",
-   "price": 0.62,
-   "contracts": 16,
-   "cost": 10.19,
+   "price": "0.62",
+   "contracts": "16",
+   "cost": "10.19",
    "result": "",
    "profit": ""
   },
@@ -1143,17 +1303,17 @@
    "coin": "BTC",
    "ticker": "KXBTCD-26DEC1717-T43249.99",
    "kind": "above",
-   "floor": 43249.99,
+   "floor": "43249.99",
    "cap": "",
    "close_utc": "2026-12-17 22:00",
-   "hours_left": 23.74,
-   "spot": 44043.38,
-   "our_p": 0.7544,
-   "kalshi_mid": 0.675,
+   "hours_left": "23.74",
+   "spot": "44043.38",
+   "our_p": "0.7544",
+   "kalshi_mid": "0.675",
    "side": "yes",
-   "price": 0.68,
-   "contracts": 14,
-   "cost": 9.74,
+   "price": "0.68",
+   "contracts": "14",
+   "cost": "9.74",
    "result": "",
    "profit": ""
   },
@@ -1163,17 +1323,57 @@
    "coin": "ETH",
    "ticker": "KXETHD-26DEC1717-T1309.99",
    "kind": "above",
-   "floor": 1309.99,
+   "floor": "1309.99",
    "cap": "",
    "close_utc": "2026-12-17 22:00",
-   "hours_left": 23.74,
-   "spot": 1352.58,
-   "our_p": 0.8334,
-   "kalshi_mid": 0.785,
+   "hours_left": "23.74",
+   "spot": "1352.58",
+   "our_p": "0.8334",
+   "kalshi_mid": "0.785",
    "side": "yes",
-   "price": 0.79,
-   "contracts": 12,
-   "cost": 9.62,
+   "price": "0.79",
+   "contracts": "12",
+   "cost": "9.62",
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "BTC",
+   "ticker": "KXBTCD-26DEC1717-T44999.99",
+   "kind": "above",
+   "floor": 44999.99,
+   "cap": "",
+   "close_utc": "2026-12-17 22:00",
+   "hours_left": 23.44,
+   "spot": 44169.42,
+   "our_p": 0.2417,
+   "kalshi_mid": 0.305,
+   "side": "no",
+   "price": 0.7,
+   "contracts": 14,
+   "cost": 10.01,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2026-12-16 22:33",
+   "bettor": "Forecaster",
+   "coin": "ETH",
+   "ticker": "KXETHD-26DEC1717-T1429.99",
+   "kind": "above",
+   "floor": 1429.99,
+   "cap": "",
+   "close_utc": "2026-12-17 22:00",
+   "hours_left": 23.44,
+   "spot": 1356.99,
+   "our_p": 0.105,
+   "kalshi_mid": 0.065,
+   "side": "yes",
+   "price": 0.07,
+   "contracts": 142,
+   "cost": 10.59,
    "result": "",
    "profit": ""
   },
@@ -1596,206 +1796,6 @@
    "cost": "10.08",
    "result": "",
    "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster",
-   "coin": "ETH",
-   "ticker": "KXETHD-26DEC1817-T1249.99",
-   "kind": "above",
-   "floor": "1249.99",
-   "cap": "",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.9427",
-   "kalshi_mid": "0.895",
-   "side": "yes",
-   "price": "0.9",
-   "contracts": "11",
-   "cost": "9.97",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1350",
-   "kind": "range",
-   "floor": "1330",
-   "cap": "1369.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.2448",
-   "kalshi_mid": "0.175",
-   "side": "yes",
-   "price": "0.18",
-   "contracts": "55",
-   "cost": "10.47",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1350",
-   "kind": "range",
-   "floor": "1330",
-   "cap": "1369.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.261",
-   "kalshi_mid": "0.175",
-   "side": "yes",
-   "price": "0.18",
-   "contracts": "55",
-   "cost": "10.47",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1390",
-   "kind": "range",
-   "floor": "1370",
-   "cap": "1409.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.1432",
-   "kalshi_mid": "0.195",
-   "side": "no",
-   "price": "0.81",
-   "contracts": "12",
-   "cost": "9.85",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1310",
-   "kind": "range",
-   "floor": "1290",
-   "cap": "1329.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.2224",
-   "kalshi_mid": "0.125",
-   "side": "yes",
-   "price": "0.13",
-   "contracts": "76",
-   "cost": "10.49",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1430",
-   "kind": "range",
-   "floor": "1410",
-   "cap": "1449.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.12",
-   "kalshi_mid": "0.165",
-   "side": "no",
-   "price": "0.84",
-   "contracts": "11",
-   "cost": "9.35",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1430",
-   "kind": "range",
-   "floor": "1410",
-   "cap": "1449.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.0764",
-   "kalshi_mid": "0.165",
-   "side": "no",
-   "price": "0.84",
-   "contracts": "11",
-   "cost": "9.35",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 10:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1470",
-   "kind": "range",
-   "floor": "1450",
-   "cap": "1489.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "59.44",
-   "spot": "1365.17",
-   "our_p": "0.0461",
-   "kalshi_mid": "0.1",
-   "side": "no",
-   "price": "0.91",
-   "contracts": "10",
-   "cost": "9.16",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 11:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "BTC",
-   "ticker": "KXBTC-26DEC1817-B43750",
-   "kind": "range",
-   "floor": "43500",
-   "cap": "43999.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "58.43",
-   "spot": "43882.49",
-   "our_p": "0.1064",
-   "kalshi_mid": "0.065",
-   "side": "yes",
-   "price": "0.07",
-   "contracts": "142",
-   "cost": "10.59",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-16 11:33",
-   "bettor": "Forecaster",
-   "coin": "ETH",
-   "ticker": "KXETH-26DEC1817-B1390",
-   "kind": "range",
-   "floor": "1370",
-   "cap": "1409.99",
-   "close_utc": "2026-12-18 22:00",
-   "hours_left": "58.43",
-   "spot": "1375.88",
-   "our_p": "0.2578",
-   "kalshi_mid": "0.195",
-   "side": "yes",
-   "price": "0.2",
-   "contracts": "49",
-   "cost": "10.35",
-   "result": "",
-   "profit": ""
   }
  ],
  "recent": [
@@ -1817,7 +1817,7 @@
    "contracts": "20",
    "cost": "10.15",
    "result": "no",
-   "profit": 9.85
+   "profit": "9.85"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1837,7 +1837,7 @@
    "contracts": "17",
    "cost": "9.82",
    "result": "no",
-   "profit": 7.18
+   "profit": "7.18"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1857,7 +1857,7 @@
    "contracts": "15",
    "cost": "9.85",
    "result": "no",
-   "profit": 5.15
+   "profit": "5.15"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1877,7 +1877,7 @@
    "contracts": "14",
    "cost": "10.01",
    "result": "no",
-   "profit": 3.99
+   "profit": "3.99"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1897,7 +1897,7 @@
    "contracts": "28",
    "cost": "10.25",
    "result": "no",
-   "profit": 17.75
+   "profit": "17.75"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1917,7 +1917,7 @@
    "contracts": "13",
    "cost": "9.55",
    "result": "no",
-   "profit": 3.45
+   "profit": "3.45"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1937,7 +1937,7 @@
    "contracts": "90",
    "cost": "10.52",
    "result": "no",
-   "profit": 79.48
+   "profit": "79.48"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1957,7 +1957,7 @@
    "contracts": "90",
    "cost": "10.52",
    "result": "no",
-   "profit": 79.48
+   "profit": "79.48"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1977,7 +1977,7 @@
    "contracts": "40",
    "cost": "10.53",
    "result": "no",
-   "profit": -10.53
+   "profit": "-10.53"
   },
   {
    "placed_utc": "2026-12-16 04:33",
@@ -1997,7 +1997,7 @@
    "contracts": "12",
    "cost": "9.74",
    "result": "no",
-   "profit": 2.26
+   "profit": "2.26"
   },
   {
    "placed_utc": "2026-12-16 05:19",
@@ -2017,7 +2017,7 @@
    "contracts": "14",
    "cost": "10.15",
    "result": "no",
-   "profit": -10.15
+   "profit": "-10.15"
   },
   {
    "placed_utc": "2026-12-16 05:33",
@@ -2037,7 +2037,7 @@
    "contracts": "13",
    "cost": "10.05",
    "result": "no",
-   "profit": -10.05
+   "profit": "-10.05"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2057,7 +2057,7 @@
    "contracts": "18",
    "cost": "9.86",
    "result": "no",
-   "profit": 8.14
+   "profit": "8.14"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2077,7 +2077,7 @@
    "contracts": "16",
    "cost": "9.87",
    "result": "no",
-   "profit": 6.13
+   "profit": "6.13"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2097,7 +2097,7 @@
    "contracts": "14",
    "cost": "9.74",
    "result": "yes",
-   "profit": 4.26
+   "profit": "4.26"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2117,7 +2117,7 @@
    "contracts": "15",
    "cost": "10.14",
    "result": "no",
-   "profit": 4.86
+   "profit": "4.86"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2137,7 +2137,7 @@
    "contracts": "13",
    "cost": "9.8",
    "result": "yes",
-   "profit": 3.2
+   "profit": "3.2"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2157,7 +2157,7 @@
    "contracts": "13",
    "cost": "9.55",
    "result": "no",
-   "profit": 3.45
+   "profit": "3.45"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2177,7 +2177,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "no",
-   "profit": -10.59
+   "profit": "-10.59"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2197,7 +2197,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "no",
-   "profit": -10.59
+   "profit": "-10.59"
   },
   {
    "placed_utc": "2026-12-16 06:33",
@@ -2217,7 +2217,7 @@
    "contracts": "15",
    "cost": "10.14",
    "result": "no",
-   "profit": 4.86
+   "profit": "4.86"
   },
   {
    "placed_utc": "2026-12-16 07:33",
@@ -2237,7 +2237,7 @@
    "contracts": "18",
    "cost": "9.86",
    "result": "no",
-   "profit": 8.14
+   "profit": "8.14"
   },
   {
    "placed_utc": "2026-12-16 07:33",
@@ -2257,7 +2257,7 @@
    "contracts": "15",
    "cost": "10.14",
    "result": "no",
-   "profit": 4.86
+   "profit": "4.86"
   },
   {
    "placed_utc": "2026-12-16 07:33",
@@ -2277,7 +2277,7 @@
    "contracts": "13",
    "cost": "9.55",
    "result": "yes",
-   "profit": 3.45
+   "profit": "3.45"
   },
   {
    "placed_utc": "2026-12-16 07:33",
@@ -2297,7 +2297,7 @@
    "contracts": "13",
    "cost": "9.55",
    "result": "yes",
-   "profit": 3.45
+   "profit": "3.45"
   },
   {
    "placed_utc": "2026-12-16 07:33",
@@ -2317,7 +2317,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "yes",
-   "profit": 131.41
+   "profit": "131.41"
   },
   {
    "placed_utc": "2026-12-16 08:33",
@@ -2337,7 +2337,7 @@
    "contracts": "12",
    "cost": "9.74",
    "result": "no",
-   "profit": -9.74
+   "profit": "-9.74"
   },
   {
    "placed_utc": "2026-12-16 08:33",
@@ -2357,7 +2357,7 @@
    "contracts": "166",
    "cost": "10.62",
    "result": "yes",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2026-12-16 08:33",
@@ -2377,7 +2377,7 @@
    "contracts": "29",
    "cost": "10.32",
    "result": "no",
-   "profit": -10.32
+   "profit": "-10.32"
   },
   {
    "placed_utc": "2026-12-16 08:33",
@@ -2397,7 +2397,7 @@
    "contracts": "11",
    "cost": "9.45",
    "result": "yes",
-   "profit": -9.45
+   "profit": "-9.45"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2417,7 +2417,7 @@
    "contracts": "18",
    "cost": "10.04",
    "result": "no",
-   "profit": 7.96
+   "profit": "7.96"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2437,7 +2437,7 @@
    "contracts": "14",
    "cost": "9.6",
    "result": "no",
-   "profit": 4.4
+   "profit": "4.4"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2457,7 +2457,7 @@
    "contracts": "14",
    "cost": "10.01",
    "result": "yes",
-   "profit": 3.99
+   "profit": "3.99"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2477,7 +2477,7 @@
    "contracts": "14",
    "cost": "10.01",
    "result": "yes",
-   "profit": 3.99
+   "profit": "3.99"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2497,7 +2497,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "yes",
-   "profit": 131.41
+   "profit": "131.41"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2517,7 +2517,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "no",
-   "profit": -10.59
+   "profit": "-10.59"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2537,7 +2537,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "no",
-   "profit": -10.59
+   "profit": "-10.59"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2557,7 +2557,7 @@
    "contracts": "142",
    "cost": "10.59",
    "result": "no",
-   "profit": -10.59
+   "profit": "-10.59"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2577,7 +2577,7 @@
    "contracts": "166",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2597,7 +2597,7 @@
    "contracts": "14",
    "cost": "9.74",
    "result": "no",
-   "profit": 4.26
+   "profit": "4.26"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2617,7 +2617,7 @@
    "contracts": "11",
    "cost": "9.56",
    "result": "yes",
-   "profit": 1.44
+   "profit": "1.44"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2637,7 +2637,7 @@
    "contracts": "43",
    "cost": "10.43",
    "result": "yes",
-   "profit": 32.57
+   "profit": "32.57"
   },
   {
    "placed_utc": "2026-12-16 09:33",
@@ -2657,7 +2657,7 @@
    "contracts": "10",
    "cost": "9.16",
    "result": "no",
-   "profit": 0.84
+   "profit": "0.84"
   },
   {
    "placed_utc": "2026-12-16 21:33",
@@ -2677,7 +2677,7 @@
    "contracts": "10",
    "cost": "9.35",
    "result": "no",
-   "profit": 0.65
+   "profit": "0.65"
   },
   {
    "placed_utc": "2026-12-16 20:33",
