@@ -4,13 +4,17 @@ It can also be run on its own with .github/workflows/crawl.yml ("Research feed")
 
 What it reads (all public, through official feeds or APIs; headlines, links and short abstracts only, never
 article text, never anything behind a login or paywall):
-  crypto news       CoinDesk, Cointelegraph, Decrypt, Bitcoin Magazine (RSS)                     every hour
-  stock news        CNBC (markets, economy) (RSS)                   every hour
-  official news     Federal Reserve (press releases, speeches), SEC (RSS)            every hour
+  crypto news       Cointelegraph, Decrypt, Bitcoin Magazine, The Block, Blockworks, CryptoSlate, The Defiant (RSS)
+                                                                                               every hour
+  stock news        CNBC (markets, earnings, economy), WSJ, Bloomberg, Nasdaq, Seeking Alpha, Fox Business (RSS)
+                                                                                               every hour
+  official news     Federal Reserve (press releases, speeches, research notes), SEC, CFTC, ECB (RSS) every hour
   company filings   SEC EDGAR: 8-K, 10-Q and 10-K filings of the companies in the stock brain  every 3 hours
   economy numbers   FRED (St. Louis Fed): fed funds rate, Treasury yields, VIX, jobs, inflation every 12 hours
+                    (any series FRED doesn't answer comes from its publisher: NY Fed, Treasury, Cboe, BLS)
   research papers   arXiv quantitative finance: crypto and stock trading papers                every 12 hours
   crypto market     CoinGecko: total market cap, volume, BTC and ETH dominance                  every 6 hours
+  crypto mood       Crypto Fear & Greed index (alternative.me)                                  every 6 hours
 
 Being polite: every news site's robots.txt is checked first and obeyed (the three data APIs, arXiv, SEC EDGAR
 and CoinGecko, are services published for programs to use; for them we follow their API rules instead), there is at least a couple of seconds between
@@ -18,7 +22,7 @@ two requests to the same site, each source is only asked again once its interval
 User-Agent names the crawler without any personal details. SEC EDGAR only answers programs that give a contact
 in the User-Agent: set the repository variable SEC_USER_AGENT (e.g. "Twin Trend research feed you@example.com")
 to switch company filings on. FRED often doesn't answer cloud servers; a free FRED API key in the secret
-FRED_API_KEY makes it reliable.
+FRED_API_KEY makes it reliable, and without one each missing series is read from the agency that publishes it.
 
 It's context, not signals: nothing here changes Twin Trend or the stock champion (vault/Rules/How the bot learns.md).
 
@@ -63,19 +67,31 @@ GAP = 2.0          # seconds between two requests to the same site
 ENC = "utf-8"
 
 # ---------- sources ----------
-FEEDS = {  # name: (market, url)
-    "CoinDesk": ("crypto", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
+FEEDS = {  # name: (market, url). CoinDesk was dropped 2026-12-16: it answers every GitHub server with 429 (bot wall).
     "Cointelegraph": ("crypto", "https://cointelegraph.com/rss"),
     "Decrypt": ("crypto", "https://decrypt.co/feed"),
     "Bitcoin Magazine": ("crypto", "https://bitcoinmagazine.com/.rss/full/"),
+    "The Block": ("crypto", "https://www.theblock.co/rss.xml"),
+    "Blockworks": ("crypto", "https://blockworks.co/feed"),
+    "CryptoSlate": ("crypto", "https://cryptoslate.com/feed/"),
+    "The Defiant": ("crypto", "https://thedefiant.io/api/feed"),
     "CNBC Markets": ("stocks", "https://www.cnbc.com/id/15839069/device/rss/rss.html"),
+    "CNBC Earnings": ("stocks", "https://www.cnbc.com/id/15839135/device/rss/rss.html"),
+    "WSJ Markets": ("stocks", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"),
+    "Bloomberg Markets": ("stocks", "https://feeds.bloomberg.com/markets/news.rss"),
+    "Nasdaq": ("stocks", "https://www.nasdaq.com/feed/rssoutbound?category=Markets"),
+    "Seeking Alpha": ("stocks", "https://seekingalpha.com/market_currents.xml"),
+    "Fox Business": ("stocks", "https://moxie.foxbusiness.com/google-publisher/markets.xml"),
     "CNBC Economy": ("economy", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
     "Federal Reserve": ("official", "https://www.federalreserve.gov/feeds/press_all.xml"),
     "Fed speeches": ("official", "https://www.federalreserve.gov/feeds/speeches.xml"),
+    "Fed research notes": ("official", "https://www.federalreserve.gov/feeds/feds_notes.xml"),
     "SEC": ("official", "https://www.sec.gov/news/pressreleases.rss"),
+    "CFTC": ("official", "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"),
+    "ECB": ("official", "https://www.ecb.europa.eu/rss/press.html"),
 }
 MARKETS = {"crypto": "Crypto", "stocks": "Stocks", "economy": "Economy", "official": "Official releases"}
-EVERY = {"feeds": 1, "EDGAR": 3, "FRED": 12, "arXiv": 12, "CoinGecko": 6}   # hours between visits
+EVERY = {"feeds": 1, "EDGAR": 3, "FRED": 12, "arXiv": 12, "CoinGecko": 6, "FNG": 6}   # hours between visits
 
 ARXIV = "https://export.arxiv.org/api/query?sortBy=submittedDate&sortOrder=descending&max_results=50&search_query="
 ARXIV_Q = {
@@ -88,6 +104,14 @@ GECKO = "https://api.coingecko.com/api/v3/global"
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers.json"
 SEC_SUBMISSIONS = "https://data.sec.gov/submissions/CIK{:010d}.json"
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={}&cosd={}"
+FNG = "https://api.alternative.me/fng/?limit=1"
+# when FRED doesn't answer (it often ignores cloud servers), the same numbers straight from the agency that publishes them
+NYFED_EFFR = "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate={}&endDate={}"
+TREASURY = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{0}/all"
+            "?type=daily_treasury_yield_curve&field_tdr_date_value={0}&page&_format=csv")
+CBOE_VIX = "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+BLS = "https://api.bls.gov/publicAPI/v1/timeseries/data/{}"          # v1 needs no key (25 requests a day)
+BLS_ID = {"UNRATE": "LNS14000000", "CPIAUCSL": "CUSR0000SA0"}        # the series FRED copies
 FRED_API = "https://api.stlouisfed.org/fred/series/observations?series_id={}&api_key={}&file_type=json&observation_start={}"
 # FRED series: (label, unit, vault note, how to read it)
 SERIES = {
@@ -358,9 +382,13 @@ def sec_ciks():
     return ciks
 
 
+class SwitchedOff(RuntimeError):
+    pass
+
+
 def fetch_filings(since):
     if SEC_UA == UA:
-        raise RuntimeError("off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)")
+        raise SwitchedOff("off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)")
     out, missing = [], []
     global GAP
     old_gap, GAP = GAP, 0.5          # SEC allows 10 requests a second; 2 a second is plenty
@@ -387,22 +415,98 @@ def fetch_filings(since):
     return out
 
 
-def fetch_economy():
-    start = (NOW - timedelta(days=800)).strftime("%Y-%m-%d")
-    rows = []
-    key = (os.environ.get("FRED_API_KEY") or "").strip()
-    if key:   # the official API (free key): reliable from GitHub's servers too
-        for sid in SERIES:
-            obs = fetch(FRED_API.format(sid, key, start), timeout=60, api=True).json()["observations"]
-            rows += [{"series": sid, "date": o["date"], "value": o["value"]} for o in obs if o["value"] not in ("", ".")]
-        return rows
+def fred_series(start, key):
+    """FRED, series by series. Returns rows and the series it couldn't get. Gives up on FRED after the first
+    timeout: when it ignores a cloud server it ignores every request, and each wait costs a minute."""
+    rows, missing = [], []
     for sid in SERIES:
-        r = fetch(FRED.format(sid, start), timeout=90)
-        rd = csv.reader(r.text.splitlines())
-        next(rd, None)
-        rows += [{"series": sid, "date": d, "value": v} for d, v in rd if v not in ("", ".")]
-        time.sleep(1)
-    return rows
+        if missing and not key:
+            missing.append(sid)
+            continue
+        try:
+            if key:   # the official API (free key): reliable from GitHub's servers too
+                obs = fetch(FRED_API.format(sid, key, start), timeout=60, api=True).json()["observations"]
+                rows += [{"series": sid, "date": o["date"], "value": o["value"]} for o in obs if o["value"] not in ("", ".")]
+            else:
+                rd = csv.reader(fetch(FRED.format(sid, start), timeout=45).text.splitlines())
+                next(rd, None)
+                rows += [{"series": sid, "date": d, "value": v} for d, v in rd if v not in ("", ".")]
+                time.sleep(1)
+        except (requests.RequestException, ValueError, KeyError):
+            missing.append(sid)
+    return rows, missing
+
+
+def us_date(s):
+    m, d, y = s.strip().split("/")
+    return f"{int(y):04d}-{int(m):02d}-{int(d):02d}"
+
+
+def from_publishers(missing, start):
+    """The same numbers FRED republishes, read from the agencies that make them (all free, no key).
+    -> rows, series it got, errors."""
+    rows, got, errs = [], [], []
+
+    def effr():               # the fed funds rate is the New York Fed's EFFR
+        d = fetch(NYFED_EFFR.format(start, NOW.strftime("%Y-%m-%d")), api=True).json()["refRates"]
+        return [{"series": "DFF", "date": r["effectiveDate"], "value": f"{r['percentRate']:.2f}"} for r in d]
+
+    def treasury():           # Treasury's daily par yield curve (what FRED's DGS series copy)
+        out = []
+        for year in range(int(start[:4]), NOW.year + 1):
+            for r in csv.DictReader(fetch(TREASURY.format(year), api=True).text.splitlines()):
+                if r.get("2 Yr") and r.get("10 Yr"):
+                    day, y2, y10 = us_date(r["Date"]), float(r["2 Yr"]), float(r["10 Yr"])
+                    out += [{"series": "DGS2", "date": day, "value": f"{y2:.2f}"},
+                            {"series": "DGS10", "date": day, "value": f"{y10:.2f}"},
+                            {"series": "T10Y2Y", "date": day, "value": f"{y10 - y2:.2f}"}]
+        return out
+
+    def vix():                # Cboe's own daily VIX closes
+        return [{"series": "VIXCLS", "date": us_date(r["DATE"]), "value": f"{float(r['CLOSE']):.2f}"}
+                for r in csv.DictReader(fetch(CBOE_VIX, api=True).text.splitlines()) if us_date(r["DATE"]) >= start]
+
+    def bls(sid):             # BLS: jobs and inflation (v1 gives the last three years)
+        d = fetch(BLS.format(BLS_ID[sid]), api=True).json()
+        if d.get("status") != "REQUEST_SUCCEEDED":
+            raise RuntimeError(" ".join(d.get("message") or [])[:120])
+        return [{"series": sid, "date": f"{o['year']}-{o['period'][1:]}-01", "value": o["value"]}
+                for o in d["Results"]["series"][0]["data"]
+                if o["period"].startswith("M") and o["period"] != "M13" and o["value"] not in ("", "-")]
+
+    jobs = [("NY Fed", ["DFF"], effr), ("Treasury", ["DGS2", "DGS10", "T10Y2Y"], treasury), ("Cboe", ["VIXCLS"], vix),
+            ("BLS", ["UNRATE"], lambda: bls("UNRATE")), ("BLS", ["CPIAUCSL"], lambda: bls("CPIAUCSL"))]
+    for who, sids, job in jobs:
+        want = [x for x in sids if x in missing]
+        if not want:
+            continue
+        try:
+            rows += [r for r in job() if r["series"] in want]
+            got.append(who)
+        except Exception as e:  # one agency down shouldn't lose the others
+            errs.append(f"{who}: {str(e)[:80]}")
+    return rows, got, errs
+
+
+def fetch_economy():
+    """-> rows, where they came from. FRED first; whatever it doesn't answer comes from the publisher."""
+    start = (NOW - timedelta(days=800)).strftime("%Y-%m-%d")
+    key = (os.environ.get("FRED_API_KEY") or "").strip()
+    rows, missing = fred_series(start, key)
+    via = ["FRED"] if rows else []
+    errs = []
+    if missing:
+        more, got, errs = from_publishers(missing, start)
+        rows += more
+        via += list(dict.fromkeys(got))
+    if not rows:
+        raise RuntimeError("FRED didn't answer; " + "; ".join(errs))
+    return rows, " + ".join(via) + (f" (missing: {'; '.join(errs)})" if errs else "")
+
+
+def fetch_fng():
+    d = fetch(FNG, api=True).json()["data"][0]
+    return {"fear_greed": int(d["value"]), "fear_greed_label": d["value_classification"]}
 
 
 # ---------- run bookkeeping ----------
@@ -420,13 +524,19 @@ def due(st, name, hours, force):
     return force or not last or last <= (NOW - timedelta(hours=hours, minutes=-10)).isoformat(timespec="seconds")
 
 
-def record(st, name, ok, items=None, error=None):
+def record(st, name, ok, items=None, error=None, via=None, off=False):
     e = st.setdefault(name, {})
     e["tried"] = NOW.isoformat(timespec="seconds")
     e["ok"] = ok
+    e.pop("off", None)
+    e.pop("via", None)
+    if off:
+        e["off"] = True          # switched off on purpose (needs a setting), not broken
     if ok:
         e["last_ok"] = e["tried"]
         e["items"] = items
+        if via:
+            e["via"] = via
         e.pop("error", None)
     else:
         msg = re.sub(r"api_key=[^&\s]+", "api_key=***", str(error))      # never write a key into the public repo
@@ -471,7 +581,7 @@ tags: [news]
 ---
 # News {day}
 
-{len(rows)} headlines gathered automatically by the research crawler (times UTC): crypto and stock news, and releases from the Fed and the SEC. Headlines and links only: open a link to read the story.
+{len(rows)} headlines gathered automatically by the research crawler (times UTC): crypto and stock news, and releases from the Fed, the SEC, the CFTC and the ECB. Headlines and links only: open a link to read the story.
 
 **Coins in the news:** {", ".join(f"[[{c}]] ({n})" for c, n in coins.most_common(10)) or "none"}
 **Companies in the news:** {", ".join(f"[[{CO_NOTE[c]}]] ({n})" for c, n in cos.most_common(10)) or "none"}
@@ -581,7 +691,7 @@ tags: [feed, stocks, macro]
 ---
 # Economy now
 
-The numbers the stock market watches most, from [FRED](https://fred.stlouisfed.org) (the St. Louis Fed's public database), refreshed twice a day. Context for the [[Markets and the economy]] notes; the stock agents don't trade on them.
+The numbers the stock market watches most, from [FRED](https://fred.stlouisfed.org) (the St. Louis Fed's public database), refreshed twice a day. When FRED doesn't answer, each number comes straight from the agency that publishes it (New York Fed, Treasury, Cboe, Bureau of Labor Statistics). Context for the [[Markets and the economy]] notes; the stock agents don't trade on them.
 
 {read.strip()}
 
@@ -608,13 +718,15 @@ def hub(headlines, glob, filings, econ_tab, papers, st):
     trows = "\n".join(f"| [[{topic_link(t).replace('|', chr(92) + '|')}]] | {n} | {tb.get(t, 0)} |" for t, n in tl.most_common(20))
     g = glob[-1] if glob else None
     gtxt = (f"- Total crypto market cap: ${float(g['total_mcap_usd']) / 1e12:.2f} trillion ({float(g['mcap_change_24h']):+.1f}% in 24 hours)\n"
-            f"- [[BTC]] dominance: {float(g['btc_dominance']):.1f}% · [[ETH]] dominance: {float(g['eth_dominance']):.1f}%") if g else "Not available yet."
+            f"- [[BTC]] dominance: {float(g['btc_dominance']):.1f}% · [[ETH]] dominance: {float(g['eth_dominance']):.1f}%"
+            + (f"\n- Crypto Fear & Greed index: {g['fear_greed']} of 100 ({g.get('fear_greed_label', '')}), see [[Market sentiment]]"
+               if g.get("fear_greed") else "")) if g else "Not available yet."
     etxt = "\n".join(f"- {SERIES[s][0]}: {econ_tab[s]['value']:.2f}{SERIES[s][1]}" for s in SERIES if s in econ_tab) or "Not available yet."
     official = sorted([r for r in headlines if r.get("market") == "official"], key=lambda r: r["time"], reverse=True)[:10]
     otxt = "\n".join(f"- {r['time'][:10]} · {r['source']}: [{esc(r['title'])}]({r['link']})" for r in official) or "None yet."
     ftxt = "\n".join(f"- {f['date']} · [[{f['company']}]] {f['form']}: [{f['what']}]({f['link']})"
                      for f in sorted(filings, key=lambda f: f["date"], reverse=True)[:8]) or "None yet."
-    stt = "\n".join(f"| {k} | {'ok' if v.get('ok') else 'failed'} | {(v.get('last_ok') or 'never')[:16].replace('T', ' ')} | "
+    stt = "\n".join(f"| {k} | {'ok' if v.get('ok') else 'off' if v.get('off') else 'failed'} | {(v.get('last_ok') or 'never')[:16].replace('T', ' ')} | "
                     f"{v.get('items', '') if v.get('ok') else esc(v.get('error', ''))[:90].replace('|', '/')} |" for k, v in sorted(st.items()))
     write_note("Feed.md", f"""---
 type: feed
@@ -631,7 +743,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 ## The whole crypto market (CoinGecko)
 {gtxt}
 
-## Latest official releases (Fed, SEC)
+## Latest official releases (Fed, SEC, CFTC, ECB)
 {otxt}
 
 ## Latest company filings ([[Company filings|all]])
@@ -691,7 +803,7 @@ def main(force=False):
     VAULT.mkdir(parents=True, exist_ok=True)
     DATA.mkdir(parents=True, exist_ok=True)
     st = load_status()
-    known = set(FEEDS) | {"_feeds", "SEC EDGAR filings", "FRED economy numbers", "arXiv papers", "CoinGecko"}
+    known = set(FEEDS) | {"_feeds", "SEC EDGAR filings", "FRED economy numbers", "arXiv papers", "CoinGecko", "Fear & Greed index"}
     st = {k: v for k, v in st.items() if k in known}
     log = []
 
@@ -721,19 +833,19 @@ def main(force=False):
             record(st, "SEC EDGAR filings", True, len(got))
             log.append(f"filings +{len(got)}")
         except Exception as e:
-            record(st, "SEC EDGAR filings", False, error=e)
+            record(st, "SEC EDGAR filings", False, error=e, off=isinstance(e, SwitchedOff))
     write_csv("filings.csv", sorted(filings, key=lambda f: (f["date"], f["ticker"])),
               ["date", "ticker", "company", "form", "items", "what", "id", "link"])
 
     econ = read_csv("economy.csv")
     if due(st, "FRED economy numbers", EVERY["FRED"], force):
         try:
-            got = fetch_economy()
+            got, via = fetch_economy()
             keys = {(r["series"], r["date"]) for r in got}
             econ = [r for r in econ if (r["series"], r["date"]) not in keys] + got
             econ.sort(key=lambda r: (r["series"], r["date"]))
             write_csv("economy.csv", econ, ["series", "date", "value"])
-            record(st, "FRED economy numbers", True, len({r["series"] for r in got}))
+            record(st, "FRED economy numbers", True, len({r["series"] for r in got}), via=via)
         except Exception as e:
             record(st, "FRED economy numbers", False, error=e)
     econ_tab = econ_table(econ)
@@ -759,11 +871,21 @@ def main(force=False):
     if due(st, "CoinGecko", EVERY["CoinGecko"], force):
         try:
             g = fetch_global()
+            same = [r for r in glob if r["date"] == g["date"]]
+            g = {**(same[-1] if same else {}), **g}      # keep today's Fear & Greed reading
             glob = [r for r in glob if r["date"] != g["date"]] + [g]
-            write_csv("global.csv", glob, list(g))
+            write_csv("global.csv", glob, list(dict.fromkeys(k for r in glob for k in r)))
             record(st, "CoinGecko", True, 1)
         except Exception as e:
             record(st, "CoinGecko", False, error=e)
+    if glob and due(st, "Fear & Greed index", EVERY["FNG"], force):
+        try:
+            glob[-1] = {**glob[-1], **fetch_fng()}
+            fields = list(dict.fromkeys(k for r in glob for k in r))
+            write_csv("global.csv", glob, fields)
+            record(st, "Fear & Greed index", True, 1)
+        except Exception as e:
+            record(st, "Fear & Greed index", False, error=e)
 
     for day in {r["time"][:10] for r in new}:          # rewrite only the days that got new headlines
         day_note(day, [r for r in headlines if r["time"][:10] == day])
