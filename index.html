@@ -81,7 +81,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 .w15n{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 12px;margin-bottom:10px;font:12px var(--mono)}.w15n span{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.w15n b{font:700 16px var(--mono);white-space:nowrap}
 .fresh{font:11px var(--mono);color:var(--mut);margin-top:6px;letter-spacing:.03em}.fresh::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-right:6px;vertical-align:middle}.fresh.old::before{background:var(--bad)}.fresh.old{color:var(--bad)}
 .w15mode{display:flex;border:1px solid var(--rule);border-radius:3px;overflow:hidden;align-self:flex-end}.w15mode button{font:600 13px var(--mono);padding:7px 14px;border:0;background:transparent;color:var(--mut);cursor:pointer}.w15mode button[aria-pressed=true]{background:var(--hot);color:#fff}
-.w15k{font:12px var(--mono);margin:-2px 0 10px;display:grid;gap:6px}.w15k span{color:var(--mut)}.w15k b{white-space:nowrap;margin-right:8px}.w15k .kh i{font-style:normal;white-space:nowrap;margin-right:10px}
+.w15k{font:12px var(--mono);margin:-2px 0 10px;display:grid;gap:6px}.w15k span{color:var(--mut)}.w15k b{white-space:nowrap;margin-right:8px}.w15k .kh i{font-style:normal;font-size:14px;margin-right:2px}.w15n .big{grid-column:span 2}.w15n .big b{font-size:18px}.kodds{display:grid;gap:4px}.kbar{display:flex;height:22px;border-radius:3px;overflow:hidden;font:700 11px var(--mono)}.kbar i{font-style:normal;display:flex;align-items:center;padding:0 8px;color:#001018;white-space:nowrap;overflow:hidden}.kbar i.pos{background:var(--good)}.kbar i.neg{background:var(--bad);justify-content:flex-end}.kcost b{margin:0 2px}.kpick{border:1px solid var(--rule);border-radius:4px;padding:10px 12px;background:rgba(255,255,255,.02)}.kpick.go{border-color:var(--hot);box-shadow:0 0 0 1px var(--hot) inset}.kpick div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.kpick div b{font:700 18px var(--mono);color:var(--ink)}.kpick.go div b{color:var(--hot)}.kpick p{margin:6px 0 0;color:var(--ink);line-height:1.45}.kpick p.fine{color:var(--mut);font-size:11px}
 @media(max-width:980px){.p-w15{grid-column:span 12}}@media(max-width:640px){.w15n{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <link rel="stylesheet" href="theme.css?v=20261210">
@@ -175,7 +175,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 </div></section>
 
 <section class="band" style="padding-top:0" id="w15"><div class="wrap">
- <div class="head" style="margin-bottom:14px"><div><h2 id="w15T">15-minute windows</h2><p class="note" style="margin:6px 0 0">Bitcoin and Ether cut into time windows: 15 minutes (starting on the :00, :15, :30 and :45) or 1 hour, shown in your time. Each bar is one window: green if the price ended higher than it started, red if lower, and the outlined bar is the window happening now, moving with the live price every second. In 15-minute mode each window is measured against <b>Kalshi's target price</b> for it (Kalshi's up/down markets KXBTC15M and KXETH15M: YES wins if the price ends at or over the target), with what YES and NO cost on Kalshi right now and Kalshi's recent results. Kalshi's numbers refresh every minute (every few seconds in the desktop app). "Our chance" uses how much the price has been moving lately, not a guess about direction, because our forecast lab found short-term direction is close to a coin flip. Watching only: no account, no bets.</p></div>
+ <div class="head" style="margin-bottom:14px"><div><h2 id="w15T">15-minute windows</h2><p class="note" style="margin:6px 0 0">Kalshi runs an over/under bet on Bitcoin and Ether every 15 minutes. Each panel shows the line, whether the price is over or under it right now, Kalshi's odds, and the bot's pick. Switch to 1 hour for hourly windows. Watching only: no account, no real bets.</p></div>
   <div class="w15mode" id="w15Mode" role="group" aria-label="Window length"><button type="button" data-m="15">15 min</button><button type="button" data-m="60">1 hour</button></div></div>
  <div class="pulse">
   <div class="panel p-w15"><h3 id="w15H-BTC">BTC · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-BTC"></div><div class="w15k" id="w15K-BTC"></div><div class="cv" id="w15C-BTC"><canvas aria-label="Bitcoin 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-BTC"></div><div class="fresh" id="w15U-BTC"></div></div>
@@ -388,7 +388,7 @@ load(); setInterval(load, 5*60e3);
 </script>
 
 <script src="fx.js?v=20261210"></script>
-<script src="fx15.js?v=20261216"></script>
+<script src="fx15.js?v=20261216c"></script>
 <script src="net.js"></script>
 <script src="deck.js"></script>
 <script>
