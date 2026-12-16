@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Low volatility"
 champion: "no"
 setting: "n=25,vw=126,filt=200"
-paper_value: 9405.27
-sharpe_since_2008: 0.6759
-updated: "2026-12-15T22:34+00:00"
+paper_value: 9398.44
+sharpe_since_2008: 0.6754
+updated: "2026-12-16T22:15+00:00"
 tags: ['agent', 'stocks', 'low-volatility']
 ---
 # Calm Compounder (stock agent)
 
 **Rule:** Buys the calmest S&P 500 stocks (lowest volatility) each month; optional S&P trend switch to T-bills.
 
-## Right now (2026-12-15 close)
+## Right now (2026-12-16 close)
 - Settings in use: `n=25,vw=126,filt=200` (picked from 12 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,405.27 from $10,000 since 2026-12-03 (-5.9%)
-- Last 12 months: +7.4%, worst drop -12%
+- Paper account: $9,398.44 from $10,000 since 2026-12-03 (-6.0%)
+- Last 12 months: +6.3%, worst drop -12%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
 | 2008 | +6.4% | 0.68 | -16% |
-| 2011 | +6.8% | 0.69 | -16% |
+| 2011 | +6.7% | 0.69 | -16% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, fails with triple costs, fails one day late, other settings weaker.

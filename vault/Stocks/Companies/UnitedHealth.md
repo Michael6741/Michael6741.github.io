@@ -2,7 +2,7 @@
 type: "company"
 ticker: "UNH"
 sector: "Health care"
-cagr: 0.1121
+cagr: 0.1123
 worst_drop: -0.744
 beta: 0.86
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The largest US health insurer, plus the Optum health-services business. A steady compounder for 15 years until a sharp fall in 2025 on rising costs and a CEO change.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $102,984: +11.2% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $103,326: +11.2% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.49 vs 0.61 · [[Volatility]] 32% · [[Beta]] 0.86 · [[Correlation]] with the market 0.51
 - Worst drop -74% (Dec 21, 2005 to Nov 20, 2008), back to the old high on Apr 2, 2013
 - Best year [[Stocks in 2021|2021]] +45% · worst year [[Stocks in 2008|2008]] -54%

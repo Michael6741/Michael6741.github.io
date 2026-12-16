@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Windows, Office, the Azure cloud and a large stake in OpenAI. A slow grower in the 2000s that reinvented itself around the cloud after Satya Nadella became CEO in 2014.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $231,146: +15.4% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $231,151: +15.4% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.66 vs 0.61 · [[Volatility]] 27% · [[Beta]] 1.04 · [[Correlation]] with the market 0.71
 - Worst drop -58% (Nov 1, 2007 to Mar 9, 2009), back to the old high on Apr 30, 2013
 - Best year [[Stocks in 2009|2009]] +60% · worst year [[Stocks in 2008|2008]] -44%

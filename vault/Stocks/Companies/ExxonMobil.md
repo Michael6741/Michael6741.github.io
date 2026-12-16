@@ -2,7 +2,7 @@
 type: "company"
 ticker: "XOM"
 sector: "Energy"
-cagr: 0.0855
+cagr: 0.0856
 worst_drop: -0.624
 beta: 0.86
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The biggest US oil company. The largest company in the S&P 500 in the late 2000s, it was dropped from the Dow in 2020 after the oil crash, then was the best big stock of 2022.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $60,506: +8.5% a year vs +10.2% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $60,618: +8.6% a year vs +10.3% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.44 vs 0.61 · [[Volatility]] 27% · [[Beta]] 0.86 · [[Correlation]] with the market 0.62
 - Worst drop -62% (Jun 23, 2014 to Mar 23, 2020), back to the old high on Jan 25, 2022
 - Best year [[Stocks in 2022|2022]] +87% · worst year [[Stocks in 2020|2020]] -36%

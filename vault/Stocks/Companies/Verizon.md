@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The largest US wireless carrier by revenue; a slow-growing, high-dividend stock.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $40,550: +6.6% a year vs +10.2% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $40,575: +6.6% a year vs +10.3% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.41 vs 0.61 · [[Volatility]] 21% · [[Beta]] 0.55 · [[Correlation]] with the market 0.50
 - Worst drop -43% (Oct 31, 2007 to Oct 24, 2008), back to the old high on Jan 3, 2011
 - Best year 2006 +35% · worst year 2005 -22%

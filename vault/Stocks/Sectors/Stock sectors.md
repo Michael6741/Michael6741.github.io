@@ -8,11 +8,11 @@ The S&P 500 is split into 11 sectors (the GICS system). The bot's data has a fun
 
 | Sector | Fund | Per year | Sharpe | Worst drop |
 |---|---|---|---|---|
-| [[Technology]] | XLK | +14.4% | 0.70 | -53% |
+| [[Technology]] | XLK | +14.5% | 0.71 | -53% |
 | [[Health care]] | XLV | +10.3% | 0.67 | -39% |
 | [[Consumer discretionary]] | XLY | +10.2% | 0.55 | -59% |
-| [[Industrials]] | XLI | +9.8% | 0.55 | -62% |
-| [[Consumer staples]] | XLP | +9.1% | 0.68 | -32% |
+| [[Industrials]] | XLI | +9.8% | 0.56 | -62% |
+| [[Consumer staples]] | XLP | +9.0% | 0.68 | -32% |
 | [[Utilities]] | XLU | +8.8% | 0.55 | -46% |
 | [[Energy]] | XLE | +8.5% | 0.43 | -71% |
 | [[Materials]] | XLB | +7.8% | 0.44 | -60% |

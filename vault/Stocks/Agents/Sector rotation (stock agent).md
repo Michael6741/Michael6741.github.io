@@ -3,19 +3,19 @@ type: "stock-agent"
 family: "Rotation"
 champion: "no"
 setting: "k=4,lb=252"
-paper_value: 9372.09
-sharpe_since_2008: 0.4808
-updated: "2026-12-15T22:34+00:00"
+paper_value: 9379.5
+sharpe_since_2008: 0.4811
+updated: "2026-12-16T22:15+00:00"
 tags: ['agent', 'stocks', 'rotation']
 ---
 # Sector rotation (stock agent)
 
 **Rule:** Holds the 2-4 strongest of 9 sector funds, only those beating T-bills.
 
-## Right now (2026-12-15 close)
+## Right now (2026-12-16 close)
 - Settings in use: `k=4,lb=252` (picked from 9 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,372.09 from $10,000 since 2026-12-03 (-6.3%)
-- Last 12 months: +15.8%, worst drop -10%
+- Paper account: $9,379.50 from $10,000 since 2026-12-03 (-6.2%)
+- Last 12 months: +15.5%, worst drop -10%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

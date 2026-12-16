@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Industrial gases (oxygen, nitrogen, hydrogen) for hospitals, factories and chip makers. Merged with Praxair in 2018.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $166,269: +13.7% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $166,279: +13.7% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.65 vs 0.61 · [[Volatility]] 25% · [[Beta]] 0.94 · [[Correlation]] with the market 0.72
 - Worst drop -52% (Jun 23, 2008 to Nov 20, 2008), back to the old high on Dec 3, 2010
 - Best year 2007 +52% · worst year [[Stocks in 2008|2008]] -32%

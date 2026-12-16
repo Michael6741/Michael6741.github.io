@@ -2,7 +2,7 @@
 type: "company"
 ticker: "BA"
 sector: "Industrials"
-cagr: 0.0677
+cagr: 0.0678
 worst_drop: -0.779
 beta: 1.15
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The largest US plane maker. Two 737 MAX crashes (2018, 2019) grounded the plane worldwide; the pandemic and a 2024 door-plug blowout hit it again.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $42,089: +6.8% a year vs +10.2% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $42,188: +6.8% a year vs +10.3% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.36 vs 0.61 · [[Volatility]] 35% · [[Beta]] 1.15 · [[Correlation]] with the market 0.62
 - Worst drop -78% (Mar 1, 2019 to Mar 20, 2020), still below that old high
 - Best year [[Stocks in 2017|2017]] +95% · worst year [[Stocks in 2008|2008]] -50%

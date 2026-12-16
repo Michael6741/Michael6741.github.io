@@ -2,7 +2,7 @@
 type: "company"
 ticker: "MA"
 sector: "Financials"
-cagr: 0.2777
+cagr: 0.2779
 worst_drop: -0.627
 beta: 1.09
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The second-largest card network, with the same toll-booth model as Visa. Listed in 2006.
 
-## Measured (2006 to 2026-12-15, dividends reinvested)
-- $10,000 became $1,540,597: +27.8% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+## Measured (2006 to 2026-12-16, dividends reinvested)
+- $10,000 became $1,547,241: +27.8% a year vs +10.6% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.92 vs 0.62 · [[Volatility]] 32% · [[Beta]] 1.09 · [[Correlation]] with the market 0.66
 - Worst drop -63% (Jun 2, 2008 to Jan 20, 2009), back to the old high on Jul 7, 2011
 - Best year 2007 +119% · worst year [[Stocks in 2008|2008]] -33%

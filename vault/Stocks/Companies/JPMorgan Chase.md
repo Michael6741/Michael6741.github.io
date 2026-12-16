@@ -2,7 +2,7 @@
 type: "company"
 ticker: "JPM"
 sector: "Financials"
-cagr: 0.1249
+cagr: 0.1252
 worst_drop: -0.681
 beta: 1.33
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 The biggest US bank, run by Jamie Dimon since 2005. Bought Bear Stearns in 2008 and First Republic in 2023 with government help, and came out of each crisis bigger.
 
-## Measured (2005 to 2026-12-15, dividends reinvested)
-- $10,000 became $132,328: +12.5% a year vs +10.2% for the [[S&P 500]] over the same years (beat it)
+## Measured (2005 to 2026-12-16, dividends reinvested)
+- $10,000 became $133,057: +12.5% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
 - [[Sharpe ratio]] 0.51 vs 0.61 · [[Volatility]] 35% · [[Beta]] 1.33 · [[Correlation]] with the market 0.71
 - Worst drop -68% (May 9, 2007 to Mar 9, 2009), back to the old high on Jan 16, 2013
 - Best year [[Stocks in 2019|2019]] +47% · worst year [[Stocks in 2008|2008]] -25%
