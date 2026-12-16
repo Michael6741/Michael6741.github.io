@@ -1,0 +1,39 @@
+name: Kalshi live numbers for the website
+
+# Publishes Kalshi's 15-minute BTC/ETH numbers (target price, YES/NO prices, recent results) every minute to the
+# "kalshi-live" branch, which the home page reads. Browsers can't read Kalshi themselves, so a server has to.
+# READ ONLY: no Kalshi account, key or orders. Always on GitHub's servers (never the PC: a job that runs for
+# hours would block the hourly bot there). Each run lasts ~5h40m; the 2-hourly schedule queues the next one, and the
+# concurrency group keeps exactly one running, so there's no gap between runs.
+on:
+  schedule:
+    - cron: "7 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kalshi-live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q requests
+      - name: Publish Kalshi's numbers every minute (read only)
+        env:
+          GIT_AUTHOR_NAME: twin-trend-bot
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: twin-trend-bot
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: python bot/kalshi15_live.py --minutes 340 --every 60

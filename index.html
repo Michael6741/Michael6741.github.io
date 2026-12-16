@@ -175,7 +175,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--hot);outline-of
 </div></section>
 
 <section class="band" style="padding-top:0" id="w15"><div class="wrap">
- <div class="head" style="margin-bottom:14px"><div><h2 id="w15T">15-minute windows</h2><p class="note" style="margin:6px 0 0">Bitcoin and Ether cut into time windows: 15 minutes (starting on the :00, :15, :30 and :45) or 1 hour, shown in your time. Each bar is one window: green if the price ended higher than it started, red if lower, and the outlined bar is the window happening now, moving with the live price every second. In 15-minute mode each window is measured against <b>Kalshi's target price</b> for it (Kalshi's up/down markets KXBTC15M and KXETH15M: YES wins if the price ends at or over the target), with what YES and NO cost on Kalshi right now and Kalshi's recent results. Kalshi only lets the desktop app read it live; on this website the target is estimated from Coinbase and Kalshi's results update hourly. "Our chance" uses how much the price has been moving lately, not a guess about direction, because our forecast lab found short-term direction is close to a coin flip. Watching only: no account, no bets.</p></div>
+ <div class="head" style="margin-bottom:14px"><div><h2 id="w15T">15-minute windows</h2><p class="note" style="margin:6px 0 0">Bitcoin and Ether cut into time windows: 15 minutes (starting on the :00, :15, :30 and :45) or 1 hour, shown in your time. Each bar is one window: green if the price ended higher than it started, red if lower, and the outlined bar is the window happening now, moving with the live price every second. In 15-minute mode each window is measured against <b>Kalshi's target price</b> for it (Kalshi's up/down markets KXBTC15M and KXETH15M: YES wins if the price ends at or over the target), with what YES and NO cost on Kalshi right now and Kalshi's recent results. Kalshi's numbers refresh every minute (every few seconds in the desktop app). "Our chance" uses how much the price has been moving lately, not a guess about direction, because our forecast lab found short-term direction is close to a coin flip. Watching only: no account, no bets.</p></div>
   <div class="w15mode" id="w15Mode" role="group" aria-label="Window length"><button type="button" data-m="15">15 min</button><button type="button" data-m="60">1 hour</button></div></div>
  <div class="pulse">
   <div class="panel p-w15"><h3 id="w15H-BTC">BTC · 15-minute window <b>…</b></h3><div class="w15n" id="w15N-BTC"></div><div class="w15k" id="w15K-BTC"></div><div class="cv" id="w15C-BTC"><canvas aria-label="Bitcoin 15-minute candles for the last 24 hours, green up and red down, the open window outlined"></canvas></div><div class="stats" id="w15S-BTC"></div><div class="fresh" id="w15U-BTC"></div></div>
@@ -388,7 +388,7 @@ load(); setInterval(load, 5*60e3);
 </script>
 
 <script src="fx.js?v=20261210"></script>
-<script src="fx15.js?v=20261215"></script>
+<script src="fx15.js?v=20261216"></script>
 <script src="net.js"></script>
 <script src="deck.js"></script>
 <script>
