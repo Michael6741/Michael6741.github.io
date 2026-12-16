@@ -18,7 +18,7 @@ tags: [research, kalshi, bitcoin, ether, 15-minute]
 
 ## A. Selling early (take profit / stop loss), 64 variants per coin
 - Buy the favourite or the underdog at minute 1, 3, 5 or 8, then sell back at Kalshi's bid at +5/+10/+20¢ or −10/−20¢, or hold to the end.
-- **All variants lost.** Pooled test return was −8.0% (BTC) and −7.9% (ETH) per bet.
+- **All variants lost.** Pooled test return was −8.0% ([[Bitcoin|BTC]]) and −7.9% (ETH) per bet.
 - Taking profit raises the win rate (68–78% of trades "win") but loses more money. You pay the spread and a fee twice, and you give up the trades that would have paid the full $1.
 - The best was simply holding the favourite bought at minute 5: −1.7% (BTC) and −0.4% (ETH). That's still a loss.
 
