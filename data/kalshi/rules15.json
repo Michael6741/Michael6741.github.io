@@ -13,11 +13,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 10,
-    "profit": 5.58,
-    "per_bet": 0.558,
+    "n": 11,
+    "profit": 6.24,
+    "per_bet": 0.567,
     "win_rate": 1.0,
-    "roi": 0.0558,
+    "roi": 0.0567,
     "lo95_per_bet": null
    }
   },
@@ -34,11 +34,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 13,
-    "profit": -3.56,
-    "per_bet": -0.274,
-    "win_rate": 0.923,
-    "roi": -0.0274,
+    "n": 14,
+    "profit": -3.09,
+    "per_bet": -0.221,
+    "win_rate": 0.929,
+    "roi": -0.0221,
     "lo95_per_bet": null
    }
   },
@@ -97,11 +97,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 8,
-    "profit": 6.47,
-    "per_bet": 0.809,
-    "win_rate": 0.375,
-    "roi": 0.0809,
+    "n": 9,
+    "profit": -3.9,
+    "per_bet": -0.433,
+    "win_rate": 0.333,
+    "roi": -0.0433,
     "lo95_per_bet": null
    }
   },
@@ -118,11 +118,11 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 11,
-    "profit": -9.4,
-    "per_bet": -0.855,
-    "win_rate": 0.818,
-    "roi": -0.0855,
+    "n": 12,
+    "profit": -8.06,
+    "per_bet": -0.672,
+    "win_rate": 0.833,
+    "roi": -0.0672,
     "lo95_per_bet": null
    }
   },
@@ -139,11 +139,11 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 7,
-    "profit": 0.45,
-    "per_bet": 0.064,
+    "n": 8,
+    "profit": 0.5,
+    "per_bet": 0.062,
     "win_rate": 1.0,
-    "roi": 0.0064,
+    "roi": 0.0063,
     "lo95_per_bet": null
    }
   }
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-16T20:34:06+00:00"
+ "updated": "2026-12-16T21:33:58+00:00"
 }
