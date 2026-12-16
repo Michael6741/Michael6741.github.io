@@ -24,6 +24,8 @@ survey of options, and ask before anything hard to undo. Paper money only: there
 - The research crawler (`bot/crawl.py`) runs as a step of the hourly bot; each source has its own interval and robots.txt
   is obeyed. `crawl.yml` runs it by hand (all sources). It and `fetch-extra.yml` use the same pick: PC first, GitHub if the PC is off.
   Only the tiny "pick" job always runs on GitHub (it has to check whether the PC is online).
+- `kalshi-live.yml` always runs on GitHub (never the PC): `bot/kalshi15_live.py` publishes Kalshi's 15-minute BTC/ETH
+  numbers every minute by force-pushing one commit to the `kalshi-live` branch, which the home page reads. Don't put anything else on that branch.
 - The desktop app (`desktop/`, installed by `setup/desktop-app.ps1`) only displays the repo and dispatches workflows;
   never give it its own bot loop. It hard-resets its own copy in `%LOCALAPPDATA%\TwinTrendDesktop`, so don't edit there.
 - On the Mac, the GitHub CLI is at `~/.local/bin/gh` and system Python has no pandas: use a virtualenv.

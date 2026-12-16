@@ -24,20 +24,23 @@
 
  // Kalshi's own 15-minute up/down markets (KXBTC15M, KXETH15M): the target price each window is judged
  // against, and what YES (up) and NO (down) cost right now. Browsers can't ask Kalshi directly (Kalshi
- // refuses requests from other websites), so the desktop app fetches it live; on the public site we read the
- // hourly snapshot the bot saves (data/kalshi/live15.json) and estimate the target from Coinbase's price at the
- // window's start (Kalshi's is the 60-second average of CF Benchmarks' index just before the start).
+ // refuses requests from other websites), so the desktop app fetches it live (every 3 s), and the website reads
+ // the copy a GitHub server publishes every minute (kalshi-live.yml -> branch "kalshi-live", file live15.json),
+ // then the hourly snapshot (data/kalshi/live15.json). If none has this window yet, the target is estimated from
+ // Coinbase's price at the window's start (Kalshi's is the 60-second average of CF Benchmarks' index before it).
  const DESK = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
  const K = {data: null, at: 0, live: false};
+ const RAW = 'https://raw.githubusercontent.com/Michael6741/Michael6741.github.io/kalshi-live/live15.json';
  const ms = t => t ? Date.parse(t) : 0;
  async function loadK(){
   if (DESK) try {
    const r = await fetch('/_app/api/kalshi15', {cache: 'no-store'}), j = await r.json();
    if (r.ok && j.coins) { K.data = j; K.at = Date.now(); K.live = true; return; }
   } catch (e) {}
-  try {
-   const r = await fetch('data/kalshi/live15.json?t=' + Math.floor(Date.now() / 60e3), {cache: 'no-store'}); if (!r.ok) throw 0;
-   const j = await r.json(); if (j.coins) { K.data = j; K.at = ms(j.updated); K.live = false; }
+  for (const u of [RAW, 'data/kalshi/live15.json']) try {   // newest copy wins
+   const r = await fetch(u + '?t=' + Math.floor(Date.now() / 30e3), {cache: 'no-store'}); if (!r.ok) throw 0;
+   const j = await r.json(); if (j.coins && ms(j.updated) > (K.live ? Infinity : K.at)) { K.data = j; K.at = ms(j.updated); K.live = false; }
+   if (Date.now() - K.at < 10 * 60e3) return;
   } catch (e) {}
  }
  // Kalshi's market for the window that starts at `start` (ms), and the settled ones before it
@@ -148,7 +151,7 @@
    let h = kw
     ? `<div class="kq"><span>Kalshi now</span> <b class="pos">UP/YES ${cents(kw.yes_bid)}–${cents(kw.yes_ask)}</b> <b class="neg">DOWN/NO ${cents(kw.no_bid)}–${cents(kw.no_ask)}</b>`
       + (mid != null ? ` <span>Kalshi's chance over</span> <b>${Math.round(mid * 100)}%</b>` : '') + (kw.volume ? ` <span>Traded</span> <b>${Math.round(kw.volume).toLocaleString()}</b>` : '') + `</div>`
-    : `<div class="kq"><span>Kalshi's live prices and exact target show in the desktop app (Kalshi blocks websites from reading it). Here the target ≈ Coinbase's price at ${hm(cur[0])}.</span></div>`;
+    : `<div class="kq"><span>Kalshi's numbers for this window haven't arrived yet (they update every minute). Until then the target ≈ Coinbase's price at ${hm(cur[0])}.</span></div>`;
    const done = kDone(k).slice(-8).reverse();
    if (done.length) h += `<div class="kh"><span>Kalshi results</span> ` + done.map(w => { const u = w.result === 'yes', m2 = w.target && w.final ? (w.final / w.target - 1) * 100 : null;
      return `<i class="${u ? 'pos' : 'neg'}" title="${hm(ms(w.open))}–${hm(ms(w.close))}: target $${f2(w.target)}, final $${f2(w.final)}">${hm(ms(w.open))} ${u ? '▲' : '▼'}${m2 == null ? '' : (m2 >= 0 ? '+' : '−') + Math.abs(m2).toFixed(2) + '%'}</i>`; }).join(' ') + `</div>`;
@@ -170,7 +173,7 @@
   const fr = $('w15U-' + k), at = Math.max(window.FX?.at?.(k) || 0, got[k]);
   if (fr && at) { const age = Math.max(0, Math.round((now - at) / 1000)); fr.className = 'fresh' + (age > 30 ? ' old' : '');
    fr.textContent = `Price updated ${hms(at)} · ${age}s ago · ${window.FX?.live?.() ? window.FX.src() + ' live stream' : 'Coinbase, every 5s'}`
-   + (mode !== 15 ? '' : K.live ? ` · Kalshi live, ${Math.max(0, Math.round((now - K.at) / 1000))}s ago` : K.at ? ` · Kalshi snapshot ${hm(K.at)}` : ''); }
+   + (mode !== 15 ? '' : K.live ? ` · Kalshi live, ${Math.max(0, Math.round((now - K.at) / 1000))}s ago` : K.at ? ` · Kalshi as of ${hms(K.at)}, ${Math.max(0, Math.round((now - K.at) / 1000))}s ago` : ''); }
  }
 
  const all = () => COINS.forEach(k => { panel(k); draw(k); });
@@ -184,7 +187,7 @@
  document.querySelectorAll('#w15Mode button').forEach(b => { b.setAttribute('aria-pressed', +b.dataset.m === mode); b.onclick = () => setMode(+b.dataset.m); });
  { const h = $('w15T'); if (h) h.textContent = MODES[mode].label.replace(/^./, c => c.toUpperCase()) + ' windows'; }
  refresh(); setInterval(refresh, 20e3);
- loadK(); setInterval(loadK, DESK ? 3e3 : 60e3);
+ loadK(); setInterval(loadK, DESK ? 3e3 : 30e3);
  setInterval(all, 1000);
  addEventListener('resize', () => COINS.forEach(draw));
  // a background tab gets its timers slowed down; catch up straight away when it is shown again
