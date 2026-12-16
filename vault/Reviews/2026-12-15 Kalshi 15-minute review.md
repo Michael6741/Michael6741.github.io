@@ -17,7 +17,7 @@ tags: [review, kalshi, 15-minute]
 - The only thing slightly above zero was buying the 92–99¢ favourite at minutes 11–12, with a profit about the size of the fee.
 
 **Decision:**
-- The 3 rules are paper-followed on new windows only ([[Kalshi 15-minute forward test]], hourly).
+- The 3 rules are paper-followed on new windows only ([[Kalshi 15-minute learning log]], hourly).
 - The home page's 15-minute panel shows Kalshi's target and prices, live in the desktop app.
 - No Kalshi account, key or order. [[Twin Trend]] unchanged.
 
@@ -28,3 +28,6 @@ tags: [review, kalshi, 15-minute]
 - then Mikey decides. Demo trading also needs [[Kalshi demo bot]]'s bar.
 
 Lesson: [[Lesson - Kalshi's 15-minute prices beat our model]]
+
+**Update 2026-12-16 (Mikey: make it adapt and remember):** the fixed rules became a learning loop ([[Kalshi 15-minute learning log]], `bot/kalshi15_learn.py`). It remembers every pick and its result. It retires a rule after 100 losing picks, or after 300 picks with no clear edge. Each week it re-tests everything plus new neighbouring rules, and switches on up to 2 per coin, but only in a week when more rules passed than luck alone gives. The first re-test switched on 2 ETH rules and nothing for BTC. Still paper only, with the same bar.
+Lesson: [[Lesson - Near-copies of a rule are one piece of evidence]]

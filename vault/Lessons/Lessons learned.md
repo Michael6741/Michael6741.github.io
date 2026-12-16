@@ -46,6 +46,7 @@ See also: [[Concepts]] · [[Trade memory]]
 - [[Lesson - Fees eat fast trading]]
 - [[Lesson - Long shots lose, favourites barely break even]]
 - [[Lesson - Kalshi's 15-minute prices beat our model]]
+- [[Lesson - Near-copies of a rule are one piece of evidence]]
 - [[Lesson - Picking the busiest strikes peeks at the answer]]
 
 <!-- stockweb -->

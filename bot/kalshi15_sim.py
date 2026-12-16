@@ -14,7 +14,7 @@ Fair-test rules (the same as the other Kalshi simulation, see vault/Rules/How th
   many would pass if Kalshi's prices were exactly fair and fee-free (a luck test), so a pass can be judged against luck.
 
   python bot/kalshi15_sim.py            -> results/kalshi15_sim.json (+ prints a summary)
-  python bot/kalshi15_sim.py --forward  -> hourly: follows the CANDIDATES on new windows only (results/kalshi15_forward.json)
+  The learning loop (bot/kalshi15_learn.py) re-runs this weekly and keeps the bot's rules and pick log.
 """
 from __future__ import annotations
 
@@ -35,15 +35,6 @@ STAKE = 10.0
 TRAIN_FRAC = 0.6
 MIN_TEST = 100
 LUCK_RUNS = 5
-FORWARD = ROOT / "results" / "kalshi15_forward.json"
-FORWARD_NOTE = ROOT / "vault" / "Predictions" / "Kalshi 15-minute forward test.md"
-FORWARD_FROM = "2026-12-16T00:00:00Z"   # windows after this were never seen by the simulation: a true exam
-# Rules that passed the Dec 2026 simulation, followed on new windows only (paper, nothing is placed).
-CANDIDATES = [
-    {"name": "Late favourite: buy the side priced 92-97c at minute 12", "kind": "band", "m": 12, "lo": 0.92, "hi": 0.97},
-    {"name": "Late near-certainty: buy the side priced 97-99c at minute 11", "kind": "band", "m": 11, "lo": 0.97, "hi": 0.995},
-    {"name": "Underdog: buy the side priced 25-40c at minute 11", "kind": "band", "m": 11, "lo": 0.25, "hi": 0.40},
-]
 
 
 def fee(contracts, price):
@@ -267,44 +258,7 @@ def calibration(ws, m):
             "model_brier": round(brier_m / n, 4) if n else None, "n": tot}
 
 
-def forward():
-    """Paper-follow the candidate rules on windows that closed after FORWARD_FROM (fast; hourly)."""
-    data = load()
-    out = {"made": datetime.now(timezone.utc).isoformat(timespec="seconds"), "from": FORWARD_FROM, "rules": []}
-    lines = ["---", "tags: [kalshi, predictions, generated]", "---", "# Kalshi 15-minute forward test", "",
-             "*Written by `bot/kalshi15_sim.py --forward` every hour; hand edits are lost.* Paper only: nothing is bet.", "",
-             "The rules that passed the [[Kalshi 15-minute simulations (Dec 2026)]], followed on windows that closed after",
-             f"{FORWARD_FROM[:10]} (never seen by the simulation). P$10 per bet at Kalshi's real asking price, after Kalshi's fee.",
-             "The bar before anything more: 300+ bets, profit after fees, and the cautious end of the range above zero.", "",
-             "| Rule | Coin | Bets | Won | Profit | Per bet | Cautious per bet |", "|---|---|---|---|---|---|---|"]
-    for r in CANDIDATES:
-        for coin, ws in sorted(data.items()):
-            xs = []
-            for w in ws:
-                if w["close"] <= FORWARD_FROM:
-                    continue
-                d = decide(r, w)
-                if d:
-                    p = bet(d[1], w["up"] if d[0] == "yes" else not w["up"])
-                    if p is not None:
-                        xs.append(p)
-            sm = summary(xs)
-            lo = boot_lo(xs) if len(xs) >= 30 else None
-            out["rules"].append({"rule": r["name"], "coin": coin, **sm, "lo95_per_bet": lo})
-            lines.append(f"| {r['name']} | {coin} | {sm['n']} | {sm.get('win_rate', 0):.0%} | P${sm.get('profit', 0):+,.2f} | "
-                         f"{sm.get('per_bet', 0):+.3f} | {'n/a' if lo is None else f'{lo:+.3f}'} |")
-    lines += ["", f"Updated {out['made'][:16].replace('T', ' ')} UTC.", ""]
-    FORWARD.parent.mkdir(parents=True, exist_ok=True)
-    FORWARD.write_text(json.dumps(out, indent=1), encoding="utf-8")
-    FORWARD_NOTE.parent.mkdir(parents=True, exist_ok=True)
-    FORWARD_NOTE.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Forward test: {sum(x['n'] for x in out['rules'])} paper bets since {FORWARD_FROM[:10]}")
-    return 0
-
-
 def main():
-    if "--forward" in sys.argv:
-        return forward()
     data = load()
     if not data:
         print("No history yet: run bot/kalshi15_history.py --days 30 first.")

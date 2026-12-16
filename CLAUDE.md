@@ -50,7 +50,7 @@ even on the demo exchange, needs the bar in `vault/Ideas/Kalshi demo bot.md` and
   `Journal/`, `Trades/`, `Feed/`, `Coins/`, `Years/`, `Months/`, `Cycles/`, `Findings/`, `Events/`, `Who/`,
   `Indicators/`, `Risks/`, `Predictions/`, everything in `Stocks/` and many `Concepts/`. Change their generator
   in `bot/` instead (`agents.py`, `market.py`, `memory.py`, `crawl.py`, `vault_web.py`, `vault_knowledge.py`,
-  `stocks_daily.py`, `stocks_web.py`, `stocks_knowledge.py`, `predict.py`, `forecast_live.py`, `kalshi_bets.py`, `kalshi15.py`, `kalshi15_sim.py`). Text between `<!-- stockweb -->` markers is
+  `stocks_daily.py`, `stocks_web.py`, `stocks_knowledge.py`, `predict.py`, `forecast_live.py`, `kalshi_bets.py`, `kalshi15.py`, `kalshi15_sim.py`, `kalshi15_learn.py`). Text between `<!-- stockweb -->` markers is
   rewritten by `stocks_web.py`, which deletes notes it no longer writes in its own `Stocks/` folders.
 - Safe to edit by hand: `Research/`, `Reviews/`, `Ideas/`, `Strategies/`, `Rules/`, `Forecasting/`, `Home.md`, and lessons
   you add yourself.

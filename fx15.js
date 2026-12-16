@@ -58,27 +58,32 @@
  const kOpen = (k, start) => (K.data?.coins?.[k]?.open || []).find(w => ms(w.open) === start) || null;
  const kDone = k => K.data?.coins?.[k]?.settled || [];
  const cents = v => v == null ? '–' : Math.round(v * 100) + '¢';
- // The bot's pick follows the two late-favourite rules from the 15-minute simulations (vault/Research/Kalshi
- // 15-minute simulations (Dec 2026).md), the only kind that didn't lose: after 11 full minutes buy a side that costs
- // 97-99.5¢; after 12 buy a side that costs 92-97¢. Paper only; bot/kalshi15_sim.py --forward keeps score.
+ // The bot's pick uses the rules that are switched on right now in data/kalshi/rules15.json, which
+ // bot/kalshi15_learn.py keeps up to date: it records every pick and how it turned out, retires rules that lose,
+ // and once a week re-tests everything and switches on new rules that pass. Each rule: "after m minutes, buy the
+ // side whose price is between lo and hi". Paper only.
+ const FW = {data: null};
+ async function loadFwd(){ try { const r = await fetch('data/kalshi/rules15.json?t=' + Math.floor(Date.now() / 300e3)); if (r.ok) FW.data = await r.json(); } catch (e) {} }
+ const activeRules = k => (FW.data?.rules || []).filter(r => r.coin === k && r.status === 'active' && r.kind === 'band').sort((a, b) => a.m - b.m || a.lo - b.lo);
+ const c1 = v => Math.round(v * 1000) / 10;
+ const record = r => { const sc = r.score || {}; return sc.n ? `this rule so far: ${sc.n} paper picks, ${Math.round((sc.win_rate || 0) * 100)}% won, ${sc.profit >= 0 ? '+' : '−'}P$${Math.abs(sc.profit).toFixed(2)}` : 'this rule has no picks yet'; };
  function botPick(k, kw, start, now){
-  const el = (now - start) / 60e3, at = t => hm(start + t * 60e3), nextAt = hm(start + 15 * 60e3 + 11 * 60e3);
+  const el = (now - start) / 60e3, rules = activeRules(k);
+  if (!FW.data) return {title: 'Loading rules…', why: ''};
+  if (!rules.length) return {title: 'NO BET', why: 'No rule is switched on for this coin right now: every one tried so far lost or looked like luck.'};
   if (!kw || kw.yes_ask == null || kw.yes_bid == null) return {title: 'Waiting for Kalshi', why: 'No Kalshi prices for this window yet.'};
   const ya = kw.yes_ask, na = kw.no_ask ?? 1 - kw.yes_bid;
-  const band = el >= 11 && el < 12 ? [0.97, 0.995] : el >= 12 && el < 13 ? [0.92, 0.97] : null;
-  if (band) for (const [side, px] of [['YES (over)', ya], ['NO (under)', na]])
-   if (px >= band[0] && px < band[1]) return {side, title: `BET ${side} at ${cents(px)}`,
-    why: `${side.startsWith('YES') ? 'Over' : 'Under'} is nearly certain with ${Math.ceil(15 - el)} min left. A win pays $1 per contract, so it makes ${Math.round((1 - px) * 100)}¢ minus Kalshi's fee; a loss costs ${cents(px)}.`};
-  if (el < 11) return {title: 'NO BET yet', why: `The rule only bets at ${at(11)}–${at(13)}, and only if one side costs 92¢ or more. Earlier, our tests found nothing better than a coin flip after fees.`};
-  if (el >= 13) return {title: 'NO BET', why: `Too late for this window. Next chance: ${nextAt}.`};
-  return {title: 'NO BET', why: `Neither side costs ${band[0] === 0.97 ? '97¢' : '92¢'} or more (YES ${cents(ya)}, NO ${cents(na)}), so the outcome is still too open.`};
+  for (const r of rules) if (el >= r.m && el < r.m + 1)
+   for (const [side, px] of [['YES (over)', ya], ['NO (under)', na]])
+    if (px >= r.lo && px < r.hi) return {side, title: `BET ${side} at ${cents(px)}`,
+     why: `Rule: ${r.name.toLowerCase()}. ${px >= 0.85 ? `${side.startsWith('YES') ? 'Over' : 'Under'} is the strong favourite with ${Math.ceil(15 - el)} min left.` : `This is the underdog side.`} A win pays $1 per contract (+${Math.round((1 - px) * 100)}¢ minus Kalshi's fee); a loss costs ${cents(px)}. ${record(r)[0].toUpperCase() + record(r).slice(1)}.`};
+  const next = rules.map(r => r.m).filter(m => m > el).sort((a, b) => a - b)[0];
+  const list = rules.map(r => `after ${r.m} min if a side costs ${c1(r.lo)}–${c1(r.hi)}¢`).join('; ');
+  return {title: next != null ? 'NO BET yet' : 'NO BET', why: (next != null ? `Next check at ${hm(start + next * 60e3)}. ` : `Nothing matched in this window. `) + `Rules on now (${rules.length}): ${list}.`};
  }
- const FW = {data: null, at: 0};
- async function loadFwd(){ try { const r = await fetch('results/kalshi15_forward.json?t=' + Math.floor(Date.now() / 600e3)); if (r.ok) FW.data = await r.json(); } catch (e) {} }
  function fwdText(k){
-  const rs = (FW.data?.rules || []).filter(r => r.coin === k && /^Late/.test(r.rule)); if (!rs.length) return '';
-  const n = rs.reduce((a, r) => a + (r.n || 0), 0), p = rs.reduce((a, r) => a + (r.profit || 0), 0);
-  return n ? ` (so far: ${n} paper bets, ${p >= 0 ? '+' : '−'}P$${Math.abs(p).toFixed(2)})` : ' (no bets yet)';
+  const rs = (FW.data?.rules || []).filter(r => r.coin === k && r.since >= '2026-12-16'), n = rs.reduce((a, r) => a + (r.score?.n || 0), 0), p = rs.reduce((a, r) => a + (r.score?.profit || 0), 0);
+  return n ? ` All ${k} picks so far: ${n}, ${p >= 0 ? '+' : '−'}P$${Math.abs(p).toFixed(2)}.` : '';
  }
 
  async function load(k){
@@ -188,7 +193,7 @@
    } else h += `<div class="kodds"><span>Kalshi's odds for this window haven't arrived yet (they refresh every minute). The line ≈ Coinbase's price at ${hm(cur[0])}.</span></div>`;
    const pk = botPick(k, kw, cur[0], now);
    h += `<div class="kpick ${pk.side ? 'go' : ''}"><div><span>Bot's pick</span><b>${pk.title}</b></div><p>${pk.why}</p>`
-    + `<p class="fine">Paper only, nothing is bet. In our 344-rule test no rule beat luck; this one is being checked on new windows${fwdText(k)}.</p></div>`;
+    + `<p class="fine">Paper only, nothing is bet. The rules change as the bot learns (re-tested weekly, losers retired); in our tests none has beaten luck yet.${fwdText(k)}</p></div>`;
    const done = kDone(k).slice(-12);
    if (done.length) h += `<div class="kh"><span>Last ${done.length} windows</span> ` + done.map(w => { const u = w.result === 'yes';
      return `<i class="${u ? 'pos' : 'neg'}" title="${hm(ms(w.open))}: line $${f2(w.target)}, ended $${f2(w.final)}">${u ? '▲' : '▼'}</i>`; }).join('') + ` <span>(oldest → newest)</span></div>`;
@@ -225,7 +230,7 @@
  { const h = $('w15T'); if (h) h.textContent = MODES[mode].label.replace(/^./, c => c.toUpperCase()) + ' windows'; }
  refresh(); setInterval(refresh, 20e3);
  loadK(); setInterval(loadK, DESK ? 3e3 : 30e3);
- loadFwd(); setInterval(loadFwd, 600e3);
+ loadFwd(); setInterval(loadFwd, 300e3);
  setInterval(all, 1000);
  addEventListener('resize', () => COINS.forEach(draw));
  // a background tab gets its timers slowed down; catch up straight away when it is shown again
