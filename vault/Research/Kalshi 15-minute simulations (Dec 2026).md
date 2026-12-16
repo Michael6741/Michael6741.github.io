@@ -8,7 +8,7 @@ tags: [research, kalshi, bitcoin, ether, 15-minute]
 
 **Question (Mikey, 2026-12-15):** once we have Kalshi's live 15-minute numbers, run many simulations: can any simple rule make money on Kalshi's 15-minute [[Bitcoin]] and Ether up/down markets after fees?
 
-**Short answer: no.** Of 344 rules, 3 passed every test, and about 3 would pass by pure luck in a game that can't be beaten. Kalshi's own prices predicted the outcome better than our volatility model at every minute of the window. A few late "buy the near-certain favourite" rules came out just above zero. They now run as a paper forward test ([[Kalshi 15-minute forward test]]) and are not trusted yet.
+**Short answer: no.** Of 344 rules, 3 passed every test, and about 3 would pass by pure luck in a game that can't be beaten. Kalshi's own prices predicted the outcome better than our volatility model at every minute of the window. A few late "buy the near-certain favourite" rules came out just above zero. They now run as a paper forward test ([[Kalshi 15-minute learning log]]) and are not trusted yet.
 
 ## The market
 - Series KXBTC15M and KXETH15M: one market per coin every 15 minutes (:00, :15, :30, :45).
@@ -68,8 +68,19 @@ The two favourite rules match what the [[Prediction markets study (Dec 2026)]] f
 - The only thing that didn't lose was buying the side that is already almost certain, late in the window. Its profit is too small to trust and might not survive a real order queue. It goes to a paper forward test on new windows only.
 - Live tracking (target price, YES/NO prices, results) is on the home page's 15-minute panel. It is live inside the desktop app.
 
-## Next
-- [[Kalshi 15-minute forward test]] (hourly, paper): the three passing rules on windows after 2026-12-16. Bar: 300+ bets, profit after fees, cautious range above zero. Then Mikey decides. No Kalshi account or orders.
-- Re-run `python bot/kalshi15_sim.py` in a month on the bigger history, which will include a rising market.
+## The bot learns (added 2026-12-16, Mikey: "adapt over time by changing or adding rules and remember how the bot predicted")
+`bot/kalshi15_learn.py` (hourly step, paper only) turns this study into a loop:
+- **Memory:** every pick the active rules make on new windows is written to `data/kalshi/picks15.csv` with its price and result; each rule keeps a running score. Rules only pick in windows after they were switched on.
+- **Retire:** a rule is switched off after 100 picks with a loss after fees, or 300 picks without a clear edge.
+- **Weekly re-test:** the whole simulation re-runs on all history so far, plus new "neighbour" rules around each active rule (a minute earlier/later, price bands shifted 2c). Up to 2 new price-band rules per coin switch on, only if more rules passed than luck alone gives, and only if they don't overlap a rule already on.
+- **Log:** every switch-on, retirement and weekly result goes into [[Kalshi 15-minute learning log]] and `data/kalshi/rules15.json`; the website's "Bot's pick" box uses whatever rules are on.
 
-Code: `bot/kalshi15_history.py`, `bot/kalshi15_sim.py` · Numbers: `results/kalshi15_sim.json` · Review: [[2026-12-15 Kalshi 15-minute review]] · Lesson: [[Lesson - Kalshi's 15-minute prices beat our model]]
+**First re-test (2026-12-16, 4,301 windows per coin, 350+ rules):**
+- BTC: 2 rules passed vs 4.4 expected by luck, so nothing new was switched on. The two were near-copies of the already-active "underdog at minute 11" rule, which has lost both of its first 2 forward picks (−P$20.56).
+- ETH: 9 rules passed vs 2.6 by luck. But 8 of the 9 are variations of one idea (buy the 92-99.5c favourite at minutes 10-12), so this is one piece of evidence, not nine. Switched on: "85-92c after 7 minutes" (test +4.4% per bet) and "99-99.5c after 12 minutes" (+0.7%).
+- First forward picks (Dec 16 overnight): the late-favourite rules won 12 of 12 for +P$4.01 in total; the BTC underdog rule lost 2 of 2. Far too few picks to mean anything yet.
+
+## Next
+- Let the loop run. Bar before anything beyond paper: 300+ forward picks, profit after fees, cautious range above zero, then Mikey decides. No Kalshi account or orders.
+
+Code: `bot/kalshi15_history.py`, `bot/kalshi15_sim.py`, `bot/kalshi15_learn.py` · Numbers: `results/kalshi15_sim.json` · Review: [[2026-12-15 Kalshi 15-minute review]] · Lesson: [[Lesson - Kalshi's 15-minute prices beat our model]]

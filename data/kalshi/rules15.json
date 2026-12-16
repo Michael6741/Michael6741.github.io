@@ -1,0 +1,261 @@
+{
+ "rules": [
+  {
+   "kind": "band",
+   "m": 12,
+   "lo": 0.92,
+   "hi": 0.97,
+   "coin": "BTC",
+   "id": "band:m12:92-97",
+   "name": "Buy the side priced 92-97c after 12 minutes",
+   "status": "active",
+   "since": "2026-12-16T00:00:00Z",
+   "until": null,
+   "why": "passed the first simulation (2026-12-15); on trial",
+   "score": {
+    "n": 1,
+    "profit": 0.59,
+    "per_bet": 0.59,
+    "win_rate": 1.0,
+    "roi": 0.059,
+    "lo95_per_bet": null
+   }
+  },
+  {
+   "kind": "band",
+   "m": 12,
+   "lo": 0.92,
+   "hi": 0.97,
+   "coin": "ETH",
+   "id": "band:m12:92-97",
+   "name": "Buy the side priced 92-97c after 12 minutes",
+   "status": "active",
+   "since": "2026-12-16T00:00:00Z",
+   "until": null,
+   "why": "passed the first simulation (2026-12-15); on trial",
+   "score": {
+    "n": 5,
+    "profit": 2.62,
+    "per_bet": 0.524,
+    "win_rate": 1.0,
+    "roi": 0.0524,
+    "lo95_per_bet": null
+   }
+  },
+  {
+   "kind": "band",
+   "m": 11,
+   "lo": 0.97,
+   "hi": 0.995,
+   "coin": "BTC",
+   "id": "band:m11:97-99.5",
+   "name": "Buy the side priced 97-99.5c after 11 minutes",
+   "status": "active",
+   "since": "2026-12-16T00:00:00Z",
+   "until": null,
+   "why": "passed the first simulation (2026-12-15); on trial",
+   "score": {
+    "n": 3,
+    "profit": 0.34,
+    "per_bet": 0.113,
+    "win_rate": 1.0,
+    "roi": 0.0113,
+    "lo95_per_bet": null
+   }
+  },
+  {
+   "kind": "band",
+   "m": 11,
+   "lo": 0.97,
+   "hi": 0.995,
+   "coin": "ETH",
+   "id": "band:m11:97-99.5",
+   "name": "Buy the side priced 97-99.5c after 11 minutes",
+   "status": "active",
+   "since": "2026-12-16T00:00:00Z",
+   "until": null,
+   "why": "passed the first simulation (2026-12-15); on trial",
+   "score": {
+    "n": 3,
+    "profit": 0.46,
+    "per_bet": 0.153,
+    "win_rate": 1.0,
+    "roi": 0.0153,
+    "lo95_per_bet": null
+   }
+  },
+  {
+   "kind": "band",
+   "m": 11,
+   "lo": 0.25,
+   "hi": 0.4,
+   "coin": "BTC",
+   "id": "band:m11:25-40",
+   "name": "Buy the side priced 25-40c after 11 minutes",
+   "status": "active",
+   "since": "2026-12-16T00:00:00Z",
+   "until": null,
+   "why": "passed the first simulation (2026-12-15); on trial",
+   "score": {
+    "n": 2,
+    "profit": -20.56,
+    "per_bet": -10.28,
+    "win_rate": 0.0,
+    "roi": -1.028,
+    "lo95_per_bet": null
+   }
+  },
+  {
+   "kind": "band",
+   "m": 7,
+   "lo": 0.85,
+   "hi": 0.92,
+   "coin": "ETH",
+   "id": "band:m7:85-92",
+   "name": "Buy the side priced 85-92c after 7 minutes",
+   "status": "active",
+   "since": "2026-12-16T05:09:11+00:00",
+   "until": null,
+   "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
+   "score": {
+    "n": 0,
+    "lo95_per_bet": null
+   }
+  },
+  {
+   "kind": "band",
+   "m": 12,
+   "lo": 0.99,
+   "hi": 0.995,
+   "coin": "ETH",
+   "id": "band:m12:99-99.5",
+   "name": "Buy the side priced 99-99.5c after 12 minutes",
+   "status": "active",
+   "since": "2026-12-16T05:09:11+00:00",
+   "until": null,
+   "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
+   "score": {
+    "n": 0,
+    "lo95_per_bet": null
+   }
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-16",
+   "coin": "BTC",
+   "rule": "Buy the side priced 92-97c after 12 minutes",
+   "change": "switched on",
+   "why": "passed the first simulation (2026-12-15); on trial"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "ETH",
+   "rule": "Buy the side priced 92-97c after 12 minutes",
+   "change": "switched on",
+   "why": "passed the first simulation (2026-12-15); on trial"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "BTC",
+   "rule": "Buy the side priced 97-99.5c after 11 minutes",
+   "change": "switched on",
+   "why": "passed the first simulation (2026-12-15); on trial"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "ETH",
+   "rule": "Buy the side priced 97-99.5c after 11 minutes",
+   "change": "switched on",
+   "why": "passed the first simulation (2026-12-15); on trial"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "BTC",
+   "rule": "Buy the side priced 25-40c after 11 minutes",
+   "change": "switched on",
+   "why": "passed the first simulation (2026-12-15); on trial"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "BTC",
+   "rule": "(none)",
+   "change": "nothing switched on",
+   "why": "2 rules passed, no more than the 4.4 that pass by luck alone"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "ETH",
+   "rule": "Buy the side priced 85-92c after 7 minutes",
+   "change": "switched on",
+   "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial"
+  },
+  {
+   "date": "2026-12-16",
+   "coin": "ETH",
+   "rule": "Buy the side priced 99-99.5c after 12 minutes",
+   "change": "switched on",
+   "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial"
+  }
+ ],
+ "weeks": [
+  {
+   "date": "2026-12-16",
+   "rules_tested": 442,
+   "coins": {
+    "BTC": {
+     "windows": 4301,
+     "passed": 2,
+     "passed_by_luck": 4.4,
+     "brier_kalshi_m13": 0.0674,
+     "brier_model_m13": 0.0781,
+     "best": [
+      {
+       "rule": "Volatility model beats Kalshi's ask by 5c+ at minute 14",
+       "test_roi": 0.4091,
+       "test_n": 830
+      },
+      {
+       "rule": "Buy the side priced 27-40c at minute 11",
+       "test_roi": 0.2074,
+       "test_n": 260
+      },
+      {
+       "rule": "Buy the side priced 27-42c at minute 11",
+       "test_roi": 0.1688,
+       "test_n": 297
+      }
+     ],
+     "switched_on": 0
+    },
+    "ETH": {
+     "windows": 4301,
+     "passed": 9,
+     "passed_by_luck": 2.6,
+     "brier_kalshi_m13": 0.0621,
+     "brier_model_m13": 0.0766,
+     "best": [
+      {
+       "rule": "Buy the side priced 10-25c at minute 13",
+       "test_roi": 0.229,
+       "test_n": 199
+      },
+      {
+       "rule": "Buy the side priced 60-75c at minute 13",
+       "test_roi": 0.0601,
+       "test_n": 161
+      },
+      {
+       "rule": "Buy the side priced 85-92c at minute 7",
+       "test_roi": 0.0442,
+       "test_n": 283
+      }
+     ],
+     "switched_on": 2
+    }
+   }
+  }
+ ],
+ "last_weekly": "2026-12-16T05:09:11+00:00",
+ "updated": "2026-12-16T05:09:11+00:00"
+}
