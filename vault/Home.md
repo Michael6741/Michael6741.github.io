@@ -16,6 +16,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Kalshi paper bets]]: the forecasters' paper bets at Kalshi's real Bitcoin and Ether prices, settled from Kalshi's results (no account, no money)
 - [[Prediction markets study (Dec 2026)]]: 36,000 past Kalshi markets in every category plus Polymarket, the research papers, and 5,208 betting rules tested with fees: long shots lose, a few favourite-buying rules pass; they bet on paper in [[Prediction-market paper bets]]
 - [[Kalshi 15-minute simulations (Dec 2026)]]: 344 betting rules on Kalshi's 15-minute Bitcoin/Ether up/down markets, minute by minute at real prices and fees: nothing beat luck, Kalshi's prices beat our model; the bot keeps learning (picks remembered, losers retired, weekly re-test adds rules) in the [[Kalshi 15-minute learning log]], results log in [[Kalshi 15-minute windows]]
+- [[Kalshi 15-minute paper-trade research (Dec 2026)]]: 228 more 15-minute strategies (selling early, limit orders, following Kalshi's price moves) plus time-of-day and bankroll simulations: all lose after fees; limit orders worst (they fill when you're wrong); the late favourite stays near break-even
 - [[Prediction market]]: every agent bets play money on yes/no questions (Bitcoin, stocks, VIX, rates, jobs); who forecasts best, settled from real data every hour
 - [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed and SEC releases, [[Company filings]], [[Economy now]] and new [[Research papers]]
 - [[How the bot learns]] and [[Limits]]: the rules
