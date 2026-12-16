@@ -29,14 +29,25 @@
  // then the hourly snapshot (data/kalshi/live15.json). If none has this window yet, the target is estimated from
  // Coinbase's price at the window's start (Kalshi's is the 60-second average of CF Benchmarks' index before it).
  const DESK = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
- const K = {data: null, at: 0, live: false};
+ const K = {data: null, at: 0, live: false, api: 0, off: 0};
  const RAW = 'https://raw.githubusercontent.com/Michael6741/Michael6741.github.io/kalshi-live/live15.json';
+ const API = 'https://api.github.com/repos/Michael6741/Michael6741.github.io/contents/live15.json?ref=kalshi-live';
  const ms = t => t ? Date.parse(t) : 0;
  async function loadK(){
   if (DESK) try {
    const r = await fetch('/_app/api/kalshi15', {cache: 'no-store'}), j = await r.json();
    if (r.ok && j.coins) { K.data = j; K.at = Date.now(); K.live = true; return; }
   } catch (e) {}
+  // GitHub's API has the copy from the last minute but allows 60 reads an hour per visitor, so ask it every 90 s;
+  // the raw file below is free but GitHub's cache can hold it for up to 5 minutes.
+  const t = Date.now();
+  if (!K.live && t - K.api >= 90e3 && t > K.off) try {
+   K.api = t;
+   const r = await fetch(API, {cache: 'no-store', headers: {Accept: 'application/vnd.github.raw+json'}});
+   if (r.status === 403 || r.status === 429) K.off = t + 15 * 60e3;
+   const j = r.ok ? await r.json() : null; if (j?.coins && ms(j.updated) > K.at) { K.data = j; K.at = ms(j.updated); }
+  } catch (e) {}
+  if (Date.now() - K.at < 75e3) return;
   for (const u of [RAW, 'data/kalshi/live15.json']) try {   // newest copy wins
    const r = await fetch(u + '?t=' + Math.floor(Date.now() / 30e3), {cache: 'no-store'}); if (!r.ok) throw 0;
    const j = await r.json(); if (j.coins && ms(j.updated) > (K.live ? Infinity : K.at)) { K.data = j; K.at = ms(j.updated); K.live = false; }
