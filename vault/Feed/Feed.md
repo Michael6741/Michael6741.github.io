@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-16 14:33 UTC
+updated: 2026-12-16 15:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 53.0% · [[ETH]] dominance: 10.0%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-16 · SEC: [SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election](https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested)
 - 2026-12-16 · Fed speeches: [Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm)
 - 2026-12-15 · SEC: [SEC Hosts Examinations Summit With CFTC, FINRA and NFA](https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa)
 - 2026-12-15 · Fed speeches: [Bowman, Introductory Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-11 · SEC: [SEC Seeks Candidates for Membership on the Investor Advisory Committee](https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee)
 - 2026-12-11 · SEC: [SEC Appoints Steven D. Laughton to Second Term on PCAOB](https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob)
 - 2026-12-11 · Federal Reserve: [Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
-- 2026-12-11 · SEC: [SEC Publishes Staff Report on Capital-Raising Dynamics](https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -60,7 +60,7 @@ None yet.
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
 | [[Regulatory risk]] | 17 | 21 |
-| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 14 | 5 |
+| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 15 | 5 |
 | [[Exchange risk]] | 8 | 9 |
 | [[Stablecoins]] | 8 | 7 |
 | [[Smart contract risk]] | 8 | 2 |
@@ -98,17 +98,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-16 14:33 | 10 |
-| CNBC Economy | ok | 2026-12-16 14:33 | 30 |
-| CNBC Markets | ok | 2026-12-16 14:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-16 15:33 | 10 |
+| CNBC Economy | ok | 2026-12-16 15:33 | 30 |
+| CNBC Markets | ok | 2026-12-16 15:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-16 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-16 14:33 | 30 |
-| Decrypt | ok | 2026-12-16 14:33 | 37 |
+| Cointelegraph | ok | 2026-12-16 15:33 | 30 |
+| Decrypt | ok | 2026-12-16 15:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-16 14:33 | 15 |
-| Federal Reserve | ok | 2026-12-16 14:33 | 20 |
-| SEC | ok | 2026-12-16 14:33 | 25 |
+| Fed speeches | ok | 2026-12-16 15:33 | 15 |
+| Federal Reserve | ok | 2026-12-16 15:33 | 20 |
+| SEC | ok | 2026-12-16 15:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-16 14:33 | 1 |
 
