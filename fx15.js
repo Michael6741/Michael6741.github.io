@@ -58,6 +58,28 @@
  const kOpen = (k, start) => (K.data?.coins?.[k]?.open || []).find(w => ms(w.open) === start) || null;
  const kDone = k => K.data?.coins?.[k]?.settled || [];
  const cents = v => v == null ? '–' : Math.round(v * 100) + '¢';
+ // The bot's pick follows the two late-favourite rules from the 15-minute simulations (vault/Research/Kalshi
+ // 15-minute simulations (Dec 2026).md), the only kind that didn't lose: after 11 full minutes buy a side that costs
+ // 97-99.5¢; after 12 buy a side that costs 92-97¢. Paper only; bot/kalshi15_sim.py --forward keeps score.
+ function botPick(k, kw, start, now){
+  const el = (now - start) / 60e3, at = t => hm(start + t * 60e3), nextAt = hm(start + 15 * 60e3 + 11 * 60e3);
+  if (!kw || kw.yes_ask == null || kw.yes_bid == null) return {title: 'Waiting for Kalshi', why: 'No Kalshi prices for this window yet.'};
+  const ya = kw.yes_ask, na = kw.no_ask ?? 1 - kw.yes_bid;
+  const band = el >= 11 && el < 12 ? [0.97, 0.995] : el >= 12 && el < 13 ? [0.92, 0.97] : null;
+  if (band) for (const [side, px] of [['YES (over)', ya], ['NO (under)', na]])
+   if (px >= band[0] && px < band[1]) return {side, title: `BET ${side} at ${cents(px)}`,
+    why: `${side.startsWith('YES') ? 'Over' : 'Under'} is nearly certain with ${Math.ceil(15 - el)} min left. A win pays $1 per contract, so it makes ${Math.round((1 - px) * 100)}¢ minus Kalshi's fee; a loss costs ${cents(px)}.`};
+  if (el < 11) return {title: 'NO BET yet', why: `The rule only bets at ${at(11)}–${at(13)}, and only if one side costs 92¢ or more. Earlier, our tests found nothing better than a coin flip after fees.`};
+  if (el >= 13) return {title: 'NO BET', why: `Too late for this window. Next chance: ${nextAt}.`};
+  return {title: 'NO BET', why: `Neither side costs ${band[0] === 0.97 ? '97¢' : '92¢'} or more (YES ${cents(ya)}, NO ${cents(na)}), so the outcome is still too open.`};
+ }
+ const FW = {data: null, at: 0};
+ async function loadFwd(){ try { const r = await fetch('results/kalshi15_forward.json?t=' + Math.floor(Date.now() / 600e3)); if (r.ok) FW.data = await r.json(); } catch (e) {} }
+ function fwdText(k){
+  const rs = (FW.data?.rules || []).filter(r => r.coin === k && /^Late/.test(r.rule)); if (!rs.length) return '';
+  const n = rs.reduce((a, r) => a + (r.n || 0), 0), p = rs.reduce((a, r) => a + (r.profit || 0), 0);
+  return n ? ` (so far: ${n} paper bets, ${p >= 0 ? '+' : '−'}P$${Math.abs(p).toFixed(2)})` : ' (no bets yet)';
+ }
 
  async function load(k){
   const M = MODES[mode], m = mode;
@@ -137,7 +159,7 @@
    const kw = kOpen(k, rows.at(-1)[0]), tv = kw?.target || rows.at(-1)[1];
    if (tv > lo && tv < hi) { const ty = y(tv), x0 = x(Math.max(0, n - 9)), ink = css('--ink') || '#fff';
     g.setLineDash([6, 3]); g.strokeStyle = ink; g.globalAlpha = .75; g.lineWidth = 1.25; g.beginPath(); g.moveTo(x0, ty); g.lineTo(W - R, ty); g.stroke(); g.setLineDash([]); g.globalAlpha = 1;
-    g.font = '600 10px "JetBrains Mono", monospace'; g.textAlign = 'right'; g.fillStyle = ink; g.fillText(`Kalshi target${kw?.target ? '' : ' ≈'}`, x0 - 4, ty); }
+    g.font = '600 10px "JetBrains Mono", monospace'; g.textAlign = 'right'; g.fillStyle = ink; g.fillText(`Over/under line${kw?.target ? '' : ' ≈'}`, x0 - 4, ty); }
   }
   const lv = rows.at(-1)[4], ly = y(lv);
   g.setLineDash([3, 3]); g.strokeStyle = hot; g.globalAlpha = .6; g.beginPath(); g.moveTo(L, ly); g.lineTo(W - R, ly); g.stroke(); g.setLineDash([]); g.globalAlpha = 1;
@@ -155,17 +177,21 @@
   $('w15H-' + k).innerHTML = `${k} · ${M.label} window ${hm(cur[0])}–${hm(end)} <b>${mm}:${ss} left</b>`;
   const ch = pUp == null ? '…' : Math.min(99, Math.max(1, Math.round(pUp * 100))) + '%', kk = $('w15K-' + k);
   if (mode === 15) {
-   const d = cur[4] - base, over = d >= 0, mid = kw && kw.yes_bid != null && kw.yes_ask != null ? (kw.yes_bid + kw.yes_ask) / 2 : kw?.last;
-   $('w15N-' + k).innerHTML = `<div><span>Kalshi target${exact ? '' : ' ≈'}</span><b>$${f2(base)}</b></div><div><span>Now</span><b>$${f2(cur[4])}</b></div>`
-    + `<div><span>Vs target</span><b class="${over ? 'pos' : 'neg'}">${over ? '+' : '−'}$${f2(Math.abs(d))} ${over ? '▲ over' : '▼ under'}</b></div>`
-    + `<div><span>Our chance over</span><b>${ch}</b></div>`;
-   let h = kw
-    ? `<div class="kq"><span>Kalshi now</span> <b class="pos">UP/YES ${cents(kw.yes_bid)}–${cents(kw.yes_ask)}</b> <b class="neg">DOWN/NO ${cents(kw.no_bid)}–${cents(kw.no_ask)}</b>`
-      + (mid != null ? ` <span>Kalshi's chance over</span> <b>${Math.round(mid * 100)}%</b>` : '') + (kw.volume ? ` <span>Traded</span> <b>${Math.round(kw.volume).toLocaleString()}</b>` : '') + `</div>`
-    : `<div class="kq"><span>Kalshi's numbers for this window haven't arrived yet (they update every minute). Until then the target ≈ Coinbase's price at ${hm(cur[0])}.</span></div>`;
-   const done = kDone(k).slice(-8).reverse();
-   if (done.length) h += `<div class="kh"><span>Kalshi results</span> ` + done.map(w => { const u = w.result === 'yes', m2 = w.target && w.final ? (w.final / w.target - 1) * 100 : null;
-     return `<i class="${u ? 'pos' : 'neg'}" title="${hm(ms(w.open))}–${hm(ms(w.close))}: target $${f2(w.target)}, final $${f2(w.final)}">${hm(ms(w.open))} ${u ? '▲' : '▼'}${m2 == null ? '' : (m2 >= 0 ? '+' : '−') + Math.abs(m2).toFixed(2) + '%'}</i>`; }).join(' ') + `</div>`;
+   const d = cur[4] - base, over = d >= 0;
+   $('w15N-' + k).innerHTML = `<div><span>Over/under line${exact ? '' : ' ≈'}</span><b>$${f2(base)}</b></div><div><span>Price now</span><b>$${f2(cur[4])}</b></div>`
+    + `<div class="big"><span>Right now</span><b class="${over ? 'pos' : 'neg'}">${over ? '▲ OVER' : '▼ UNDER'} by $${f2(Math.abs(d))}</b></div>`;
+   let h = '';
+   if (kw && kw.yes_bid != null && kw.yes_ask != null) {
+    const pOver = Math.round((kw.yes_bid + kw.yes_ask) / 2 * 100), noAsk = kw.no_ask ?? 1 - kw.yes_bid;
+    h += `<div class="kodds"><span>Kalshi's odds</span><div class="kbar"><i class="pos" style="width:${pOver}%">${pOver >= 12 ? pOver + '% over' : ''}</i><i class="neg" style="width:${100 - pOver}%">${pOver <= 88 ? (100 - pOver) + '% under' : ''}</i></div>`
+     + `<span class="kcost">YES (over) costs <b>${cents(kw.yes_ask)}</b> · NO (under) costs <b>${cents(noAsk)}</b></span></div>`;
+   } else h += `<div class="kodds"><span>Kalshi's odds for this window haven't arrived yet (they refresh every minute). The line ≈ Coinbase's price at ${hm(cur[0])}.</span></div>`;
+   const pk = botPick(k, kw, cur[0], now);
+   h += `<div class="kpick ${pk.side ? 'go' : ''}"><div><span>Bot's pick</span><b>${pk.title}</b></div><p>${pk.why}</p>`
+    + `<p class="fine">Paper only, nothing is bet. In our 344-rule test no rule beat luck; this one is being checked on new windows${fwdText(k)}.</p></div>`;
+   const done = kDone(k).slice(-12);
+   if (done.length) h += `<div class="kh"><span>Last ${done.length} windows</span> ` + done.map(w => { const u = w.result === 'yes';
+     return `<i class="${u ? 'pos' : 'neg'}" title="${hm(ms(w.open))}: line $${f2(w.target)}, ended $${f2(w.final)}">${u ? '▲' : '▼'}</i>`; }).join('') + ` <span>(oldest → newest)</span></div>`;
    if (kk) kk.innerHTML = h;
   } else {
    $('w15N-' + k).innerHTML = `<div><span>Started at</span><b>$${f2(cur[1])}</b></div><div><span>Now</span><b>$${f2(cur[4])}</b></div>`
@@ -178,8 +204,8 @@
   const big = done.reduce((b, c) => Math.abs(c[4] / c[1] - 1) > Math.abs(b) ? c[4] / c[1] - 1 : b, 0);
   let streak = 0; for (let i = done.length - 1; i >= 0 && (done[i][4] >= done[i][1]) === (done.at(-1)[4] >= done.at(-1)[1]); i--) streak++;
   const kd = mode === 15 ? kDone(k).filter(w => ms(w.close) > now - 24 * 3600e3) : [], kup = kd.filter(w => w.result === 'yes').length;
-  const ktxt = kd.length ? `<span>Kalshi 24h <b><span class="pos">${kup} up</span> / <span class="neg">${kd.length - kup} down</span></b></span>` : '';
-  $('w15S-' + k).innerHTML = !done.length ? ktxt : `<span>Last ${span} <b><span class="pos">${ups} up</span> / <span class="neg">${done.length - ups} down</span></b></span><span>Typical move <b>±${(avg * 100).toFixed(2)}%</b></span><span>Biggest <b class="${big >= 0 ? 'pos' : 'neg'}">${pct(big)}</b></span><span>Streak <b>${streak} ${done.at(-1)[4] >= done.at(-1)[1] ? 'up' : 'down'}</b></span>` + ktxt;
+  const ktxt = kd.length ? `<span>Kalshi results, last 24h: <b><span class="pos">${kup} up</span> / <span class="neg">${kd.length - kup} down</span></b></span>` : '';
+  $('w15S-' + k).innerHTML = mode === 15 || !done.length ? ktxt : `<span>Last ${span} <b><span class="pos">${ups} up</span> / <span class="neg">${done.length - ups} down</span></b></span><span>Typical move <b>±${(avg * 100).toFixed(2)}%</b></span><span>Biggest <b class="${big >= 0 ? 'pos' : 'neg'}">${pct(big)}</b></span><span>Streak <b>${streak} ${done.at(-1)[4] >= done.at(-1)[1] ? 'up' : 'down'}</b></span>` + ktxt;
   // freshness: when the price shown was last updated, and where from
   const fr = $('w15U-' + k), at = Math.max(window.FX?.at?.(k) || 0, got[k]);
   if (fr && at) { const age = Math.max(0, Math.round((now - at) / 1000)); fr.className = 'fresh' + (age > 30 ? ' old' : '');
@@ -199,6 +225,7 @@
  { const h = $('w15T'); if (h) h.textContent = MODES[mode].label.replace(/^./, c => c.toUpperCase()) + ' windows'; }
  refresh(); setInterval(refresh, 20e3);
  loadK(); setInterval(loadK, DESK ? 3e3 : 30e3);
+ loadFwd(); setInterval(loadFwd, 600e3);
  setInterval(all, 1000);
  addEventListener('resize', () => COINS.forEach(draw));
  // a background tab gets its timers slowed down; catch up straight away when it is shown again
