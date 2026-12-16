@@ -6,7 +6,7 @@ updated: 2026-12-16T04:33:41+00:00
 
 *Rewritten every hour by `bot/forecast_live.py`: hand edits here are lost.*
 
-The [[BTC and ETH forecaster]]'s chances that Bitcoin and Ether finish above each price. It forecasts how far the price can move, not which way (see [[Forecast lab (Dec 2026)]] for why).
+The [[BTC and ETH forecaster]]'s chances that [[Bitcoin]] and Ether finish above each price. It forecasts how far the price can move, not which way (see [[Forecast lab (Dec 2026)]] for why).
 
 ## Bitcoin: $44,769.44 at 2026-12-16 04:00 UTC
 **next hour** (2026-12-16 05:00 UTC): $43,750: 100% · $44,000: 99% · $44,250: 98% · $44,500: 91% · $44,750: 56% · $45,000: 12% · $45,250: 3% · $45,500: 1% · $45,750: 0%

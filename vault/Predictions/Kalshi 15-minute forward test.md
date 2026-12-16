@@ -11,11 +11,11 @@ The bar before anything more: 300+ bets, profit after fees, and the cautious end
 
 | Rule | Coin | Bets | Won | Profit | Per bet | Cautious per bet |
 |---|---|---|---|---|---|---|
-| Late favourite: buy the side priced 92-97c at minute 12 | BTC | 0 | 0% | P$+0.00 | +0.000 | n/a |
-| Late favourite: buy the side priced 92-97c at minute 12 | ETH | 0 | 0% | P$+0.00 | +0.000 | n/a |
-| Late near-certainty: buy the side priced 97-99c at minute 11 | BTC | 0 | 0% | P$+0.00 | +0.000 | n/a |
-| Late near-certainty: buy the side priced 97-99c at minute 11 | ETH | 0 | 0% | P$+0.00 | +0.000 | n/a |
-| Underdog: buy the side priced 25-40c at minute 11 | BTC | 0 | 0% | P$+0.00 | +0.000 | n/a |
-| Underdog: buy the side priced 25-40c at minute 11 | ETH | 0 | 0% | P$+0.00 | +0.000 | n/a |
+| Late favourite: buy the side priced 92-97c at minute 12 | BTC | 1 | 100% | P$+0.59 | +0.590 | n/a |
+| Late favourite: buy the side priced 92-97c at minute 12 | ETH | 5 | 100% | P$+2.62 | +0.524 | n/a |
+| Late near-certainty: buy the side priced 97-99c at minute 11 | BTC | 3 | 100% | P$+0.34 | +0.113 | n/a |
+| Late near-certainty: buy the side priced 97-99c at minute 11 | ETH | 3 | 100% | P$+0.46 | +0.153 | n/a |
+| Underdog: buy the side priced 25-40c at minute 11 | BTC | 2 | 0% | P$-20.56 | -10.280 | n/a |
+| Underdog: buy the side priced 25-40c at minute 11 | ETH | 1 | 0% | P$-10.25 | -10.250 | n/a |
 
-Updated 2026-12-15 22:07 UTC.
+Updated 2026-12-16 04:39 UTC.

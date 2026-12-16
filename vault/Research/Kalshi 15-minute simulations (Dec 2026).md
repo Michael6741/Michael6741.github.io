@@ -6,7 +6,7 @@ tags: [research, kalshi, bitcoin, ether, 15-minute]
 ---
 # Kalshi 15-minute simulations (Dec 2026)
 
-**Question (Mikey, 2026-12-15):** once we have Kalshi's live 15-minute numbers, run many simulations: can any simple rule make money on Kalshi's 15-minute Bitcoin and Ether up/down markets after fees?
+**Question (Mikey, 2026-12-15):** once we have Kalshi's live 15-minute numbers, run many simulations: can any simple rule make money on Kalshi's 15-minute [[Bitcoin]] and Ether up/down markets after fees?
 
 **Short answer: no.** Of 344 rules, 3 passed every test, and about 3 would pass by pure luck in a game that can't be beaten. Kalshi's own prices predicted the outcome better than our volatility model at every minute of the window. A few late "buy the near-certain favourite" rules came out just above zero. They now run as a paper forward test ([[Kalshi 15-minute forward test]]) and are not trusted yet.
 
