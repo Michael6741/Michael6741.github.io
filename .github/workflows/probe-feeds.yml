@@ -1,0 +1,12 @@
+name: Probe feeds (temporary)
+on:
+  push:
+    branches: [claude/project-thread-9706ac]
+    paths: [probe/**, .github/workflows/probe-feeds.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python probe/probe.py
