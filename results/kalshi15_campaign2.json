@@ -1,6 +1,6 @@
 {
- "made": "2026-12-16T05:31:11+00:00",
- "windows": 4304,
+ "made": "2026-12-16T09:31:35+00:00",
+ "windows": 26449,
  "cross": {
   "BTC": {
    "rules": 264,
@@ -8,71 +8,71 @@
    "passed_by_luck": 0,
    "best": [
     {
-     "rule": "minute 11: other coin rated 80%+ one way, this coin 25%-75%: fade",
+     "rule": "minute 4: other coin rated 80%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 158,
-     "test_roi": 0.181,
-     "train_n": 249,
-     "train_roi": -0.0059
+     "test_n": 474,
+     "test_roi": 0.0928,
+     "train_n": 612,
+     "train_roi": -0.0545
     },
     {
-     "rule": "minute 13: other coin rated 70%+ one way, this coin 35%-65%: fade",
-     "passed": false,
-     "test_n": 104,
-     "test_roi": 0.1591,
-     "train_n": 169,
-     "train_roi": -0.0121
-    },
-    {
-     "rule": "minute 7: other coin rated 80%+ one way, this coin 25%-75%: fade",
-     "passed": false,
-     "test_n": 120,
-     "test_roi": 0.1046,
-     "train_n": 180,
-     "train_roi": -0.0644
-    },
-    {
-     "rule": "minute 8: other coin rated 70%+ one way, this coin 35%-65%: fade",
+     "rule": "minute 10: other coin rated 80%+ one way, this coin 45%-55%: fade",
      "passed": false,
      "test_n": 161,
-     "test_roi": 0.0794,
-     "train_n": 238,
-     "train_roi": 0.0868
+     "test_roi": 0.0825,
+     "train_n": 250,
+     "train_roi": -0.0788
     },
     {
-     "rule": "minute 5: other coin rated 70%+ one way, this coin 35%-65%: fade",
+     "rule": "minute 3: other coin rated 70%+ one way, this coin 35%-65%: fade",
      "passed": false,
-     "test_n": 112,
-     "test_roi": 0.068,
-     "train_n": 200,
-     "train_roi": -0.0072
+     "test_n": 582,
+     "test_roi": 0.0707,
+     "train_n": 940,
+     "train_roi": -0.0994
     },
     {
-     "rule": "minute 6: other coin rated 80%+ one way, this coin 25%-75%: follow",
+     "rule": "minute 12: other coin rated 80%+ one way, this coin 45%-55%: fade",
      "passed": false,
-     "test_n": 104,
-     "test_roi": 0.0669,
-     "train_n": 159,
-     "train_roi": -0.0519
+     "test_n": 211,
+     "test_roi": 0.0684,
+     "train_n": 243,
+     "train_roi": -0.0193
     },
     {
-     "rule": "minute 11: other coin rated 70%+ one way, this coin 25%-75%: fade",
+     "rule": "minute 10: other coin rated 90%+ one way, this coin 35%-65%: fade",
      "passed": false,
-     "test_n": 264,
-     "test_roi": 0.0605,
-     "train_n": 412,
-     "train_roi": 0.002
+     "test_n": 163,
+     "test_roi": 0.0681,
+     "train_n": 313,
+     "train_roi": -0.0449
     },
     {
-     "rule": "minute 6: other coin rated 70%+ one way, this coin 35%-65%: fade",
+     "rule": "minute 9: other coin rated 90%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 140,
-     "test_roi": 0.039,
-     "train_n": 205,
-     "train_roi": -0.0896
+     "test_n": 244,
+     "test_roi": 0.0551,
+     "train_n": 430,
+     "train_roi": -0.0064
+    },
+    {
+     "rule": "minute 13: other coin rated 90%+ one way, this coin 45%-55%: fade",
+     "passed": false,
+     "test_n": 129,
+     "test_roi": 0.0536,
+     "train_n": 178,
+     "train_roi": -0.0925
+    },
+    {
+     "rule": "minute 9: other coin rated 80%+ one way, this coin 45%-55%: follow",
+     "passed": false,
+     "test_n": 148,
+     "test_roi": 0.0481,
+     "train_n": 221,
+     "train_roi": -0.071
     }
    ],
-   "share_profitable_in_test": 0.233
+   "share_profitable_in_test": 0.209
   },
   "ETH": {
    "rules": 264,
@@ -80,92 +80,92 @@
    "passed_by_luck": 0,
    "best": [
     {
-     "rule": "minute 12: other coin rated 70%+ one way, this coin 35%-65%: follow",
+     "rule": "minute 4: other coin rated 80%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 106,
-     "test_roi": 0.1462,
-     "train_n": 173,
-     "train_roi": -0.1229
+     "test_n": 221,
+     "test_roi": 0.199,
+     "train_n": 565,
+     "train_roi": -0.0707
     },
     {
-     "rule": "minute 9: other coin rated 80%+ one way, this coin 25%-75%: fade",
+     "rule": "minute 12: other coin rated 95%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 117,
-     "test_roi": 0.1338,
-     "train_n": 177,
-     "train_roi": -0.0564
+     "test_n": 239,
+     "test_roi": 0.1263,
+     "train_n": 525,
+     "train_roi": -0.0278
     },
     {
-     "rule": "minute 10: other coin rated 80%+ one way, this coin 25%-75%: fade",
+     "rule": "minute 3: other coin rated 80%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 135,
-     "test_roi": 0.1272,
-     "train_n": 201,
-     "train_roi": 0.1797
+     "test_n": 145,
+     "test_roi": 0.12,
+     "train_n": 342,
+     "train_roi": -0.184
     },
     {
-     "rule": "minute 11: other coin rated 70%+ one way, this coin 35%-65%: follow",
+     "rule": "minute 11: other coin rated 90%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 129,
-     "test_roi": 0.0814,
-     "train_n": 194,
-     "train_roi": -0.1609
+     "test_n": 356,
+     "test_roi": 0.1102,
+     "train_n": 818,
+     "train_roi": -0.0405
     },
     {
-     "rule": "minute 3: other coin rated 70%+ one way, this coin 25%-75%: fade",
+     "rule": "minute 12: other coin rated 90%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 202,
-     "test_roi": 0.0661,
-     "train_n": 364,
-     "train_roi": -0.0052
+     "test_n": 488,
+     "test_roi": 0.077,
+     "train_n": 948,
+     "train_roi": -0.102
     },
     {
-     "rule": "minute 11: other coin rated 80%+ one way, this coin 25%-75%: follow",
+     "rule": "minute 12: other coin rated 95%+ one way, this coin 35%-65%: fade",
      "passed": false,
-     "test_n": 138,
-     "test_roi": 0.0571,
-     "train_n": 217,
-     "train_roi": -0.1331
+     "test_n": 120,
+     "test_roi": 0.0684,
+     "train_n": 278,
+     "train_roi": -0.003
     },
     {
-     "rule": "minute 12: other coin rated 70%+ one way, this coin 25%-75%: follow",
+     "rule": "minute 11: other coin rated 95%+ one way, this coin 25%-75%: fade",
      "passed": false,
-     "test_n": 196,
-     "test_roi": 0.0464,
-     "train_n": 340,
-     "train_roi": -0.1218
+     "test_n": 134,
+     "test_roi": 0.0664,
+     "train_n": 324,
+     "train_roi": -0.0064
     },
     {
-     "rule": "minute 13: other coin rated 70%+ one way, this coin 35%-65%: follow",
+     "rule": "minute 10: other coin rated 90%+ one way, this coin 35%-65%: fade",
      "passed": false,
-     "test_n": 101,
-     "test_roi": 0.019,
-     "train_n": 134,
-     "train_roi": -0.1066
+     "test_n": 115,
+     "test_roi": 0.0659,
+     "train_n": 294,
+     "train_roi": 0.0332
     }
    ],
-   "share_profitable_in_test": 0.217
+   "share_profitable_in_test": 0.257
   }
  },
  "power": {
   "BTC": [
    {
     "rule": "buy the side priced 92-97c at minute 12",
-    "chances": 657,
+    "chances": 4317,
     "found_share": {
-     "1c": 0.113,
-     "2c": 0.313,
-     "3c": 0.747,
+     "1c": 0.213,
+     "2c": 0.933,
+     "3c": 1.0,
      "5c": 1.0
     },
     "runs_each": 150
    },
    {
     "rule": "buy the side priced 97-99.5c at minute 11",
-    "chances": 914,
+    "chances": 6102,
     "found_share": {
-     "1c": 0.473,
-     "2c": 0.907,
+     "1c": 0.973,
+     "2c": 1.0,
      "3c": 1.0,
      "5c": 1.0
     },
@@ -173,23 +173,23 @@
    },
    {
     "rule": "buy the side priced 45-55c at minute 5",
-    "chances": 644,
+    "chances": 3916,
     "found_share": {
-     "1c": 0.007,
-     "2c": 0.02,
-     "3c": 0.067,
-     "5c": 0.187
+     "1c": 0.0,
+     "2c": 0.007,
+     "3c": 0.2,
+     "5c": 0.7
     },
     "runs_each": 150
    },
    {
     "rule": "buy the side priced 75-85c at minute 8",
-    "chances": 851,
+    "chances": 5332,
     "found_share": {
      "1c": 0.007,
-     "2c": 0.073,
-     "3c": 0.18,
-     "5c": 0.527
+     "2c": 0.173,
+     "3c": 0.593,
+     "5c": 1.0
     },
     "runs_each": 150
    }
@@ -197,21 +197,21 @@
   "ETH": [
    {
     "rule": "buy the side priced 92-97c at minute 12",
-    "chances": 639,
+    "chances": 3992,
     "found_share": {
-     "1c": 0.073,
-     "2c": 0.28,
-     "3c": 0.667,
+     "1c": 0.253,
+     "2c": 0.94,
+     "3c": 1.0,
      "5c": 1.0
     },
     "runs_each": 150
    },
    {
     "rule": "buy the side priced 97-99.5c at minute 11",
-    "chances": 974,
+    "chances": 6459,
     "found_share": {
-     "1c": 0.447,
-     "2c": 0.913,
+     "1c": 0.98,
+     "2c": 1.0,
      "3c": 1.0,
      "5c": 1.0
     },
@@ -219,23 +219,23 @@
    },
    {
     "rule": "buy the side priced 45-55c at minute 5",
-    "chances": 611,
+    "chances": 3836,
     "found_share": {
-     "1c": 0.007,
-     "2c": 0.007,
-     "3c": 0.013,
-     "5c": 0.147
+     "1c": 0.0,
+     "2c": 0.027,
+     "3c": 0.12,
+     "5c": 0.707
     },
     "runs_each": 150
    },
    {
     "rule": "buy the side priced 75-85c at minute 8",
-    "chances": 866,
+    "chances": 5196,
     "found_share": {
-     "1c": 0.007,
-     "2c": 0.033,
-     "3c": 0.16,
-     "5c": 0.46
+     "1c": 0.02,
+     "2c": 0.167,
+     "3c": 0.613,
+     "5c": 1.0
     },
     "runs_each": 150
    }

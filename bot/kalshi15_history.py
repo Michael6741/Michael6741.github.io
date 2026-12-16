@@ -68,6 +68,22 @@ def side(c, key, field="close"):
     return v
 
 
+PRICES = ("yes_bid", "yes_ask", "last")
+
+
+def fix_scale(rows):
+    """Kalshi's archive endpoint (windows before mid-Oct 2026) sends `close` already in dollars, so dividing
+    by 100 left every price at 0-1c. A real window never sits at 1c or less for all 15 minutes (minute 1 is
+    always near 50c), so if a window's prices all look like that, they were dollars: scale them back."""
+    vals = [r[k] for r in rows for k in PRICES if r.get(k) is not None]
+    if vals and max(vals) <= 0.0101:
+        for r in rows:
+            for k in PRICES:
+                if r.get(k) is not None:
+                    r[k] = round(r[k] * 100, 6)
+    return rows
+
+
 def settled_markets(series, since):
     """Every settled market of the series that closed after `since`, from the live and the archive endpoints."""
     out, min_ts = {}, int(since.timestamp())
@@ -148,11 +164,41 @@ def save(coin, rows):
             fh.write(buf.getvalue())
 
 
+def repair():
+    """Re-scale windows saved before fix_scale existed (see its docstring)."""
+    fixed = 0
+    for f in sorted(HDIR.glob("*.csv.gz")):
+        with gzip.open(f, "rt", encoding="utf-8", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+        by_t = {}
+        for r in rows:
+            for k in PRICES:
+                r[k] = fnum(r.get(k))
+            by_t.setdefault(r["ticker"], []).append(r)
+        n = 0
+        for win in by_t.values():
+            before = [r["yes_ask"] for r in win]
+            fix_scale(win)
+            n += before != [r["yes_ask"] for r in win]
+        if n:
+            with gzip.open(f, "wt", encoding="utf-8", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+                w.writeheader()
+                w.writerows({k: ("" if v is None else v) for k, v in r.items()} for r in rows)
+            print(f"{f.name}: re-scaled {n} windows")
+            fixed += n
+    print(f"Re-scaled {fixed} windows.")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=float, default=1.1, help="how far back to look for windows not saved yet")
     ap.add_argument("--max", type=int, default=0, help="stop after this many windows per coin (0 = all)")
+    ap.add_argument("--repair", action="store_true", help="fix the price scale of windows already saved, then stop")
     a = ap.parse_args()
+    if a.repair:
+        return repair()
     HDIR.mkdir(parents=True, exist_ok=True)
     since = datetime.now(timezone.utc) - timedelta(days=a.days)
     done = load_done()
@@ -175,10 +221,11 @@ def main():
                 print("  sample candle:", cs[0])
                 first = False
             by_end = {int(x.get("end_period_ts") or 0): x for x in cs}
+            win = []
             for minute in range(15):
                 ts = o + 60 * (minute + 1)
                 x = by_end.get(ts)
-                rows.append({"ticker": mk["ticker"], "open_utc": mk["open_time"], "close_utc": mk["close_time"],
+                win.append({"ticker": mk["ticker"], "open_utc": mk["open_time"], "close_utc": mk["close_time"],
                              "target": mk.get("floor_strike"), "final": mk.get("expiration_value"),
                              "result": mk.get("result"), "volume_total": mk.get("volume_fp", mk.get("volume")),
                              "minute": minute + 1, "ts": ts,
@@ -186,6 +233,7 @@ def main():
                              "last": side(x, "price") if x else None,
                              "volume": fnum((x or {}).get("volume_fp", (x or {}).get("volume"))),
                              "spot": spot.get(ts)})
+            rows += fix_scale(win)
             time.sleep(0.06)
             if (i + 1) % 200 == 0:
                 print(f"  {coin}: {i + 1}/{len(todo)}")

@@ -48,6 +48,7 @@ See also: [[Concepts]] · [[Trade memory]]
 - [[Lesson - Kalshi's 15-minute prices beat our model]]
 - [[Lesson - Near-copies of a rule are one piece of evidence]]
 - [[Lesson - A limit order fills when you are wrong]]
+- [[Lesson - Check the units of downloaded data]]
 - [[Lesson - Picking the busiest strikes peeks at the answer]]
 
 <!-- stockweb -->

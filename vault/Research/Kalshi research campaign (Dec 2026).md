@@ -81,7 +81,9 @@ This is the classic **favourite–longshot bias**: the cheaper the contract, the
 2. The one consistent lead across rounds: **buying the strong favourite (80–99¢), especially late in a 15-minute window, roughly breaks even to +1%.** The learning loop ([[Kalshi 15-minute learning log]]) now only needs to answer whether that survives new data.
 3. Long shots are the worst bet on Kalshi at every horizon.
 
-## Interim check (2026-12-16 06:30 UTC, 105 days: Sep 1 – Dec 16, about 9,960 windows per coin)
+## Interim check (2026-12-16 06:30 UTC, 105 days): withdrawn
+> **Wrong, see Round 4.** Every price before Oct 16 had been saved 100× too small, so this check mixed 45 days of broken data in. Its "the lead faded" conclusion is not valid.
+
 With more than twice the data, the lead from round 3 faded:
 - **Grid:** BTC 18 passed vs 18 by luck; ETH 7 vs 12. That's pure luck.
 - **Learning bot, favourites only:** BTC −0.34% per bet (36% of settings in profit), ETH −0.24% (43%).
@@ -89,6 +91,61 @@ With more than twice the data, the lead from round 3 faded:
   - It's still a bit better than the fair game (−0.44% and −0.93%), but no longer profitable.
 - **Learning bot, free to pick any rule:** loses 10–17% per bet. Chasing last week's winners is the worst way to "adapt".
 
-*Round 4 (all the history Kalshi has) is added below when the download finishes.*
+## Round 4: all the history Kalshi has (2026-12-16, 280 days)
+**Data:** every 15-minute window from Mar 11 to Dec 16, 2026: about 26,450 windows per coin, minute by minute.
 
-Related: [[Lesson - Long shots lose, favourites barely break even]] · [[Lesson - Kalshi's 15-minute prices beat our model]] · [[Lesson - A limit order fills when you are wrong]]
+### First, a bug
+Kalshi serves windows before Oct 16 from an "archive" that writes prices in dollars where the newer feed writes cents. Our downloader divided them by 100 again, so every older price looked like 0–1¢. Rules simply never fired on that data, which is why the 105-day interim check looked like the lead was fading. The downloader now spots and fixes this (`fix_scale` in `bot/kalshi15_history.py`), and `--repair` re-scaled the 41,312 saved windows. After the fix, old and new months price the same way (a 90¢ favourite at minute 14 wins about 99% in both).
+
+### 1. The big grid: 2,744 rules per coin, 60/40 time split
+- **BTC: 29 passed, but 54 would pass by luck. ETH: 16 passed vs 20 by luck.** Nothing beats chance.
+
+### 2. The original 344 rules (`kalshi15_sim.py`)
+- BTC 2 passed (luck 0.6): favourites 92–97¢ at minute 5 (+1.1% / +2.0%), 97–99¢ at minute 7 (+0.5% / +1.2%).
+- ETH 1 passed (luck 0.8): 97–99¢ at minute 11 (+0.3% / +0.4%).
+- Kalshi's price still beats our volatility model at every minute (Brier at minute 13: 0.064 vs 0.077 BTC).
+
+### 3. Learning bot (540 settings, re-learns every week)
+| | BTC | fair game | ETH | fair game |
+|---|---|---|---|---|
+| Free to pick any rule | −9.7% | −4.5% | −17.6% | −21.2% |
+| Favourites (80¢+) only | **−0.04%** | −0.07% | **+0.08%** | −0.42% |
+| Share of favourite settings in profit | 44% | 43% | 57% | 13% |
+
+Favourites-only is break-even. Chasing whatever won last week loses badly, again.
+
+### 4. Where favourites do best: by minute
+Buying the favourite, P$10 at the ask with the fee, every minute of 280 days:
+- **60–90¢ favourites lose 0.8–3.5% at every minute.** The fee eats them.
+- **90–99.5¢ favourites in minutes 4–10 mostly make +0.1% to +0.8%** on both coins.
+- **The same favourites at minutes 12–14 lose up to 1.7%.** Our live seed rule "92–97¢ at minute 12" sits there (about −0.5% on both coins), so the learning loop should retire it as live picks pile up. The other seed, "97–99.5¢ at minute 11", is slightly positive (+0.4%) and passed the test on ETH.
+
+One bet per window, first chance in the minute range:
+
+| Rule | Bets | ROI | First 60% / last 40% | 95% range |
+|---|---|---|---|---|
+| BTC 92¢+ at minutes 4–10 | 11,543 | +0.27% | +0.23% / +0.32% | −0.14% to +0.68% |
+| ETH 92¢+ at minutes 4–10 | 12,205 | +0.45% | +0.45% / +0.44% | +0.04% to +0.83% |
+| ETH 95¢+ at minutes 5–9 | 6,541 | +0.60% | +0.84% / +0.25% | +0.16% to +1.02% |
+
+That's the best lead in four rounds. It's also tiny: +0.45% on P$10 is about 4.5¢ a bet, and it's the best of 8 slices I looked at, so part of it is selection. BTC's range includes zero.
+
+### 5. Cross-coin and power
+- Cross-coin: 0 of 264 passed on each coin (luck 0).
+- With 280 days, a 2¢ edge on 92–97¢ favourites at minute 12 would be caught 93–94% of the time, and a 1¢ edge on 97–99.5¢ 97–98% of the time. So the late-favourite edge is now ruled out above ~1–2¢.
+- Coin-flip prices (45–55¢) are still hard: a 5¢ edge is caught 70% of the time, 3¢ only 12–20%.
+
+### 6. Round-2 strategies again (228 rules: selling early, limit orders, following price moves)
+- **0 passed on either coin (0 by luck).** Selling early −8%, limit orders −28% (they fill when you're wrong), following/fading Kalshi's price moves −5% to −6.5%.
+- Late favourite by time and mood: everything within ±0.5%. Slightly better at night/Asia hours (+0.2%), on weekends (+0.15% / +0.36%) and in wild markets (+0.25%); slightly worse in US evening hours. All of these are within noise.
+- Bankroll check (P$10 a bet, test months): "97–99.5¢ at minute 11" had a losing month 26% (BTC) / 14% (ETH) of the time, worst drawdown about P$20.
+
+### Round 4 verdict
+1. Kalshi's 15-minute crypto prices are fair to within about 1¢. With 280 days, nothing beats luck.
+2. **The only thing near profit is buying a 90¢+ favourite in the middle of the window (minutes 4–10): +0.3% to +0.6% a bet, below the noise for BTC and just above it for ETH.** At P$10 that's a few cents a bet.
+3. Favourites at minutes 12–14 are slightly negative, mid-range favourites and long shots lose.
+4. Next: the paper learning loop now has 280 days to re-test against. I'd add "92¢+ favourite at minutes 4–10" as a paper candidate and let the forward test (300+ bets) decide. No real-money step is close.
+
+
+
+Related: [[Lesson - Check the units of downloaded data]] · [[Lesson - Long shots lose, favourites barely break even]] · [[Lesson - Kalshi's 15-minute prices beat our model]] · [[Lesson - A limit order fills when you are wrong]]
