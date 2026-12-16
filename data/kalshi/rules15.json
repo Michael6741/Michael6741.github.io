@@ -34,11 +34,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 12,
-    "profit": -4.09,
-    "per_bet": -0.341,
-    "win_rate": 0.917,
-    "roi": -0.0341,
+    "n": 13,
+    "profit": -3.56,
+    "per_bet": -0.274,
+    "win_rate": 0.923,
+    "roi": -0.0274,
     "lo95_per_bet": null
    }
   },
@@ -76,11 +76,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 18,
-    "profit": 2.55,
-    "per_bet": 0.142,
+    "n": 19,
+    "profit": 2.79,
+    "per_bet": 0.147,
     "win_rate": 1.0,
-    "roi": 0.0142,
+    "roi": 0.0147,
     "lo95_per_bet": null
    }
   },
@@ -97,11 +97,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 6,
-    "profit": 26.93,
-    "per_bet": 4.488,
-    "win_rate": 0.5,
-    "roi": 0.4488,
+    "n": 8,
+    "profit": 6.47,
+    "per_bet": 0.809,
+    "win_rate": 0.375,
+    "roi": 0.0809,
     "lo95_per_bet": null
    }
   },
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-16T17:33:48+00:00"
+ "updated": "2026-12-16T18:34:17+00:00"
 }
