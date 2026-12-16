@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-16T13:31:48+00:00
+updated: 2026-12-16T14:35:43+00:00
 tags: [kalshi, paper]
 ---
 # Kalshi paper bets
@@ -9,15 +9,15 @@ tags: [kalshi, paper]
 
 Our forecasters' **paper** bets against Kalshi's real prices for Bitcoin and Ether. No account, no money: each bet is written down at the price Kalshi was really showing (the ask, plus Kalshi's fee) and settled from Kalshi's own result. A winning contract pays $1. Bets are P$10 each. The forecaster bettors bet only when their chance beats the price plus the fee by at least 3 cents; the "Sim" bettors follow rules picked by the [[Kalshi betting simulation]] on Kalshi's past markets.
 
-- Last run 2026-12-16T13:31 UTC on GitHub Actions 1000002539: looked at 64 markets, placed 12 bets, settled 11.
+- Last run 2026-12-16T14:35 UTC on GitHub Actions 1000002548: looked at 64 markets, placed 45 bets, settled 12.
 
 | Bettor | Bets | Settled | Hit rate | Staked | Profit | Return | Brier ours | Brier Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Forecaster | 81 | 45 | 73% | $449.66 | $119.34 | +26.5% | 0.1516 | 0.1713 |
-| Forecaster + agents' lean | 153 | 103 | 59% | $1,033.04 | $191.96 | +18.6% | 0.1745 | 0.1669 |
+| Forecaster | 102 | 45 | 73% | $449.66 | $119.34 | +26.5% | 0.1516 | 0.1713 |
+| Forecaster + agents' lean | 177 | 115 | 58% | $1,155.64 | $167.36 | +14.5% | 0.1637 | 0.1591 |
 | Sim candidate (unproven) | 2 | 0 | – | $0.00 | $0.00 | – | – | – |
 
-**Bar before any Kalshi demo test** (from [[2026-12-08 Forecast lab review]]): 117 of 500 settled markets, 0 of 30 days, our Brier below Kalshi's, and a profit after fees. Even then, a demo test needs Mikey's yes.
+**Bar before any Kalshi demo test** (from [[2026-12-08 Forecast lab review]]): 129 of 500 settled markets, 0 of 30 days, our Brier below Kalshi's, and a profit after fees. Even then, a demo test needs Mikey's yes.
 
 Reading the numbers: Brier is the average squared gap between a forecast and what happened (lower is better). "Brier Kalshi" scores Kalshi's own mid price on the same bets, so it is the number to beat. Many markets share the same price move (one day's ladder all moves together), so a few hundred bets are far fewer independent tests than they look.
 

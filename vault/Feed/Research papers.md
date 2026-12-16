@@ -53,6 +53,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-12-01 · Christian Abou Hamad, Dorian Delacour, Theodore Gourgues-Nassans, Carl Handouka
 > End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to train with the same long-only optimizer used in practice. We test whether this alignment actually helps or whether forbidding short sales instead blocks the learning signal. Because a long-only minimum-variance portfolio holds o...
 
+### [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021v2)
+2026-12-01 · Christian Abou Hamad, Dorian Delacour, Theodore Gourgues-Nassans, Carl Handouka
+> End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to place a long-only optimizer inside the training loop so the model learns from the exact rule it will face in practice. We test whether this alignment actually helps or whether forbidding short sales instead blocks the learning s...
+
 ### [Two Faces of Financial Chaos](https://arxiv.org/abs/2611.41833v1)
 2026-11-30 · Masoud Ataei, Shengyuan Chen, Zijiang Yang, Sepideh Forouzi · about [[Volatility]] · [[Market regime]]
 > The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact r...
@@ -164,10 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents](https://arxiv.org/abs/2611.18150v1)
 2026-11-13 · Boming Yang, Yuquan Wang, Jiaxian Guo, Yusuke Iwasawa · about [[Drawdown]]
 > Multi-agent LLM systems are built by fixing a cast of roles and then designing how the cast coordinates. Which agents should make up the group for a given task is left to the designer, and the same cast is reused for every task. Financial trading makes the cost of that choice visible: stocks trade differently, and the trading styles suited to one need not suit another. We study task-conditioned pe...
-
-### [Global Seasonality Factor Investing](https://arxiv.org/abs/2611.15657v1)
-2026-11-11 · Andrew Butler, Adam Butler, Maciej Zawadzki · about [[Momentum]] · [[Sharpe ratio]] · [[Trading costs]]
-> We study seasonality as a factor for predicting risk-adjusted returns across global futures markets. We document five seasonality anomalies that, in aggregate, are pervasive across bond, commodity and equity markets. We demonstrate that each seasonality factor produces excess returns that are not reasonably explained by established global time series carry, momentum and skewness factors. We apply ...
 
 ## Crypto
 ### [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974v1)
