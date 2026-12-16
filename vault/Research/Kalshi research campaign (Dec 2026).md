@@ -81,6 +81,14 @@ This is the classic **favourite–longshot bias**: the cheaper the contract, the
 2. The one consistent lead across rounds: **buying the strong favourite (80–99¢), especially late in a 15-minute window, roughly breaks even to +1%.** The learning loop ([[Kalshi 15-minute learning log]]) now only needs to answer whether that survives new data.
 3. Long shots are the worst bet on Kalshi at every horizon.
 
-*Round 4 (the same tests on the longer history) is added below when the download finishes.*
+## Interim check (2026-12-16 06:30 UTC, 105 days: Sep 1 – Dec 16, about 9,960 windows per coin)
+With more than twice the data, the lead from round 3 faded:
+- **Grid:** BTC 18 passed vs 18 by luck; ETH 7 vs 12. That's pure luck.
+- **Learning bot, favourites only:** BTC −0.34% per bet (36% of settings in profit), ETH −0.24% (43%).
+  - That's down from +1.1% and +0.5% on 45 days.
+  - It's still a bit better than the fair game (−0.44% and −0.93%), but no longer profitable.
+- **Learning bot, free to pick any rule:** loses 10–17% per bet. Chasing last week's winners is the worst way to "adapt".
+
+*Round 4 (all the history Kalshi has) is added below when the download finishes.*
 
 Related: [[Lesson - Long shots lose, favourites barely break even]] · [[Lesson - Kalshi's 15-minute prices beat our model]] · [[Lesson - A limit order fills when you are wrong]]
