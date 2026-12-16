@@ -136,6 +136,18 @@ jobs:
         continue-on-error: true
         timeout-minutes: 5
         run: python bot/kalshi_bets.py
+      - name: "Kalshi 15-minute BTC/ETH windows (read only: target prices, results, live15.json for the site)"
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python bot/kalshi15.py
+      - name: "Kalshi 15-minute minute-by-minute history (read only, adds windows that settled since the last run)"
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python bot/kalshi15_history.py
+      - name: "Kalshi 15-minute forward test (paper only, follows the rules that passed the simulation on new windows)"
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python bot/kalshi15_sim.py --forward
       - name: Paper bets in every Kalshi category, from rules that passed the prediction-market study (no account, no orders)
         continue-on-error: true
         timeout-minutes: 8

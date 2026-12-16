@@ -15,6 +15,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - [[Kalshi betting simulation]]: 1,560 betting rules replayed on Kalshi's past Bitcoin/Ether markets at real prices and fees; which would have won (re-run weekly)
 - [[Kalshi paper bets]]: the forecasters' paper bets at Kalshi's real Bitcoin and Ether prices, settled from Kalshi's results (no account, no money)
 - [[Prediction markets study (Dec 2026)]]: 36,000 past Kalshi markets in every category plus Polymarket, the research papers, and 5,208 betting rules tested with fees: long shots lose, a few favourite-buying rules pass; they bet on paper in [[Prediction-market paper bets]]
+- [[Kalshi 15-minute simulations (Dec 2026)]]: 344 betting rules on Kalshi's 15-minute Bitcoin/Ether up/down markets, minute by minute at real prices and fees: nothing beat luck, Kalshi's prices beat our model; three marginal rules in the [[Kalshi 15-minute forward test]], results log in [[Kalshi 15-minute windows]]
 - [[Prediction market]]: every agent bets play money on yes/no questions (Bitcoin, stocks, VIX, rates, jobs); who forecasts best, settled from real data every hour
 - [[Feed]]: the research crawler, every hour: crypto and stock headlines, Fed and SEC releases, [[Company filings]], [[Economy now]] and new [[Research papers]]
 - [[How the bot learns]] and [[Limits]]: the rules
@@ -37,7 +38,7 @@ This vault is the bot's memory. The bot writes to it every hour; you write ideas
 - `Ideas/` your inbox
 - `Database/` the trade database summary, the smarter-agents results and a sortable agents table (Agents.base)
 - `Agents/` one memory note per agent, written by the bot
-- `Predictions/` the prediction market and [[Forecast now]], [[Kalshi paper bets]] and [[Prediction-market paper bets]], rewritten hourly by `bot/predict.py`, `bot/forecast_live.py`, `bot/kalshi_bets.py` and `bot/pm_bets.py`
+- `Predictions/` the prediction market and [[Forecast now]], [[Kalshi paper bets]] and [[Prediction-market paper bets]], [[Kalshi 15-minute windows]] and [[Kalshi 15-minute forward test]], rewritten hourly by `bot/predict.py`, `bot/forecast_live.py`, `bot/kalshi_bets.py`, `bot/pm_bets.py`, `bot/kalshi15.py` and `bot/kalshi15_sim.py`
 - `Forecasting/` concepts for short-term forecasting (hand-written)
 - `Concepts/`, `Events/`, `Lessons/` small linked notes
 - `Templates/` Idea and Review templates
