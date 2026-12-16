@@ -33,3 +33,7 @@ Lesson: [[Lesson - Kalshi's 15-minute prices beat our model]]
 Lesson: [[Lesson - Near-copies of a rule are one piece of evidence]]
 
 **Update 2026-12-16 (more paper-trade research):** 228 more strategies were tested: selling early, limit orders, and following or fading Kalshi's price moves ([[Kalshi 15-minute paper-trade research (Dec 2026)]]). 0 passed, and 0 passed by luck. Nothing changes: the learning loop keeps testing the late-favourite rules on new windows, paper only.
+
+**Update 2026-12-16 (research campaign, 280 days):** [[Kalshi research campaign (Dec 2026)]] re-ran everything on all of Kalshi's 15-minute history (Mar–Dec 2026, about 26,450 windows per coin). Nothing beats luck. The closest thing to profit is buying a 92¢+ favourite at minutes 4–10 (+0.27% BTC, +0.45% ETH a bet). The seed rule "92–97¢ at minute 12" is about −0.5%; "97–99.5¢ at minute 11" about +0.4%.
+**Decision:** no change to the live paper loop by hand; its weekly re-test now has 280 days to work from. Suggest "92¢+ favourite at minutes 4–10" as a paper candidate. Still paper only, same bar.
+Lesson: [[Lesson - Check the units of downloaded data]]

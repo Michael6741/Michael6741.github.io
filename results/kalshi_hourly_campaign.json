@@ -1,0 +1,560 @@
+{
+ "made": "2026-12-16T05:30:25+00:00",
+ "coins": {
+  "BTC": {
+   "chances": 22130,
+   "first": "2026-10-09 21:00:00+00:00",
+   "last": "2026-12-15 23:01:00+00:00",
+   "weeks": 10,
+   "horizons": {
+    "about 1 hour": {
+     "chances": 20413,
+     "kalshi_brier": 0.1054
+    },
+    "1.5-6 hours": {
+     "chances": 870,
+     "kalshi_brier": 0.1084
+    },
+    "6-24 hours": {
+     "chances": 793,
+     "kalshi_brier": 0.1838
+    },
+    "1-7 days": {
+     "chances": 54,
+     "kalshi_brier": 0.168
+    }
+   },
+   "grid": {
+    "rules": 392,
+    "passed": 0,
+    "passed_by_luck": 0,
+    "passed_rules": [],
+    "best_test": [
+     {
+      "rule": "about 1 hour: buy the side priced 2-5c, weekend",
+      "test_n": 375,
+      "test_roi": 0.4862,
+      "train_roi": -0.3684
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 2-5c, night/Asia",
+      "test_n": 493,
+      "test_roi": 0.1314,
+      "train_roi": -0.328
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 70-80c, US day",
+      "test_n": 444,
+      "test_roi": 0.0488,
+      "train_roi": -0.0292
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 93-96c, US day",
+      "test_n": 121,
+      "test_roi": 0.0465,
+      "train_roi": -0.0129
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c, weekend",
+      "test_n": 245,
+      "test_roi": 0.0438,
+      "train_roi": -0.0169
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c, US day",
+      "test_n": 362,
+      "test_roi": 0.0389,
+      "train_roi": 0.0201
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 70-80c, near the line",
+      "test_n": 581,
+      "test_roi": 0.032,
+      "train_roi": -0.0259
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 93-96c, weekend",
+      "test_n": 121,
+      "test_roi": 0.0287,
+      "train_roi": -0.0149
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 88-93c, US day",
+      "test_n": 287,
+      "test_roi": 0.0219,
+      "train_roi": 0.0172
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c, near the line",
+      "test_n": 254,
+      "test_roi": 0.021,
+      "train_roi": 0.001
+     }
+    ]
+   },
+   "walk_forward": {
+    "settings": 540,
+    "median_roi": -0.0059,
+    "share_profitable": 0.419,
+    "fair_game_median_roi": -0.0711,
+    "fair_game_share_profitable": 0.304,
+    "best": [
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "cautious",
+      "min_bets": 20,
+      "universe": "all rules",
+      "bets": 249,
+      "profit": 814.15,
+      "roi": 0.327,
+      "weeks": 8,
+      "weeks_up": 4,
+      "week_profits": [
+       7.86,
+       13.46,
+       14.13,
+       -0.86,
+       -18.28,
+       838.06,
+       0.0,
+       -40.22
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "cautious",
+      "min_bets": 50,
+      "universe": "all rules",
+      "bets": 383,
+      "profit": 844.79,
+      "roi": 0.2206,
+      "weeks": 8,
+      "weeks_up": 3,
+      "week_profits": [
+       0.0,
+       39.96,
+       13.25,
+       -6.26,
+       0.0,
+       838.06,
+       0.0,
+       -40.22
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "cautious",
+      "min_bets": 100,
+      "universe": "all rules",
+      "bets": 428,
+      "profit": 937.74,
+      "roi": 0.2191,
+      "weeks": 8,
+      "weeks_up": 4,
+      "week_profits": [
+       0.0,
+       39.96,
+       13.25,
+       -6.26,
+       0.0,
+       838.06,
+       0.0,
+       52.73
+      ]
+     },
+     {
+      "lookback_weeks": 1,
+      "top_k": 2,
+      "score": "per bet",
+      "min_bets": 20,
+      "universe": "all rules",
+      "bets": 1259,
+      "profit": 2452.18,
+      "roi": 0.1948,
+      "weeks": 9,
+      "weeks_up": 5,
+      "week_profits": [
+       -467.49,
+       38.38,
+       -501.56,
+       -136.2,
+       120.12,
+       1821.0,
+       1396.48,
+       181.63,
+       -0.18
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 20,
+      "universe": "all rules",
+      "bets": 551,
+      "profit": 1032.4,
+      "roi": 0.1874,
+      "weeks": 8,
+      "weeks_up": 3,
+      "week_profits": [
+       1351.62,
+       -1141.83,
+       43.05,
+       0.0,
+       -18.28,
+       838.06,
+       0.0,
+       -40.22
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 2,
+      "score": "cautious",
+      "min_bets": 20,
+      "universe": "all rules",
+      "bets": 469,
+      "profit": 800.83,
+      "roi": 0.1708,
+      "weeks": 8,
+      "weeks_up": 5,
+      "week_profits": [
+       15.72,
+       26.92,
+       28.26,
+       -1.72,
+       -36.56,
+       798.92,
+       3.89,
+       -34.6
+      ]
+     },
+     {
+      "lookback_weeks": 1,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 20,
+      "universe": "all rules",
+      "bets": 580,
+      "profit": 926.59,
+      "roi": 0.1598,
+      "weeks": 9,
+      "weeks_up": 4,
+      "week_profits": [
+       279.67,
+       -0.53,
+       -245.44,
+       40.75,
+       0.0,
+       54.3,
+       838.06,
+       0.0,
+       -40.22
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 50,
+      "universe": "all rules",
+      "bets": 691,
+      "profit": 1087.08,
+      "roi": 0.1573,
+      "weeks": 8,
+      "weeks_up": 4,
+      "week_profits": [
+       1351.62,
+       -1141.83,
+       43.05,
+       -17.9,
+       54.3,
+       838.06,
+       0.0,
+       -40.22
+      ]
+     }
+    ]
+   }
+  },
+  "ETH": {
+   "chances": 12021,
+   "first": "2026-10-09 21:00:00+00:00",
+   "last": "2026-12-15 23:01:00+00:00",
+   "weeks": 10,
+   "horizons": {
+    "about 1 hour": {
+     "chances": 11702,
+     "kalshi_brier": 0.1206
+    },
+    "1.5-6 hours": {
+     "chances": 159,
+     "kalshi_brier": 0.1309
+    },
+    "6-24 hours": {
+     "chances": 145,
+     "kalshi_brier": 0.1965
+    },
+    "1-7 days": {
+     "chances": 15,
+     "kalshi_brier": 0.1914
+    }
+   },
+   "grid": {
+    "rules": 392,
+    "passed": 1,
+    "passed_by_luck": 1,
+    "passed_rules": [
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c, US day",
+      "test_n": 238,
+      "test_profit": 178.06,
+      "train_profit": 54.49,
+      "test_lo95": 0.316
+     }
+    ],
+    "best_test": [
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c, US day",
+      "test_n": 238,
+      "test_roi": 0.0748,
+      "train_roi": 0.0133
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 70-80c, near the line",
+      "test_n": 366,
+      "test_roi": 0.0576,
+      "train_roi": -0.0149
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 70-80c, US day",
+      "test_n": 273,
+      "test_roi": 0.0569,
+      "train_roi": 0.0145
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 2-5c, mid distance",
+      "test_n": 294,
+      "test_roi": 0.0376,
+      "train_roi": -0.2114
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 2-5c",
+      "test_n": 296,
+      "test_roi": 0.0301,
+      "train_roi": -0.371
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c, mid distance",
+      "test_n": 473,
+      "test_roi": 0.0261,
+      "train_roi": -0.0074
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 70-80c",
+      "test_n": 685,
+      "test_roi": 0.0244,
+      "train_roi": -0.007
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 80-88c",
+      "test_n": 656,
+      "test_roi": 0.022,
+      "train_roi": -0.0126
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 2-5c, night/Asia",
+      "test_n": 176,
+      "test_roi": 0.0215,
+      "train_roi": -0.6187
+     },
+     {
+      "rule": "about 1 hour: buy the side priced 40-50c, weekend",
+      "test_n": 152,
+      "test_roi": 0.0202,
+      "train_roi": -0.1348
+     }
+    ]
+   },
+   "walk_forward": {
+    "settings": 540,
+    "median_roi": -0.0071,
+    "share_profitable": 0.422,
+    "fair_game_median_roi": -0.0314,
+    "fair_game_share_profitable": 0.17,
+    "best": [
+     {
+      "lookback_weeks": 3,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 50,
+      "universe": "favourites (80c+)",
+      "bets": 347,
+      "profit": 171.05,
+      "roi": 0.0493,
+      "weeks": 7,
+      "weeks_up": 5,
+      "week_profits": [
+       14.95,
+       -3.82,
+       -9.34,
+       40.29,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 3,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 20,
+      "universe": "favourites (80c+)",
+      "bets": 284,
+      "profit": 130.76,
+      "roi": 0.046,
+      "weeks": 7,
+      "weeks_up": 4,
+      "week_profits": [
+       14.95,
+       -3.82,
+       -9.34,
+       0.0,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 20,
+      "universe": "favourites (80c+)",
+      "bets": 501,
+      "profit": 199.44,
+      "roi": 0.0398,
+      "weeks": 8,
+      "weeks_up": 8,
+      "week_profits": [
+       33.44,
+       14.95,
+       5.85,
+       7.41,
+       8.82,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 2,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 50,
+      "universe": "favourites (80c+)",
+      "bets": 513,
+      "profit": 190.65,
+      "roi": 0.0372,
+      "weeks": 8,
+      "weeks_up": 7,
+      "week_profits": [
+       33.44,
+       14.95,
+       5.85,
+       -1.38,
+       8.82,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 4,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 50,
+      "universe": "favourites (80c+)",
+      "bets": 297,
+      "profit": 107.83,
+      "roi": 0.0363,
+      "weeks": 6,
+      "weeks_up": 4,
+      "week_profits": [
+       -18.67,
+       -9.34,
+       6.87,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 4,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 100,
+      "universe": "favourites (80c+)",
+      "bets": 297,
+      "profit": 107.83,
+      "roi": 0.0363,
+      "weeks": 6,
+      "weeks_up": 4,
+      "week_profits": [
+       -18.67,
+       -9.34,
+       6.87,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 3,
+      "top_k": 1,
+      "score": "per bet",
+      "min_bets": 100,
+      "universe": "favourites (80c+)",
+      "bets": 516,
+      "profit": 186.23,
+      "roi": 0.0361,
+      "weeks": 7,
+      "weeks_up": 6,
+      "week_profits": [
+       14.95,
+       -18.67,
+       20.69,
+       40.29,
+       68.37,
+       21.51,
+       39.09
+      ]
+     },
+     {
+      "lookback_weeks": 4,
+      "top_k": 1,
+      "score": "cautious",
+      "min_bets": 50,
+      "universe": "all rules",
+      "bets": 335,
+      "profit": 119.68,
+      "roi": 0.0357,
+      "weeks": 6,
+      "weeks_up": 4,
+      "week_profits": [
+       -18.67,
+       0.0,
+       9.38,
+       68.37,
+       21.51,
+       39.09
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

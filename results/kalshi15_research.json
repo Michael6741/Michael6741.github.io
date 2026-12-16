@@ -1,381 +1,381 @@
 {
- "made": "2026-12-16T05:12:05+00:00",
+ "made": "2026-12-16T09:40:18+00:00",
  "stake": 10.0,
  "coins": {
   "BTC": {
-   "windows": 4301,
-   "split": "2026-11-28",
+   "windows": 26453,
+   "split": "2026-08-26",
    "rules": 114,
    "passed": [],
    "passed_by_luck": 0,
    "families": {
     "exit": {
      "rules": 64,
-     "bets": 106880,
-     "profit": -85718.89,
+     "bets": 662368,
+     "profit": -546349.04,
      "passed": 0,
-     "roi": -0.0802
+     "roi": -0.0825
     },
     "limit": {
      "rules": 30,
-     "bets": 11271,
-     "profit": -32565.67,
+     "bets": 69271,
+     "profit": -191724.2,
      "passed": 0,
-     "roi": -0.2889
+     "roi": -0.2768
     },
     "momentum": {
      "rules": 20,
-     "bets": 10127,
-     "profit": -8074.47,
+     "bets": 62402,
+     "profit": -29570.38,
      "passed": 0,
-     "roi": -0.0797
+     "roi": -0.0474
     }
    },
    "best": [
     {
-     "rule": "Follow a 20c+ Kalshi price move over minutes 1-3",
+     "rule": "Fade a 10c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 519,
-      "profit": -288.6,
-      "per_bet": -0.556,
-      "win_rate": 0.711,
-      "roi": -0.0556
+      "n": 4160,
+      "profit": -4448.16,
+      "per_bet": -1.069,
+      "win_rate": 0.239,
+      "roi": -0.1069
      },
      "test": {
-      "n": 260,
-      "profit": 112.08,
-      "per_bet": 0.431,
-      "win_rate": 0.788,
-      "roi": 0.0431
+      "n": 3227,
+      "profit": 1012.23,
+      "per_bet": 0.314,
+      "win_rate": 0.253,
+      "roi": 0.0314
      },
-     "test_lo95_per_bet": -0.23,
-     "passed": false
-    },
-    {
-     "rule": "Follow a 10c+ Kalshi price move over minutes 11-13",
-     "family": "momentum",
-     "train": {
-      "n": 751,
-      "profit": -39.43,
-      "per_bet": -0.052,
-      "win_rate": 0.747,
-      "roi": -0.0052
-     },
-     "test": {
-      "n": 524,
-      "profit": 150.11,
-      "per_bet": 0.286,
-      "win_rate": 0.773,
-      "roi": 0.0286
-     },
-     "test_lo95_per_bet": -0.304,
-     "passed": false
-    },
-    {
-     "rule": "Follow a 20c+ Kalshi price move over minutes 11-13",
-     "family": "momentum",
-     "train": {
-      "n": 479,
-      "profit": -49.95,
-      "per_bet": -0.104,
-      "win_rate": 0.768,
-      "roi": -0.0104
-     },
-     "test": {
-      "n": 343,
-      "profit": 89.41,
-      "per_bet": 0.261,
-      "win_rate": 0.802,
-      "roi": 0.0261
-     },
-     "test_lo95_per_bet": -0.349,
+     "test_lo95_per_bet": -0.599,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 978,
-      "profit": 156.59,
-      "per_bet": 0.16,
-      "win_rate": 0.725,
-      "roi": 0.016
+      "n": 5916,
+      "profit": -666.11,
+      "per_bet": -0.113,
+      "win_rate": 0.744,
+      "roi": -0.0113
      },
      "test": {
-      "n": 690,
-      "profit": 115.81,
-      "per_bet": 0.168,
-      "win_rate": 0.745,
-      "roi": 0.0168
+      "n": 4113,
+      "profit": 406.6,
+      "per_bet": 0.099,
+      "win_rate": 0.736,
+      "roi": 0.0099
      },
-     "test_lo95_per_bet": -0.4,
+     "test_lo95_per_bet": -0.14,
+     "passed": false
+    },
+    {
+     "rule": "Follow a 20c+ Kalshi price move over minutes 1-3",
+     "family": "momentum",
+     "train": {
+      "n": 2922,
+      "profit": -565.14,
+      "per_bet": -0.193,
+      "win_rate": 0.74,
+      "roi": -0.0193
+     },
+     "test": {
+      "n": 1861,
+      "profit": 39.3,
+      "per_bet": 0.021,
+      "win_rate": 0.752,
+      "roi": 0.0021
+     },
+     "test_lo95_per_bet": -0.242,
+     "passed": false
+    },
+    {
+     "rule": "Follow a 10c+ Kalshi price move over minutes 11-13",
+     "family": "momentum",
+     "train": {
+      "n": 4016,
+      "profit": -1274.86,
+      "per_bet": -0.317,
+      "win_rate": 0.753,
+      "roi": -0.0317
+     },
+     "test": {
+      "n": 3197,
+      "profit": -41.08,
+      "per_bet": -0.013,
+      "win_rate": 0.746,
+      "roi": -0.0013
+     },
+     "test_lo95_per_bet": -0.279,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 517,
-      "profit": 338.52,
-      "per_bet": 0.655,
-      "win_rate": 0.778,
-      "roi": 0.0655
+      "n": 3163,
+      "profit": -665.14,
+      "per_bet": -0.21,
+      "win_rate": 0.758,
+      "roi": -0.021
      },
      "test": {
-      "n": 338,
-      "profit": -4.13,
-      "per_bet": -0.012,
-      "win_rate": 0.76,
-      "roi": -0.0012
+      "n": 2008,
+      "profit": -60.84,
+      "per_bet": -0.03,
+      "win_rate": 0.749,
+      "roi": -0.003
      },
-     "test_lo95_per_bet": -0.656,
+     "test_lo95_per_bet": -0.329,
      "passed": false
     },
     {
-     "rule": "Fade a 20c+ Kalshi price move over minutes 3-5",
+     "rule": "Fade a 20c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 360,
-      "profit": -96.33,
-      "per_bet": -0.268,
-      "win_rate": 0.314,
-      "roi": -0.0268
+      "n": 2599,
+      "profit": -4685.13,
+      "per_bet": -1.803,
+      "win_rate": 0.203,
+      "roi": -0.1803
      },
      "test": {
-      "n": 236,
-      "profit": -23.57,
-      "per_bet": -0.1,
-      "win_rate": 0.301,
-      "roi": -0.01
+      "n": 1993,
+      "profit": -92.48,
+      "per_bet": -0.046,
+      "win_rate": 0.227,
+      "roi": -0.0046
      },
-     "test_lo95_per_bet": -2.411,
+     "test_lo95_per_bet": -1.315,
      "passed": false
     },
     {
-     "rule": "Limit order at the bid (92-99c) from minute 8",
+     "rule": "Limit order at the bid (92-99c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 207,
-      "profit": -145.78,
-      "per_bet": -0.704,
-      "win_rate": 0.884,
-      "roi": -0.0704
+      "n": 381,
+      "profit": -62.77,
+      "per_bet": -0.165,
+      "win_rate": 0.927,
+      "roi": -0.0165
      },
      "test": {
-      "n": 136,
-      "profit": -16.17,
-      "per_bet": -0.119,
-      "win_rate": 0.941,
-      "roi": -0.0119
+      "n": 247,
+      "profit": -13.86,
+      "per_bet": -0.056,
+      "win_rate": 0.939,
+      "roi": -0.0056
      },
-     "test_lo95_per_bet": -0.544,
+     "test_lo95_per_bet": -0.358,
      "passed": false
     },
     {
-     "rule": "Buy the favourite at minute 8, stop loss -20c",
-     "family": "exit",
+     "rule": "Follow a 20c+ Kalshi price move over minutes 11-13",
+     "family": "momentum",
      "train": {
-      "n": 2258,
-      "profit": -1121.57,
-      "per_bet": -0.497,
-      "win_rate": 0.6,
-      "roi": -0.0497
+      "n": 2516,
+      "profit": -242.51,
+      "per_bet": -0.096,
+      "win_rate": 0.791,
+      "roi": -0.0096
      },
      "test": {
-      "n": 1523,
-      "profit": -237.82,
-      "per_bet": -0.156,
-      "win_rate": 0.617,
-      "roi": -0.0156
+      "n": 1979,
+      "profit": -237.93,
+      "per_bet": -0.12,
+      "win_rate": 0.772,
+      "roi": -0.012
      },
-     "test_lo95_per_bet": -0.39,
+     "test_lo95_per_bet": -0.397,
      "passed": false
     }
    ],
    "worst": [
     {
-     "rule": "Limit order at the bid (25-45c) from minute 11",
-     "family": "limit",
-     "train": {
-      "n": 430,
-      "profit": -1577.79,
-      "per_bet": -3.669,
-      "win_rate": 0.223,
-      "roi": -0.3669
-     },
-     "test": {
-      "n": 281,
-      "profit": -1318.59,
-      "per_bet": -4.692,
-      "win_rate": 0.185,
-      "roi": -0.4692
-     },
-     "test_lo95_per_bet": -5.968,
-     "passed": false
-    },
-    {
-     "rule": "Limit order at the bid (5-25c) from minute 3",
-     "family": "limit",
-     "train": {
-      "n": 583,
-      "profit": -1921.48,
-      "per_bet": -3.296,
-      "win_rate": 0.122,
-      "roi": -0.3296
-     },
-     "test": {
-      "n": 297,
-      "profit": -1588.49,
-      "per_bet": -5.348,
-      "win_rate": 0.084,
-      "roi": -0.5348
-     },
-     "test_lo95_per_bet": -7.038,
-     "passed": false
-    },
-    {
      "rule": "Limit order at the bid (5-25c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 894,
-      "profit": -3196.93,
-      "per_bet": -3.576,
-      "win_rate": 0.111,
-      "roi": -0.3576
+      "n": 5259,
+      "profit": -24597.35,
+      "per_bet": -4.677,
+      "win_rate": 0.087,
+      "roi": -0.4677
      },
      "test": {
-      "n": 498,
-      "profit": -2674.67,
-      "per_bet": -5.371,
-      "win_rate": 0.078,
-      "roi": -0.5371
+      "n": 3422,
+      "profit": -14452.13,
+      "per_bet": -4.223,
+      "win_rate": 0.099,
+      "roi": -0.4223
      },
-     "test_lo95_per_bet": -6.842,
+     "test_lo95_per_bet": -4.876,
+     "passed": false
+    },
+    {
+     "rule": "Limit order at the bid (45-55c) from minute 11",
+     "family": "limit",
+     "train": {
+      "n": 482,
+      "profit": -2416.1,
+      "per_bet": -5.013,
+      "win_rate": 0.249,
+      "roi": -0.5013
+     },
+     "test": {
+      "n": 352,
+      "profit": -1520.93,
+      "per_bet": -4.321,
+      "win_rate": 0.281,
+      "roi": -0.4321
+     },
+     "test_lo95_per_bet": -5.215,
+     "passed": false
+    },
+    {
+     "rule": "Limit order at the bid (5-25c) from minute 8",
+     "family": "limit",
+     "train": {
+      "n": 6900,
+      "profit": -33242.33,
+      "per_bet": -4.818,
+      "win_rate": 0.071,
+      "roi": -0.4818
+     },
+     "test": {
+      "n": 4512,
+      "profit": -20970.22,
+      "per_bet": -4.648,
+      "win_rate": 0.077,
+      "roi": -0.4648
+     },
+     "test_lo95_per_bet": -5.267,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 822,
-      "profit": -4809.68,
-      "per_bet": -5.851,
-      "win_rate": 0.057,
-      "roi": -0.5851
+      "n": 5205,
+      "profit": -31378.23,
+      "per_bet": -6.028,
+      "win_rate": 0.052,
+      "roi": -0.6028
      },
      "test": {
-      "n": 603,
-      "profit": -4022.55,
-      "per_bet": -6.671,
-      "win_rate": 0.046,
-      "roi": -0.6671
+      "n": 3695,
+      "profit": -20639.8,
+      "per_bet": -5.586,
+      "win_rate": 0.06,
+      "roi": -0.5586
      },
-     "test_lo95_per_bet": -7.97,
+     "test_lo95_per_bet": -6.226,
      "passed": false
     }
    ],
    "when_late_favourite": {
     "US day (13-21 UTC)": {
-     "n": 1825,
-     "profit": -42.95,
-     "per_bet": -0.024,
-     "win_rate": 0.958,
-     "roi": -0.0024,
-     "lo95_per_bet": -0.1208191780821915
+     "n": 12380,
+     "profit": -332.61,
+     "per_bet": -0.027,
+     "win_rate": 0.959,
+     "roi": -0.0027,
+     "lo95_per_bet": -0.06173901453957966
     },
     "US evening (21-01 UTC)": {
-     "n": 972,
-     "profit": -143.02,
-     "per_bet": -0.147,
-     "win_rate": 0.949,
-     "roi": -0.0147,
-     "lo95_per_bet": -0.29359773662551414
+     "n": 6206,
+     "profit": -294.61,
+     "per_bet": -0.047,
+     "win_rate": 0.958,
+     "roi": -0.0047,
+     "lo95_per_bet": -0.10055929745407638
     },
     "calm third": {
-     "n": 1856,
-     "profit": -79.36,
-     "per_bet": -0.043,
-     "win_rate": 0.957,
-     "roi": -0.0043,
-     "lo95_per_bet": -0.14201993534482724
+     "n": 12799,
+     "profit": 123.1,
+     "per_bet": 0.01,
+     "win_rate": 0.962,
+     "roi": 0.001,
+     "lo95_per_bet": -0.021489882022032655
     },
     "middle third": {
-     "n": 1883,
-     "profit": 9.52,
-     "per_bet": 0.005,
-     "win_rate": 0.963,
-     "roi": 0.0005,
-     "lo95_per_bet": -0.08281784386617072
+     "n": 12502,
+     "profit": -572.35,
+     "per_bet": -0.046,
+     "win_rate": 0.959,
+     "roi": -0.0046,
+     "lo95_per_bet": -0.08231698928171459
     },
     "night/Asia (01-13 UTC)": {
-     "n": 2815,
-     "profit": 156.94,
-     "per_bet": 0.056,
-     "win_rate": 0.968,
-     "roi": 0.0056,
-     "lo95_per_bet": -0.00560817051509737
+     "n": 18811,
+     "profit": 477.15,
+     "per_bet": 0.025,
+     "win_rate": 0.965,
+     "roi": 0.0025,
+     "lo95_per_bet": -0.003925362819626511
     },
     "no vol data": {
-     "n": 8,
-     "profit": 2.3,
-     "per_bet": 0.288,
+     "n": 6,
+     "profit": 1.65,
+     "per_bet": 0.275,
      "win_rate": 1.0,
-     "roi": 0.0288,
+     "roi": 0.0275,
      "lo95_per_bet": null
     },
     "weekday": {
-     "n": 3972,
-     "profit": -117.57,
-     "per_bet": -0.03,
-     "win_rate": 0.959,
-     "roi": -0.003,
-     "lo95_per_bet": -0.09097809667673687
+     "n": 26531,
+     "profit": -315.73,
+     "per_bet": -0.012,
+     "win_rate": 0.962,
+     "roi": -0.0012,
+     "lo95_per_bet": -0.03560924955712154
     },
     "weekend": {
-     "n": 1640,
-     "profit": 88.54,
-     "per_bet": 0.054,
-     "win_rate": 0.967,
-     "roi": 0.0054,
-     "lo95_per_bet": -0.03815243902438994
+     "n": 10866,
+     "profit": 165.66,
+     "per_bet": 0.015,
+     "win_rate": 0.963,
+     "roi": 0.0015,
+     "lo95_per_bet": -0.0199177250138042
     },
     "wild third": {
-     "n": 1865,
-     "profit": 38.51,
-     "per_bet": 0.021,
-     "win_rate": 0.964,
-     "roi": 0.0021,
-     "lo95_per_bet": -0.06672225201072364
+     "n": 12090,
+     "profit": 297.53,
+     "per_bet": 0.025,
+     "win_rate": 0.965,
+     "roi": 0.0025,
+     "lo95_per_bet": -0.011160215053763132
     }
    },
    "bankroll": {
     "Buy the side priced 92-97c after 12 minutes (on)": {
-     "bets_per_month": 422,
-     "median_month": -28.86,
-     "bad_month_5pct": -112.12,
-     "good_month_95pct": 45.59,
-     "chance_losing_month": 0.748,
-     "typical_worst_drawdown": -64.6,
-     "test_bets": 267
+     "bets_per_month": 465,
+     "median_month": 2.78,
+     "bad_month_5pct": -76.54,
+     "good_month_95pct": 76.62,
+     "chance_losing_month": 0.481,
+     "typical_worst_drawdown": -49.27,
+     "test_bets": 1753
     },
     "Buy the side priced 97-99.5c after 11 minutes (on)": {
-     "bets_per_month": 540,
-     "median_month": 11.85,
-     "bad_month_5pct": -36.05,
-     "good_month_95pct": 44.82,
-     "chance_losing_month": 0.318,
-     "typical_worst_drawdown": -23.74,
-     "test_bets": 342
+     "bets_per_month": 615,
+     "median_month": 18.95,
+     "bad_month_5pct": -22.91,
+     "good_month_95pct": 58.62,
+     "chance_losing_month": 0.257,
+     "typical_worst_drawdown": -23.04,
+     "test_bets": 2316
     },
     "Buy the side priced 25-40c after 11 minutes (on)": {
-     "bets_per_month": 488,
-     "median_month": 790.83,
-     "bad_month_5pct": 263.58,
-     "good_month_95pct": 1330.78,
-     "chance_losing_month": 0.009,
-     "typical_worst_drawdown": -194.06,
-     "test_bets": 309
+     "bets_per_month": 498,
+     "median_month": 107.57,
+     "bad_month_5pct": -418.38,
+     "good_month_95pct": 695.33,
+     "chance_losing_month": 0.384,
+     "typical_worst_drawdown": -319.99,
+     "test_bets": 1875
     }
    },
    "all": [
@@ -383,1391 +383,1395 @@
      "rule": "Buy the favourite at minute 1, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1457.15,
-      "per_bet": -0.567,
-      "win_rate": 0.822,
-      "roi": -0.0567
+      "n": 15777,
+      "profit": -10814.7,
+      "per_bet": -0.685,
+      "win_rate": 0.807,
+      "roi": -0.0685
      },
      "test": {
-      "n": 1730,
-      "profit": -1186.38,
-      "per_bet": -0.686,
+      "n": 10658,
+      "profit": -7363.37,
+      "per_bet": -0.691,
       "win_rate": 0.812,
-      "roi": -0.0686
+      "roi": -0.0691
      },
-     "test_lo95_per_bet": -0.9,
+     "test_lo95_per_bet": -0.779,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1532.76,
-      "per_bet": -0.596,
-      "win_rate": 0.774,
-      "roi": -0.0596
+      "n": 15777,
+      "profit": -10008.63,
+      "per_bet": -0.634,
+      "win_rate": 0.764,
+      "roi": -0.0634
      },
      "test": {
-      "n": 1730,
-      "profit": -1223.22,
-      "per_bet": -0.707,
-      "win_rate": 0.762,
-      "roi": -0.0707
+      "n": 10658,
+      "profit": -7035.46,
+      "per_bet": -0.66,
+      "win_rate": 0.767,
+      "roi": -0.066
      },
-     "test_lo95_per_bet": -0.948,
+     "test_lo95_per_bet": -0.756,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1350.61,
-      "per_bet": -0.525,
-      "win_rate": 0.691,
-      "roi": -0.0525
+      "n": 15777,
+      "profit": -8461.61,
+      "per_bet": -0.536,
+      "win_rate": 0.686,
+      "roi": -0.0536
      },
      "test": {
-      "n": 1730,
-      "profit": -1120.91,
-      "per_bet": -0.648,
-      "win_rate": 0.678,
-      "roi": -0.0648
+      "n": 10658,
+      "profit": -5968.35,
+      "per_bet": -0.56,
+      "win_rate": 0.686,
+      "roi": -0.056
      },
-     "test_lo95_per_bet": -0.946,
+     "test_lo95_per_bet": -0.682,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1479.77,
-      "per_bet": -0.576,
-      "win_rate": 0.325,
-      "roi": -0.0576
+      "n": 15777,
+      "profit": -10741.62,
+      "per_bet": -0.681,
+      "win_rate": 0.31,
+      "roi": -0.0681
      },
      "test": {
-      "n": 1730,
-      "profit": -1169.0,
-      "per_bet": -0.676,
-      "win_rate": 0.301,
-      "roi": -0.0676
+      "n": 10658,
+      "profit": -5959.05,
+      "per_bet": -0.559,
+      "win_rate": 0.32,
+      "roi": -0.0559
      },
-     "test_lo95_per_bet": -0.889,
+     "test_lo95_per_bet": -0.649,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1561.24,
-      "per_bet": -0.607,
-      "win_rate": 0.421,
-      "roi": -0.0607
+      "n": 15777,
+      "profit": -9108.2,
+      "per_bet": -0.577,
+      "win_rate": 0.422,
+      "roi": -0.0577
      },
      "test": {
-      "n": 1730,
-      "profit": -965.4,
-      "per_bet": -0.558,
-      "win_rate": 0.421,
-      "roi": -0.0558
+      "n": 10658,
+      "profit": -5545.54,
+      "per_bet": -0.52,
+      "win_rate": 0.426,
+      "roi": -0.052
      },
-     "test_lo95_per_bet": -0.829,
+     "test_lo95_per_bet": -0.629,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1683.28,
-      "per_bet": -0.655,
-      "win_rate": 0.508,
-      "roi": -0.0655
+      "n": 15777,
+      "profit": -12597.64,
+      "per_bet": -0.798,
+      "win_rate": 0.48,
+      "roi": -0.0798
      },
      "test": {
-      "n": 1730,
-      "profit": -1488.71,
-      "per_bet": -0.861,
-      "win_rate": 0.471,
-      "roi": -0.0861
+      "n": 10658,
+      "profit": -7591.94,
+      "per_bet": -0.712,
+      "win_rate": 0.499,
+      "roi": -0.0712
      },
-     "test_lo95_per_bet": -0.996,
+     "test_lo95_per_bet": -0.764,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1697.38,
-      "per_bet": -0.66,
-      "win_rate": 0.511,
-      "roi": -0.066
+      "n": 15777,
+      "profit": -11077.59,
+      "per_bet": -0.702,
+      "win_rate": 0.508,
+      "roi": -0.0702
      },
      "test": {
-      "n": 1730,
-      "profit": -1294.55,
-      "per_bet": -0.748,
-      "win_rate": 0.501,
-      "roi": -0.0748
+      "n": 10658,
+      "profit": -7058.33,
+      "per_bet": -0.662,
+      "win_rate": 0.513,
+      "roi": -0.0662
      },
-     "test_lo95_per_bet": -0.956,
+     "test_lo95_per_bet": -0.744,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1198.53,
-      "per_bet": -0.466,
-      "win_rate": 0.602,
-      "roi": -0.0466
+      "n": 15777,
+      "profit": -5235.96,
+      "per_bet": -0.332,
+      "win_rate": 0.603,
+      "roi": -0.0332
      },
      "test": {
-      "n": 1730,
-      "profit": -849.32,
-      "per_bet": -0.491,
-      "win_rate": 0.595,
-      "roi": -0.0491
+      "n": 10658,
+      "profit": -4494.62,
+      "per_bet": -0.422,
+      "win_rate": 0.598,
+      "roi": -0.0422
      },
-     "test_lo95_per_bet": -0.873,
+     "test_lo95_per_bet": -0.573,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -2470.54,
-      "per_bet": -0.961,
-      "win_rate": 0.716,
-      "roi": -0.0961
+      "n": 15779,
+      "profit": -13314.77,
+      "per_bet": -0.844,
+      "win_rate": 0.726,
+      "roi": -0.0844
      },
      "test": {
-      "n": 1730,
-      "profit": -1530.82,
-      "per_bet": -0.885,
-      "win_rate": 0.742,
-      "roi": -0.0885
+      "n": 10658,
+      "profit": -10786.64,
+      "per_bet": -1.012,
+      "win_rate": 0.72,
+      "roi": -0.1012
      },
-     "test_lo95_per_bet": -1.15,
+     "test_lo95_per_bet": -1.134,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -2291.4,
-      "per_bet": -0.891,
-      "win_rate": 0.655,
-      "roi": -0.0891
+      "n": 15779,
+      "profit": -13378.28,
+      "per_bet": -0.848,
+      "win_rate": 0.661,
+      "roi": -0.0848
      },
      "test": {
-      "n": 1730,
-      "profit": -1418.5,
-      "per_bet": -0.82,
-      "win_rate": 0.671,
-      "roi": -0.082
+      "n": 10658,
+      "profit": -10468.95,
+      "per_bet": -0.982,
+      "win_rate": 0.655,
+      "roi": -0.0982
      },
-     "test_lo95_per_bet": -1.147,
+     "test_lo95_per_bet": -1.116,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1789.73,
-      "per_bet": -0.696,
-      "win_rate": 0.565,
-      "roi": -0.0696
+      "n": 15779,
+      "profit": -12604.46,
+      "per_bet": -0.799,
+      "win_rate": 0.561,
+      "roi": -0.0799
      },
      "test": {
-      "n": 1730,
-      "profit": -1423.31,
-      "per_bet": -0.823,
-      "win_rate": 0.565,
-      "roi": -0.0823
+      "n": 10658,
+      "profit": -9251.39,
+      "per_bet": -0.868,
+      "win_rate": 0.56,
+      "roi": -0.0868
      },
-     "test_lo95_per_bet": -1.194,
+     "test_lo95_per_bet": -1.039,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -2240.4,
-      "per_bet": -0.871,
-      "win_rate": 0.208,
-      "roi": -0.0871
+      "n": 15779,
+      "profit": -11316.89,
+      "per_bet": -0.717,
+      "win_rate": 0.219,
+      "roi": -0.0717
      },
      "test": {
-      "n": 1730,
-      "profit": -1087.82,
-      "per_bet": -0.629,
-      "win_rate": 0.22,
-      "roi": -0.0629
+      "n": 10658,
+      "profit": -8066.55,
+      "per_bet": -0.757,
+      "win_rate": 0.214,
+      "roi": -0.0757
      },
-     "test_lo95_per_bet": -1.029,
+     "test_lo95_per_bet": -0.917,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1557.69,
-      "per_bet": -0.606,
-      "win_rate": 0.301,
-      "roi": -0.0606
+      "n": 15779,
+      "profit": -10691.81,
+      "per_bet": -0.678,
+      "win_rate": 0.302,
+      "roi": -0.0678
      },
      "test": {
-      "n": 1730,
-      "profit": -787.83,
-      "per_bet": -0.455,
-      "win_rate": 0.314,
-      "roi": -0.0455
+      "n": 10658,
+      "profit": -6753.57,
+      "per_bet": -0.634,
+      "win_rate": 0.305,
+      "roi": -0.0634
      },
-     "test_lo95_per_bet": -0.944,
+     "test_lo95_per_bet": -0.827,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -2556.41,
-      "per_bet": -0.994,
-      "win_rate": 0.446,
-      "roi": -0.0994
+      "n": 15779,
+      "profit": -13898.93,
+      "per_bet": -0.881,
+      "win_rate": 0.461,
+      "roi": -0.0881
      },
      "test": {
-      "n": 1730,
-      "profit": -1278.2,
-      "per_bet": -0.739,
-      "win_rate": 0.481,
-      "roi": -0.0739
+      "n": 10658,
+      "profit": -10171.59,
+      "per_bet": -0.954,
+      "win_rate": 0.449,
+      "roi": -0.0954
      },
-     "test_lo95_per_bet": -0.964,
+     "test_lo95_per_bet": -1.035,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -2165.4,
-      "per_bet": -0.842,
-      "win_rate": 0.462,
-      "roi": -0.0842
+      "n": 15779,
+      "profit": -13375.89,
+      "per_bet": -0.848,
+      "win_rate": 0.46,
+      "roi": -0.0848
      },
      "test": {
-      "n": 1730,
-      "profit": -1232.56,
-      "per_bet": -0.712,
-      "win_rate": 0.478,
-      "roi": -0.0712
+      "n": 10658,
+      "profit": -9408.75,
+      "per_bet": -0.883,
+      "win_rate": 0.461,
+      "roi": -0.0883
      },
-     "test_lo95_per_bet": -1.031,
+     "test_lo95_per_bet": -1.016,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2571,
-      "profit": -1085.5,
-      "per_bet": -0.422,
-      "win_rate": 0.398,
-      "roi": -0.0422
+      "n": 15779,
+      "profit": -9439.66,
+      "per_bet": -0.598,
+      "win_rate": 0.397,
+      "roi": -0.0598
      },
      "test": {
-      "n": 1730,
-      "profit": -616.44,
-      "per_bet": -0.356,
-      "win_rate": 0.405,
-      "roi": -0.0356
+      "n": 10658,
+      "profit": -5227.51,
+      "per_bet": -0.49,
+      "win_rate": 0.402,
+      "roi": -0.049
      },
-     "test_lo95_per_bet": -0.93,
+     "test_lo95_per_bet": -0.73,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -1120.77,
-      "per_bet": -0.437,
-      "win_rate": 0.846,
-      "roi": -0.0437
+      "n": 15744,
+      "profit": -8004.86,
+      "per_bet": -0.508,
+      "win_rate": 0.832,
+      "roi": -0.0508
      },
      "test": {
-      "n": 1726,
-      "profit": -903.9,
-      "per_bet": -0.524,
-      "win_rate": 0.836,
-      "roi": -0.0524
+      "n": 10642,
+      "profit": -5191.79,
+      "per_bet": -0.488,
+      "win_rate": 0.841,
+      "roi": -0.0488
      },
-     "test_lo95_per_bet": -0.727,
+     "test_lo95_per_bet": -0.567,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -997.78,
-      "per_bet": -0.389,
-      "win_rate": 0.802,
-      "roi": -0.0389
+      "n": 15744,
+      "profit": -7402.06,
+      "per_bet": -0.47,
+      "win_rate": 0.791,
+      "roi": -0.047
      },
      "test": {
-      "n": 1726,
-      "profit": -681.78,
-      "per_bet": -0.395,
+      "n": 10642,
+      "profit": -4567.76,
+      "per_bet": -0.429,
       "win_rate": 0.797,
-      "roi": -0.0395
+      "roi": -0.0429
      },
-     "test_lo95_per_bet": -0.633,
+     "test_lo95_per_bet": -0.522,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -948.62,
-      "per_bet": -0.37,
+      "n": 15744,
+      "profit": -5352.67,
+      "per_bet": -0.34,
       "win_rate": 0.727,
-      "roi": -0.037
+      "roi": -0.034
      },
      "test": {
-      "n": 1726,
-      "profit": -726.39,
-      "per_bet": -0.421,
-      "win_rate": 0.717,
-      "roi": -0.0421
+      "n": 10642,
+      "profit": -3507.65,
+      "per_bet": -0.33,
+      "win_rate": 0.727,
+      "roi": -0.033
      },
-     "test_lo95_per_bet": -0.719,
+     "test_lo95_per_bet": -0.444,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -1143.3,
-      "per_bet": -0.446,
-      "win_rate": 0.386,
-      "roi": -0.0446
+      "n": 15744,
+      "profit": -7065.58,
+      "per_bet": -0.449,
+      "win_rate": 0.388,
+      "roi": -0.0449
      },
      "test": {
-      "n": 1726,
-      "profit": -713.78,
-      "per_bet": -0.414,
-      "win_rate": 0.375,
-      "roi": -0.0414
+      "n": 10642,
+      "profit": -4229.53,
+      "per_bet": -0.397,
+      "win_rate": 0.387,
+      "roi": -0.0397
      },
-     "test_lo95_per_bet": -0.611,
+     "test_lo95_per_bet": -0.478,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -880.12,
-      "per_bet": -0.343,
-      "win_rate": 0.502,
-      "roi": -0.0343
+      "n": 15744,
+      "profit": -5807.07,
+      "per_bet": -0.369,
+      "win_rate": 0.499,
+      "roi": -0.0369
      },
      "test": {
-      "n": 1726,
-      "profit": -594.06,
-      "per_bet": -0.344,
-      "win_rate": 0.495,
-      "roi": -0.0344
+      "n": 10642,
+      "profit": -3521.63,
+      "per_bet": -0.331,
+      "win_rate": 0.501,
+      "roi": -0.0331
      },
-     "test_lo95_per_bet": -0.592,
+     "test_lo95_per_bet": -0.423,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -1231.48,
-      "per_bet": -0.48,
-      "win_rate": 0.538,
-      "roi": -0.048
+      "n": 15744,
+      "profit": -9442.12,
+      "per_bet": -0.6,
+      "win_rate": 0.527,
+      "roi": -0.06
      },
      "test": {
-      "n": 1726,
-      "profit": -970.94,
-      "per_bet": -0.563,
-      "win_rate": 0.525,
-      "roi": -0.0563
+      "n": 10642,
+      "profit": -5709.8,
+      "per_bet": -0.537,
+      "win_rate": 0.534,
+      "roi": -0.0537
      },
-     "test_lo95_per_bet": -0.685,
+     "test_lo95_per_bet": -0.589,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -1015.06,
-      "per_bet": -0.396,
-      "win_rate": 0.568,
-      "roi": -0.0396
+      "n": 15744,
+      "profit": -8027.32,
+      "per_bet": -0.51,
+      "win_rate": 0.558,
+      "roi": -0.051
      },
      "test": {
-      "n": 1726,
-      "profit": -758.36,
-      "per_bet": -0.439,
-      "win_rate": 0.559,
-      "roi": -0.0439
+      "n": 10642,
+      "profit": -4263.49,
+      "per_bet": -0.401,
+      "win_rate": 0.567,
+      "roi": -0.0401
      },
-     "test_lo95_per_bet": -0.632,
+     "test_lo95_per_bet": -0.474,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2566,
-      "profit": -740.39,
-      "per_bet": -0.289,
-      "win_rate": 0.666,
-      "roi": -0.0289
+      "n": 15744,
+      "profit": -2238.92,
+      "per_bet": -0.142,
+      "win_rate": 0.67,
+      "roi": -0.0142
      },
      "test": {
-      "n": 1726,
-      "profit": -562.71,
-      "per_bet": -0.326,
-      "win_rate": 0.654,
-      "roi": -0.0326
+      "n": 10642,
+      "profit": -2648.38,
+      "per_bet": -0.249,
+      "win_rate": 0.664,
+      "roi": -0.0249
      },
-     "test_lo95_per_bet": -0.675,
+     "test_lo95_per_bet": -0.385,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -3087.33,
-      "per_bet": -1.203,
-      "win_rate": 0.66,
-      "roi": -0.1203
+      "n": 15752,
+      "profit": -20431.18,
+      "per_bet": -1.297,
+      "win_rate": 0.648,
+      "roi": -0.1297
      },
      "test": {
-      "n": 1726,
-      "profit": -2472.04,
-      "per_bet": -1.432,
-      "win_rate": 0.667,
-      "roi": -0.1432
+      "n": 10644,
+      "profit": -15226.56,
+      "per_bet": -1.431,
+      "win_rate": 0.655,
+      "roi": -0.1431
      },
-     "test_lo95_per_bet": -1.725,
+     "test_lo95_per_bet": -1.563,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -3470.29,
-      "per_bet": -1.352,
-      "win_rate": 0.578,
-      "roi": -0.1352
+      "n": 15752,
+      "profit": -19883.38,
+      "per_bet": -1.262,
+      "win_rate": 0.581,
+      "roi": -0.1262
      },
      "test": {
-      "n": 1726,
-      "profit": -2407.89,
-      "per_bet": -1.395,
-      "win_rate": 0.598,
-      "roi": -0.1395
+      "n": 10644,
+      "profit": -15559.34,
+      "per_bet": -1.462,
+      "win_rate": 0.582,
+      "roi": -0.1462
      },
-     "test_lo95_per_bet": -1.752,
+     "test_lo95_per_bet": -1.616,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -2552.54,
-      "per_bet": -0.994,
-      "win_rate": 0.486,
-      "roi": -0.0994
+      "n": 15752,
+      "profit": -19296.69,
+      "per_bet": -1.225,
+      "win_rate": 0.484,
+      "roi": -0.1225
      },
      "test": {
-      "n": 1726,
-      "profit": -2425.47,
-      "per_bet": -1.405,
-      "win_rate": 0.49,
-      "roi": -0.1405
+      "n": 10644,
+      "profit": -13548.16,
+      "per_bet": -1.273,
+      "win_rate": 0.486,
+      "roi": -0.1273
      },
-     "test_lo95_per_bet": -1.879,
+     "test_lo95_per_bet": -1.463,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -2220.6,
-      "per_bet": -0.865,
-      "win_rate": 0.185,
-      "roi": -0.0865
+      "n": 15752,
+      "profit": -16929.08,
+      "per_bet": -1.075,
+      "win_rate": 0.191,
+      "roi": -0.1075
      },
      "test": {
-      "n": 1726,
-      "profit": -1979.29,
-      "per_bet": -1.147,
-      "win_rate": 0.19,
-      "roi": -0.1147
+      "n": 10644,
+      "profit": -11684.65,
+      "per_bet": -1.098,
+      "win_rate": 0.188,
+      "roi": -0.1098
      },
-     "test_lo95_per_bet": -1.655,
+     "test_lo95_per_bet": -1.293,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -1520.39,
-      "per_bet": -0.592,
-      "win_rate": 0.267,
-      "roi": -0.0592
+      "n": 15752,
+      "profit": -16362.68,
+      "per_bet": -1.039,
+      "win_rate": 0.263,
+      "roi": -0.1039
      },
      "test": {
-      "n": 1726,
-      "profit": -1766.16,
-      "per_bet": -1.023,
-      "win_rate": 0.275,
-      "roi": -0.1023
+      "n": 10644,
+      "profit": -11075.13,
+      "per_bet": -1.041,
+      "win_rate": 0.264,
+      "roi": -0.1041
      },
-     "test_lo95_per_bet": -1.639,
+     "test_lo95_per_bet": -1.289,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -3395.64,
-      "per_bet": -1.323,
-      "win_rate": 0.411,
-      "roi": -0.1323
+      "n": 15752,
+      "profit": -19648.29,
+      "per_bet": -1.247,
+      "win_rate": 0.416,
+      "roi": -0.1247
      },
      "test": {
-      "n": 1726,
-      "profit": -2229.23,
-      "per_bet": -1.292,
-      "win_rate": 0.424,
-      "roi": -0.1292
+      "n": 10644,
+      "profit": -14414.33,
+      "per_bet": -1.354,
+      "win_rate": 0.411,
+      "roi": -0.1354
      },
-     "test_lo95_per_bet": -1.545,
+     "test_lo95_per_bet": -1.464,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -2819.16,
-      "per_bet": -1.098,
-      "win_rate": 0.41,
-      "roi": -0.1098
+      "n": 15752,
+      "profit": -19146.69,
+      "per_bet": -1.216,
+      "win_rate": 0.412,
+      "roi": -0.1216
      },
      "test": {
-      "n": 1726,
-      "profit": -2423.55,
-      "per_bet": -1.404,
-      "win_rate": 0.417,
-      "roi": -0.1404
+      "n": 10644,
+      "profit": -14292.05,
+      "per_bet": -1.343,
+      "win_rate": 0.408,
+      "roi": -0.1343
      },
-     "test_lo95_per_bet": -1.814,
+     "test_lo95_per_bet": -1.516,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2567,
-      "profit": -1234.56,
-      "per_bet": -0.481,
-      "win_rate": 0.333,
-      "roi": -0.0481
+      "n": 15752,
+      "profit": -16210.08,
+      "per_bet": -1.029,
+      "win_rate": 0.329,
+      "roi": -0.1029
      },
      "test": {
-      "n": 1726,
-      "profit": -1649.23,
-      "per_bet": -0.956,
-      "win_rate": 0.346,
-      "roi": -0.0956
+      "n": 10644,
+      "profit": -9720.45,
+      "per_bet": -0.913,
+      "win_rate": 0.336,
+      "roi": -0.0913
      },
-     "test_lo95_per_bet": -1.624,
+     "test_lo95_per_bet": -1.187,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1247.02,
-      "per_bet": -0.492,
-      "win_rate": 0.838,
-      "roi": -0.0492
+      "n": 15527,
+      "profit": -7258.33,
+      "per_bet": -0.467,
+      "win_rate": 0.839,
+      "roi": -0.0467
      },
      "test": {
-      "n": 1699,
-      "profit": -782.14,
-      "per_bet": -0.46,
-      "win_rate": 0.835,
-      "roi": -0.046
+      "n": 10529,
+      "profit": -4742.93,
+      "per_bet": -0.45,
+      "win_rate": 0.843,
+      "roi": -0.045
      },
-     "test_lo95_per_bet": -0.672,
+     "test_lo95_per_bet": -0.526,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1258.04,
-      "per_bet": -0.496,
-      "win_rate": 0.797,
-      "roi": -0.0496
+      "n": 15527,
+      "profit": -6401.38,
+      "per_bet": -0.412,
+      "win_rate": 0.805,
+      "roi": -0.0412
      },
      "test": {
-      "n": 1699,
-      "profit": -714.84,
-      "per_bet": -0.421,
-      "win_rate": 0.801,
-      "roi": -0.0421
+      "n": 10529,
+      "profit": -4279.49,
+      "per_bet": -0.406,
+      "win_rate": 0.805,
+      "roi": -0.0406
      },
-     "test_lo95_per_bet": -0.645,
+     "test_lo95_per_bet": -0.491,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1184.58,
-      "per_bet": -0.467,
-      "win_rate": 0.74,
-      "roi": -0.0467
+      "n": 15527,
+      "profit": -4723.3,
+      "per_bet": -0.304,
+      "win_rate": 0.751,
+      "roi": -0.0304
      },
      "test": {
-      "n": 1699,
-      "profit": -541.35,
-      "per_bet": -0.319,
-      "win_rate": 0.743,
-      "roi": -0.0319
+      "n": 10529,
+      "profit": -3172.66,
+      "per_bet": -0.301,
+      "win_rate": 0.748,
+      "roi": -0.0301
      },
-     "test_lo95_per_bet": -0.612,
+     "test_lo95_per_bet": -0.408,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1177.93,
-      "per_bet": -0.464,
-      "win_rate": 0.43,
-      "roi": -0.0464
+      "n": 15527,
+      "profit": -5269.99,
+      "per_bet": -0.339,
+      "win_rate": 0.457,
+      "roi": -0.0339
      },
      "test": {
-      "n": 1699,
-      "profit": -469.04,
-      "per_bet": -0.276,
-      "win_rate": 0.436,
-      "roi": -0.0276
+      "n": 10529,
+      "profit": -2919.66,
+      "per_bet": -0.277,
+      "win_rate": 0.45,
+      "roi": -0.0277
      },
-     "test_lo95_per_bet": -0.485,
+     "test_lo95_per_bet": -0.353,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1176.91,
-      "per_bet": -0.464,
-      "win_rate": 0.537,
-      "roi": -0.0464
+      "n": 15527,
+      "profit": -4343.92,
+      "per_bet": -0.28,
+      "win_rate": 0.56,
+      "roi": -0.028
      },
      "test": {
-      "n": 1699,
-      "profit": -361.06,
-      "per_bet": -0.213,
-      "win_rate": 0.539,
-      "roi": -0.0213
+      "n": 10529,
+      "profit": -2573.7,
+      "per_bet": -0.244,
+      "win_rate": 0.553,
+      "roi": -0.0244
      },
-     "test_lo95_per_bet": -0.444,
+     "test_lo95_per_bet": -0.335,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1115.08,
-      "per_bet": -0.44,
-      "win_rate": 0.559,
-      "roi": -0.044
+      "n": 15527,
+      "profit": -6794.02,
+      "per_bet": -0.438,
+      "win_rate": 0.574,
+      "roi": -0.0438
      },
      "test": {
-      "n": 1699,
-      "profit": -798.49,
-      "per_bet": -0.47,
-      "win_rate": 0.553,
-      "roi": -0.047
+      "n": 10529,
+      "profit": -4522.66,
+      "per_bet": -0.43,
+      "win_rate": 0.567,
+      "roi": -0.043
      },
-     "test_lo95_per_bet": -0.6,
+     "test_lo95_per_bet": -0.477,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1169.3,
-      "per_bet": -0.461,
-      "win_rate": 0.588,
-      "roi": -0.0461
+      "n": 15527,
+      "profit": -5717.65,
+      "per_bet": -0.368,
+      "win_rate": 0.606,
+      "roi": -0.0368
      },
      "test": {
-      "n": 1699,
-      "profit": -600.92,
-      "per_bet": -0.354,
-      "win_rate": 0.585,
-      "roi": -0.0354
+      "n": 10529,
+      "profit": -3488.28,
+      "per_bet": -0.331,
+      "win_rate": 0.601,
+      "roi": -0.0331
      },
-     "test_lo95_per_bet": -0.551,
+     "test_lo95_per_bet": -0.4,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2537,
-      "profit": -1031.98,
-      "per_bet": -0.407,
-      "win_rate": 0.695,
-      "roi": -0.0407
+      "n": 15527,
+      "profit": -2790.79,
+      "per_bet": -0.18,
+      "win_rate": 0.708,
+      "roi": -0.018
      },
      "test": {
-      "n": 1699,
-      "profit": -287.27,
-      "per_bet": -0.169,
-      "win_rate": 0.698,
-      "roi": -0.0169
+      "n": 10529,
+      "profit": -1991.4,
+      "per_bet": -0.189,
+      "win_rate": 0.703,
+      "roi": -0.0189
      },
-     "test_lo95_per_bet": -0.492,
+     "test_lo95_per_bet": -0.323,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -3293.48,
-      "per_bet": -1.298,
-      "win_rate": 0.608,
-      "roi": -0.1298
+      "n": 15558,
+      "profit": -25935.48,
+      "per_bet": -1.667,
+      "win_rate": 0.579,
+      "roi": -0.1667
      },
      "test": {
-      "n": 1699,
-      "profit": -2685.87,
-      "per_bet": -1.581,
-      "win_rate": 0.613,
-      "roi": -0.1581
+      "n": 10532,
+      "profit": -17508.17,
+      "per_bet": -1.662,
+      "win_rate": 0.592,
+      "roi": -0.1662
      },
-     "test_lo95_per_bet": -1.943,
+     "test_lo95_per_bet": -1.812,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -2926.27,
-      "per_bet": -1.153,
-      "win_rate": 0.538,
-      "roi": -0.1153
+      "n": 15558,
+      "profit": -25989.32,
+      "per_bet": -1.67,
+      "win_rate": 0.514,
+      "roi": -0.167
      },
      "test": {
-      "n": 1699,
-      "profit": -2685.46,
-      "per_bet": -1.581,
-      "win_rate": 0.542,
-      "roi": -0.1581
+      "n": 10532,
+      "profit": -17301.42,
+      "per_bet": -1.643,
+      "win_rate": 0.522,
+      "roi": -0.1643
      },
-     "test_lo95_per_bet": -2.003,
+     "test_lo95_per_bet": -1.815,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -2300.75,
-      "per_bet": -0.907,
-      "win_rate": 0.45,
-      "roi": -0.0907
+      "n": 15558,
+      "profit": -25170.41,
+      "per_bet": -1.618,
+      "win_rate": 0.423,
+      "roi": -0.1618
      },
      "test": {
-      "n": 1699,
-      "profit": -2857.04,
-      "per_bet": -1.682,
-      "win_rate": 0.444,
-      "roi": -0.1682
+      "n": 10532,
+      "profit": -16210.56,
+      "per_bet": -1.539,
+      "win_rate": 0.433,
+      "roi": -0.1539
      },
-     "test_lo95_per_bet": -2.208,
+     "test_lo95_per_bet": -1.747,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -1800.37,
-      "per_bet": -0.709,
-      "win_rate": 0.189,
-      "roi": -0.0709
+      "n": 15558,
+      "profit": -20406.68,
+      "per_bet": -1.312,
+      "win_rate": 0.181,
+      "roi": -0.1312
      },
      "test": {
-      "n": 1699,
-      "profit": -1752.81,
-      "per_bet": -1.032,
-      "win_rate": 0.188,
-      "roi": -0.1032
+      "n": 10532,
+      "profit": -11244.34,
+      "per_bet": -1.068,
+      "win_rate": 0.182,
+      "roi": -0.1068
      },
-     "test_lo95_per_bet": -1.647,
+     "test_lo95_per_bet": -1.316,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -1558.05,
-      "per_bet": -0.614,
-      "win_rate": 0.251,
-      "roi": -0.0614
+      "n": 15558,
+      "profit": -20134.12,
+      "per_bet": -1.294,
+      "win_rate": 0.24,
+      "roi": -0.1294
      },
      "test": {
-      "n": 1699,
-      "profit": -1854.18,
-      "per_bet": -1.091,
-      "win_rate": 0.25,
-      "roi": -0.1091
+      "n": 10532,
+      "profit": -11348.97,
+      "per_bet": -1.078,
+      "win_rate": 0.244,
+      "roi": -0.1078
      },
-     "test_lo95_per_bet": -1.828,
+     "test_lo95_per_bet": -1.375,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -3499.61,
-      "per_bet": -1.379,
-      "win_rate": 0.39,
-      "roi": -0.1379
+      "n": 15558,
+      "profit": -26814.88,
+      "per_bet": -1.724,
+      "win_rate": 0.376,
+      "roi": -0.1724
      },
      "test": {
-      "n": 1699,
-      "profit": -2484.43,
-      "per_bet": -1.462,
-      "win_rate": 0.408,
-      "roi": -0.1462
+      "n": 10532,
+      "profit": -16186.9,
+      "per_bet": -1.537,
+      "win_rate": 0.386,
+      "roi": -0.1537
      },
-     "test_lo95_per_bet": -1.778,
+     "test_lo95_per_bet": -1.665,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -2766.21,
-      "per_bet": -1.09,
-      "win_rate": 0.388,
-      "roi": -0.109
+      "n": 15558,
+      "profit": -25696.55,
+      "per_bet": -1.652,
+      "win_rate": 0.369,
+      "roi": -0.1652
      },
      "test": {
-      "n": 1699,
-      "profit": -2697.72,
-      "per_bet": -1.588,
-      "win_rate": 0.388,
-      "roi": -0.1588
+      "n": 10532,
+      "profit": -16284.37,
+      "per_bet": -1.546,
+      "win_rate": 0.376,
+      "roi": -0.1546
      },
-     "test_lo95_per_bet": -2.06,
+     "test_lo95_per_bet": -1.737,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2538,
-      "profit": -1147.7,
-      "per_bet": -0.452,
-      "win_rate": 0.305,
-      "roi": -0.0452
+      "n": 15558,
+      "profit": -18751.26,
+      "per_bet": -1.205,
+      "win_rate": 0.291,
+      "roi": -0.1205
      },
      "test": {
-      "n": 1699,
-      "profit": -1902.64,
-      "per_bet": -1.12,
-      "win_rate": 0.302,
-      "roi": -0.112
+      "n": 10532,
+      "profit": -10759.57,
+      "per_bet": -1.022,
+      "win_rate": 0.297,
+      "roi": -0.1022
      },
-     "test_lo95_per_bet": -1.907,
+     "test_lo95_per_bet": -1.331,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -910.12,
-      "per_bet": -0.403,
-      "win_rate": 0.846,
-      "roi": -0.0403
+      "n": 13854,
+      "profit": -5078.95,
+      "per_bet": -0.367,
+      "win_rate": 0.851,
+      "roi": -0.0367
      },
      "test": {
-      "n": 1523,
-      "profit": -522.38,
-      "per_bet": -0.343,
-      "win_rate": 0.846,
-      "roi": -0.0343
+      "n": 9551,
+      "profit": -2381.02,
+      "per_bet": -0.249,
+      "win_rate": 0.86,
+      "roi": -0.0249
      },
-     "test_lo95_per_bet": -0.551,
+     "test_lo95_per_bet": -0.331,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -976.08,
-      "per_bet": -0.432,
-      "win_rate": 0.811,
-      "roi": -0.0432
+      "n": 13854,
+      "profit": -4374.18,
+      "per_bet": -0.316,
+      "win_rate": 0.824,
+      "roi": -0.0316
      },
      "test": {
-      "n": 1523,
-      "profit": -392.99,
-      "per_bet": -0.258,
-      "win_rate": 0.821,
-      "roi": -0.0258
+      "n": 9551,
+      "profit": -2083.82,
+      "per_bet": -0.218,
+      "win_rate": 0.828,
+      "roi": -0.0218
      },
-     "test_lo95_per_bet": -0.476,
+     "test_lo95_per_bet": -0.304,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -943.01,
-      "per_bet": -0.418,
-      "win_rate": 0.768,
-      "roi": -0.0418
+      "n": 13854,
+      "profit": -3557.89,
+      "per_bet": -0.257,
+      "win_rate": 0.785,
+      "roi": -0.0257
      },
      "test": {
-      "n": 1523,
-      "profit": -323.74,
-      "per_bet": -0.213,
-      "win_rate": 0.777,
-      "roi": -0.0213
+      "n": 9551,
+      "profit": -1856.04,
+      "per_bet": -0.194,
+      "win_rate": 0.782,
+      "roi": -0.0194
      },
-     "test_lo95_per_bet": -0.486,
+     "test_lo95_per_bet": -0.294,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -846.0,
-      "per_bet": -0.375,
-      "win_rate": 0.518,
-      "roi": -0.0375
+      "n": 13854,
+      "profit": -3936.68,
+      "per_bet": -0.284,
+      "win_rate": 0.552,
+      "roi": -0.0284
      },
      "test": {
-      "n": 1523,
-      "profit": -284.04,
-      "per_bet": -0.186,
-      "win_rate": 0.518,
-      "roi": -0.0186
+      "n": 9551,
+      "profit": -2042.25,
+      "per_bet": -0.214,
+      "win_rate": 0.538,
+      "roi": -0.0214
      },
-     "test_lo95_per_bet": -0.381,
+     "test_lo95_per_bet": -0.291,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -1121.57,
-      "per_bet": -0.497,
-      "win_rate": 0.6,
-      "roi": -0.0497
+      "n": 13854,
+      "profit": -3567.13,
+      "per_bet": -0.257,
+      "win_rate": 0.636,
+      "roi": -0.0257
      },
      "test": {
-      "n": 1523,
-      "profit": -237.82,
-      "per_bet": -0.156,
-      "win_rate": 0.617,
-      "roi": -0.0156
+      "n": 9551,
+      "profit": -2428.13,
+      "per_bet": -0.254,
+      "win_rate": 0.625,
+      "roi": -0.0254
      },
-     "test_lo95_per_bet": -0.39,
+     "test_lo95_per_bet": -0.346,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -886.78,
-      "per_bet": -0.393,
-      "win_rate": 0.602,
-      "roi": -0.0393
+      "n": 13854,
+      "profit": -4995.65,
+      "per_bet": -0.361,
+      "win_rate": 0.628,
+      "roi": -0.0361
      },
      "test": {
-      "n": 1523,
-      "profit": -534.0,
-      "per_bet": -0.351,
-      "win_rate": 0.6,
-      "roi": -0.0351
+      "n": 9551,
+      "profit": -2614.18,
+      "per_bet": -0.274,
+      "win_rate": 0.626,
+      "roi": -0.0274
      },
-     "test_lo95_per_bet": -0.483,
+     "test_lo95_per_bet": -0.328,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -1074.9,
-      "per_bet": -0.476,
-      "win_rate": 0.632,
-      "roi": -0.0476
+      "n": 13854,
+      "profit": -4694.88,
+      "per_bet": -0.339,
+      "win_rate": 0.66,
+      "roi": -0.0339
      },
      "test": {
-      "n": 1523,
-      "profit": -300.15,
-      "per_bet": -0.197,
-      "win_rate": 0.652,
-      "roi": -0.0197
+      "n": 9551,
+      "profit": -2403.52,
+      "per_bet": -0.252,
+      "win_rate": 0.66,
+      "roi": -0.0252
      },
-     "test_lo95_per_bet": -0.391,
+     "test_lo95_per_bet": -0.333,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2258,
-      "profit": -990.28,
-      "per_bet": -0.439,
-      "win_rate": 0.736,
-      "roi": -0.0439
+      "n": 13854,
+      "profit": -2614.15,
+      "per_bet": -0.189,
+      "win_rate": 0.76,
+      "roi": -0.0189
      },
      "test": {
-      "n": 1523,
-      "profit": -278.77,
-      "per_bet": -0.183,
-      "win_rate": 0.743,
-      "roi": -0.0183
+      "n": 9551,
+      "profit": -1731.8,
+      "per_bet": -0.181,
+      "win_rate": 0.75,
+      "roi": -0.0181
      },
-     "test_lo95_per_bet": -0.474,
+     "test_lo95_per_bet": -0.294,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -3571.09,
-      "per_bet": -1.578,
-      "win_rate": 0.522,
-      "roi": -0.1578
+      "n": 14008,
+      "profit": -27033.06,
+      "per_bet": -1.93,
+      "win_rate": 0.478,
+      "roi": -0.193
      },
      "test": {
-      "n": 1527,
-      "profit": -2645.92,
-      "per_bet": -1.733,
-      "win_rate": 0.521,
-      "roi": -0.1733
+      "n": 9582,
+      "profit": -18634.76,
+      "per_bet": -1.945,
+      "win_rate": 0.502,
+      "roi": -0.1945
      },
-     "test_lo95_per_bet": -2.234,
+     "test_lo95_per_bet": -2.166,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -3446.16,
-      "per_bet": -1.523,
-      "win_rate": 0.459,
-      "roi": -0.1523
+      "n": 14008,
+      "profit": -25982.92,
+      "per_bet": -1.855,
+      "win_rate": 0.42,
+      "roi": -0.1855
      },
      "test": {
-      "n": 1527,
-      "profit": -2268.24,
-      "per_bet": -1.485,
-      "win_rate": 0.461,
-      "roi": -0.1485
+      "n": 9582,
+      "profit": -17910.27,
+      "per_bet": -1.869,
+      "win_rate": 0.439,
+      "roi": -0.1869
      },
-     "test_lo95_per_bet": -2.059,
+     "test_lo95_per_bet": -2.129,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -2026.46,
-      "per_bet": -0.895,
-      "win_rate": 0.386,
-      "roi": -0.0895
+      "n": 14008,
+      "profit": -23742.44,
+      "per_bet": -1.695,
+      "win_rate": 0.347,
+      "roi": -0.1695
      },
      "test": {
-      "n": 1527,
-      "profit": -2175.61,
-      "per_bet": -1.425,
-      "win_rate": 0.375,
-      "roi": -0.1425
+      "n": 9582,
+      "profit": -15289.43,
+      "per_bet": -1.596,
+      "win_rate": 0.362,
+      "roi": -0.1596
      },
-     "test_lo95_per_bet": -2.106,
+     "test_lo95_per_bet": -1.898,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -1795.26,
-      "per_bet": -0.793,
-      "win_rate": 0.174,
-      "roi": -0.0793
+      "n": 14008,
+      "profit": -19370.79,
+      "per_bet": -1.383,
+      "win_rate": 0.164,
+      "roi": -0.1383
      },
      "test": {
-      "n": 1527,
-      "profit": -1958.67,
-      "per_bet": -1.283,
-      "win_rate": 0.174,
-      "roi": -0.1283
+      "n": 9582,
+      "profit": -13889.23,
+      "per_bet": -1.45,
+      "win_rate": 0.162,
+      "roi": -0.145
      },
-     "test_lo95_per_bet": -2.132,
+     "test_lo95_per_bet": -1.8,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -1217.09,
-      "per_bet": -0.538,
-      "win_rate": 0.226,
-      "roi": -0.0538
+      "n": 14008,
+      "profit": -18925.04,
+      "per_bet": -1.351,
+      "win_rate": 0.206,
+      "roi": -0.1351
      },
      "test": {
-      "n": 1527,
-      "profit": -1995.37,
-      "per_bet": -1.307,
-      "win_rate": 0.216,
-      "roi": -0.1307
+      "n": 9582,
+      "profit": -12435.27,
+      "per_bet": -1.298,
+      "win_rate": 0.212,
+      "roi": -0.1298
      },
-     "test_lo95_per_bet": -2.222,
+     "test_lo95_per_bet": -1.696,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -3728.91,
-      "per_bet": -1.648,
-      "win_rate": 0.358,
-      "roi": -0.1648
+      "n": 14008,
+      "profit": -26612.3,
+      "per_bet": -1.9,
+      "win_rate": 0.331,
+      "roi": -0.19
      },
      "test": {
-      "n": 1527,
-      "profit": -2244.58,
-      "per_bet": -1.47,
-      "win_rate": 0.363,
-      "roi": -0.147
+      "n": 9582,
+      "profit": -18167.68,
+      "per_bet": -1.896,
+      "win_rate": 0.338,
+      "roi": -0.1896
      },
-     "test_lo95_per_bet": -1.952,
+     "test_lo95_per_bet": -2.105,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -2318.75,
-      "per_bet": -1.025,
-      "win_rate": 0.347,
-      "roi": -0.1025
+      "n": 14008,
+      "profit": -23804.16,
+      "per_bet": -1.699,
+      "win_rate": 0.316,
+      "roi": -0.1699
      },
      "test": {
-      "n": 1527,
-      "profit": -2372.72,
-      "per_bet": -1.554,
-      "win_rate": 0.331,
-      "roi": -0.1554
+      "n": 9582,
+      "profit": -16287.54,
+      "per_bet": -1.7,
+      "win_rate": 0.322,
+      "roi": -0.17
      },
-     "test_lo95_per_bet": -2.192,
+     "test_lo95_per_bet": -1.981,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2263,
-      "profit": -878.56,
-      "per_bet": -0.388,
-      "win_rate": 0.263,
-      "roi": -0.0388
+      "n": 14008,
+      "profit": -18195.31,
+      "per_bet": -1.299,
+      "win_rate": 0.238,
+      "roi": -0.1299
      },
      "test": {
-      "n": 1527,
-      "profit": -1770.88,
-      "per_bet": -1.16,
-      "win_rate": 0.257,
-      "roi": -0.116
+      "n": 9582,
+      "profit": -11346.71,
+      "per_bet": -1.184,
+      "win_rate": 0.249,
+      "roi": -0.1184
      },
-     "test_lo95_per_bet": -2.061,
+     "test_lo95_per_bet": -1.599,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 141,
-      "profit": -352.4,
-      "per_bet": -2.499,
-      "win_rate": 0.156,
-      "roi": -0.2499
+      "n": 713,
+      "profit": -2299.4,
+      "per_bet": -3.225,
+      "win_rate": 0.133,
+      "roi": -0.3225
      },
      "test": {
-      "n": 84,
-      "profit": -389.57,
-      "per_bet": -4.638,
-      "win_rate": 0.095,
-      "roi": -0.4638
+      "n": 461,
+      "profit": -1853.4,
+      "per_bet": -4.02,
+      "win_rate": 0.124,
+      "roi": -0.402
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -5.428,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 1504,
-      "profit": -3809.27,
-      "per_bet": -2.533,
-      "win_rate": 0.279,
-      "roi": -0.2533
+      "n": 8990,
+      "profit": -25275.18,
+      "per_bet": -2.811,
+      "win_rate": 0.274,
+      "roi": -0.2811
      },
      "test": {
-      "n": 1021,
-      "profit": -2211.8,
-      "per_bet": -2.166,
-      "win_rate": 0.3,
-      "roi": -0.2166
+      "n": 6200,
+      "profit": -15028.87,
+      "per_bet": -2.424,
+      "win_rate": 0.285,
+      "roi": -0.2424
      },
-     "test_lo95_per_bet": -2.853,
+     "test_lo95_per_bet": -2.72,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 596,
-      "profit": -1445.24,
-      "per_bet": -2.425,
-      "win_rate": 0.374,
-      "roi": -0.2425
+      "n": 4115,
+      "profit": -8559.37,
+      "per_bet": -2.08,
+      "win_rate": 0.395,
+      "roi": -0.208
      },
      "test": {
-      "n": 419,
-      "profit": -1168.98,
-      "per_bet": -2.79,
-      "win_rate": 0.36,
-      "roi": -0.279
+      "n": 2683,
+      "profit": -6300.94,
+      "per_bet": -2.348,
+      "win_rate": 0.381,
+      "roi": -0.2348
      },
-     "test_lo95_per_bet": -3.663,
+     "test_lo95_per_bet": -2.69,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 1316,
-      "profit": -2398.45,
-      "per_bet": -1.823,
-      "win_rate": 0.511,
-      "roi": -0.1823
+      "n": 7727,
+      "profit": -12320.56,
+      "per_bet": -1.594,
+      "win_rate": 0.519,
+      "roi": -0.1594
      },
      "test": {
-      "n": 909,
-      "profit": -1488.79,
-      "per_bet": -1.638,
-      "win_rate": 0.515,
-      "roi": -0.1638
+      "n": 5317,
+      "profit": -9422.56,
+      "per_bet": -1.772,
+      "win_rate": 0.51,
+      "roi": -0.1772
      },
-     "test_lo95_per_bet": -2.167,
+     "test_lo95_per_bet": -1.974,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 102,
-      "profit": -116.12,
-      "per_bet": -1.138,
-      "win_rate": 0.696,
-      "roi": -0.1138
+      "n": 536,
+      "profit": -727.67,
+      "per_bet": -1.358,
+      "win_rate": 0.683,
+      "roi": -0.1358
      },
      "test": {
-      "n": 60,
-      "profit": -37.32,
-      "per_bet": -0.622,
-      "win_rate": 0.75,
-      "roi": -0.0622
+      "n": 325,
+      "profit": -261.23,
+      "per_bet": -0.804,
+      "win_rate": 0.726,
+      "roi": -0.0804
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -1.364,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 0
+      "n": 13,
+      "profit": -3.34,
+      "per_bet": -0.257,
+      "win_rate": 0.923,
+      "roi": -0.0257
      },
      "test": {
-      "n": 1,
-      "profit": 0.67,
+      "n": 2,
+      "profit": 1.34,
       "per_bet": 0.67,
       "win_rate": 1.0,
       "roi": 0.067
@@ -1779,118 +1783,118 @@
      "rule": "Limit order at the bid (5-25c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 583,
-      "profit": -1921.48,
-      "per_bet": -3.296,
-      "win_rate": 0.122,
-      "roi": -0.3296
+      "n": 3155,
+      "profit": -12199.89,
+      "per_bet": -3.867,
+      "win_rate": 0.112,
+      "roi": -0.3867
      },
      "test": {
-      "n": 297,
-      "profit": -1588.49,
-      "per_bet": -5.348,
-      "win_rate": 0.084,
-      "roi": -0.5348
+      "n": 2087,
+      "profit": -8120.06,
+      "per_bet": -3.891,
+      "win_rate": 0.114,
+      "roi": -0.3891
      },
-     "test_lo95_per_bet": -7.038,
+     "test_lo95_per_bet": -4.657,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 1347,
-      "profit": -2871.49,
-      "per_bet": -2.132,
-      "win_rate": 0.279,
-      "roi": -0.2132
+      "n": 8429,
+      "profit": -25560.49,
+      "per_bet": -3.032,
+      "win_rate": 0.253,
+      "roi": -0.3032
      },
      "test": {
-      "n": 949,
-      "profit": -2466.81,
-      "per_bet": -2.599,
-      "win_rate": 0.269,
-      "roi": -0.2599
+      "n": 5736,
+      "profit": -14934.64,
+      "per_bet": -2.604,
+      "win_rate": 0.265,
+      "roi": -0.2604
      },
-     "test_lo95_per_bet": -3.375,
+     "test_lo95_per_bet": -2.928,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 346,
-      "profit": -683.72,
-      "per_bet": -1.976,
-      "win_rate": 0.399,
-      "roi": -0.1976
+      "n": 2368,
+      "profit": -5950.19,
+      "per_bet": -2.513,
+      "win_rate": 0.373,
+      "roi": -0.2513
      },
      "test": {
-      "n": 282,
-      "profit": -448.86,
-      "per_bet": -1.592,
-      "win_rate": 0.415,
-      "roi": -0.1592
+      "n": 1626,
+      "profit": -3984.1,
+      "per_bet": -2.45,
+      "win_rate": 0.374,
+      "roi": -0.245
      },
-     "test_lo95_per_bet": -2.691,
+     "test_lo95_per_bet": -2.907,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 1137,
-      "profit": -1977.11,
-      "per_bet": -1.739,
-      "win_rate": 0.526,
-      "roi": -0.1739
+      "n": 6921,
+      "profit": -10866.95,
+      "per_bet": -1.57,
+      "win_rate": 0.538,
+      "roi": -0.157
      },
      "test": {
-      "n": 818,
-      "profit": -1365.88,
-      "per_bet": -1.67,
-      "win_rate": 0.531,
-      "roi": -0.167
+      "n": 4791,
+      "profit": -7973.76,
+      "per_bet": -1.664,
+      "win_rate": 0.532,
+      "roi": -0.1664
      },
-     "test_lo95_per_bet": -2.172,
+     "test_lo95_per_bet": -1.894,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 401,
-      "profit": -508.34,
-      "per_bet": -1.268,
-      "win_rate": 0.706,
-      "roi": -0.1268
+      "n": 2070,
+      "profit": -2360.21,
+      "per_bet": -1.14,
+      "win_rate": 0.716,
+      "roi": -0.114
      },
      "test": {
-      "n": 202,
-      "profit": -81.68,
-      "per_bet": -0.404,
-      "win_rate": 0.782,
-      "roi": -0.0404
+      "n": 1370,
+      "profit": -1225.8,
+      "per_bet": -0.895,
+      "win_rate": 0.736,
+      "roi": -0.0895
      },
-     "test_lo95_per_bet": -1.108,
+     "test_lo95_per_bet": -1.173,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 11,
-      "profit": 6.56,
-      "per_bet": 0.596,
-      "win_rate": 1.0,
-      "roi": 0.0596
+      "n": 81,
+      "profit": -1.38,
+      "per_bet": -0.017,
+      "win_rate": 0.938,
+      "roi": -0.0017
      },
      "test": {
-      "n": 10,
-      "profit": -4.01,
-      "per_bet": -0.401,
-      "win_rate": 0.9,
-      "roi": -0.0401
+      "n": 48,
+      "profit": -0.52,
+      "per_bet": -0.011,
+      "win_rate": 0.938,
+      "roi": -0.0011
      },
      "test_lo95_per_bet": null,
      "passed": false
@@ -1899,1147 +1903,1147 @@
      "rule": "Limit order at the bid (5-25c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 894,
-      "profit": -3196.93,
-      "per_bet": -3.576,
-      "win_rate": 0.111,
-      "roi": -0.3576
+      "n": 5259,
+      "profit": -24597.35,
+      "per_bet": -4.677,
+      "win_rate": 0.087,
+      "roi": -0.4677
      },
      "test": {
-      "n": 498,
-      "profit": -2674.67,
-      "per_bet": -5.371,
-      "win_rate": 0.078,
-      "roi": -0.5371
+      "n": 3422,
+      "profit": -14452.13,
+      "per_bet": -4.223,
+      "win_rate": 0.099,
+      "roi": -0.4223
      },
-     "test_lo95_per_bet": -6.842,
+     "test_lo95_per_bet": -4.876,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 1087,
-      "profit": -2727.92,
-      "per_bet": -2.51,
-      "win_rate": 0.267,
-      "roi": -0.251
+      "n": 6741,
+      "profit": -20969.35,
+      "per_bet": -3.111,
+      "win_rate": 0.244,
+      "roi": -0.3111
      },
      "test": {
-      "n": 780,
-      "profit": -2512.18,
-      "per_bet": -3.221,
-      "win_rate": 0.241,
-      "roi": -0.3221
+      "n": 4732,
+      "profit": -13827.27,
+      "per_bet": -2.922,
+      "win_rate": 0.25,
+      "roi": -0.2922
      },
-     "test_lo95_per_bet": -4.116,
+     "test_lo95_per_bet": -3.264,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 258,
-      "profit": -767.13,
-      "per_bet": -2.973,
-      "win_rate": 0.349,
-      "roi": -0.2973
+      "n": 1628,
+      "profit": -4753.73,
+      "per_bet": -2.92,
+      "win_rate": 0.353,
+      "roi": -0.292
      },
      "test": {
-      "n": 207,
-      "profit": -565.44,
-      "per_bet": -2.732,
-      "win_rate": 0.357,
-      "roi": -0.2732
+      "n": 1108,
+      "profit": -3245.96,
+      "per_bet": -2.93,
+      "win_rate": 0.351,
+      "roi": -0.293
      },
-     "test_lo95_per_bet": -3.944,
+     "test_lo95_per_bet": -3.473,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 881,
-      "profit": -1892.48,
-      "per_bet": -2.148,
-      "win_rate": 0.502,
-      "roi": -0.2148
+      "n": 5501,
+      "profit": -12021.61,
+      "per_bet": -2.185,
+      "win_rate": 0.501,
+      "roi": -0.2185
      },
      "test": {
-      "n": 643,
-      "profit": -1206.54,
-      "per_bet": -1.876,
-      "win_rate": 0.521,
-      "roi": -0.1876
+      "n": 3813,
+      "profit": -7597.4,
+      "per_bet": -1.992,
+      "win_rate": 0.512,
+      "roi": -0.1992
      },
-     "test_lo95_per_bet": -2.501,
+     "test_lo95_per_bet": -2.219,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 546,
-      "profit": -820.87,
-      "per_bet": -1.503,
-      "win_rate": 0.696,
-      "roi": -0.1503
+      "n": 2917,
+      "profit": -3202.52,
+      "per_bet": -1.098,
+      "win_rate": 0.731,
+      "roi": -0.1098
      },
      "test": {
-      "n": 306,
-      "profit": -238.71,
-      "per_bet": -0.78,
-      "win_rate": 0.758,
-      "roi": -0.078
+      "n": 1997,
+      "profit": -2555.59,
+      "per_bet": -1.28,
+      "win_rate": 0.714,
+      "roi": -0.128
      },
-     "test_lo95_per_bet": -1.337,
+     "test_lo95_per_bet": -1.518,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 67,
-      "profit": 18.0,
-      "per_bet": 0.269,
-      "win_rate": 0.97,
-      "roi": 0.0269
+      "n": 381,
+      "profit": -62.77,
+      "per_bet": -0.165,
+      "win_rate": 0.927,
+      "roi": -0.0165
      },
      "test": {
-      "n": 49,
-      "profit": -14.95,
-      "per_bet": -0.305,
-      "win_rate": 0.918,
-      "roi": -0.0305
+      "n": 247,
+      "profit": -13.86,
+      "per_bet": -0.056,
+      "win_rate": 0.939,
+      "roi": -0.0056
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -0.358,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 1098,
-      "profit": -4410.96,
-      "per_bet": -4.017,
-      "win_rate": 0.084,
-      "roi": -0.4017
+      "n": 6900,
+      "profit": -33242.33,
+      "per_bet": -4.818,
+      "win_rate": 0.071,
+      "roi": -0.4818
      },
      "test": {
-      "n": 670,
-      "profit": -3004.63,
-      "per_bet": -4.485,
-      "win_rate": 0.082,
-      "roi": -0.4485
+      "n": 4512,
+      "profit": -20970.22,
+      "per_bet": -4.648,
+      "win_rate": 0.077,
+      "roi": -0.4648
      },
-     "test_lo95_per_bet": -5.917,
+     "test_lo95_per_bet": -5.267,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 705,
-      "profit": -1982.82,
-      "per_bet": -2.813,
-      "win_rate": 0.254,
-      "roi": -0.2813
+      "n": 4360,
+      "profit": -16702.27,
+      "per_bet": -3.831,
+      "win_rate": 0.215,
+      "roi": -0.3831
      },
      "test": {
-      "n": 538,
-      "profit": -1924.74,
-      "per_bet": -3.578,
-      "win_rate": 0.227,
-      "roi": -0.3578
+      "n": 3214,
+      "profit": -9545.9,
+      "per_bet": -2.97,
+      "win_rate": 0.245,
+      "roi": -0.297
      },
-     "test_lo95_per_bet": -4.562,
+     "test_lo95_per_bet": -3.403,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 174,
-      "profit": -644.3,
-      "per_bet": -3.703,
-      "win_rate": 0.31,
-      "roi": -0.3703
+      "n": 876,
+      "profit": -2981.37,
+      "per_bet": -3.403,
+      "win_rate": 0.328,
+      "roi": -0.3403
      },
      "test": {
-      "n": 108,
-      "profit": -436.19,
-      "per_bet": -4.039,
-      "win_rate": 0.296,
-      "roi": -0.4039
+      "n": 690,
+      "profit": -2485.73,
+      "per_bet": -3.603,
+      "win_rate": 0.316,
+      "roi": -0.3603
      },
-     "test_lo95_per_bet": -5.672,
+     "test_lo95_per_bet": -4.261,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 583,
-      "profit": -1581.08,
-      "per_bet": -2.712,
-      "win_rate": 0.47,
-      "roi": -0.2712
+      "n": 3422,
+      "profit": -8510.15,
+      "per_bet": -2.487,
+      "win_rate": 0.487,
+      "roi": -0.2487
      },
      "test": {
-      "n": 436,
-      "profit": -1095.09,
-      "per_bet": -2.512,
-      "win_rate": 0.486,
-      "roi": -0.2512
+      "n": 2522,
+      "profit": -6156.98,
+      "per_bet": -2.441,
+      "win_rate": 0.487,
+      "roi": -0.2441
      },
-     "test_lo95_per_bet": -3.166,
+     "test_lo95_per_bet": -2.729,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 508,
-      "profit": -775.09,
-      "per_bet": -1.526,
-      "win_rate": 0.705,
-      "roi": -0.1526
+      "n": 2922,
+      "profit": -4635.09,
+      "per_bet": -1.586,
+      "win_rate": 0.698,
+      "roi": -0.1586
      },
      "test": {
-      "n": 320,
-      "profit": -436.61,
-      "per_bet": -1.364,
-      "win_rate": 0.716,
-      "roi": -0.1364
+      "n": 2040,
+      "profit": -2918.25,
+      "per_bet": -1.431,
+      "win_rate": 0.711,
+      "roi": -0.1431
      },
-     "test_lo95_per_bet": -1.94,
+     "test_lo95_per_bet": -1.673,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 207,
-      "profit": -145.78,
-      "per_bet": -0.704,
-      "win_rate": 0.884,
-      "roi": -0.0704
+      "n": 1201,
+      "profit": -492.38,
+      "per_bet": -0.41,
+      "win_rate": 0.91,
+      "roi": -0.041
      },
      "test": {
-      "n": 136,
-      "profit": -16.17,
-      "per_bet": -0.119,
-      "win_rate": 0.941,
-      "roi": -0.0119
+      "n": 796,
+      "profit": -308.28,
+      "per_bet": -0.387,
+      "win_rate": 0.915,
+      "roi": -0.0387
      },
-     "test_lo95_per_bet": -0.544,
+     "test_lo95_per_bet": -0.59,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 822,
-      "profit": -4809.68,
-      "per_bet": -5.851,
-      "win_rate": 0.057,
-      "roi": -0.5851
+      "n": 5205,
+      "profit": -31378.23,
+      "per_bet": -6.028,
+      "win_rate": 0.052,
+      "roi": -0.6028
      },
      "test": {
-      "n": 603,
-      "profit": -4022.55,
-      "per_bet": -6.671,
-      "win_rate": 0.046,
-      "roi": -0.6671
+      "n": 3695,
+      "profit": -20639.8,
+      "per_bet": -5.586,
+      "win_rate": 0.06,
+      "roi": -0.5586
      },
-     "test_lo95_per_bet": -7.97,
+     "test_lo95_per_bet": -6.226,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 430,
-      "profit": -1577.79,
-      "per_bet": -3.669,
-      "win_rate": 0.223,
-      "roi": -0.3669
+      "n": 2308,
+      "profit": -11043.53,
+      "per_bet": -4.785,
+      "win_rate": 0.18,
+      "roi": -0.4785
      },
      "test": {
-      "n": 281,
-      "profit": -1318.59,
-      "per_bet": -4.692,
-      "win_rate": 0.185,
-      "roi": -0.4692
+      "n": 1802,
+      "profit": -7041.6,
+      "per_bet": -3.908,
+      "win_rate": 0.211,
+      "roi": -0.3908
      },
-     "test_lo95_per_bet": -5.968,
+     "test_lo95_per_bet": -4.441,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 84,
-      "profit": -455.28,
-      "per_bet": -5.42,
-      "win_rate": 0.226,
-      "roi": -0.542
+      "n": 482,
+      "profit": -2416.1,
+      "per_bet": -5.013,
+      "win_rate": 0.249,
+      "roi": -0.5013
      },
      "test": {
-      "n": 52,
-      "profit": -198.11,
-      "per_bet": -3.81,
-      "win_rate": 0.308,
-      "roi": -0.381
+      "n": 352,
+      "profit": -1520.93,
+      "per_bet": -4.321,
+      "win_rate": 0.281,
+      "roi": -0.4321
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -5.215,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 341,
-      "profit": -1423.52,
-      "per_bet": -4.175,
-      "win_rate": 0.372,
-      "roi": -0.4175
+      "n": 1626,
+      "profit": -5490.12,
+      "per_bet": -3.376,
+      "win_rate": 0.425,
+      "roi": -0.3376
      },
      "test": {
-      "n": 234,
-      "profit": -1093.21,
-      "per_bet": -4.672,
-      "win_rate": 0.342,
-      "roi": -0.4672
+      "n": 1409,
+      "profit": -5549.17,
+      "per_bet": -3.938,
+      "win_rate": 0.39,
+      "roi": -0.3938
      },
-     "test_lo95_per_bet": -5.475,
+     "test_lo95_per_bet": -4.326,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 308,
-      "profit": -687.3,
-      "per_bet": -2.231,
-      "win_rate": 0.646,
-      "roi": -0.2231
+      "n": 1678,
+      "profit": -3987.14,
+      "per_bet": -2.376,
+      "win_rate": 0.633,
+      "roi": -0.2376
      },
      "test": {
-      "n": 217,
-      "profit": -491.22,
-      "per_bet": -2.264,
-      "win_rate": 0.641,
-      "roi": -0.2264
+      "n": 1327,
+      "profit": -3128.99,
+      "per_bet": -2.358,
+      "win_rate": 0.635,
+      "roi": -0.2358
      },
-     "test_lo95_per_bet": -2.981,
+     "test_lo95_per_bet": -2.633,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 235,
-      "profit": -166.74,
-      "per_bet": -0.71,
-      "win_rate": 0.889,
-      "roi": -0.071
+      "n": 1346,
+      "profit": -1124.82,
+      "per_bet": -0.836,
+      "win_rate": 0.875,
+      "roi": -0.0836
      },
      "test": {
-      "n": 141,
-      "profit": -64.55,
-      "per_bet": -0.458,
-      "win_rate": 0.915,
-      "roi": -0.0458
+      "n": 947,
+      "profit": -661.6,
+      "per_bet": -0.699,
+      "win_rate": 0.89,
+      "roi": -0.0699
      },
-     "test_lo95_per_bet": -0.9,
+     "test_lo95_per_bet": -0.907,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 1356,
-      "profit": -467.18,
-      "per_bet": -0.345,
-      "win_rate": 0.683,
-      "roi": -0.0345
+      "n": 8042,
+      "profit": -1651.87,
+      "per_bet": -0.205,
+      "win_rate": 0.695,
+      "roi": -0.0205
      },
      "test": {
-      "n": 812,
-      "profit": -191.42,
-      "per_bet": -0.236,
-      "win_rate": 0.683,
-      "roi": -0.0236
+      "n": 5244,
+      "profit": -969.95,
+      "per_bet": -0.185,
+      "win_rate": 0.694,
+      "roi": -0.0185
      },
-     "test_lo95_per_bet": -0.707,
+     "test_lo95_per_bet": -0.388,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 1356,
-      "profit": -325.84,
-      "per_bet": -0.24,
-      "win_rate": 0.317,
-      "roi": -0.024
+      "n": 8043,
+      "profit": -8415.76,
+      "per_bet": -1.046,
+      "win_rate": 0.305,
+      "roi": -0.1046
      },
      "test": {
-      "n": 812,
-      "profit": -985.19,
-      "per_bet": -1.213,
-      "win_rate": 0.317,
-      "roi": -0.1213
+      "n": 5244,
+      "profit": -5157.8,
+      "per_bet": -0.984,
+      "win_rate": 0.306,
+      "roi": -0.0984
      },
-     "test_lo95_per_bet": -2.222,
+     "test_lo95_per_bet": -1.384,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 519,
-      "profit": -288.6,
-      "per_bet": -0.556,
-      "win_rate": 0.711,
-      "roi": -0.0556
+      "n": 2922,
+      "profit": -565.14,
+      "per_bet": -0.193,
+      "win_rate": 0.74,
+      "roi": -0.0193
      },
      "test": {
-      "n": 260,
-      "profit": 112.08,
-      "per_bet": 0.431,
-      "win_rate": 0.788,
-      "roi": 0.0431
+      "n": 1861,
+      "profit": 39.3,
+      "per_bet": 0.021,
+      "win_rate": 0.752,
+      "roi": 0.0021
      },
-     "test_lo95_per_bet": -0.23,
+     "test_lo95_per_bet": -0.242,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 519,
-      "profit": 132.29,
-      "per_bet": 0.255,
-      "win_rate": 0.289,
-      "roi": 0.0255
+      "n": 2922,
+      "profit": -3058.16,
+      "per_bet": -1.047,
+      "win_rate": 0.26,
+      "roi": -0.1047
      },
      "test": {
-      "n": 260,
-      "profit": -795.25,
-      "per_bet": -3.059,
-      "win_rate": 0.212,
-      "roi": -0.3059
+      "n": 1861,
+      "profit": -2830.47,
+      "per_bet": -1.521,
+      "win_rate": 0.248,
+      "roi": -0.1521
      },
-     "test_lo95_per_bet": -4.923,
+     "test_lo95_per_bet": -2.277,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 1131,
-      "profit": -398.53,
-      "per_bet": -0.352,
-      "win_rate": 0.68,
-      "roi": -0.0352
+      "n": 7680,
+      "profit": -3330.56,
+      "per_bet": -0.434,
+      "win_rate": 0.685,
+      "roi": -0.0434
      },
      "test": {
-      "n": 765,
-      "profit": -206.01,
-      "per_bet": -0.269,
-      "win_rate": 0.685,
-      "roi": -0.0269
+      "n": 4685,
+      "profit": -1800.26,
+      "per_bet": -0.384,
+      "win_rate": 0.681,
+      "roi": -0.0384
      },
-     "test_lo95_per_bet": -0.741,
+     "test_lo95_per_bet": -0.593,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 1131,
-      "profit": -717.19,
-      "per_bet": -0.634,
-      "win_rate": 0.32,
-      "roi": -0.0634
+      "n": 7685,
+      "profit": -7719.82,
+      "per_bet": -1.005,
+      "win_rate": 0.315,
+      "roi": -0.1005
      },
      "test": {
-      "n": 767,
-      "profit": -417.77,
-      "per_bet": -0.545,
-      "win_rate": 0.314,
-      "roi": -0.0545
+      "n": 4688,
+      "profit": -3333.12,
+      "per_bet": -0.711,
+      "win_rate": 0.319,
+      "roi": -0.0711
      },
-     "test_lo95_per_bet": -1.681,
+     "test_lo95_per_bet": -1.186,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 360,
-      "profit": -222.8,
-      "per_bet": -0.619,
+      "n": 2892,
+      "profit": -2303.58,
+      "per_bet": -0.797,
       "win_rate": 0.686,
-      "roi": -0.0619
+      "roi": -0.0797
      },
      "test": {
-      "n": 235,
-      "profit": -150.96,
-      "per_bet": -0.642,
+      "n": 1448,
+      "profit": -683.98,
+      "per_bet": -0.472,
       "win_rate": 0.698,
-      "roi": -0.0642
+      "roi": -0.0472
      },
-     "test_lo95_per_bet": -1.425,
+     "test_lo95_per_bet": -0.803,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 360,
-      "profit": -96.33,
-      "per_bet": -0.268,
+      "n": 2896,
+      "profit": -1036.87,
+      "per_bet": -0.358,
       "win_rate": 0.314,
-      "roi": -0.0268
+      "roi": -0.0358
      },
      "test": {
-      "n": 236,
-      "profit": -23.57,
-      "per_bet": -0.1,
-      "win_rate": 0.301,
-      "roi": -0.01
+      "n": 1449,
+      "profit": -263.68,
+      "per_bet": -0.182,
+      "win_rate": 0.302,
+      "roi": -0.0182
      },
-     "test_lo95_per_bet": -2.411,
+     "test_lo95_per_bet": -1.139,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 1149,
-      "profit": -368.64,
-      "per_bet": -0.321,
-      "win_rate": 0.71,
-      "roi": -0.0321
+      "n": 7031,
+      "profit": -1248.68,
+      "per_bet": -0.178,
+      "win_rate": 0.727,
+      "roi": -0.0178
      },
      "test": {
-      "n": 781,
-      "profit": -369.59,
-      "per_bet": -0.473,
-      "win_rate": 0.702,
-      "roi": -0.0473
+      "n": 4725,
+      "profit": -889.14,
+      "per_bet": -0.188,
+      "win_rate": 0.715,
+      "roi": -0.0188
      },
-     "test_lo95_per_bet": -0.955,
+     "test_lo95_per_bet": -0.397,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 1152,
-      "profit": -424.59,
-      "per_bet": -0.369,
-      "win_rate": 0.289,
-      "roi": -0.0369
+      "n": 7067,
+      "profit": -8579.23,
+      "per_bet": -1.214,
+      "win_rate": 0.272,
+      "roi": -0.1214
      },
      "test": {
-      "n": 783,
-      "profit": -719.73,
-      "per_bet": -0.919,
-      "win_rate": 0.298,
-      "roi": -0.0919
+      "n": 4733,
+      "profit": -6042.19,
+      "per_bet": -1.277,
+      "win_rate": 0.285,
+      "roi": -0.1277
      },
-     "test_lo95_per_bet": -2.394,
+     "test_lo95_per_bet": -1.868,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 487,
-      "profit": -55.55,
-      "per_bet": -0.114,
-      "win_rate": 0.731,
-      "roi": -0.0114
+      "n": 3007,
+      "profit": -14.84,
+      "per_bet": -0.005,
+      "win_rate": 0.761,
+      "roi": -0.0005
      },
      "test": {
-      "n": 304,
-      "profit": -49.14,
-      "per_bet": -0.162,
-      "win_rate": 0.717,
-      "roi": -0.0162
+      "n": 1898,
+      "profit": -509.19,
+      "per_bet": -0.268,
+      "win_rate": 0.713,
+      "roi": -0.0268
      },
-     "test_lo95_per_bet": -0.895,
+     "test_lo95_per_bet": -0.61,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 487,
-      "profit": -664.08,
-      "per_bet": -1.364,
-      "win_rate": 0.269,
-      "roi": -0.1364
+      "n": 3018,
+      "profit": -3957.08,
+      "per_bet": -1.311,
+      "win_rate": 0.239,
+      "roi": -0.1311
      },
      "test": {
-      "n": 305,
-      "profit": -394.38,
-      "per_bet": -1.293,
-      "win_rate": 0.282,
-      "roi": -0.1293
+      "n": 1899,
+      "profit": -1867.61,
+      "per_bet": -0.983,
+      "win_rate": 0.287,
+      "roi": -0.0983
      },
-     "test_lo95_per_bet": -3.121,
+     "test_lo95_per_bet": -1.758,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 978,
-      "profit": 156.59,
-      "per_bet": 0.16,
-      "win_rate": 0.725,
-      "roi": 0.016
+      "n": 5916,
+      "profit": -666.11,
+      "per_bet": -0.113,
+      "win_rate": 0.744,
+      "roi": -0.0113
      },
      "test": {
-      "n": 690,
-      "profit": 115.81,
-      "per_bet": 0.168,
-      "win_rate": 0.745,
-      "roi": 0.0168
+      "n": 4113,
+      "profit": 406.6,
+      "per_bet": 0.099,
+      "win_rate": 0.736,
+      "roi": 0.0099
      },
-     "test_lo95_per_bet": -0.4,
+     "test_lo95_per_bet": -0.14,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 984,
-      "profit": -1039.23,
-      "per_bet": -1.056,
-      "win_rate": 0.274,
-      "roi": -0.1056
+      "n": 6004,
+      "profit": -7710.55,
+      "per_bet": -1.284,
+      "win_rate": 0.253,
+      "roi": -0.1284
      },
      "test": {
-      "n": 695,
-      "profit": -1563.74,
-      "per_bet": -2.25,
-      "win_rate": 0.253,
-      "roi": -0.225
+      "n": 4136,
+      "profit": -4437.28,
+      "per_bet": -1.073,
+      "win_rate": 0.263,
+      "roi": -0.1073
      },
-     "test_lo95_per_bet": -3.744,
+     "test_lo95_per_bet": -1.769,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 517,
-      "profit": 338.52,
-      "per_bet": 0.655,
-      "win_rate": 0.778,
-      "roi": 0.0655
+      "n": 3163,
+      "profit": -665.14,
+      "per_bet": -0.21,
+      "win_rate": 0.758,
+      "roi": -0.021
      },
      "test": {
-      "n": 338,
-      "profit": -4.13,
-      "per_bet": -0.012,
-      "win_rate": 0.76,
-      "roi": -0.0012
+      "n": 2008,
+      "profit": -60.84,
+      "per_bet": -0.03,
+      "win_rate": 0.749,
+      "roi": -0.003
      },
-     "test_lo95_per_bet": -0.656,
+     "test_lo95_per_bet": -0.329,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 519,
-      "profit": -1268.64,
-      "per_bet": -2.444,
-      "win_rate": 0.222,
-      "roi": -0.2444
+      "n": 3202,
+      "profit": -3022.69,
+      "per_bet": -0.944,
+      "win_rate": 0.239,
+      "roi": -0.0944
      },
      "test": {
-      "n": 341,
-      "profit": -616.14,
-      "per_bet": -1.807,
-      "win_rate": 0.238,
-      "roi": -0.1807
+      "n": 2014,
+      "profit": -1811.51,
+      "per_bet": -0.899,
+      "win_rate": 0.25,
+      "roi": -0.0899
      },
-     "test_lo95_per_bet": -3.898,
+     "test_lo95_per_bet": -1.915,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 751,
-      "profit": -39.43,
-      "per_bet": -0.052,
-      "win_rate": 0.747,
-      "roi": -0.0052
+      "n": 4016,
+      "profit": -1274.86,
+      "per_bet": -0.317,
+      "win_rate": 0.753,
+      "roi": -0.0317
      },
      "test": {
-      "n": 524,
-      "profit": 150.11,
-      "per_bet": 0.286,
-      "win_rate": 0.773,
-      "roi": 0.0286
+      "n": 3197,
+      "profit": -41.08,
+      "per_bet": -0.013,
+      "win_rate": 0.746,
+      "roi": -0.0013
      },
-     "test_lo95_per_bet": -0.304,
+     "test_lo95_per_bet": -0.279,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 757,
-      "profit": 151.52,
-      "per_bet": 0.2,
-      "win_rate": 0.252,
-      "roi": 0.02
+      "n": 4160,
+      "profit": -4448.16,
+      "per_bet": -1.069,
+      "win_rate": 0.239,
+      "roi": -0.1069
      },
      "test": {
-      "n": 530,
-      "profit": -1009.3,
-      "per_bet": -1.904,
-      "win_rate": 0.225,
-      "roi": -0.1904
+      "n": 3227,
+      "profit": 1012.23,
+      "per_bet": 0.314,
+      "win_rate": 0.253,
+      "roi": 0.0314
      },
-     "test_lo95_per_bet": -3.749,
+     "test_lo95_per_bet": -0.599,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 479,
-      "profit": -49.95,
-      "per_bet": -0.104,
-      "win_rate": 0.768,
-      "roi": -0.0104
+      "n": 2516,
+      "profit": -242.51,
+      "per_bet": -0.096,
+      "win_rate": 0.791,
+      "roi": -0.0096
      },
      "test": {
-      "n": 343,
-      "profit": 89.41,
-      "per_bet": 0.261,
-      "win_rate": 0.802,
-      "roi": 0.0261
+      "n": 1979,
+      "profit": -237.93,
+      "per_bet": -0.12,
+      "win_rate": 0.772,
+      "roi": -0.012
      },
-     "test_lo95_per_bet": -0.349,
+     "test_lo95_per_bet": -0.397,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 483,
-      "profit": -40.87,
-      "per_bet": -0.085,
-      "win_rate": 0.23,
-      "roi": -0.0085
+      "n": 2599,
+      "profit": -4685.13,
+      "per_bet": -1.803,
+      "win_rate": 0.203,
+      "roi": -0.1803
      },
      "test": {
-      "n": 346,
-      "profit": -1045.56,
-      "per_bet": -3.022,
-      "win_rate": 0.197,
-      "roi": -0.3022
+      "n": 1993,
+      "profit": -92.48,
+      "per_bet": -0.046,
+      "win_rate": 0.227,
+      "roi": -0.0046
      },
-     "test_lo95_per_bet": -5.09,
+     "test_lo95_per_bet": -1.315,
      "passed": false
     }
    ]
   },
   "ETH": {
-   "windows": 4301,
-   "split": "2026-11-28",
+   "windows": 26451,
+   "split": "2026-08-26",
    "rules": 114,
    "passed": [],
    "passed_by_luck": 0,
    "families": {
     "exit": {
      "rules": 64,
-     "bets": 105352,
-     "profit": -83597.57,
+     "bets": 653848,
+     "profit": -503368.39,
      "passed": 0,
-     "roi": -0.0794
+     "roi": -0.077
     },
     "limit": {
      "rules": 30,
-     "bets": 11039,
-     "profit": -33402.9,
+     "bets": 68179,
+     "profit": -190680.84,
      "passed": 0,
-     "roi": -0.3026
+     "roi": -0.2797
     },
     "momentum": {
      "rules": 20,
-     "bets": 9959,
-     "profit": -9219.88,
+     "bets": 63986,
+     "profit": -41539.13,
      "passed": 0,
-     "roi": -0.0926
+     "roi": -0.0649
     }
    },
    "best": [
     {
-     "rule": "Follow a 20c+ Kalshi price move over minutes 1-3",
-     "family": "momentum",
-     "train": {
-      "n": 560,
-      "profit": -193.41,
-      "per_bet": -0.345,
-      "win_rate": 0.734,
-      "roi": -0.0345
-     },
-     "test": {
-      "n": 303,
-      "profit": 124.13,
-      "per_bet": 0.41,
-      "win_rate": 0.789,
-      "roi": 0.041
-     },
-     "test_lo95_per_bet": -0.188,
-     "passed": false
-    },
-    {
      "rule": "Follow a 20c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 518,
-      "profit": 215.93,
-      "per_bet": 0.417,
-      "win_rate": 0.782,
-      "roi": 0.0417
+      "n": 2994,
+      "profit": -691.16,
+      "per_bet": -0.231,
+      "win_rate": 0.764,
+      "roi": -0.0231
      },
      "test": {
-      "n": 315,
-      "profit": 26.94,
-      "per_bet": 0.086,
-      "win_rate": 0.771,
-      "roi": 0.0086
+      "n": 2042,
+      "profit": -133.85,
+      "per_bet": -0.066,
+      "win_rate": 0.76,
+      "roi": -0.0066
      },
-     "test_lo95_per_bet": -0.641,
-     "passed": false
-    },
-    {
-     "rule": "Buy the favourite at minute 5, hold to the end",
-     "family": "exit",
-     "train": {
-      "n": 2506,
-      "profit": -928.58,
-      "per_bet": -0.371,
-      "win_rate": 0.701,
-      "roi": -0.0371
-     },
-     "test": {
-      "n": 1678,
-      "profit": -69.41,
-      "per_bet": -0.041,
-      "win_rate": 0.716,
-      "roi": -0.0041
-     },
-     "test_lo95_per_bet": -0.356,
+     "test_lo95_per_bet": -0.345,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 981,
-      "profit": 136.11,
-      "per_bet": 0.139,
-      "win_rate": 0.737,
-      "roi": 0.0139
+      "n": 5780,
+      "profit": -1526.66,
+      "per_bet": -0.264,
+      "win_rate": 0.742,
+      "roi": -0.0264
      },
      "test": {
-      "n": 638,
-      "profit": -27.07,
-      "per_bet": -0.042,
-      "win_rate": 0.746,
-      "roi": -0.0042
-     },
-     "test_lo95_per_bet": -0.604,
-     "passed": false
-    },
-    {
-     "rule": "Follow a 10c+ Kalshi price move over minutes 1-3",
-     "family": "momentum",
-     "train": {
-      "n": 1429,
-      "profit": -634.22,
-      "per_bet": -0.444,
-      "win_rate": 0.683,
-      "roi": -0.0444
-     },
-     "test": {
-      "n": 846,
-      "profit": -69.85,
+      "n": 3974,
+      "profit": -331.15,
       "per_bet": -0.083,
-      "win_rate": 0.707,
+      "win_rate": 0.739,
       "roi": -0.0083
      },
-     "test_lo95_per_bet": -0.557,
+     "test_lo95_per_bet": -0.313,
      "passed": false
     },
     {
-     "rule": "Buy the favourite at minute 3, hold to the end",
+     "rule": "Buy the favourite at minute 8, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -635.12,
-      "per_bet": -0.248,
-      "win_rate": 0.678,
-      "roi": -0.0248
+      "n": 13461,
+      "profit": -2585.11,
+      "per_bet": -0.192,
+      "win_rate": 0.76,
+      "roi": -0.0192
      },
      "test": {
-      "n": 1719,
-      "profit": -180.19,
-      "per_bet": -0.105,
-      "win_rate": 0.678,
-      "roi": -0.0105
+      "n": 9144,
+      "profit": -784.05,
+      "per_bet": -0.086,
+      "win_rate": 0.758,
+      "roi": -0.0086
      },
-     "test_lo95_per_bet": -0.463,
+     "test_lo95_per_bet": -0.202,
      "passed": false
     },
     {
-     "rule": "Buy the favourite at minute 5, stop loss -20c",
+     "rule": "Buy the favourite at minute 8, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1138.13,
-      "per_bet": -0.454,
-      "win_rate": 0.543,
-      "roi": -0.0454
+      "n": 13461,
+      "profit": -4584.66,
+      "per_bet": -0.341,
+      "win_rate": 0.623,
+      "roi": -0.0341
+     },
+     "test": {
+      "n": 9144,
+      "profit": -1180.12,
+      "per_bet": -0.129,
+      "win_rate": 0.631,
+      "roi": -0.0129
+     },
+     "test_lo95_per_bet": -0.218,
+     "passed": false
+    },
+    {
+     "rule": "Follow a 20c+ Kalshi price move over minutes 11-13",
+     "family": "momentum",
+     "train": {
+      "n": 2419,
+      "profit": -970.5,
+      "per_bet": -0.401,
+      "win_rate": 0.764,
+      "roi": -0.0401
+     },
+     "test": {
+      "n": 1794,
+      "profit": -231.58,
+      "per_bet": -0.129,
+      "win_rate": 0.769,
+      "roi": -0.0129
+     },
+     "test_lo95_per_bet": -0.416,
+     "passed": false
+    },
+    {
+     "rule": "Follow a 20c+ Kalshi price move over minutes 1-3",
+     "family": "momentum",
+     "train": {
+      "n": 3134,
+      "profit": -714.36,
+      "per_bet": -0.228,
+      "win_rate": 0.749,
+      "roi": -0.0228
+     },
+     "test": {
+      "n": 2164,
+      "profit": -319.6,
+      "per_bet": -0.148,
+      "win_rate": 0.753,
+      "roi": -0.0148
+     },
+     "test_lo95_per_bet": -0.387,
+     "passed": false
+    },
+    {
+     "rule": "Fade a 20c+ Kalshi price move over minutes 3-5",
+     "family": "momentum",
+     "train": {
+      "n": 2834,
+      "profit": -1736.93,
+      "per_bet": -0.613,
+      "win_rate": 0.293,
+      "roi": -0.0613
      },
      "test": {
       "n": 1678,
-      "profit": -329.42,
-      "per_bet": -0.196,
-      "win_rate": 0.555,
-      "roi": -0.0196
+      "profit": -299.45,
+      "per_bet": -0.178,
+      "win_rate": 0.3,
+      "roi": -0.0178
      },
-     "test_lo95_per_bet": -0.426,
+     "test_lo95_per_bet": -1.042,
      "passed": false
     },
     {
-     "rule": "Limit order at the bid (92-99c) from minute 11",
-     "family": "limit",
+     "rule": "Buy the favourite at minute 8, take profit +20c ",
+     "family": "exit",
      "train": {
-      "n": 233,
-      "profit": -168.22,
-      "per_bet": -0.722,
-      "win_rate": 0.888,
-      "roi": -0.0722
+      "n": 13461,
+      "profit": -4159.22,
+      "per_bet": -0.309,
+      "win_rate": 0.781,
+      "roi": -0.0309
      },
      "test": {
-      "n": 164,
-      "profit": -33.1,
-      "per_bet": -0.202,
-      "win_rate": 0.939,
-      "roi": -0.0202
+      "n": 9144,
+      "profit": -1644.54,
+      "per_bet": -0.18,
+      "win_rate": 0.786,
+      "roi": -0.018
      },
-     "test_lo95_per_bet": -0.57,
+     "test_lo95_per_bet": -0.28,
      "passed": false
     }
    ],
    "worst": [
     {
-     "rule": "Limit order at the bid (5-25c) from minute 5",
+     "rule": "Limit order at the bid (45-55c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 904,
-      "profit": -3182.31,
-      "per_bet": -3.52,
-      "win_rate": 0.097,
-      "roi": -0.352
+      "n": 513,
+      "profit": -2329.9,
+      "per_bet": -4.542,
+      "win_rate": 0.271,
+      "roi": -0.4542
      },
      "test": {
-      "n": 520,
-      "profit": -2611.39,
-      "per_bet": -5.022,
-      "win_rate": 0.079,
-      "roi": -0.5022
+      "n": 327,
+      "profit": -1458.72,
+      "per_bet": -4.461,
+      "win_rate": 0.275,
+      "roi": -0.4461
      },
-     "test_lo95_per_bet": -6.595,
+     "test_lo95_per_bet": -5.418,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 1024,
-      "profit": -3720.5,
-      "per_bet": -3.633,
-      "win_rate": 0.088,
-      "roi": -0.3633
+      "n": 6641,
+      "profit": -36200.78,
+      "per_bet": -5.451,
+      "win_rate": 0.068,
+      "roi": -0.5451
      },
      "test": {
-      "n": 673,
-      "profit": -3659.6,
-      "per_bet": -5.438,
-      "win_rate": 0.073,
-      "roi": -0.5438
+      "n": 4359,
+      "profit": -19791.18,
+      "per_bet": -4.54,
+      "win_rate": 0.076,
+      "roi": -0.454
      },
-     "test_lo95_per_bet": -6.786,
+     "test_lo95_per_bet": -5.142,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 402,
-      "profit": -1980.69,
-      "per_bet": -4.927,
-      "win_rate": 0.177,
-      "roi": -0.4927
+      "n": 2283,
+      "profit": -12134.96,
+      "per_bet": -5.315,
+      "win_rate": 0.164,
+      "roi": -0.5315
      },
      "test": {
-      "n": 268,
-      "profit": -1464.11,
-      "per_bet": -5.463,
-      "win_rate": 0.157,
-      "roi": -0.5463
+      "n": 1655,
+      "profit": -8471.45,
+      "per_bet": -5.119,
+      "win_rate": 0.167,
+      "roi": -0.5119
      },
-     "test_lo95_per_bet": -6.672,
+     "test_lo95_per_bet": -5.657,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 790,
-      "profit": -5294.81,
-      "per_bet": -6.702,
-      "win_rate": 0.048,
-      "roi": -0.6702
+      "n": 4969,
+      "profit": -30844.83,
+      "per_bet": -6.207,
+      "win_rate": 0.051,
+      "roi": -0.6207
      },
      "test": {
-      "n": 554,
-      "profit": -3955.47,
-      "per_bet": -7.14,
-      "win_rate": 0.04,
-      "roi": -0.714
+      "n": 3422,
+      "profit": -20675.83,
+      "per_bet": -6.042,
+      "win_rate": 0.051,
+      "roi": -0.6042
      },
-     "test_lo95_per_bet": -8.353,
+     "test_lo95_per_bet": -6.7,
      "passed": false
     }
    ],
    "when_late_favourite": {
     "US day (13-21 UTC)": {
-     "n": 1750,
-     "profit": 92.42,
-     "per_bet": 0.053,
-     "win_rate": 0.968,
-     "roi": 0.0053,
-     "lo95_per_bet": -0.032657714285714005
+     "n": 12137,
+     "profit": -60.05,
+     "per_bet": -0.005,
+     "win_rate": 0.963,
+     "roi": -0.0005,
+     "lo95_per_bet": -0.03779105215456835
     },
     "US evening (21-01 UTC)": {
-     "n": 1000,
-     "profit": -29.54,
-     "per_bet": -0.03,
-     "win_rate": 0.959,
-     "roi": -0.003,
-     "lo95_per_bet": -0.16217199999999973
+     "n": 6387,
+     "profit": -208.89,
+     "per_bet": -0.033,
+     "win_rate": 0.961,
+     "roi": -0.0033,
+     "lo95_per_bet": -0.07997166118678532
     },
     "calm third": {
-     "n": 1853,
-     "profit": 53.07,
-     "per_bet": 0.029,
-     "win_rate": 0.965,
-     "roi": 0.0029,
-     "lo95_per_bet": -0.057866702644360155
+     "n": 12695,
+     "profit": 115.57,
+     "per_bet": 0.009,
+     "win_rate": 0.964,
+     "roi": 0.0009,
+     "lo95_per_bet": -0.02272390705001937
     },
     "middle third": {
-     "n": 1794,
-     "profit": 36.65,
-     "per_bet": 0.02,
-     "win_rate": 0.965,
-     "roi": 0.002,
-     "lo95_per_bet": -0.07243756967669984
+     "n": 12374,
+     "profit": -313.57,
+     "per_bet": -0.025,
+     "win_rate": 0.962,
+     "roi": -0.0025,
+     "lo95_per_bet": -0.06152731533861288
     },
     "night/Asia (01-13 UTC)": {
-     "n": 2709,
-     "profit": 188.12,
-     "per_bet": 0.069,
-     "win_rate": 0.97,
-     "roi": 0.0069,
-     "lo95_per_bet": 0.0007829457364344149
+     "n": 18378,
+     "profit": 421.73,
+     "per_bet": 0.023,
+     "win_rate": 0.966,
+     "roi": 0.0023,
+     "lo95_per_bet": -0.0032192295135484625
     },
     "no vol data": {
-     "n": 14,
-     "profit": 5.5,
-     "per_bet": 0.393,
-     "win_rate": 1.0,
-     "roi": 0.0393,
+     "n": 10,
+     "profit": -6.7,
+     "per_bet": -0.67,
+     "win_rate": 0.9,
+     "roi": -0.067,
      "lo95_per_bet": null
     },
     "weekday": {
-     "n": 3781,
-     "profit": 94.8,
-     "per_bet": 0.025,
-     "win_rate": 0.965,
-     "roi": 0.0025,
-     "lo95_per_bet": -0.032912985982544
+     "n": 25901,
+     "profit": -247.81,
+     "per_bet": -0.01,
+     "win_rate": 0.963,
+     "roi": -0.001,
+     "lo95_per_bet": -0.03347430601135057
     },
     "weekend": {
-     "n": 1678,
-     "profit": 156.2,
-     "per_bet": 0.093,
-     "win_rate": 0.972,
-     "roi": 0.0093,
-     "lo95_per_bet": 0.01719368295590022
+     "n": 11001,
+     "profit": 400.59,
+     "per_bet": 0.036,
+     "win_rate": 0.967,
+     "roi": 0.0036,
+     "lo95_per_bet": 0.005625034087810532
     },
     "wild third": {
-     "n": 1798,
-     "profit": 155.79,
-     "per_bet": 0.087,
-     "win_rate": 0.971,
-     "roi": 0.0087,
-     "lo95_per_bet": 0.010231368186874602
+     "n": 11823,
+     "profit": 357.48,
+     "per_bet": 0.03,
+     "win_rate": 0.967,
+     "roi": 0.003,
+     "lo95_per_bet": -0.0004550452507820546
     }
    },
    "bankroll": {
     "Buy the side priced 92-97c after 12 minutes (on)": {
-     "bets_per_month": 417,
-     "median_month": 94.31,
-     "bad_month_5pct": 34.7,
-     "good_month_95pct": 144.59,
-     "chance_losing_month": 0.007,
-     "typical_worst_drawdown": -21.5,
-     "test_bets": 264
+     "bets_per_month": 436,
+     "median_month": 31.23,
+     "bad_month_5pct": -35.26,
+     "good_month_95pct": 91.07,
+     "chance_losing_month": 0.225,
+     "typical_worst_drawdown": -37.58,
+     "test_bets": 1644
     },
     "Buy the side priced 97-99.5c after 11 minutes (on)": {
-     "bets_per_month": 575,
-     "median_month": 64.95,
-     "bad_month_5pct": 36.99,
-     "good_month_95pct": 78.65,
-     "chance_losing_month": 0.001,
-     "typical_worst_drawdown": -9.89,
-     "test_bets": 364
+     "bets_per_month": 659,
+     "median_month": 31.85,
+     "bad_month_5pct": -18.43,
+     "good_month_95pct": 65.27,
+     "chance_losing_month": 0.14,
+     "typical_worst_drawdown": -20.18,
+     "test_bets": 2483
     },
     "Buy the side priced 85-92c after 7 minutes (on)": {
-     "bets_per_month": 447,
-     "median_month": 203.14,
-     "bad_month_5pct": 101.7,
-     "good_month_95pct": 295.97,
-     "chance_losing_month": 0.001,
-     "typical_worst_drawdown": -34.33,
-     "test_bets": 283
+     "bets_per_month": 495,
+     "median_month": 11.97,
+     "bad_month_5pct": -118.33,
+     "good_month_95pct": 128.78,
+     "chance_losing_month": 0.432,
+     "typical_worst_drawdown": -79.65,
+     "test_bets": 1865
     },
     "Buy the side priced 99-99.5c after 12 minutes (on)": {
-     "bets_per_month": 213,
-     "median_month": 14.4,
-     "bad_month_5pct": 14.07,
-     "good_month_95pct": 14.74,
-     "chance_losing_month": 0.0,
-     "typical_worst_drawdown": 0.0,
-     "test_bets": 135
+     "bets_per_month": 227,
+     "median_month": 5.21,
+     "bad_month_5pct": -14.91,
+     "good_month_95pct": 15.42,
+     "chance_losing_month": 0.289,
+     "typical_worst_drawdown": -9.91,
+     "test_bets": 856
     }
    },
    "all": [
@@ -3047,1398 +3051,1398 @@
      "rule": "Buy the favourite at minute 1, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1462.82,
-      "per_bet": -0.569,
-      "win_rate": 0.817,
-      "roi": -0.0569
+      "n": 15772,
+      "profit": -11274.57,
+      "per_bet": -0.715,
+      "win_rate": 0.804,
+      "roi": -0.0715
      },
      "test": {
-      "n": 1728,
-      "profit": -1325.2,
-      "per_bet": -0.767,
-      "win_rate": 0.803,
-      "roi": -0.0767
+      "n": 10655,
+      "profit": -6987.48,
+      "per_bet": -0.656,
+      "win_rate": 0.812,
+      "roi": -0.0656
      },
-     "test_lo95_per_bet": -0.982,
+     "test_lo95_per_bet": -0.737,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1441.56,
-      "per_bet": -0.561,
-      "win_rate": 0.772,
-      "roi": -0.0561
+      "n": 15772,
+      "profit": -10732.82,
+      "per_bet": -0.68,
+      "win_rate": 0.76,
+      "roi": -0.068
      },
      "test": {
-      "n": 1728,
-      "profit": -1401.75,
-      "per_bet": -0.811,
-      "win_rate": 0.756,
-      "roi": -0.0811
+      "n": 10655,
+      "profit": -7091.77,
+      "per_bet": -0.666,
+      "win_rate": 0.766,
+      "roi": -0.0666
      },
-     "test_lo95_per_bet": -1.06,
+     "test_lo95_per_bet": -0.765,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1264.04,
-      "per_bet": -0.492,
-      "win_rate": 0.695,
-      "roi": -0.0492
+      "n": 15772,
+      "profit": -8871.03,
+      "per_bet": -0.562,
+      "win_rate": 0.685,
+      "roi": -0.0562
      },
      "test": {
-      "n": 1728,
-      "profit": -1210.29,
-      "per_bet": -0.7,
-      "win_rate": 0.677,
-      "roi": -0.07
+      "n": 10655,
+      "profit": -5878.1,
+      "per_bet": -0.552,
+      "win_rate": 0.689,
+      "roi": -0.0552
      },
-     "test_lo95_per_bet": -1.009,
+     "test_lo95_per_bet": -0.67,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1492.63,
-      "per_bet": -0.581,
-      "win_rate": 0.324,
-      "roi": -0.0581
+      "n": 15772,
+      "profit": -11604.64,
+      "per_bet": -0.736,
+      "win_rate": 0.308,
+      "roi": -0.0736
      },
      "test": {
-      "n": 1728,
-      "profit": -1092.55,
-      "per_bet": -0.632,
-      "win_rate": 0.317,
-      "roi": -0.0632
+      "n": 10655,
+      "profit": -5954.7,
+      "per_bet": -0.559,
+      "win_rate": 0.324,
+      "roi": -0.0559
      },
-     "test_lo95_per_bet": -0.873,
+     "test_lo95_per_bet": -0.646,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1445.04,
-      "per_bet": -0.562,
-      "win_rate": 0.427,
-      "roi": -0.0562
+      "n": 15772,
+      "profit": -9656.15,
+      "per_bet": -0.612,
+      "win_rate": 0.42,
+      "roi": -0.0612
      },
      "test": {
-      "n": 1728,
-      "profit": -1118.85,
-      "per_bet": -0.647,
-      "win_rate": 0.421,
-      "roi": -0.0647
+      "n": 10655,
+      "profit": -5071.33,
+      "per_bet": -0.476,
+      "win_rate": 0.43,
+      "roi": -0.0476
      },
-     "test_lo95_per_bet": -0.957,
+     "test_lo95_per_bet": -0.58,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1656.66,
-      "per_bet": -0.645,
-      "win_rate": 0.501,
-      "roi": -0.0645
+      "n": 15772,
+      "profit": -14203.12,
+      "per_bet": -0.901,
+      "win_rate": 0.467,
+      "roi": -0.0901
      },
      "test": {
-      "n": 1728,
-      "profit": -1261.88,
-      "per_bet": -0.73,
-      "win_rate": 0.493,
-      "roi": -0.073
+      "n": 10655,
+      "profit": -7497.73,
+      "per_bet": -0.704,
+      "win_rate": 0.5,
+      "roi": -0.0704
      },
-     "test_lo95_per_bet": -0.861,
+     "test_lo95_per_bet": -0.757,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1552.05,
-      "per_bet": -0.604,
-      "win_rate": 0.517,
-      "roi": -0.0604
+      "n": 15772,
+      "profit": -12984.38,
+      "per_bet": -0.823,
+      "win_rate": 0.495,
+      "roi": -0.0823
      },
      "test": {
-      "n": 1728,
-      "profit": -1419.35,
-      "per_bet": -0.821,
-      "win_rate": 0.498,
-      "roi": -0.0821
+      "n": 10655,
+      "profit": -6606.18,
+      "per_bet": -0.62,
+      "win_rate": 0.516,
+      "roi": -0.062
      },
-     "test_lo95_per_bet": -1.046,
+     "test_lo95_per_bet": -0.704,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 1, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1105.25,
-      "per_bet": -0.43,
-      "win_rate": 0.606,
-      "roi": -0.043
+      "n": 15772,
+      "profit": -3776.68,
+      "per_bet": -0.239,
+      "win_rate": 0.611,
+      "roi": -0.0239
      },
      "test": {
-      "n": 1728,
-      "profit": -679.41,
-      "per_bet": -0.393,
-      "win_rate": 0.605,
-      "roi": -0.0393
+      "n": 10655,
+      "profit": -3690.25,
+      "per_bet": -0.346,
+      "win_rate": 0.607,
+      "roi": -0.0346
      },
-     "test_lo95_per_bet": -0.754,
+     "test_lo95_per_bet": -0.485,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -2388.32,
-      "per_bet": -0.93,
-      "win_rate": 0.711,
-      "roi": -0.093
+      "n": 15774,
+      "profit": -17888.38,
+      "per_bet": -1.134,
+      "win_rate": 0.701,
+      "roi": -0.1134
      },
      "test": {
-      "n": 1728,
-      "profit": -1651.01,
-      "per_bet": -0.955,
-      "win_rate": 0.719,
-      "roi": -0.0955
+      "n": 10655,
+      "profit": -11150.09,
+      "per_bet": -1.046,
+      "win_rate": 0.71,
+      "roi": -0.1046
      },
-     "test_lo95_per_bet": -1.247,
+     "test_lo95_per_bet": -1.165,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -2473.57,
-      "per_bet": -0.963,
-      "win_rate": 0.646,
-      "roi": -0.0963
+      "n": 15774,
+      "profit": -17620.77,
+      "per_bet": -1.117,
+      "win_rate": 0.639,
+      "roi": -0.1117
      },
      "test": {
-      "n": 1728,
-      "profit": -1414.21,
-      "per_bet": -0.818,
-      "win_rate": 0.659,
-      "roi": -0.0818
+      "n": 10655,
+      "profit": -10794.48,
+      "per_bet": -1.013,
+      "win_rate": 0.647,
+      "roi": -0.1013
      },
-     "test_lo95_per_bet": -1.129,
+     "test_lo95_per_bet": -1.145,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1909.62,
-      "per_bet": -0.743,
-      "win_rate": 0.554,
-      "roi": -0.0743
+      "n": 15774,
+      "profit": -17514.96,
+      "per_bet": -1.11,
+      "win_rate": 0.544,
+      "roi": -0.111
      },
      "test": {
-      "n": 1728,
-      "profit": -1385.38,
-      "per_bet": -0.802,
-      "win_rate": 0.558,
-      "roi": -0.0802
+      "n": 10655,
+      "profit": -10153.29,
+      "per_bet": -0.953,
+      "win_rate": 0.55,
+      "roi": -0.0953
      },
-     "test_lo95_per_bet": -1.183,
+     "test_lo95_per_bet": -1.114,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -2053.08,
-      "per_bet": -0.799,
-      "win_rate": 0.208,
-      "roi": -0.0799
+      "n": 15774,
+      "profit": -16959.86,
+      "per_bet": -1.075,
+      "win_rate": 0.201,
+      "roi": -0.1075
      },
      "test": {
-      "n": 1728,
-      "profit": -949.73,
-      "per_bet": -0.55,
-      "win_rate": 0.219,
-      "roi": -0.055
+      "n": 10655,
+      "profit": -8041.46,
+      "per_bet": -0.755,
+      "win_rate": 0.213,
+      "roi": -0.0755
      },
-     "test_lo95_per_bet": -0.96,
+     "test_lo95_per_bet": -0.914,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -1674.06,
-      "per_bet": -0.652,
-      "win_rate": 0.294,
-      "roi": -0.0652
+      "n": 15774,
+      "profit": -14334.66,
+      "per_bet": -0.909,
+      "win_rate": 0.293,
+      "roi": -0.0909
      },
      "test": {
-      "n": 1728,
-      "profit": -536.73,
-      "per_bet": -0.311,
-      "win_rate": 0.312,
-      "roi": -0.0311
+      "n": 10655,
+      "profit": -6753.41,
+      "per_bet": -0.634,
+      "win_rate": 0.298,
+      "roi": -0.0634
      },
-     "test_lo95_per_bet": -0.837,
+     "test_lo95_per_bet": -0.826,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -2637.84,
-      "per_bet": -1.027,
-      "win_rate": 0.448,
-      "roi": -0.1027
+      "n": 15774,
+      "profit": -18534.6,
+      "per_bet": -1.175,
+      "win_rate": 0.423,
+      "roi": -0.1175
      },
      "test": {
-      "n": 1728,
-      "profit": -1695.24,
-      "per_bet": -0.981,
-      "win_rate": 0.44,
-      "roi": -0.0981
+      "n": 10655,
+      "profit": -10932.37,
+      "per_bet": -1.026,
+      "win_rate": 0.441,
+      "roi": -0.1026
      },
-     "test_lo95_per_bet": -1.198,
+     "test_lo95_per_bet": -1.112,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -2274.73,
-      "per_bet": -0.885,
-      "win_rate": 0.452,
-      "roi": -0.0885
+      "n": 15774,
+      "profit": -16659.39,
+      "per_bet": -1.056,
+      "win_rate": 0.444,
+      "roi": -0.1056
      },
      "test": {
-      "n": 1728,
-      "profit": -1176.88,
-      "per_bet": -0.681,
-      "win_rate": 0.469,
-      "roi": -0.0681
+      "n": 10655,
+      "profit": -10159.34,
+      "per_bet": -0.953,
+      "win_rate": 0.451,
+      "roi": -0.0953
      },
-     "test_lo95_per_bet": -1.015,
+     "test_lo95_per_bet": -1.079,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 1, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2569,
-      "profit": -933.49,
-      "per_bet": -0.363,
-      "win_rate": 0.394,
-      "roi": -0.0363
+      "n": 15774,
+      "profit": -14591.38,
+      "per_bet": -0.925,
+      "win_rate": 0.389,
+      "roi": -0.0925
      },
      "test": {
-      "n": 1728,
-      "profit": -732.84,
-      "per_bet": -0.424,
-      "win_rate": 0.395,
-      "roi": -0.0424
+      "n": 10655,
+      "profit": -5737.81,
+      "per_bet": -0.539,
+      "win_rate": 0.393,
+      "roi": -0.0539
      },
-     "test_lo95_per_bet": -1.013,
+     "test_lo95_per_bet": -0.781,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -1131.39,
-      "per_bet": -0.442,
-      "win_rate": 0.842,
-      "roi": -0.0442
+      "n": 15710,
+      "profit": -9024.3,
+      "per_bet": -0.574,
+      "win_rate": 0.826,
+      "roi": -0.0574
      },
      "test": {
-      "n": 1719,
-      "profit": -929.46,
-      "per_bet": -0.541,
-      "win_rate": 0.833,
-      "roi": -0.0541
+      "n": 10619,
+      "profit": -5466.2,
+      "per_bet": -0.515,
+      "win_rate": 0.837,
+      "roi": -0.0515
      },
-     "test_lo95_per_bet": -0.758,
+     "test_lo95_per_bet": -0.598,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -1158.89,
-      "per_bet": -0.452,
-      "win_rate": 0.799,
-      "roi": -0.0452
+      "n": 15710,
+      "profit": -8007.67,
+      "per_bet": -0.51,
+      "win_rate": 0.79,
+      "roi": -0.051
      },
      "test": {
-      "n": 1719,
-      "profit": -781.24,
-      "per_bet": -0.454,
-      "win_rate": 0.796,
-      "roi": -0.0454
+      "n": 10619,
+      "profit": -5515.22,
+      "per_bet": -0.519,
+      "win_rate": 0.793,
+      "roi": -0.0519
      },
-     "test_lo95_per_bet": -0.702,
+     "test_lo95_per_bet": -0.61,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -912.15,
-      "per_bet": -0.356,
-      "win_rate": 0.731,
-      "roi": -0.0356
+      "n": 15710,
+      "profit": -6718.23,
+      "per_bet": -0.428,
+      "win_rate": 0.724,
+      "roi": -0.0428
      },
      "test": {
-      "n": 1719,
-      "profit": -754.1,
-      "per_bet": -0.439,
-      "win_rate": 0.72,
-      "roi": -0.0439
+      "n": 10619,
+      "profit": -3935.93,
+      "per_bet": -0.371,
+      "win_rate": 0.729,
+      "roi": -0.0371
      },
-     "test_lo95_per_bet": -0.738,
+     "test_lo95_per_bet": -0.485,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -1301.99,
-      "per_bet": -0.508,
-      "win_rate": 0.38,
-      "roi": -0.0508
+      "n": 15710,
+      "profit": -8968.4,
+      "per_bet": -0.571,
+      "win_rate": 0.377,
+      "roi": -0.0571
      },
      "test": {
-      "n": 1719,
-      "profit": -645.06,
-      "per_bet": -0.375,
-      "win_rate": 0.386,
-      "roi": -0.0375
+      "n": 10619,
+      "profit": -4958.63,
+      "per_bet": -0.467,
+      "win_rate": 0.384,
+      "roi": -0.0467
      },
-     "test_lo95_per_bet": -0.578,
+     "test_lo95_per_bet": -0.548,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -1250.17,
-      "per_bet": -0.488,
-      "win_rate": 0.496,
-      "roi": -0.0488
+      "n": 15710,
+      "profit": -7461.29,
+      "per_bet": -0.475,
+      "win_rate": 0.494,
+      "roi": -0.0475
      },
      "test": {
-      "n": 1719,
-      "profit": -546.16,
-      "per_bet": -0.318,
-      "win_rate": 0.506,
-      "roi": -0.0318
+      "n": 10619,
+      "profit": -4197.99,
+      "per_bet": -0.395,
+      "win_rate": 0.5,
+      "roi": -0.0395
      },
-     "test_lo95_per_bet": -0.577,
+     "test_lo95_per_bet": -0.497,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -1589.51,
-      "per_bet": -0.62,
-      "win_rate": 0.511,
-      "roi": -0.062
+      "n": 15710,
+      "profit": -11311.72,
+      "per_bet": -0.72,
+      "win_rate": 0.505,
+      "roi": -0.072
      },
      "test": {
-      "n": 1719,
-      "profit": -970.05,
-      "per_bet": -0.564,
-      "win_rate": 0.526,
-      "roi": -0.0564
+      "n": 10619,
+      "profit": -6526.85,
+      "per_bet": -0.615,
+      "win_rate": 0.521,
+      "roi": -0.0615
      },
-     "test_lo95_per_bet": -0.685,
+     "test_lo95_per_bet": -0.663,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -1313.49,
-      "per_bet": -0.513,
-      "win_rate": 0.557,
-      "roi": -0.0513
+      "n": 15710,
+      "profit": -9973.33,
+      "per_bet": -0.635,
+      "win_rate": 0.545,
+      "roi": -0.0635
      },
      "test": {
-      "n": 1719,
-      "profit": -886.67,
-      "per_bet": -0.516,
-      "win_rate": 0.556,
-      "roi": -0.0516
+      "n": 10619,
+      "profit": -5140.32,
+      "per_bet": -0.484,
+      "win_rate": 0.558,
+      "roi": -0.0484
      },
-     "test_lo95_per_bet": -0.72,
+     "test_lo95_per_bet": -0.565,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 3, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2562,
-      "profit": -635.12,
-      "per_bet": -0.248,
-      "win_rate": 0.678,
-      "roi": -0.0248
+      "n": 15710,
+      "profit": -3080.09,
+      "per_bet": -0.196,
+      "win_rate": 0.675,
+      "roi": -0.0196
      },
      "test": {
-      "n": 1719,
-      "profit": -180.19,
-      "per_bet": -0.105,
-      "win_rate": 0.678,
-      "roi": -0.0105
+      "n": 10619,
+      "profit": -2361.09,
+      "per_bet": -0.222,
+      "win_rate": 0.675,
+      "roi": -0.0222
      },
-     "test_lo95_per_bet": -0.463,
+     "test_lo95_per_bet": -0.357,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -2751.32,
-      "per_bet": -1.073,
-      "win_rate": 0.657,
-      "roi": -0.1073
+      "n": 15728,
+      "profit": -23457.24,
+      "per_bet": -1.491,
+      "win_rate": 0.631,
+      "roi": -0.1491
      },
      "test": {
-      "n": 1720,
-      "profit": -2284.18,
-      "per_bet": -1.328,
-      "win_rate": 0.667,
-      "roi": -0.1328
+      "n": 10625,
+      "profit": -12712.4,
+      "per_bet": -1.196,
+      "win_rate": 0.658,
+      "roi": -0.1196
      },
-     "test_lo95_per_bet": -1.678,
+     "test_lo95_per_bet": -1.338,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -2732.78,
-      "per_bet": -1.065,
-      "win_rate": 0.584,
-      "roi": -0.1065
+      "n": 15728,
+      "profit": -23307.98,
+      "per_bet": -1.482,
+      "win_rate": 0.566,
+      "roi": -0.1482
      },
      "test": {
-      "n": 1720,
-      "profit": -2281.02,
-      "per_bet": -1.326,
-      "win_rate": 0.587,
-      "roi": -0.1326
+      "n": 10625,
+      "profit": -13169.23,
+      "per_bet": -1.239,
+      "win_rate": 0.582,
+      "roi": -0.1239
      },
-     "test_lo95_per_bet": -1.738,
+     "test_lo95_per_bet": -1.403,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -1977.24,
-      "per_bet": -0.771,
-      "win_rate": 0.485,
-      "roi": -0.0771
+      "n": 15728,
+      "profit": -22008.3,
+      "per_bet": -1.399,
+      "win_rate": 0.472,
+      "roi": -0.1399
      },
      "test": {
-      "n": 1720,
-      "profit": -2191.18,
-      "per_bet": -1.274,
-      "win_rate": 0.478,
-      "roi": -0.1274
+      "n": 10625,
+      "profit": -12014.64,
+      "per_bet": -1.131,
+      "win_rate": 0.482,
+      "roi": -0.1131
      },
-     "test_lo95_per_bet": -1.776,
+     "test_lo95_per_bet": -1.338,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -1769.35,
-      "per_bet": -0.69,
-      "win_rate": 0.188,
-      "roi": -0.069
+      "n": 15728,
+      "profit": -21347.37,
+      "per_bet": -1.357,
+      "win_rate": 0.179,
+      "roi": -0.1357
      },
      "test": {
-      "n": 1720,
-      "profit": -1622.4,
-      "per_bet": -0.943,
-      "win_rate": 0.19,
-      "roi": -0.0943
+      "n": 10625,
+      "profit": -9498.15,
+      "per_bet": -0.894,
+      "win_rate": 0.191,
+      "roi": -0.0894
      },
-     "test_lo95_per_bet": -1.518,
+     "test_lo95_per_bet": -1.12,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -1595.6,
-      "per_bet": -0.622,
-      "win_rate": 0.26,
-      "roi": -0.0622
+      "n": 15728,
+      "profit": -19306.45,
+      "per_bet": -1.228,
+      "win_rate": 0.255,
+      "roi": -0.1228
      },
      "test": {
-      "n": 1720,
-      "profit": -1238.34,
-      "per_bet": -0.72,
-      "win_rate": 0.272,
-      "roi": -0.072
+      "n": 10625,
+      "profit": -9485.35,
+      "per_bet": -0.893,
+      "win_rate": 0.262,
+      "roi": -0.0893
      },
-     "test_lo95_per_bet": -1.412,
+     "test_lo95_per_bet": -1.147,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -2597.6,
-      "per_bet": -1.013,
-      "win_rate": 0.432,
-      "roi": -0.1013
+      "n": 15728,
+      "profit": -23118.28,
+      "per_bet": -1.47,
+      "win_rate": 0.392,
+      "roi": -0.147
      },
      "test": {
-      "n": 1720,
-      "profit": -2129.82,
-      "per_bet": -1.238,
-      "win_rate": 0.423,
-      "roi": -0.1238
+      "n": 10625,
+      "profit": -12429.63,
+      "per_bet": -1.17,
+      "win_rate": 0.419,
+      "roi": -0.117
      },
-     "test_lo95_per_bet": -1.549,
+     "test_lo95_per_bet": -1.295,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -2335.59,
-      "per_bet": -0.911,
-      "win_rate": 0.416,
-      "roi": -0.0911
+      "n": 15728,
+      "profit": -21673.26,
+      "per_bet": -1.378,
+      "win_rate": 0.399,
+      "roi": -0.1378
      },
      "test": {
-      "n": 1720,
-      "profit": -1905.29,
-      "per_bet": -1.108,
-      "win_rate": 0.417,
-      "roi": -0.1108
+      "n": 10625,
+      "profit": -12415.19,
+      "per_bet": -1.168,
+      "win_rate": 0.414,
+      "roi": -0.1168
      },
-     "test_lo95_per_bet": -1.547,
+     "test_lo95_per_bet": -1.339,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 3, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2565,
-      "profit": -1331.34,
-      "per_bet": -0.519,
-      "win_rate": 0.322,
-      "roi": -0.0519
+      "n": 15728,
+      "profit": -18817.07,
+      "per_bet": -1.196,
+      "win_rate": 0.325,
+      "roi": -0.1196
      },
      "test": {
-      "n": 1720,
-      "profit": -1798.27,
-      "per_bet": -1.046,
-      "win_rate": 0.322,
-      "roi": -0.1046
+      "n": 10625,
+      "profit": -9071.34,
+      "per_bet": -0.854,
+      "win_rate": 0.325,
+      "roi": -0.0854
      },
-     "test_lo95_per_bet": -1.772,
+     "test_lo95_per_bet": -1.129,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1102.55,
-      "per_bet": -0.44,
-      "win_rate": 0.841,
-      "roi": -0.044
+      "n": 15411,
+      "profit": -8392.09,
+      "per_bet": -0.545,
+      "win_rate": 0.834,
+      "roi": -0.0545
      },
      "test": {
-      "n": 1678,
-      "profit": -764.95,
-      "per_bet": -0.456,
-      "win_rate": 0.838,
-      "roi": -0.0456
+      "n": 10402,
+      "profit": -5445.99,
+      "per_bet": -0.524,
+      "win_rate": 0.837,
+      "roi": -0.0524
      },
-     "test_lo95_per_bet": -0.66,
+     "test_lo95_per_bet": -0.603,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1024.17,
-      "per_bet": -0.409,
-      "win_rate": 0.805,
-      "roi": -0.0409
+      "n": 15411,
+      "profit": -7466.07,
+      "per_bet": -0.484,
+      "win_rate": 0.801,
+      "roi": -0.0484
      },
      "test": {
-      "n": 1678,
-      "profit": -674.88,
-      "per_bet": -0.402,
-      "win_rate": 0.804,
-      "roi": -0.0402
+      "n": 10402,
+      "profit": -4886.14,
+      "per_bet": -0.47,
+      "win_rate": 0.803,
+      "roi": -0.047
      },
-     "test_lo95_per_bet": -0.644,
+     "test_lo95_per_bet": -0.568,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -991.11,
-      "per_bet": -0.395,
-      "win_rate": 0.749,
-      "roi": -0.0395
+      "n": 15411,
+      "profit": -6135.66,
+      "per_bet": -0.398,
+      "win_rate": 0.748,
+      "roi": -0.0398
      },
      "test": {
-      "n": 1678,
-      "profit": -537.45,
-      "per_bet": -0.32,
-      "win_rate": 0.746,
-      "roi": -0.032
+      "n": 10402,
+      "profit": -4480.45,
+      "per_bet": -0.431,
+      "win_rate": 0.745,
+      "roi": -0.0431
      },
-     "test_lo95_per_bet": -0.61,
+     "test_lo95_per_bet": -0.55,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1147.9,
-      "per_bet": -0.458,
-      "win_rate": 0.435,
-      "roi": -0.0458
+      "n": 15411,
+      "profit": -7236.84,
+      "per_bet": -0.47,
+      "win_rate": 0.446,
+      "roi": -0.047
      },
      "test": {
-      "n": 1678,
-      "profit": -508.08,
-      "per_bet": -0.303,
-      "win_rate": 0.44,
-      "roi": -0.0303
+      "n": 10402,
+      "profit": -3761.21,
+      "per_bet": -0.362,
+      "win_rate": 0.444,
+      "roi": -0.0362
      },
-     "test_lo95_per_bet": -0.488,
+     "test_lo95_per_bet": -0.435,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1138.13,
-      "per_bet": -0.454,
-      "win_rate": 0.543,
-      "roi": -0.0454
+      "n": 15411,
+      "profit": -5727.02,
+      "per_bet": -0.372,
+      "win_rate": 0.555,
+      "roi": -0.0372
      },
      "test": {
-      "n": 1678,
-      "profit": -329.42,
-      "per_bet": -0.196,
-      "win_rate": 0.555,
-      "roi": -0.0196
+      "n": 10402,
+      "profit": -3278.46,
+      "per_bet": -0.315,
+      "win_rate": 0.551,
+      "roi": -0.0315
      },
-     "test_lo95_per_bet": -0.426,
+     "test_lo95_per_bet": -0.405,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1136.54,
-      "per_bet": -0.454,
-      "win_rate": 0.558,
-      "roi": -0.0454
+      "n": 15411,
+      "profit": -8667.74,
+      "per_bet": -0.562,
+      "win_rate": 0.552,
+      "roi": -0.0562
      },
      "test": {
-      "n": 1678,
-      "profit": -881.64,
-      "per_bet": -0.525,
-      "win_rate": 0.549,
-      "roi": -0.0525
+      "n": 10402,
+      "profit": -5138.1,
+      "per_bet": -0.494,
+      "win_rate": 0.556,
+      "roi": -0.0494
      },
-     "test_lo95_per_bet": -0.642,
+     "test_lo95_per_bet": -0.544,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -1051.28,
-      "per_bet": -0.42,
-      "win_rate": 0.598,
-      "roi": -0.042
+      "n": 15411,
+      "profit": -7028.19,
+      "per_bet": -0.456,
+      "win_rate": 0.596,
+      "roi": -0.0456
      },
      "test": {
-      "n": 1678,
-      "profit": -724.92,
-      "per_bet": -0.432,
-      "win_rate": 0.588,
-      "roi": -0.0432
+      "n": 10402,
+      "profit": -4248.81,
+      "per_bet": -0.408,
+      "win_rate": 0.594,
+      "roi": -0.0408
      },
-     "test_lo95_per_bet": -0.611,
+     "test_lo95_per_bet": -0.487,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 5, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2506,
-      "profit": -928.58,
-      "per_bet": -0.371,
-      "win_rate": 0.701,
-      "roi": -0.0371
+      "n": 15411,
+      "profit": -4139.1,
+      "per_bet": -0.269,
+      "win_rate": 0.71,
+      "roi": -0.0269
      },
      "test": {
-      "n": 1678,
-      "profit": -69.41,
-      "per_bet": -0.041,
-      "win_rate": 0.716,
-      "roi": -0.0041
+      "n": 10402,
+      "profit": -3205.29,
+      "per_bet": -0.308,
+      "win_rate": 0.706,
+      "roi": -0.0308
      },
-     "test_lo95_per_bet": -0.356,
+     "test_lo95_per_bet": -0.435,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -2578.39,
-      "per_bet": -1.028,
-      "win_rate": 0.611,
-      "roi": -0.1028
+      "n": 15496,
+      "profit": -28997.9,
+      "per_bet": -1.871,
+      "win_rate": 0.561,
+      "roi": -0.1871
      },
      "test": {
-      "n": 1679,
-      "profit": -2391.43,
-      "per_bet": -1.424,
-      "win_rate": 0.6,
-      "roi": -0.1424
+      "n": 10422,
+      "profit": -13818.36,
+      "per_bet": -1.326,
+      "win_rate": 0.594,
+      "roi": -0.1326
      },
-     "test_lo95_per_bet": -1.805,
+     "test_lo95_per_bet": -1.497,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -2495.14,
-      "per_bet": -0.994,
-      "win_rate": 0.534,
-      "roi": -0.0994
+      "n": 15496,
+      "profit": -29008.54,
+      "per_bet": -1.872,
+      "win_rate": 0.496,
+      "roi": -0.1872
      },
      "test": {
-      "n": 1679,
-      "profit": -2366.6,
-      "per_bet": -1.41,
-      "win_rate": 0.535,
-      "roi": -0.141
+      "n": 10422,
+      "profit": -13537.83,
+      "per_bet": -1.299,
+      "win_rate": 0.526,
+      "roi": -0.1299
      },
-     "test_lo95_per_bet": -1.84,
+     "test_lo95_per_bet": -1.502,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -2003.9,
-      "per_bet": -0.799,
-      "win_rate": 0.44,
-      "roi": -0.0799
+      "n": 15496,
+      "profit": -27326.7,
+      "per_bet": -1.763,
+      "win_rate": 0.413,
+      "roi": -0.1763
      },
      "test": {
-      "n": 1679,
-      "profit": -2859.59,
-      "per_bet": -1.703,
-      "win_rate": 0.425,
-      "roi": -0.1703
+      "n": 10422,
+      "profit": -13013.54,
+      "per_bet": -1.249,
+      "win_rate": 0.431,
+      "roi": -0.1249
      },
-     "test_lo95_per_bet": -2.234,
+     "test_lo95_per_bet": -1.492,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -1742.33,
-      "per_bet": -0.694,
-      "win_rate": 0.18,
-      "roi": -0.0694
+      "n": 15496,
+      "profit": -22257.49,
+      "per_bet": -1.436,
+      "win_rate": 0.172,
+      "roi": -0.1436
      },
      "test": {
-      "n": 1679,
-      "profit": -1936.63,
-      "per_bet": -1.153,
+      "n": 10422,
+      "profit": -9684.52,
+      "per_bet": -0.929,
       "win_rate": 0.183,
-      "roi": -0.1153
+      "roi": -0.0929
      },
-     "test_lo95_per_bet": -1.815,
+     "test_lo95_per_bet": -1.229,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -956.36,
-      "per_bet": -0.381,
-      "win_rate": 0.246,
-      "roi": -0.0381
+      "n": 15496,
+      "profit": -21273.13,
+      "per_bet": -1.373,
+      "win_rate": 0.234,
+      "roi": -0.1373
      },
      "test": {
-      "n": 1679,
-      "profit": -1684.06,
-      "per_bet": -1.003,
+      "n": 10422,
+      "profit": -7363.78,
+      "per_bet": -0.707,
       "win_rate": 0.248,
-      "roi": -0.1003
+      "roi": -0.0707
      },
-     "test_lo95_per_bet": -1.752,
+     "test_lo95_per_bet": -1.023,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -2984.7,
-      "per_bet": -1.19,
-      "win_rate": 0.392,
-      "roi": -0.119
+      "n": 15496,
+      "profit": -29782.39,
+      "per_bet": -1.922,
+      "win_rate": 0.351,
+      "roi": -0.1922
      },
      "test": {
-      "n": 1679,
-      "profit": -2130.98,
-      "per_bet": -1.269,
-      "win_rate": 0.412,
-      "roi": -0.1269
+      "n": 10422,
+      "profit": -13101.21,
+      "per_bet": -1.257,
+      "win_rate": 0.397,
+      "roi": -0.1257
      },
-     "test_lo95_per_bet": -1.65,
+     "test_lo95_per_bet": -1.418,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -2242.16,
-      "per_bet": -0.894,
-      "win_rate": 0.382,
-      "roi": -0.0894
+      "n": 15496,
+      "profit": -27958.7,
+      "per_bet": -1.804,
+      "win_rate": 0.355,
+      "roi": -0.1804
      },
      "test": {
-      "n": 1679,
-      "profit": -2316.72,
-      "per_bet": -1.38,
-      "win_rate": 0.389,
-      "roi": -0.138
+      "n": 10422,
+      "profit": -12483.36,
+      "per_bet": -1.198,
+      "win_rate": 0.383,
+      "roi": -0.1198
      },
-     "test_lo95_per_bet": -1.874,
+     "test_lo95_per_bet": -1.42,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 5, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2509,
-      "profit": -634.5,
-      "per_bet": -0.253,
-      "win_rate": 0.299,
-      "roi": -0.0253
+      "n": 15496,
+      "profit": -19647.13,
+      "per_bet": -1.268,
+      "win_rate": 0.289,
+      "roi": -0.1268
      },
      "test": {
-      "n": 1679,
-      "profit": -2223.44,
-      "per_bet": -1.324,
-      "win_rate": 0.284,
-      "roi": -0.1324
+      "n": 10422,
+      "profit": -7405.3,
+      "per_bet": -0.711,
+      "win_rate": 0.294,
+      "roi": -0.0711
      },
-     "test_lo95_per_bet": -2.084,
+     "test_lo95_per_bet": -1.04,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -954.71,
-      "per_bet": -0.44,
+      "n": 13461,
+      "profit": -6140.13,
+      "per_bet": -0.456,
       "win_rate": 0.843,
-      "roi": -0.044
+      "roi": -0.0456
      },
      "test": {
-      "n": 1452,
-      "profit": -616.47,
-      "per_bet": -0.425,
-      "win_rate": 0.839,
-      "roi": -0.0425
+      "n": 9144,
+      "profit": -3000.69,
+      "per_bet": -0.328,
+      "win_rate": 0.853,
+      "roi": -0.0328
      },
-     "test_lo95_per_bet": -0.652,
+     "test_lo95_per_bet": -0.407,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -986.93,
-      "per_bet": -0.455,
-      "win_rate": 0.81,
-      "roi": -0.0455
+      "n": 13461,
+      "profit": -5510.43,
+      "per_bet": -0.409,
+      "win_rate": 0.817,
+      "roi": -0.0409
      },
      "test": {
-      "n": 1452,
-      "profit": -560.2,
-      "per_bet": -0.386,
-      "win_rate": 0.812,
-      "roi": -0.0386
+      "n": 9144,
+      "profit": -2484.53,
+      "per_bet": -0.272,
+      "win_rate": 0.825,
+      "roi": -0.0272
      },
-     "test_lo95_per_bet": -0.637,
+     "test_lo95_per_bet": -0.36,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -831.62,
-      "per_bet": -0.383,
-      "win_rate": 0.77,
-      "roi": -0.0383
+      "n": 13461,
+      "profit": -4159.22,
+      "per_bet": -0.309,
+      "win_rate": 0.781,
+      "roi": -0.0309
      },
      "test": {
-      "n": 1452,
-      "profit": -391.07,
-      "per_bet": -0.269,
-      "win_rate": 0.775,
-      "roi": -0.0269
+      "n": 9144,
+      "profit": -1644.54,
+      "per_bet": -0.18,
+      "win_rate": 0.786,
+      "roi": -0.018
      },
-     "test_lo95_per_bet": -0.539,
+     "test_lo95_per_bet": -0.28,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -768.78,
-      "per_bet": -0.354,
-      "win_rate": 0.509,
-      "roi": -0.0354
+      "n": 13461,
+      "profit": -4951.75,
+      "per_bet": -0.368,
+      "win_rate": 0.532,
+      "roi": -0.0368
      },
      "test": {
-      "n": 1452,
-      "profit": -467.71,
-      "per_bet": -0.322,
-      "win_rate": 0.514,
-      "roi": -0.0322
+      "n": 9144,
+      "profit": -1794.3,
+      "per_bet": -0.196,
+      "win_rate": 0.535,
+      "roi": -0.0196
      },
-     "test_lo95_per_bet": -0.504,
+     "test_lo95_per_bet": -0.271,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -763.45,
-      "per_bet": -0.352,
-      "win_rate": 0.608,
-      "roi": -0.0352
+      "n": 13461,
+      "profit": -4584.66,
+      "per_bet": -0.341,
+      "win_rate": 0.623,
+      "roi": -0.0341
      },
      "test": {
-      "n": 1452,
-      "profit": -337.96,
-      "per_bet": -0.233,
-      "win_rate": 0.621,
-      "roi": -0.0233
+      "n": 9144,
+      "profit": -1180.12,
+      "per_bet": -0.129,
+      "win_rate": 0.631,
+      "roi": -0.0129
      },
-     "test_lo95_per_bet": -0.453,
+     "test_lo95_per_bet": -0.218,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -879.77,
-      "per_bet": -0.405,
-      "win_rate": 0.594,
-      "roi": -0.0405
+      "n": 13461,
+      "profit": -6880.72,
+      "per_bet": -0.511,
+      "win_rate": 0.598,
+      "roi": -0.0511
      },
      "test": {
-      "n": 1452,
-      "profit": -551.12,
-      "per_bet": -0.38,
-      "win_rate": 0.594,
-      "roi": -0.038
+      "n": 9144,
+      "profit": -2913.9,
+      "per_bet": -0.319,
+      "win_rate": 0.615,
+      "roi": -0.0319
      },
-     "test_lo95_per_bet": -0.52,
+     "test_lo95_per_bet": -0.376,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -819.3,
-      "per_bet": -0.377,
-      "win_rate": 0.64,
-      "roi": -0.0377
+      "n": 13461,
+      "profit": -5842.7,
+      "per_bet": -0.434,
+      "win_rate": 0.645,
+      "roi": -0.0434
      },
      "test": {
-      "n": 1452,
-      "profit": -440.88,
-      "per_bet": -0.304,
-      "win_rate": 0.649,
-      "roi": -0.0304
+      "n": 9144,
+      "profit": -1956.46,
+      "per_bet": -0.214,
+      "win_rate": 0.66,
+      "roi": -0.0214
      },
-     "test_lo95_per_bet": -0.503,
+     "test_lo95_per_bet": -0.287,
      "passed": false
     },
     {
      "rule": "Buy the favourite at minute 8, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2171,
-      "profit": -738.07,
-      "per_bet": -0.34,
-      "win_rate": 0.74,
-      "roi": -0.034
+      "n": 13461,
+      "profit": -2585.11,
+      "per_bet": -0.192,
+      "win_rate": 0.76,
+      "roi": -0.0192
      },
      "test": {
-      "n": 1452,
-      "profit": -318.48,
-      "per_bet": -0.219,
-      "win_rate": 0.747,
-      "roi": -0.0219
+      "n": 9144,
+      "profit": -784.05,
+      "per_bet": -0.086,
+      "win_rate": 0.758,
+      "roi": -0.0086
      },
-     "test_lo95_per_bet": -0.527,
+     "test_lo95_per_bet": -0.202,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +5c ",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -3304.11,
-      "per_bet": -1.513,
-      "win_rate": 0.516,
-      "roi": -0.1513
+      "n": 13864,
+      "profit": -31108.51,
+      "per_bet": -2.244,
+      "win_rate": 0.463,
+      "roi": -0.2244
      },
      "test": {
-      "n": 1465,
-      "profit": -2433.94,
-      "per_bet": -1.661,
-      "win_rate": 0.517,
-      "roi": -0.1661
+      "n": 9209,
+      "profit": -16614.94,
+      "per_bet": -1.804,
+      "win_rate": 0.495,
+      "roi": -0.1804
      },
-     "test_lo95_per_bet": -2.144,
+     "test_lo95_per_bet": -2.032,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +10c ",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -2493.58,
-      "per_bet": -1.142,
-      "win_rate": 0.458,
-      "roi": -0.1142
+      "n": 13864,
+      "profit": -30213.53,
+      "per_bet": -2.179,
+      "win_rate": 0.409,
+      "roi": -0.2179
      },
      "test": {
-      "n": 1465,
-      "profit": -2647.24,
-      "per_bet": -1.807,
-      "win_rate": 0.445,
-      "roi": -0.1807
+      "n": 9209,
+      "profit": -15952.59,
+      "per_bet": -1.732,
+      "win_rate": 0.433,
+      "roi": -0.1732
      },
-     "test_lo95_per_bet": -2.345,
+     "test_lo95_per_bet": -1.981,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +20c ",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -1427.3,
-      "per_bet": -0.654,
-      "win_rate": 0.378,
-      "roi": -0.0654
+      "n": 13864,
+      "profit": -27720.81,
+      "per_bet": -1.999,
+      "win_rate": 0.339,
+      "roi": -0.1999
      },
      "test": {
-      "n": 1465,
-      "profit": -2264.41,
-      "per_bet": -1.546,
-      "win_rate": 0.367,
-      "roi": -0.1546
+      "n": 9209,
+      "profit": -14678.43,
+      "per_bet": -1.594,
+      "win_rate": 0.355,
+      "roi": -0.1594
      },
-     "test_lo95_per_bet": -2.216,
+     "test_lo95_per_bet": -1.903,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -828.95,
-      "per_bet": -0.38,
-      "win_rate": 0.177,
-      "roi": -0.038
+      "n": 13864,
+      "profit": -25572.04,
+      "per_bet": -1.844,
+      "win_rate": 0.156,
+      "roi": -0.1844
      },
      "test": {
-      "n": 1465,
-      "profit": -1530.85,
-      "per_bet": -1.045,
-      "win_rate": 0.18,
-      "roi": -0.1045
+      "n": 9209,
+      "profit": -11281.08,
+      "per_bet": -1.225,
+      "win_rate": 0.164,
+      "roi": -0.1225
      },
-     "test_lo95_per_bet": -1.938,
+     "test_lo95_per_bet": -1.601,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -773.25,
-      "per_bet": -0.354,
-      "win_rate": 0.224,
-      "roi": -0.0354
+      "n": 13864,
+      "profit": -23367.34,
+      "per_bet": -1.685,
+      "win_rate": 0.202,
+      "roi": -0.1685
      },
      "test": {
-      "n": 1465,
-      "profit": -1754.24,
-      "per_bet": -1.197,
-      "win_rate": 0.218,
-      "roi": -0.1197
+      "n": 9209,
+      "profit": -11373.69,
+      "per_bet": -1.235,
+      "win_rate": 0.208,
+      "roi": -0.1235
      },
-     "test_lo95_per_bet": -2.145,
+     "test_lo95_per_bet": -1.646,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +10c stop loss -10c",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -2796.84,
-      "per_bet": -1.281,
-      "win_rate": 0.36,
-      "roi": -0.1281
+      "n": 13864,
+      "profit": -30520.94,
+      "per_bet": -2.201,
+      "win_rate": 0.315,
+      "roi": -0.2201
      },
      "test": {
-      "n": 1465,
-      "profit": -2613.08,
-      "per_bet": -1.784,
-      "win_rate": 0.356,
-      "roi": -0.1784
+      "n": 9209,
+      "profit": -15473.22,
+      "per_bet": -1.68,
+      "win_rate": 0.34,
+      "roi": -0.168
      },
-     "test_lo95_per_bet": -2.242,
+     "test_lo95_per_bet": -1.908,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, take profit +20c stop loss -20c",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -1622.01,
-      "per_bet": -0.743,
-      "win_rate": 0.341,
-      "roi": -0.0743
+      "n": 13864,
+      "profit": -27496.68,
+      "per_bet": -1.983,
+      "win_rate": 0.305,
+      "roi": -0.1983
      },
      "test": {
-      "n": 1465,
-      "profit": -2253.2,
-      "per_bet": -1.538,
-      "win_rate": 0.332,
-      "roi": -0.1538
+      "n": 9209,
+      "profit": -14577.46,
+      "per_bet": -1.583,
+      "win_rate": 0.319,
+      "roi": -0.1583
      },
-     "test_lo95_per_bet": -2.169,
+     "test_lo95_per_bet": -1.9,
      "passed": false
     },
     {
      "rule": "Buy the underdog at minute 8, hold to the end",
      "family": "exit",
      "train": {
-      "n": 2184,
-      "profit": -514.58,
-      "per_bet": -0.236,
-      "win_rate": 0.259,
-      "roi": -0.0236
+      "n": 13864,
+      "profit": -23377.73,
+      "per_bet": -1.686,
+      "win_rate": 0.234,
+      "roi": -0.1686
      },
      "test": {
-      "n": 1465,
-      "profit": -1821.79,
-      "per_bet": -1.244,
-      "win_rate": 0.251,
-      "roi": -0.1244
+      "n": 9209,
+      "profit": -11408.09,
+      "per_bet": -1.239,
+      "win_rate": 0.24,
+      "roi": -0.1239
      },
-     "test_lo95_per_bet": -2.24,
+     "test_lo95_per_bet": -1.647,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 163,
-      "profit": -162.85,
-      "per_bet": -0.999,
-      "win_rate": 0.172,
-      "roi": -0.0999
+      "n": 763,
+      "profit": -2744.24,
+      "per_bet": -3.597,
+      "win_rate": 0.122,
+      "roi": -0.3597
      },
      "test": {
-      "n": 109,
-      "profit": -342.18,
-      "per_bet": -3.139,
-      "win_rate": 0.147,
-      "roi": -0.3139
+      "n": 595,
+      "profit": -1621.61,
+      "per_bet": -2.725,
+      "win_rate": 0.145,
+      "roi": -0.2725
      },
-     "test_lo95_per_bet": -6.083,
+     "test_lo95_per_bet": -4.19,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 1527,
-      "profit": -3673.02,
-      "per_bet": -2.405,
-      "win_rate": 0.284,
-      "roi": -0.2405
+      "n": 9248,
+      "profit": -27627.76,
+      "per_bet": -2.987,
+      "win_rate": 0.268,
+      "roi": -0.2987
      },
      "test": {
-      "n": 976,
-      "profit": -2829.92,
-      "per_bet": -2.9,
-      "win_rate": 0.264,
-      "roi": -0.29
+      "n": 6243,
+      "profit": -15836.34,
+      "per_bet": -2.537,
+      "win_rate": 0.28,
+      "roi": -0.2537
      },
-     "test_lo95_per_bet": -3.663,
+     "test_lo95_per_bet": -2.855,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 592,
-      "profit": -1289.62,
-      "per_bet": -2.178,
-      "win_rate": 0.39,
-      "roi": -0.2178
+      "n": 4490,
+      "profit": -9021.21,
+      "per_bet": -2.009,
+      "win_rate": 0.401,
+      "roi": -0.2009
      },
      "test": {
-      "n": 411,
-      "profit": -1110.79,
-      "per_bet": -2.703,
-      "win_rate": 0.36,
-      "roi": -0.2703
+      "n": 2537,
+      "profit": -5942.36,
+      "per_bet": -2.342,
+      "win_rate": 0.382,
+      "roi": -0.2342
      },
-     "test_lo95_per_bet": -3.535,
+     "test_lo95_per_bet": -2.692,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 1294,
-      "profit": -2326.6,
-      "per_bet": -1.798,
-      "win_rate": 0.515,
-      "roi": -0.1798
+      "n": 6987,
+      "profit": -11145.0,
+      "per_bet": -1.595,
+      "win_rate": 0.518,
+      "roi": -0.1595
      },
      "test": {
-      "n": 865,
-      "profit": -1335.66,
-      "per_bet": -1.544,
-      "win_rate": 0.524,
-      "roi": -0.1544
+      "n": 5284,
+      "profit": -8960.39,
+      "per_bet": -1.696,
+      "win_rate": 0.516,
+      "roi": -0.1696
      },
-     "test_lo95_per_bet": -2.065,
+     "test_lo95_per_bet": -1.903,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 117,
-      "profit": -133.4,
-      "per_bet": -1.14,
-      "win_rate": 0.701,
-      "roi": -0.114
+      "n": 486,
+      "profit": -544.31,
+      "per_bet": -1.12,
+      "win_rate": 0.702,
+      "roi": -0.112
      },
      "test": {
-      "n": 81,
-      "profit": -127.25,
-      "per_bet": -1.571,
-      "win_rate": 0.667,
-      "roi": -0.1571
+      "n": 401,
+      "profit": -509.14,
+      "per_bet": -1.27,
+      "win_rate": 0.688,
+      "roi": -0.127
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -1.854,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 1",
      "family": "limit",
      "train": {
-      "n": 3,
-      "profit": 1.47,
-      "per_bet": 0.49,
-      "win_rate": 1.0,
-      "roi": 0.049
+      "n": 18,
+      "profit": -20.39,
+      "per_bet": -1.133,
+      "win_rate": 0.833,
+      "roi": -0.1133
      },
      "test": {
-      "n": 3,
-      "profit": 1.86,
-      "per_bet": 0.62,
+      "n": 10,
+      "profit": 6.11,
+      "per_bet": 0.611,
       "win_rate": 1.0,
-      "roi": 0.062
+      "roi": 0.0611
      },
      "test_lo95_per_bet": null,
      "passed": false
@@ -4447,118 +4451,118 @@
      "rule": "Limit order at the bid (5-25c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 638,
-      "profit": -1628.25,
-      "per_bet": -2.552,
-      "win_rate": 0.129,
-      "roi": -0.2552
+      "n": 3344,
+      "profit": -14240.25,
+      "per_bet": -4.258,
+      "win_rate": 0.106,
+      "roi": -0.4258
      },
      "test": {
-      "n": 368,
-      "profit": -1396.36,
-      "per_bet": -3.794,
-      "win_rate": 0.111,
-      "roi": -0.3794
+      "n": 2464,
+      "profit": -8082.15,
+      "per_bet": -3.28,
+      "win_rate": 0.123,
+      "roi": -0.328
      },
-     "test_lo95_per_bet": -5.509,
+     "test_lo95_per_bet": -4.073,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 1328,
-      "profit": -3455.52,
-      "per_bet": -2.602,
-      "win_rate": 0.261,
-      "roi": -0.2602
+      "n": 8340,
+      "profit": -27792.04,
+      "per_bet": -3.332,
+      "win_rate": 0.241,
+      "roi": -0.3332
      },
      "test": {
-      "n": 935,
-      "profit": -2998.62,
-      "per_bet": -3.207,
-      "win_rate": 0.244,
-      "roi": -0.3207
+      "n": 5610,
+      "profit": -15639.4,
+      "per_bet": -2.788,
+      "win_rate": 0.256,
+      "roi": -0.2788
      },
-     "test_lo95_per_bet": -3.956,
+     "test_lo95_per_bet": -3.097,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 305,
-      "profit": -605.91,
-      "per_bet": -1.987,
-      "win_rate": 0.4,
-      "roi": -0.1987
+      "n": 2391,
+      "profit": -5783.53,
+      "per_bet": -2.419,
+      "win_rate": 0.379,
+      "roi": -0.2419
      },
      "test": {
-      "n": 230,
-      "profit": -573.45,
-      "per_bet": -2.493,
-      "win_rate": 0.374,
-      "roi": -0.2493
+      "n": 1377,
+      "profit": -3448.5,
+      "per_bet": -2.504,
+      "win_rate": 0.375,
+      "roi": -0.2504
      },
-     "test_lo95_per_bet": -3.717,
+     "test_lo95_per_bet": -3.027,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 1108,
-      "profit": -1819.75,
-      "per_bet": -1.642,
-      "win_rate": 0.536,
-      "roi": -0.1642
+      "n": 6602,
+      "profit": -10826.02,
+      "per_bet": -1.64,
+      "win_rate": 0.533,
+      "roi": -0.164
      },
      "test": {
-      "n": 786,
-      "profit": -1101.43,
-      "per_bet": -1.401,
-      "win_rate": 0.548,
-      "roi": -0.1401
+      "n": 4655,
+      "profit": -7723.99,
+      "per_bet": -1.659,
+      "win_rate": 0.533,
+      "roi": -0.1659
      },
-     "test_lo95_per_bet": -1.955,
+     "test_lo95_per_bet": -1.883,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 437,
-      "profit": -534.5,
-      "per_bet": -1.223,
-      "win_rate": 0.714,
-      "roi": -0.1223
+      "n": 1962,
+      "profit": -2253.85,
+      "per_bet": -1.149,
+      "win_rate": 0.716,
+      "roi": -0.1149
      },
      "test": {
-      "n": 243,
-      "profit": -199.07,
-      "per_bet": -0.819,
-      "win_rate": 0.737,
-      "roi": -0.0819
+      "n": 1639,
+      "profit": -1745.23,
+      "per_bet": -1.065,
+      "win_rate": 0.724,
+      "roi": -0.1065
      },
-     "test_lo95_per_bet": -1.467,
+     "test_lo95_per_bet": -1.343,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 3",
      "family": "limit",
      "train": {
-      "n": 21,
-      "profit": -17.66,
-      "per_bet": -0.841,
-      "win_rate": 0.857,
-      "roi": -0.0841
+      "n": 106,
+      "profit": -38.91,
+      "per_bet": -0.367,
+      "win_rate": 0.906,
+      "roi": -0.0367
      },
      "test": {
-      "n": 16,
-      "profit": -0.71,
-      "per_bet": -0.044,
-      "win_rate": 0.938,
-      "roi": -0.0044
+      "n": 81,
+      "profit": -33.03,
+      "per_bet": -0.408,
+      "win_rate": 0.901,
+      "roi": -0.0408
      },
      "test_lo95_per_bet": null,
      "passed": false
@@ -4567,760 +4571,760 @@
      "rule": "Limit order at the bid (5-25c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 904,
-      "profit": -3182.31,
-      "per_bet": -3.52,
-      "win_rate": 0.097,
-      "roi": -0.352
+      "n": 5399,
+      "profit": -26653.63,
+      "per_bet": -4.937,
+      "win_rate": 0.083,
+      "roi": -0.4937
      },
      "test": {
-      "n": 520,
-      "profit": -2611.39,
-      "per_bet": -5.022,
-      "win_rate": 0.079,
-      "roi": -0.5022
+      "n": 3652,
+      "profit": -15434.06,
+      "per_bet": -4.226,
+      "win_rate": 0.094,
+      "roi": -0.4226
      },
-     "test_lo95_per_bet": -6.595,
+     "test_lo95_per_bet": -4.816,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 1009,
-      "profit": -2728.59,
-      "per_bet": -2.704,
-      "win_rate": 0.251,
-      "roi": -0.2704
+      "n": 6583,
+      "profit": -22315.66,
+      "per_bet": -3.39,
+      "win_rate": 0.234,
+      "roi": -0.339
      },
      "test": {
-      "n": 780,
-      "profit": -2773.46,
-      "per_bet": -3.556,
-      "win_rate": 0.226,
-      "roi": -0.3556
+      "n": 4392,
+      "profit": -13596.29,
+      "per_bet": -3.096,
+      "win_rate": 0.241,
+      "roi": -0.3096
      },
-     "test_lo95_per_bet": -4.397,
+     "test_lo95_per_bet": -3.463,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 285,
-      "profit": -487.77,
-      "per_bet": -1.711,
-      "win_rate": 0.411,
-      "roi": -0.1711
+      "n": 1666,
+      "profit": -4924.25,
+      "per_bet": -2.956,
+      "win_rate": 0.352,
+      "roi": -0.2956
      },
      "test": {
-      "n": 153,
-      "profit": -540.62,
-      "per_bet": -3.533,
-      "win_rate": 0.327,
-      "roi": -0.3533
+      "n": 1035,
+      "profit": -2618.94,
+      "per_bet": -2.53,
+      "win_rate": 0.371,
+      "roi": -0.253
      },
-     "test_lo95_per_bet": -4.95,
+     "test_lo95_per_bet": -3.082,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 847,
-      "profit": -1834.07,
-      "per_bet": -2.165,
-      "win_rate": 0.506,
-      "roi": -0.2165
+      "n": 5278,
+      "profit": -10995.77,
+      "per_bet": -2.083,
+      "win_rate": 0.51,
+      "roi": -0.2083
      },
      "test": {
-      "n": 643,
-      "profit": -1165.06,
-      "per_bet": -1.812,
-      "win_rate": 0.529,
-      "roi": -0.1812
+      "n": 3625,
+      "profit": -7389.31,
+      "per_bet": -2.038,
+      "win_rate": 0.514,
+      "roi": -0.2038
      },
-     "test_lo95_per_bet": -2.413,
+     "test_lo95_per_bet": -2.28,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 558,
-      "profit": -622.83,
-      "per_bet": -1.116,
-      "win_rate": 0.733,
-      "roi": -0.1116
+      "n": 2730,
+      "profit": -3570.01,
+      "per_bet": -1.308,
+      "win_rate": 0.713,
+      "roi": -0.1308
      },
      "test": {
-      "n": 307,
-      "profit": -248.29,
-      "per_bet": -0.809,
-      "win_rate": 0.752,
-      "roi": -0.0809
+      "n": 2188,
+      "profit": -2545.47,
+      "per_bet": -1.163,
+      "win_rate": 0.727,
+      "roi": -0.1163
      },
-     "test_lo95_per_bet": -1.392,
+     "test_lo95_per_bet": -1.379,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 5",
      "family": "limit",
      "train": {
-      "n": 84,
-      "profit": -67.18,
-      "per_bet": -0.8,
-      "win_rate": 0.869,
-      "roi": -0.08
+      "n": 374,
+      "profit": -101.53,
+      "per_bet": -0.271,
+      "win_rate": 0.917,
+      "roi": -0.0271
      },
      "test": {
-      "n": 58,
-      "profit": -9.81,
-      "per_bet": -0.169,
-      "win_rate": 0.931,
-      "roi": -0.0169
+      "n": 341,
+      "profit": -137.66,
+      "per_bet": -0.404,
+      "win_rate": 0.906,
+      "roi": -0.0404
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -0.722,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 1024,
-      "profit": -3720.5,
-      "per_bet": -3.633,
-      "win_rate": 0.088,
-      "roi": -0.3633
+      "n": 6641,
+      "profit": -36200.78,
+      "per_bet": -5.451,
+      "win_rate": 0.068,
+      "roi": -0.5451
      },
      "test": {
-      "n": 673,
-      "profit": -3659.6,
-      "per_bet": -5.438,
-      "win_rate": 0.073,
-      "roi": -0.5438
+      "n": 4359,
+      "profit": -19791.18,
+      "per_bet": -4.54,
+      "win_rate": 0.076,
+      "roi": -0.454
      },
-     "test_lo95_per_bet": -6.786,
+     "test_lo95_per_bet": -5.142,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 754,
-      "profit": -2220.75,
-      "per_bet": -2.945,
-      "win_rate": 0.244,
-      "roi": -0.2945
+      "n": 4223,
+      "profit": -17853.35,
+      "per_bet": -4.228,
+      "win_rate": 0.203,
+      "roi": -0.4228
      },
      "test": {
-      "n": 476,
-      "profit": -1852.19,
-      "per_bet": -3.891,
-      "win_rate": 0.21,
-      "roi": -0.3891
+      "n": 3064,
+      "profit": -11300.32,
+      "per_bet": -3.688,
+      "win_rate": 0.217,
+      "roi": -0.3688
      },
-     "test_lo95_per_bet": -4.907,
+     "test_lo95_per_bet": -4.14,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 140,
-      "profit": -554.89,
-      "per_bet": -3.963,
-      "win_rate": 0.3,
-      "roi": -0.3963
+      "n": 918,
+      "profit": -3001.49,
+      "per_bet": -3.27,
+      "win_rate": 0.336,
+      "roi": -0.327
      },
      "test": {
-      "n": 105,
-      "profit": -288.74,
-      "per_bet": -2.75,
-      "win_rate": 0.362,
-      "roi": -0.275
+      "n": 625,
+      "profit": -1976.06,
+      "per_bet": -3.162,
+      "win_rate": 0.339,
+      "roi": -0.3162
      },
-     "test_lo95_per_bet": -4.517,
+     "test_lo95_per_bet": -3.922,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 582,
-      "profit": -1506.09,
-      "per_bet": -2.588,
-      "win_rate": 0.478,
-      "roi": -0.2588
+      "n": 3268,
+      "profit": -8053.21,
+      "per_bet": -2.464,
+      "win_rate": 0.487,
+      "roi": -0.2464
      },
      "test": {
-      "n": 380,
-      "profit": -1013.66,
-      "per_bet": -2.668,
-      "win_rate": 0.479,
-      "roi": -0.2668
+      "n": 2332,
+      "profit": -5368.69,
+      "per_bet": -2.302,
+      "win_rate": 0.497,
+      "roi": -0.2302
      },
-     "test_lo95_per_bet": -3.393,
+     "test_lo95_per_bet": -2.594,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 499,
-      "profit": -750.51,
-      "per_bet": -1.504,
-      "win_rate": 0.705,
-      "roi": -0.1504
+      "n": 2749,
+      "profit": -4547.34,
+      "per_bet": -1.654,
+      "win_rate": 0.692,
+      "roi": -0.1654
      },
      "test": {
-      "n": 342,
-      "profit": -454.72,
-      "per_bet": -1.33,
-      "win_rate": 0.722,
-      "roi": -0.133
+      "n": 1996,
+      "profit": -2710.51,
+      "per_bet": -1.358,
+      "win_rate": 0.72,
+      "roi": -0.1358
      },
-     "test_lo95_per_bet": -1.872,
+     "test_lo95_per_bet": -1.595,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 8",
      "family": "limit",
      "train": {
-      "n": 212,
-      "profit": -159.29,
-      "per_bet": -0.751,
-      "win_rate": 0.882,
-      "roi": -0.0751
+      "n": 1030,
+      "profit": -414.52,
+      "per_bet": -0.402,
+      "win_rate": 0.912,
+      "roi": -0.0402
      },
      "test": {
-      "n": 152,
-      "profit": -46.66,
-      "per_bet": -0.307,
-      "win_rate": 0.928,
-      "roi": -0.0307
+      "n": 895,
+      "profit": -379.54,
+      "per_bet": -0.424,
+      "win_rate": 0.914,
+      "roi": -0.0424
      },
-     "test_lo95_per_bet": -0.729,
+     "test_lo95_per_bet": -0.611,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (5-25c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 790,
-      "profit": -5294.81,
-      "per_bet": -6.702,
-      "win_rate": 0.048,
-      "roi": -0.6702
+      "n": 4969,
+      "profit": -30844.83,
+      "per_bet": -6.207,
+      "win_rate": 0.051,
+      "roi": -0.6207
      },
      "test": {
-      "n": 554,
-      "profit": -3955.47,
-      "per_bet": -7.14,
-      "win_rate": 0.04,
-      "roi": -0.714
+      "n": 3422,
+      "profit": -20675.83,
+      "per_bet": -6.042,
+      "win_rate": 0.051,
+      "roi": -0.6042
      },
-     "test_lo95_per_bet": -8.353,
+     "test_lo95_per_bet": -6.7,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (25-45c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 402,
-      "profit": -1980.69,
-      "per_bet": -4.927,
-      "win_rate": 0.177,
-      "roi": -0.4927
+      "n": 2283,
+      "profit": -12134.96,
+      "per_bet": -5.315,
+      "win_rate": 0.164,
+      "roi": -0.5315
      },
      "test": {
-      "n": 268,
-      "profit": -1464.11,
-      "per_bet": -5.463,
-      "win_rate": 0.157,
-      "roi": -0.5463
+      "n": 1655,
+      "profit": -8471.45,
+      "per_bet": -5.119,
+      "win_rate": 0.167,
+      "roi": -0.5119
      },
-     "test_lo95_per_bet": -6.672,
+     "test_lo95_per_bet": -5.657,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (45-55c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 86,
-      "profit": -313.09,
-      "per_bet": -3.641,
-      "win_rate": 0.314,
-      "roi": -0.3641
+      "n": 513,
+      "profit": -2329.9,
+      "per_bet": -4.542,
+      "win_rate": 0.271,
+      "roi": -0.4542
      },
      "test": {
-      "n": 43,
-      "profit": -144.26,
-      "per_bet": -3.355,
-      "win_rate": 0.326,
-      "roi": -0.3355
+      "n": 327,
+      "profit": -1458.72,
+      "per_bet": -4.461,
+      "win_rate": 0.275,
+      "roi": -0.4461
      },
-     "test_lo95_per_bet": null,
+     "test_lo95_per_bet": -5.418,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (55-75c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 282,
-      "profit": -1000.53,
-      "per_bet": -3.548,
-      "win_rate": 0.415,
-      "roi": -0.3548
+      "n": 1617,
+      "profit": -5436.89,
+      "per_bet": -3.362,
+      "win_rate": 0.429,
+      "roi": -0.3362
      },
      "test": {
-      "n": 204,
-      "profit": -674.54,
-      "per_bet": -3.307,
+      "n": 1170,
+      "profit": -3929.83,
+      "per_bet": -3.359,
       "win_rate": 0.426,
-      "roi": -0.3307
+      "roi": -0.3359
      },
-     "test_lo95_per_bet": -4.299,
+     "test_lo95_per_bet": -3.79,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (75-92c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 325,
-      "profit": -555.23,
-      "per_bet": -1.708,
-      "win_rate": 0.689,
-      "roi": -0.1708
+      "n": 1562,
+      "profit": -3760.32,
+      "per_bet": -2.407,
+      "win_rate": 0.631,
+      "roi": -0.2407
      },
      "test": {
-      "n": 194,
-      "profit": -453.64,
-      "per_bet": -2.338,
-      "win_rate": 0.639,
-      "roi": -0.2338
+      "n": 1247,
+      "profit": -2729.83,
+      "per_bet": -2.189,
+      "win_rate": 0.65,
+      "roi": -0.2189
      },
-     "test_lo95_per_bet": -3.1,
+     "test_lo95_per_bet": -2.496,
      "passed": false
     },
     {
      "rule": "Limit order at the bid (92-99c) from minute 11",
      "family": "limit",
      "train": {
-      "n": 233,
-      "profit": -168.22,
-      "per_bet": -0.722,
-      "win_rate": 0.888,
-      "roi": -0.0722
+      "n": 1005,
+      "profit": -1034.43,
+      "per_bet": -1.029,
+      "win_rate": 0.855,
+      "roi": -0.1029
      },
      "test": {
-      "n": 164,
-      "profit": -33.1,
-      "per_bet": -0.202,
-      "win_rate": 0.939,
-      "roi": -0.0202
+      "n": 958,
+      "profit": -631.12,
+      "per_bet": -0.659,
+      "win_rate": 0.895,
+      "roi": -0.0659
      },
-     "test_lo95_per_bet": -0.57,
+     "test_lo95_per_bet": -0.859,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 1429,
-      "profit": -634.22,
-      "per_bet": -0.444,
-      "win_rate": 0.683,
-      "roi": -0.0444
+      "n": 8277,
+      "profit": -2702.96,
+      "per_bet": -0.327,
+      "win_rate": 0.698,
+      "roi": -0.0327
      },
      "test": {
-      "n": 846,
-      "profit": -69.85,
-      "per_bet": -0.083,
-      "win_rate": 0.707,
-      "roi": -0.0083
+      "n": 5657,
+      "profit": -1204.41,
+      "per_bet": -0.213,
+      "win_rate": 0.701,
+      "roi": -0.0213
      },
-     "test_lo95_per_bet": -0.557,
+     "test_lo95_per_bet": -0.383,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 1429,
-      "profit": 243.66,
-      "per_bet": 0.171,
-      "win_rate": 0.317,
-      "roi": 0.0171
+      "n": 8287,
+      "profit": -9795.49,
+      "per_bet": -1.182,
+      "win_rate": 0.302,
+      "roi": -0.1182
      },
      "test": {
-      "n": 846,
-      "profit": -1030.86,
-      "per_bet": -1.219,
-      "win_rate": 0.293,
-      "roi": -0.1219
+      "n": 5657,
+      "profit": -4745.03,
+      "per_bet": -0.839,
+      "win_rate": 0.299,
+      "roi": -0.0839
      },
-     "test_lo95_per_bet": -2.338,
+     "test_lo95_per_bet": -1.291,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 560,
-      "profit": -193.41,
-      "per_bet": -0.345,
-      "win_rate": 0.734,
-      "roi": -0.0345
+      "n": 3134,
+      "profit": -714.36,
+      "per_bet": -0.228,
+      "win_rate": 0.749,
+      "roi": -0.0228
      },
      "test": {
-      "n": 303,
-      "profit": 124.13,
-      "per_bet": 0.41,
-      "win_rate": 0.789,
-      "roi": 0.041
+      "n": 2164,
+      "profit": -319.6,
+      "per_bet": -0.148,
+      "win_rate": 0.753,
+      "roi": -0.0148
      },
-     "test_lo95_per_bet": -0.188,
+     "test_lo95_per_bet": -0.387,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 1-3",
      "family": "momentum",
      "train": {
-      "n": 560,
-      "profit": 57.65,
-      "per_bet": 0.103,
-      "win_rate": 0.266,
-      "roi": 0.0103
+      "n": 3142,
+      "profit": -3943.66,
+      "per_bet": -1.255,
+      "win_rate": 0.25,
+      "roi": -0.1255
      },
      "test": {
-      "n": 303,
-      "profit": -668.66,
-      "per_bet": -2.207,
-      "win_rate": 0.211,
-      "roi": -0.2207
+      "n": 2164,
+      "profit": -2476.98,
+      "per_bet": -1.145,
+      "win_rate": 0.247,
+      "roi": -0.1145
      },
-     "test_lo95_per_bet": -4.105,
+     "test_lo95_per_bet": -1.947,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 1216,
-      "profit": -664.21,
-      "per_bet": -0.546,
-      "win_rate": 0.673,
-      "roi": -0.0546
+      "n": 7609,
+      "profit": -4260.21,
+      "per_bet": -0.56,
+      "win_rate": 0.682,
+      "roi": -0.056
      },
      "test": {
-      "n": 764,
-      "profit": -201.32,
-      "per_bet": -0.264,
-      "win_rate": 0.69,
-      "roi": -0.0264
+      "n": 4971,
+      "profit": -2108.17,
+      "per_bet": -0.424,
+      "win_rate": 0.681,
+      "roi": -0.0424
      },
-     "test_lo95_per_bet": -0.733,
+     "test_lo95_per_bet": -0.623,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 1216,
-      "profit": -712.77,
-      "per_bet": -0.586,
-      "win_rate": 0.327,
-      "roi": -0.0586
+      "n": 7630,
+      "profit": -7283.95,
+      "per_bet": -0.955,
+      "win_rate": 0.317,
+      "roi": -0.0955
      },
      "test": {
-      "n": 764,
-      "profit": -1150.51,
-      "per_bet": -1.506,
-      "win_rate": 0.31,
-      "roi": -0.1506
+      "n": 4973,
+      "profit": -3175.11,
+      "per_bet": -0.638,
+      "win_rate": 0.319,
+      "roi": -0.0638
      },
-     "test_lo95_per_bet": -2.538,
+     "test_lo95_per_bet": -1.111,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 411,
-      "profit": -229.82,
-      "per_bet": -0.559,
-      "win_rate": 0.691,
-      "roi": -0.0559
+      "n": 2824,
+      "profit": -1853.15,
+      "per_bet": -0.656,
+      "win_rate": 0.706,
+      "roi": -0.0656
      },
      "test": {
-      "n": 231,
-      "profit": -92.45,
-      "per_bet": -0.4,
-      "win_rate": 0.719,
-      "roi": -0.04
+      "n": 1678,
+      "profit": -868.79,
+      "per_bet": -0.518,
+      "win_rate": 0.7,
+      "roi": -0.0518
      },
-     "test_lo95_per_bet": -1.243,
+     "test_lo95_per_bet": -0.835,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 3-5",
      "family": "momentum",
      "train": {
-      "n": 411,
-      "profit": -57.78,
-      "per_bet": -0.141,
-      "win_rate": 0.309,
-      "roi": -0.0141
+      "n": 2834,
+      "profit": -1736.93,
+      "per_bet": -0.613,
+      "win_rate": 0.293,
+      "roi": -0.0613
      },
      "test": {
-      "n": 231,
-      "profit": -527.78,
-      "per_bet": -2.285,
-      "win_rate": 0.281,
-      "roi": -0.2285
+      "n": 1678,
+      "profit": -299.45,
+      "per_bet": -0.178,
+      "win_rate": 0.3,
+      "roi": -0.0178
      },
-     "test_lo95_per_bet": -4.168,
+     "test_lo95_per_bet": -1.042,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 1104,
-      "profit": -509.31,
-      "per_bet": -0.461,
-      "win_rate": 0.688,
-      "roi": -0.0461
+      "n": 6907,
+      "profit": -2011.97,
+      "per_bet": -0.291,
+      "win_rate": 0.717,
+      "roi": -0.0291
      },
      "test": {
-      "n": 790,
-      "profit": -295.54,
-      "per_bet": -0.374,
-      "win_rate": 0.716,
-      "roi": -0.0374
+      "n": 4787,
+      "profit": -1122.16,
+      "per_bet": -0.234,
+      "win_rate": 0.711,
+      "roi": -0.0234
      },
-     "test_lo95_per_bet": -0.873,
+     "test_lo95_per_bet": -0.436,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 1111,
-      "profit": -252.38,
-      "per_bet": -0.227,
-      "win_rate": 0.311,
-      "roi": -0.0227
+      "n": 6984,
+      "profit": -10739.51,
+      "per_bet": -1.538,
+      "win_rate": 0.28,
+      "roi": -0.1538
      },
      "test": {
-      "n": 792,
-      "profit": -1744.32,
-      "per_bet": -2.202,
-      "win_rate": 0.283,
-      "roi": -0.2202
+      "n": 4811,
+      "profit": -6216.82,
+      "per_bet": -1.292,
+      "win_rate": 0.288,
+      "roi": -0.1292
      },
-     "test_lo95_per_bet": -3.282,
+     "test_lo95_per_bet": -1.839,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 476,
-      "profit": 61.52,
-      "per_bet": 0.129,
-      "win_rate": 0.75,
-      "roi": 0.0129
+      "n": 2906,
+      "profit": -470.96,
+      "per_bet": -0.162,
+      "win_rate": 0.743,
+      "roi": -0.0162
      },
      "test": {
-      "n": 316,
-      "profit": -155.25,
-      "per_bet": -0.491,
-      "win_rate": 0.718,
-      "roi": -0.0491
+      "n": 2002,
+      "profit": -401.65,
+      "per_bet": -0.201,
+      "win_rate": 0.727,
+      "roi": -0.0201
      },
-     "test_lo95_per_bet": -1.174,
+     "test_lo95_per_bet": -0.506,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 6-8",
      "family": "momentum",
      "train": {
-      "n": 478,
-      "profit": -786.69,
-      "per_bet": -1.646,
-      "win_rate": 0.249,
-      "roi": -0.1646
+      "n": 2926,
+      "profit": -4326.33,
+      "per_bet": -1.479,
+      "win_rate": 0.255,
+      "roi": -0.1479
      },
      "test": {
-      "n": 316,
-      "profit": -103.72,
-      "per_bet": -0.328,
-      "win_rate": 0.282,
-      "roi": -0.0328
+      "n": 2005,
+      "profit": -2041.13,
+      "per_bet": -1.018,
+      "win_rate": 0.272,
+      "roi": -0.1018
      },
-     "test_lo95_per_bet": -2.554,
+     "test_lo95_per_bet": -1.881,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 981,
-      "profit": 136.11,
-      "per_bet": 0.139,
-      "win_rate": 0.737,
-      "roi": 0.0139
+      "n": 5780,
+      "profit": -1526.66,
+      "per_bet": -0.264,
+      "win_rate": 0.742,
+      "roi": -0.0264
      },
      "test": {
-      "n": 638,
-      "profit": -27.07,
-      "per_bet": -0.042,
-      "win_rate": 0.746,
-      "roi": -0.0042
+      "n": 3974,
+      "profit": -331.15,
+      "per_bet": -0.083,
+      "win_rate": 0.739,
+      "roi": -0.0083
      },
-     "test_lo95_per_bet": -0.604,
+     "test_lo95_per_bet": -0.313,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 985,
-      "profit": -1778.1,
-      "per_bet": -1.805,
-      "win_rate": 0.262,
-      "roi": -0.1805
+      "n": 5987,
+      "profit": -11159.66,
+      "per_bet": -1.864,
+      "win_rate": 0.249,
+      "roi": -0.1864
      },
      "test": {
-      "n": 645,
-      "profit": -1480.76,
-      "per_bet": -2.296,
-      "win_rate": 0.251,
-      "roi": -0.2296
+      "n": 4014,
+      "profit": -6988.09,
+      "per_bet": -1.741,
+      "win_rate": 0.258,
+      "roi": -0.1741
      },
-     "test_lo95_per_bet": -3.724,
+     "test_lo95_per_bet": -2.451,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 518,
-      "profit": 215.93,
-      "per_bet": 0.417,
-      "win_rate": 0.782,
-      "roi": 0.0417
+      "n": 2994,
+      "profit": -691.16,
+      "per_bet": -0.231,
+      "win_rate": 0.764,
+      "roi": -0.0231
      },
      "test": {
-      "n": 315,
-      "profit": 26.94,
-      "per_bet": 0.086,
-      "win_rate": 0.771,
-      "roi": 0.0086
+      "n": 2042,
+      "profit": -133.85,
+      "per_bet": -0.066,
+      "win_rate": 0.76,
+      "roi": -0.0066
      },
-     "test_lo95_per_bet": -0.641,
+     "test_lo95_per_bet": -0.345,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 9-11",
      "family": "momentum",
      "train": {
-      "n": 519,
-      "profit": -1753.39,
-      "per_bet": -3.378,
-      "win_rate": 0.218,
-      "roi": -0.3378
+      "n": 3057,
+      "profit": -6675.11,
+      "per_bet": -2.184,
+      "win_rate": 0.231,
+      "roi": -0.2184
      },
      "test": {
-      "n": 320,
-      "profit": -772.73,
-      "per_bet": -2.415,
-      "win_rate": 0.225,
-      "roi": -0.2415
+      "n": 2055,
+      "profit": -4522.49,
+      "per_bet": -2.201,
+      "win_rate": 0.239,
+      "roi": -0.2201
      },
-     "test_lo95_per_bet": -4.505,
+     "test_lo95_per_bet": -3.036,
      "passed": false
     },
     {
      "rule": "Follow a 10c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 712,
-      "profit": -263.54,
-      "per_bet": -0.37,
-      "win_rate": 0.746,
-      "roi": -0.037
+      "n": 3858,
+      "profit": -1018.77,
+      "per_bet": -0.264,
+      "win_rate": 0.747,
+      "roi": -0.0264
      },
      "test": {
-      "n": 467,
-      "profit": -398.44,
-      "per_bet": -0.853,
-      "win_rate": 0.681,
-      "roi": -0.0853
+      "n": 2822,
+      "profit": -733.98,
+      "per_bet": -0.26,
+      "win_rate": 0.736,
+      "roi": -0.026
      },
-     "test_lo95_per_bet": -1.522,
+     "test_lo95_per_bet": -0.525,
      "passed": false
     },
     {
      "rule": "Fade a 10c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 728,
-      "profit": -963.09,
-      "per_bet": -1.323,
-      "win_rate": 0.249,
-      "roi": -0.1323
+      "n": 4186,
+      "profit": -8568.81,
+      "per_bet": -2.047,
+      "win_rate": 0.235,
+      "roi": -0.2047
      },
      "test": {
-      "n": 479,
-      "profit": -122.99,
-      "per_bet": -0.257,
-      "win_rate": 0.311,
-      "roi": -0.0257
+      "n": 2898,
+      "profit": -2542.93,
+      "per_bet": -0.877,
+      "win_rate": 0.258,
+      "roi": -0.0877
      },
-     "test_lo95_per_bet": -2.27,
+     "test_lo95_per_bet": -1.821,
      "passed": false
     },
     {
      "rule": "Follow a 20c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 471,
-      "profit": -6.37,
-      "per_bet": -0.014,
-      "win_rate": 0.781,
-      "roi": -0.0014
+      "n": 2419,
+      "profit": -970.5,
+      "per_bet": -0.401,
+      "win_rate": 0.764,
+      "roi": -0.0401
      },
      "test": {
-      "n": 294,
-      "profit": -189.89,
-      "per_bet": -0.646,
-      "win_rate": 0.741,
-      "roi": -0.0646
+      "n": 1794,
+      "profit": -231.58,
+      "per_bet": -0.129,
+      "win_rate": 0.769,
+      "roi": -0.0129
      },
-     "test_lo95_per_bet": -1.376,
+     "test_lo95_per_bet": -0.416,
      "passed": false
     },
     {
      "rule": "Fade a 20c+ Kalshi price move over minutes 11-13",
      "family": "momentum",
      "train": {
-      "n": 481,
-      "profit": -387.41,
-      "per_bet": -0.805,
-      "win_rate": 0.214,
-      "roi": -0.0805
+      "n": 2602,
+      "profit": -3620.16,
+      "per_bet": -1.391,
+      "win_rate": 0.222,
+      "roi": -0.1391
      },
      "test": {
-      "n": 299,
-      "profit": -338.81,
-      "per_bet": -1.133,
-      "win_rate": 0.254,
-      "roi": -0.1133
+      "n": 1840,
+      "profit": -1075.76,
+      "per_bet": -0.585,
+      "win_rate": 0.226,
+      "roi": -0.0585
      },
-     "test_lo95_per_bet": -3.552,
+     "test_lo95_per_bet": -1.834,
      "passed": false
     }
    ]
