@@ -13,11 +13,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 15,
-    "profit": 8.62,
-    "per_bet": 0.575,
+    "n": 17,
+    "profit": 9.33,
+    "per_bet": 0.549,
     "win_rate": 1.0,
-    "roi": 0.0575,
+    "roi": 0.0549,
     "lo95_per_bet": null
    }
   },
@@ -34,11 +34,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 28,
-    "profit": -17.11,
-    "per_bet": -0.611,
-    "win_rate": 0.893,
-    "roi": -0.0611,
+    "n": 29,
+    "profit": -26.41,
+    "per_bet": -0.911,
+    "win_rate": 0.862,
+    "roi": -0.0911,
     "lo95_per_bet": null
    }
   },
@@ -55,12 +55,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 31,
-    "profit": -6.34,
-    "per_bet": -0.205,
-    "win_rate": 0.968,
-    "roi": -0.0205,
-    "lo95_per_bet": -0.861
+    "n": 33,
+    "profit": -6.17,
+    "per_bet": -0.187,
+    "win_rate": 0.97,
+    "roi": -0.0187,
+    "lo95_per_bet": -0.802
    }
   },
   {
@@ -76,12 +76,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 32,
-    "profit": 4.81,
-    "per_bet": 0.15,
+    "n": 33,
+    "profit": 4.88,
+    "per_bet": 0.148,
     "win_rate": 1.0,
-    "roi": 0.015,
-    "lo95_per_bet": 0.127
+    "roi": 0.0148,
+    "lo95_per_bet": 0.124
    }
   },
   {
@@ -118,11 +118,11 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 25,
-    "profit": -4.57,
-    "per_bet": -0.183,
-    "win_rate": 0.88,
-    "roi": -0.0183,
+    "n": 26,
+    "profit": -14.13,
+    "per_bet": -0.543,
+    "win_rate": 0.846,
+    "roi": -0.0543,
     "lo95_per_bet": null
    }
   },
@@ -139,11 +139,11 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 13,
-    "profit": 0.82,
-    "per_bet": 0.063,
+    "n": 14,
+    "profit": 0.87,
+    "per_bet": 0.062,
     "win_rate": 1.0,
-    "roi": 0.0063,
+    "roi": 0.0062,
     "lo95_per_bet": null
    }
   }
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-17T13:34:06+00:00"
+ "updated": "2026-12-17T14:36:03+00:00"
 }
