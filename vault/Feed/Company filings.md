@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-17 16:40 UTC
+updated: 2026-12-17 17:33 UTC
 tags: [feed, stocks]
 ---
 # Company filings
