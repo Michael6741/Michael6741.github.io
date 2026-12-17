@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-16T23:33:58+00:00
+updated: 2026-12-17T00:34:06+00:00
 tags: [kalshi, paper, prediction-markets]
 ---
 # Prediction-market paper bets
@@ -9,14 +9,14 @@ tags: [kalshi, paper, prediction-markets]
 
 Paper bets at Kalshi's real prices in every category, following the rules that passed the [[Prediction markets study (Dec 2026)]]. No account, no money, no orders. Bets are P$10 each, a winning contract pays $1, fees are Kalshi's. "Resting" bets only count if Kalshi's trades went through our price within the hour; otherwise they are cancelled.
 
-- Last run 2026-12-16T23:33 UTC on GitHub Actions 1000002628: looked at 2130 markets, placed 1, fills checked 56, settled 0.
+- Last run 2026-12-17T00:34 UTC on GitHub Actions 1000002636: looked at 2170 markets, placed 0, fills checked 0, settled 1.
 
 | Rule | How | Bets | Settled | Won | Staked | Profit | Return | In the study |
 |---|---|---|---|---|---|---|---|---|
 | kalshi commodities: buy NO priced 85-95¢, 1h before, pay the ask (taker) | taker | 4 | 4 | 4 | $37.91 | $3.09 | +8.2% | +5.1% |
 | kalshi culture: buy either side priced 95-99¢, 6-12h before, pay the ask (taker) | taker | 0 | 0 | 0 | $0.00 | $0.00 | – | +1.2% |
 | kalshi culture: buy NO priced 95-99¢, 6-12h before, pay the ask (taker) | taker | 0 | 0 | 0 | $0.00 | $0.00 | – | +1.1% |
-| kalshi commodities: buy either side priced 85-95¢, 1h before, pay the ask (taker) | taker | 9 | 8 | 8 | $76.30 | $5.70 | +7.5% | +2.9% |
+| kalshi commodities: buy either side priced 85-95¢, 1h before, pay the ask (taker) | taker | 9 | 9 | 9 | $85.84 | $6.16 | +7.2% | +2.9% |
 | kalshi weather: buy NO priced 95-99¢, 1d before, resting order (maker) | maker | 2 | 1 | 1 | $9.50 | $0.50 | +5.3% | +1.9% |
 | kalshi weather: buy either side priced 95-99¢, 1d before, resting order (maker) | maker | 2 | 1 | 1 | $9.50 | $0.50 | +5.3% | +2.0% |
 | kalshi all categories: buy NO priced 95-99¢, 1d before, resting order (maker) | maker | 2 | 1 | 1 | $9.50 | $0.50 | +5.3% | +1.5% |

@@ -21,7 +21,7 @@ All 30 coins in the [[Trade database]], with price history since each one starte
 | [[DOT\|Polkadot]] | DOT | [[Sector - Interoperability\|Interoperability]] | 2020 | -99% | 0.63 |
 | [[EOS\|EOS]] | EOS | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2017 | -100% | 0.62 |
 | [[ETC\|Ethereum Classic]] | ETC | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2017 | -96% | 0.62 |
-| [[Ethereum\|Ethereum]] | ETH | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2015 | -71% | 0.60 |
+| [[Ethereum\|Ethereum]] | ETH | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2015 | -72% | 0.60 |
 | [[FIL\|Filecoin]] | FIL | [[Sector - Storage\|Storage]] | 2017 | -100% | 0.38 |
 | [[HBAR\|Hedera]] | HBAR | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2019 | -90% | 0.49 |
 | [[ICP\|Internet Computer]] | ICP | [[Sector - Smart-contract platform\|Smart-contract platform]] | 2021 | -100% | 0.60 |
