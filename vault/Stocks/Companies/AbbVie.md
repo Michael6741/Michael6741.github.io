@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Drug maker built on Humira, once the world's top-selling drug. Joined the market in January 2013.
 
-## Measured (2013 to 2026-12-16, dividends reinvested)
-- $10,000 became $140,209: +20.8% a year vs +13.7% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.85 vs 0.85 · [[Volatility]] 26% · [[Beta]] 0.65 · [[Correlation]] with the market 0.42
+## Measured (2013 to 2026-12-17, dividends reinvested)
+- $10,000 became $140,396: +20.8% a year vs +14.0% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.85 vs 0.86 · [[Volatility]] 26% · [[Beta]] 0.65 · [[Correlation]] with the market 0.42
 - Worst drop -45% (Jan 26, 2018 to Aug 15, 2019), back to the old high on Dec 4, 2020
 - Best year [[Stocks in 2017|2017]] +60% · worst year [[Stocks in 2015|2015]] -7%
 - Up in 11 of 14 calendar years; beat the S&P 500 in 9

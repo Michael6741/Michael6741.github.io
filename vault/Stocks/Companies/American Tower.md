@@ -2,9 +2,9 @@
 type: "company"
 ticker: "AMT"
 sector: "Real estate"
-cagr: 0.1319
+cagr: 0.1321
 worst_drop: -0.565
-beta: 0.81
+beta: 0.8
 tags: [stocks, company]
 ---
 # American Tower
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 A REIT that owns cell towers and rents space on them to phone companies.
 
-## Measured (2005 to 2026-12-16, dividends reinvested)
-- $10,000 became $151,833: +13.2% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.59 vs 0.61 · [[Volatility]] 27% · [[Beta]] 0.81 · [[Correlation]] with the market 0.56
+## Measured (2005 to 2026-12-17, dividends reinvested)
+- $10,000 became $152,236: +13.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.59 vs 0.62 · [[Volatility]] 27% · [[Beta]] 0.80 · [[Correlation]] with the market 0.56
 - Worst drop -57% (Oct 29, 2007 to Nov 20, 2008), back to the old high on Jul 7, 2010
 - Best year 2005 +49% · worst year [[Stocks in 2008|2008]] -31%
 - Up in 17 of 22 calendar years; beat the S&P 500 in 14

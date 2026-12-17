@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Macro"
 champion: "no"
 setting: "ma=150,u=126,lev=1.5"
-paper_value: 9125.22
-sharpe_since_2008: 0.6636
-updated: "2026-12-16T22:15+00:00"
+paper_value: 9576.9
+sharpe_since_2008: 0.6739
+updated: "2026-12-17T22:34+00:00"
 tags: ['agent', 'stocks', 'macro']
 ---
 # Jobs + trend 1.5x (stock agent)
 
 **Rule:** Jobs + trend, scaled to the market's own swings with a 2x S&P 500 fund (half SPY, half SSO when in). The only stock rule that beat the S&P 500 on return AND risk in the 1990-2026 test.
 
-## Right now (2026-12-16 close)
+## Right now (2026-12-17 close)
 - Settings in use: `ma=150,u=126,lev=1.5` (picked from 9 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,125.22 from $10,000 since 2026-12-03 (-8.8%)
-- Last 12 months: +0.5%, worst drop -15%
+- Paper account: $9,576.90 from $10,000 since 2026-12-03 (-4.2%)
+- Last 12 months: +5.9%, worst drop -15%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +13.7% | 0.66 | -47% |
-| 2011 | +14.8% | 0.69 | -47% |
+| 2008 | +14.0% | 0.67 | -47% |
+| 2011 | +15.1% | 0.70 | -47% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker.
@@ -37,6 +37,6 @@ Did not pass: Sharpe not high enough, lost most single years, worst drop too big
 - 2020-04-01: `ma=150,u=126,lev=1.5` (Sharpe 0.82 on the history before)
 
 ## By year
-[[Stocks in 2008\|2008]] -9% · [[Stocks in 2009\|2009]] +28% · [[Stocks in 2010\|2010]] +8% · [[Stocks in 2011\|2011]] +0% · [[Stocks in 2012\|2012]] +24% · [[Stocks in 2013\|2013]] +51% · [[Stocks in 2014\|2014]] +20% · [[Stocks in 2015\|2015]] +1% · [[Stocks in 2016\|2016]] +14% · [[Stocks in 2017\|2017]] +33% · [[Stocks in 2018\|2018]] -9% · [[Stocks in 2019\|2019]] +31% · [[Stocks in 2020\|2020]] +8% · [[Stocks in 2021\|2021]] +44% · [[Stocks in 2022\|2022]] -29% · [[Stocks in 2023\|2023]] +27% · [[Stocks in 2024\|2024]] +35% · [[Stocks in 2025\|2025]] +16% · [[Stocks in 2026\|2026]] -0%
+[[Stocks in 2008\|2008]] -9% · [[Stocks in 2009\|2009]] +28% · [[Stocks in 2010\|2010]] +8% · [[Stocks in 2011\|2011]] +0% · [[Stocks in 2012\|2012]] +24% · [[Stocks in 2013\|2013]] +51% · [[Stocks in 2014\|2014]] +20% · [[Stocks in 2015\|2015]] +1% · [[Stocks in 2016\|2016]] +14% · [[Stocks in 2017\|2017]] +33% · [[Stocks in 2018\|2018]] -9% · [[Stocks in 2019\|2019]] +31% · [[Stocks in 2020\|2020]] +8% · [[Stocks in 2021\|2021]] +44% · [[Stocks in 2022\|2022]] -29% · [[Stocks in 2023\|2023]] +27% · [[Stocks in 2024\|2024]] +35% · [[Stocks in 2025\|2025]] +16% · [[Stocks in 2026\|2026]] +5%
 
 [[Stock brain]] · [[Stock leaderboard]]

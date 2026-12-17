@@ -2,7 +2,7 @@
 type: "company"
 ticker: "NKE"
 sector: "Consumer discretionary"
-cagr: 0.0655
+cagr: 0.0661
 worst_drop: -0.797
 beta: 0.94
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 The biggest sportswear brand. A long-time growth stock that fell sharply in 2023-2024 as sales stalled.
 
-## Measured (2005 to 2026-12-16, dividends reinvested)
-- $10,000 became $40,248: +6.5% a year vs +10.3% for the [[S&P 500]] over the same years (trailed it)
-- [[Sharpe ratio]] 0.36 vs 0.61 · [[Volatility]] 30% · [[Beta]] 0.94 · [[Correlation]] with the market 0.60
+## Measured (2005 to 2026-12-17, dividends reinvested)
+- $10,000 became $40,751: +6.6% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+- [[Sharpe ratio]] 0.36 vs 0.62 · [[Volatility]] 30% · [[Beta]] 0.94 · [[Correlation]] with the market 0.60
 - Worst drop -80% (Nov 5, 2021 to Nov 20, 2026), still below that old high
 - Best year [[Stocks in 2013|2013]] +54% · worst year [[Stocks in 2026|2026]] -45%
 - Up in 14 of 22 calendar years; beat the S&P 500 in 12

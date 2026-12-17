@@ -2,7 +2,7 @@
 type: "company"
 ticker: "COST"
 sector: "Consumer staples"
-cagr: 0.1719
+cagr: 0.1722
 worst_drop: -0.48
 beta: 0.68
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Membership warehouse stores. Earns most of its profit from membership fees, and has been one of the most reliable long-term compounders in the index.
 
-## Measured (2005 to 2026-12-16, dividends reinvested)
-- $10,000 became $325,187: +17.2% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.82 vs 0.61 · [[Volatility]] 22% · [[Beta]] 0.68 · [[Correlation]] with the market 0.58
+## Measured (2005 to 2026-12-17, dividends reinvested)
+- $10,000 became $327,173: +17.2% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.83 vs 0.62 · [[Volatility]] 22% · [[Beta]] 0.68 · [[Correlation]] with the market 0.58
 - Worst drop -48% (Jul 8, 2008 to Mar 9, 2009), back to the old high on Dec 20, 2010
 - Best year [[Stocks in 2021|2021]] +52% · worst year [[Stocks in 2008|2008]] -24%
 - Up in 19 of 22 calendar years; beat the S&P 500 in 15

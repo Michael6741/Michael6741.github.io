@@ -4,18 +4,18 @@ family: "Trend"
 champion: "no"
 setting: "ma=100"
 paper_value: 10014.2
-sharpe_since_2008: 0.6725
-updated: "2026-12-16T22:15+00:00"
+sharpe_since_2008: 0.6724
+updated: "2026-12-17T22:34+00:00"
 tags: ['agent', 'stocks', 'trend']
 ---
 # Nasdaq trend switch (stock agent)
 
 **Rule:** Holds the Nasdaq 100 (QQQ) while it is above its moving average, T-bills when below.
 
-## Right now (2026-12-16 close)
+## Right now (2026-12-17 close)
 - Settings in use: `ma=100` (picked from 2 by [[How the stock side learns|self-tuning]])
 - Paper account: $10,014.20 from $10,000 since 2026-12-03 (+0.1%)
-- Last 12 months: +12.7%, worst drop -11%
+- Last 12 months: +12.5%, worst drop -11%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)

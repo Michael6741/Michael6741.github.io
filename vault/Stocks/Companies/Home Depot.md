@@ -2,9 +2,9 @@
 type: "company"
 ticker: "HD"
 sector: "Consumer discretionary"
-cagr: 0.1239
+cagr: 0.1241
 worst_drop: -0.556
-beta: 0.95
+beta: 0.94
 tags: [stocks, company]
 ---
 # Home Depot
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 The largest home-improvement chain. Rides the housing market: it fell hard in 2007-2008 and boomed during the 2020-2021 home-renovation wave.
 
-## Measured (2005 to 2026-12-16, dividends reinvested)
-- $10,000 became $129,728: +12.4% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 0.58 vs 0.61 · [[Volatility]] 26% · [[Beta]] 0.95 · [[Correlation]] with the market 0.69
+## Measured (2005 to 2026-12-17, dividends reinvested)
+- $10,000 became $130,348: +12.4% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 0.58 vs 0.62 · [[Volatility]] 26% · [[Beta]] 0.94 · [[Correlation]] with the market 0.69
 - Worst drop -56% (Mar 23, 2006 to Mar 6, 2009), back to the old high on Jan 27, 2011
 - Best year [[Stocks in 2021|2021]] +60% · worst year 2007 -31%
 - Up in 15 of 22 calendar years; beat the S&P 500 in 11

@@ -2,7 +2,7 @@
 type: "company"
 ticker: "AAPL"
 sector: "Technology"
-cagr: 0.3051
+cagr: 0.3054
 worst_drop: -0.609
 beta: 1.06
 tags: [stocks, company]
@@ -13,9 +13,9 @@ tags: [stocks, company]
 
 Makes the iPhone, Mac and iPad and sells services such as the App Store and iCloud. The iPhone (2007) turned it into the most valuable company in the world for much of the 2010s, and Warren Buffett's [[Berkshire Hathaway]] became its biggest outside fan.
 
-## Measured (2005 to 2026-12-16, dividends reinvested)
-- $10,000 became $3,452,951: +30.5% a year vs +10.3% for the [[S&P 500]] over the same years (beat it)
-- [[Sharpe ratio]] 1.00 vs 0.61 · [[Volatility]] 32% · [[Beta]] 1.06 · [[Correlation]] with the market 0.63
+## Measured (2005 to 2026-12-17, dividends reinvested)
+- $10,000 became $3,475,789: +30.5% a year vs +10.5% for the [[S&P 500]] over the same years (beat it)
+- [[Sharpe ratio]] 1.00 vs 0.62 · [[Volatility]] 32% · [[Beta]] 1.06 · [[Correlation]] with the market 0.63
 - Worst drop -61% (Dec 28, 2007 to Jan 20, 2009), back to the old high on Oct 21, 2009
 - Best year [[Stocks in 2009|2009]] +147% · worst year [[Stocks in 2008|2008]] -57%
 - Up in 18 of 22 calendar years; beat the S&P 500 in 16
