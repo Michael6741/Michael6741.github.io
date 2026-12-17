@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-17 00:33 UTC
+updated: 2026-12-17 01:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -58,7 +58,7 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Regulatory risk]] | 15 | 19 |
+| [[Regulatory risk]] | 16 | 19 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 13 | 7 |
 | [[Exchange risk]] | 8 | 5 |
 | [[Smart contract risk]] | 8 | 2 |
@@ -73,6 +73,7 @@ None yet.
 | [[Leverage]] | 1 | 5 |
 | [[Bull market]] | 1 | 5 |
 | [[Rate hikes and cuts]] | 1 | 1 |
+| [[DeFi]] | 1 | 3 |
 
 ## Daily news notes
 - [[News 2026-12-17]]
@@ -98,17 +99,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-17 00:33 | 10 |
-| CNBC Economy | ok | 2026-12-17 00:33 | 30 |
-| CNBC Markets | ok | 2026-12-17 00:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-17 01:33 | 10 |
+| CNBC Economy | ok | 2026-12-17 01:33 | 30 |
+| CNBC Markets | ok | 2026-12-17 01:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-16 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-17 00:33 | 30 |
-| Decrypt | ok | 2026-12-17 00:33 | 37 |
+| Cointelegraph | ok | 2026-12-17 01:33 | 30 |
+| Decrypt | ok | 2026-12-17 01:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-17 00:33 | 15 |
-| Federal Reserve | ok | 2026-12-17 00:33 | 20 |
-| SEC | ok | 2026-12-17 00:33 | 25 |
+| Fed speeches | ok | 2026-12-17 01:33 | 15 |
+| Federal Reserve | ok | 2026-12-17 01:33 | 20 |
+| SEC | ok | 2026-12-17 01:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-16 14:33 | 1 |
 
