@@ -13,11 +13,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 24,
-    "profit": 2.34,
-    "per_bet": 0.097,
-    "win_rate": 0.958,
-    "roi": 0.0097,
+    "n": 25,
+    "profit": 2.9,
+    "per_bet": 0.116,
+    "win_rate": 0.96,
+    "roi": 0.0116,
     "lo95_per_bet": null
    }
   },
@@ -34,12 +34,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 35,
-    "profit": -33.65,
-    "per_bet": -0.961,
-    "win_rate": 0.857,
-    "roi": -0.0961,
-    "lo95_per_bet": -2.14
+    "n": 36,
+    "profit": -33.29,
+    "per_bet": -0.925,
+    "win_rate": 0.861,
+    "roi": -0.0925,
+    "lo95_per_bet": -2.06
    }
   },
   {
@@ -55,12 +55,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 48,
-    "profit": -4.46,
-    "per_bet": -0.093,
-    "win_rate": 0.979,
-    "roi": -0.0093,
-    "lo95_per_bet": -0.517
+    "n": 50,
+    "profit": -4.34,
+    "per_bet": -0.087,
+    "win_rate": 0.98,
+    "roi": -0.0087,
+    "lo95_per_bet": -0.494
    }
   },
   {
@@ -76,12 +76,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 38,
-    "profit": 5.74,
-    "per_bet": 0.151,
+    "n": 39,
+    "profit": 5.8,
+    "per_bet": 0.149,
     "win_rate": 1.0,
-    "roi": 0.0151,
-    "lo95_per_bet": 0.128
+    "roi": 0.0149,
+    "lo95_per_bet": 0.126
    }
   },
   {
@@ -97,12 +97,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 29,
-    "profit": -17.61,
-    "per_bet": -0.607,
-    "win_rate": 0.31,
-    "roi": -0.0607,
-    "lo95_per_bet": null
+    "n": 30,
+    "profit": -28.01,
+    "per_bet": -0.934,
+    "win_rate": 0.3,
+    "roi": -0.0934,
+    "lo95_per_bet": -5.835
    }
   },
   {
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-18T08:34:03+00:00"
+ "updated": "2026-12-18T09:33:46+00:00"
 }
