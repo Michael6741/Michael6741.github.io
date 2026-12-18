@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-18 15:49 UTC
+updated: 2026-12-18 16:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 52.8% · [[ETH]] dominance: 10.4%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-18 · Fed speeches: [Bowman, Opening Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm)
+- 2026-12-18 · SEC: [SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
 - 2026-12-17 · Federal Reserve: [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
 - 2026-12-17 · Federal Reserve: [Federal Reserve Board issues enforcement action with former employee of Heritage State Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm)
 - 2026-12-17 · Federal Reserve: [Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm)
@@ -29,8 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-15 · SEC: [SEC Hosts Examinations Summit With CFTC, FINRA and NFA](https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa)
 - 2026-12-15 · Fed speeches: [Bowman, Introductory Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm)
 - 2026-12-14 · SEC: [SEC Approves 2027 PCAOB Budget and Accounting Support Fee](https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee)
-- 2026-12-11 · Fed speeches: [Cook, Continuous Improvement in Financial Stability Analysis](https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm)
-- 2026-12-11 · SEC: [SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions](https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 93 | 140 |
+| [[BTC]] | 94 | 140 |
 | [[ETH]] | 11 | 14 |
 | [[ZEC]] | 5 | 2 |
 | [[SOL]] | 3 | 2 |
@@ -102,17 +102,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-18 15:33 | 10 |
-| CNBC Economy | ok | 2026-12-18 15:33 | 30 |
-| CNBC Markets | ok | 2026-12-18 15:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-18 16:33 | 10 |
+| CNBC Economy | ok | 2026-12-18 16:33 | 30 |
+| CNBC Markets | ok | 2026-12-18 16:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-18 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-18 15:33 | 30 |
-| Decrypt | ok | 2026-12-18 15:33 | 36 |
+| Cointelegraph | ok | 2026-12-18 16:33 | 30 |
+| Decrypt | ok | 2026-12-18 16:33 | 36 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-18 15:33 | 15 |
-| Federal Reserve | ok | 2026-12-18 15:33 | 20 |
-| SEC | ok | 2026-12-18 15:33 | 25 |
+| Fed speeches | ok | 2026-12-18 16:33 | 15 |
+| Federal Reserve | ok | 2026-12-18 16:33 | 20 |
+| SEC | ok | 2026-12-18 16:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-18 14:33 | 0 |
 
