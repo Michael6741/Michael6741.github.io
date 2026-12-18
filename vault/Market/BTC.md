@@ -2,17 +2,17 @@
 type: "market"
 coin: "BTC"
 data_from: "2010-07-18"
-data_to: "2026-12-16"
+data_to: "2026-12-17"
 tags: [market]
 ---
 # BTC
 
-Daily closes from 2010-07-18 to 2026-12-16 (5,996 days).
+Daily closes from 2010-07-18 to 2026-12-17 (5,997 days).
 
 ## Where it stands
-- Last close $43,982, -29% from its 50-day average (below, trend off)
-- -65% from its all-time high of $124,824 (2025-10-06)
-- 90-day change -42%; 30-day volatility 81% a year
+- Last close $44,771, -27% from its 50-day average (below, trend off)
+- -64% from its all-time high of $124,824 (2025-10-06)
+- 90-day change -45%; 30-day volatility 80% a year
 - Live view: [[Market now]]
 
 ## Character
@@ -39,7 +39,7 @@ Daily closes from 2010-07-18 to 2026-12-16 (5,996 days).
 | 2023 | +155% | -20% | $42,217 |
 | 2024 | +121% | -26% | $93,390 |
 | 2025 | -6% | -32% | $87,517 |
-| 2026 | -50% | -56% | $43,982 |
+| 2026 | -49% | -56% | $44,771 |
 
 See also: [[Bull and bear markets]] · [[Signal stats]] · [[Volatility history]] · [[Market events]]
 Concepts: [[Volatility]] · [[Drawdown]] · [[All-time high]] · [[50-day moving average]] · [[Market regime]]

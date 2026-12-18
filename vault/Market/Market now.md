@@ -1,6 +1,6 @@
 ---
 type: "market"
-updated: "2026-12-17 23:33 UTC"
+updated: "2026-12-18 00:33 UTC"
 tags: [market]
 ---
 # Market now
@@ -9,13 +9,13 @@ tags: [market]
 
 - Crypto [[Fear and Greed index]]: **8 (Extreme Fear)**. 0 is extreme fear, 100 extreme greed.
 
-## [[BTC]] on 2026-12-16: [[Bear market]], [[2025-26 bear market]]
+## [[BTC]] on 2026-12-17: [[Bear market]], [[2025-26 bear market]]
 | Measure | Now | Higher than this share of past days |
 |---|---|---|
-| [[50-day moving average\|distance from 50-day average]] | -29% | 2% |
-| [[Volatility\|30-day volatility (yearly)]] | 81% | 71% |
-| [[All-time high\|drop from all-time high]] | -65% | 24% |
-| [[Momentum\|90-day change]] | -42% | 5% |
+| [[50-day moving average\|distance from 50-day average]] | -27% | 3% |
+| [[Volatility\|30-day volatility (yearly)]] | 80% | 70% |
+| [[All-time high\|drop from all-time high]] | -64% | 25% |
+| [[Momentum\|90-day change]] | -45% | 4% |
 
 **The 15 most similar past days** (at least a month apart) were followed by:
 - Next 30 days: median +2%, higher 67% of the time (all days: 56%), range -23% to +25%
@@ -27,20 +27,20 @@ Similar days: 2013-07-04, 2014-02-25, 2014-04-09, 2014-10-08, 2015-01-11, 2018-0
 > [!warning] History, not a forecast
 > Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", the price was higher only about half the time (BTC: 51%). See [[Lesson - Similar past days were a coin flip]].
 
-## [[ETH]] on 2026-12-16: [[Bear market]], [[2025-26 bear market]]
+## [[ETH]] on 2026-12-17: [[Bear market]], [[2025-26 bear market]]
 | Measure | Now | Higher than this share of past days |
 |---|---|---|
-| [[50-day moving average\|distance from 50-day average]] | -24% | 7% |
-| [[Volatility\|30-day volatility (yearly)]] | 72% | 41% |
-| [[All-time high\|drop from all-time high]] | -72% | 23% |
-| [[Momentum\|90-day change]] | -44% | 7% |
+| [[50-day moving average\|distance from 50-day average]] | -19% | 10% |
+| [[Volatility\|30-day volatility (yearly)]] | 77% | 47% |
+| [[All-time high\|drop from all-time high]] | -70% | 24% |
+| [[Momentum\|90-day change]] | -45% | 6% |
 
 **The 15 most similar past days** (at least a month apart) were followed by:
-- Next 30 days: median +10%, higher 60% of the time (all days: 54%), range -46% to +49%
-- Next 90 days: median +14%, higher 67% of the time
-- Price got back above its 50-day average within 30 days in 73% of them
+- Next 30 days: median +10%, higher 67% of the time (all days: 54%), range -51% to +49%
+- Next 90 days: median +13%, higher 53% of the time
+- Price got back above its 50-day average within 30 days in 67% of them
 
-Similar days: 2016-12-27, 2018-03-28, 2018-08-12, 2018-11-17, 2019-02-07, 2019-08-29, 2019-10-23, 2019-12-21, 2022-06-10, 2022-12-16, 2024-09-06, 2025-02-28, 2025-03-30, 2026-02-24, 2026-06-10
+Similar days: 2016-12-27, 2018-03-28, 2018-08-02, 2018-09-03, 2018-11-16, 2019-02-06, 2019-08-25, 2019-12-18, 2022-06-10, 2022-07-10, 2022-12-16, 2024-09-06, 2025-04-02, 2026-02-24, 2026-06-09
 
 > [!warning] History, not a forecast
 > Tested walk-forward from 2019, these readings didn't predict the next month: when they said "higher 50-75% of the time", the price was higher only about half the time (BTC: 51%). See [[Lesson - Similar past days were a coin flip]].

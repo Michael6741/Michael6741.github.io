@@ -9,7 +9,7 @@ tests_passed: 5
 smart: "no"
 db_trades: 100596
 db_win_rate: 0.146
-updated: "2026-12-17 00:33 UTC"
+updated: "2026-12-18 00:33 UTC"
 tags: [agent, trend, out]
 ---
 # Multi-length trend vote agent
@@ -18,7 +18,7 @@ tags: [agent, trend, out]
 
 **Rule:** Holds a third of the account in [[Bitcoin|BTC]] for each of its 10, 20 and 50-day averages it is above. Strategy note: [[Multi-length trend vote]]
 
-## Right now (2026-12-16 close)
+## Right now (2026-12-17 close)
 - Signal: **in cash** (all cash)
 - Paper account: $9,852.15 from $10,000 (-1.5%) since 2026-12-03
 - Same rules over the last 365 days, after costs: +1.0%, worst drop -17.1%, invested 61% of days
@@ -56,4 +56,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-12 | out → in | $47,606 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-16]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-17]]
