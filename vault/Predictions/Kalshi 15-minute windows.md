@@ -12,13 +12,14 @@ Live view: the 15-minute panel on the home page (live Kalshi inside the desktop 
 
 ## BTC
 
-- Windows on record: 354 (since 2026-12-14 21:00 UTC)
-- Last 24 hours: 43 up (YES) / 53 down (NO)
-- Last 7 days: 163 up / 191 down (46% up)
-- Typical move last 24h: ±0.246%
+- Windows on record: 355 (since 2026-12-14 21:00 UTC)
+- Last 24 hours: 42 up (YES) / 54 down (NO)
+- Last 7 days: 163 up / 192 down (46% up)
+- Typical move last 24h: ±0.247%
 
 | Window (UTC) | Target | Final | Move | Result |
 |---|---|---|---|---|
+| 12-18 15:30–15:45 | $45,089.43 | $44,878.93 | -0.467% | DOWN |
 | 12-18 15:15–15:30 | $44,860.61 | $45,089.43 | +0.510% | UP |
 | 12-18 15:00–15:15 | $44,677.54 | $44,860.61 | +0.410% | UP |
 | 12-18 14:45–15:00 | $44,718.83 | $44,677.54 | -0.092% | DOWN |
@@ -26,17 +27,17 @@ Live view: the 15-minute panel on the home page (live Kalshi inside the desktop 
 | 12-18 14:15–14:30 | $44,000.66 | $44,190.92 | +0.432% | UP |
 | 12-18 14:00–14:15 | $44,053.23 | $44,000.66 | -0.119% | DOWN |
 | 12-18 13:45–14:00 | $43,925.89 | $44,053.23 | +0.290% | UP |
-| 12-18 13:30–13:45 | $43,948.88 | $43,925.89 | -0.052% | DOWN |
 
 ## ETH
 
-- Windows on record: 354 (since 2026-12-14 21:00 UTC)
-- Last 24 hours: 47 up (YES) / 49 down (NO)
-- Last 7 days: 181 up / 173 down (51% up)
-- Typical move last 24h: ±0.250%
+- Windows on record: 355 (since 2026-12-14 21:00 UTC)
+- Last 24 hours: 46 up (YES) / 50 down (NO)
+- Last 7 days: 181 up / 174 down (51% up)
+- Typical move last 24h: ±0.248%
 
 | Window (UTC) | Target | Final | Move | Result |
 |---|---|---|---|---|
+| 12-18 15:30–15:45 | $1,474.19 | $1,472.94 | -0.085% | DOWN |
 | 12-18 15:15–15:30 | $1,466.78 | $1,474.19 | +0.505% | UP |
 | 12-18 15:00–15:15 | $1,459.22 | $1,466.78 | +0.518% | UP |
 | 12-18 14:45–15:00 | $1,452.98 | $1,459.22 | +0.429% | UP |
@@ -44,6 +45,5 @@ Live view: the 15-minute panel on the home page (live Kalshi inside the desktop 
 | 12-18 14:15–14:30 | $1,426.17 | $1,438.03 | +0.832% | UP |
 | 12-18 14:00–14:15 | $1,425.65 | $1,426.17 | +0.036% | UP |
 | 12-18 13:45–14:00 | $1,424.73 | $1,425.65 | +0.065% | UP |
-| 12-18 13:30–13:45 | $1,427.99 | $1,424.73 | -0.228% | DOWN |
 
-Updated 2026-12-18 15:33 UTC. Data: `data/kalshi/windows15.csv`.
+Updated 2026-12-18 15:49 UTC. Data: `data/kalshi/windows15.csv`.
