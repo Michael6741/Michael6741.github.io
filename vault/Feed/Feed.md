@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-18 14:33 UTC
+updated: 2026-12-18 15:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 92 | 140 |
+| [[BTC]] | 93 | 140 |
 | [[ETH]] | 11 | 14 |
 | [[ZEC]] | 5 | 2 |
 | [[SOL]] | 3 | 2 |
@@ -68,11 +68,11 @@ None yet.
 | [[Federal Reserve]] | 6 | 10 |
 | [[Bear market]] | 6 | 19 |
 | [[Bull market]] | 5 | 3 |
+| [[On-chain data]] | 3 | 5 |
 | [[DeFi]] | 3 | 3 |
+| [[Leverage]] | 2 | 5 |
 | [[Inflation]] | 2 | 4 |
-| [[On-chain data]] | 2 | 5 |
 | [[Market sentiment]] | 2 | 6 |
-| [[Leverage]] | 1 | 5 |
 | [[AI boom (2023-)]] | 1 | 3 |
 | [[Rate hikes and cuts]] | 1 | 1 |
 | [[Interest rates]] | 1 | 0 |
@@ -102,17 +102,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-18 14:33 | 10 |
-| CNBC Economy | ok | 2026-12-18 14:33 | 30 |
-| CNBC Markets | ok | 2026-12-18 14:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-18 15:33 | 10 |
+| CNBC Economy | ok | 2026-12-18 15:33 | 30 |
+| CNBC Markets | ok | 2026-12-18 15:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-18 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-18 14:33 | 30 |
-| Decrypt | ok | 2026-12-18 14:33 | 36 |
+| Cointelegraph | ok | 2026-12-18 15:33 | 30 |
+| Decrypt | ok | 2026-12-18 15:33 | 36 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-18 14:33 | 15 |
-| Federal Reserve | ok | 2026-12-18 14:33 | 20 |
-| SEC | ok | 2026-12-18 14:33 | 25 |
+| Fed speeches | ok | 2026-12-18 15:33 | 15 |
+| Federal Reserve | ok | 2026-12-18 15:33 | 20 |
+| SEC | ok | 2026-12-18 15:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-18 14:33 | 0 |
 
