@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-18 10:33 UTC
+updated: 2026-12-18 11:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -38,7 +38,7 @@ None yet.
 ## Companies in the news (headline count)
 | Company | Last 7 days | 7 days before |
 |---|---|---|
-| [[Nvidia]] | 4 | 7 |
+| [[Nvidia]] | 5 | 7 |
 | [[Microsoft]] | 3 | 2 |
 | [[Goldman Sachs]] | 2 | 0 |
 | [[Apple]] | 2 | 0 |
@@ -59,14 +59,14 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Regulatory risk]] | 16 | 22 |
+| [[Regulatory risk]] | 17 | 22 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 13 | 8 |
 | [[Exchange risk]] | 9 | 6 |
 | [[Stablecoins]] | 9 | 5 |
 | [[Smart contract risk]] | 8 | 1 |
 | [[Federal Reserve]] | 6 | 10 |
 | [[Bear market]] | 6 | 19 |
-| [[Bull market]] | 4 | 3 |
+| [[Bull market]] | 5 | 3 |
 | [[DeFi]] | 3 | 3 |
 | [[Inflation]] | 2 | 4 |
 | [[On-chain data]] | 2 | 5 |
@@ -100,17 +100,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-18 10:33 | 10 |
-| CNBC Economy | ok | 2026-12-18 10:33 | 30 |
-| CNBC Markets | ok | 2026-12-18 10:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-18 11:33 | 10 |
+| CNBC Economy | ok | 2026-12-18 11:33 | 30 |
+| CNBC Markets | ok | 2026-12-18 11:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-18 08:33 | 1 |
-| Cointelegraph | ok | 2026-12-18 10:33 | 30 |
-| Decrypt | ok | 2026-12-18 10:33 | 35 |
+| Cointelegraph | ok | 2026-12-18 11:33 | 30 |
+| Decrypt | ok | 2026-12-18 11:33 | 35 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-18 10:33 | 15 |
-| Federal Reserve | ok | 2026-12-18 10:33 | 20 |
-| SEC | ok | 2026-12-18 10:33 | 25 |
+| Fed speeches | ok | 2026-12-18 11:33 | 15 |
+| Federal Reserve | ok | 2026-12-18 11:33 | 20 |
+| SEC | ok | 2026-12-18 11:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-18 02:33 | 0 |
 
