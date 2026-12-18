@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-18 22:34 UTC
+updated: 2026-12-18 23:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 53.1% · [[ETH]] dominance: 10.6%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-18 · SEC: [SEC Rescinds Regulation NMS Rules 611 and 610(e)](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - 2026-12-18 · Fed speeches: [Bowman, Opening Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm)
 - 2026-12-18 · SEC: [SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
 - 2026-12-17 · Federal Reserve: [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-16 · Fed speeches: [Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm)
 - 2026-12-15 · SEC: [SEC Hosts Examinations Summit With CFTC, FINRA and NFA](https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa)
 - 2026-12-15 · Fed speeches: [Bowman, Introductory Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm)
-- 2026-12-14 · SEC: [SEC Approves 2027 PCAOB Budget and Accounting Support Fee](https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -102,17 +102,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-18 22:34 | 10 |
-| CNBC Economy | ok | 2026-12-18 22:34 | 30 |
-| CNBC Markets | ok | 2026-12-18 22:34 | 30 |
+| Bitcoin Magazine | ok | 2026-12-18 23:33 | 10 |
+| CNBC Economy | ok | 2026-12-18 23:33 | 30 |
+| CNBC Markets | ok | 2026-12-18 23:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-18 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-18 22:34 | 30 |
-| Decrypt | ok | 2026-12-18 22:34 | 37 |
+| Cointelegraph | ok | 2026-12-18 23:33 | 30 |
+| Decrypt | ok | 2026-12-18 23:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-18 22:34 | 15 |
-| Federal Reserve | ok | 2026-12-18 22:34 | 20 |
-| SEC | ok | 2026-12-18 22:34 | 25 |
+| Fed speeches | ok | 2026-12-18 23:33 | 15 |
+| Federal Reserve | ok | 2026-12-18 23:33 | 20 |
+| SEC | ok | 2026-12-18 23:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-18 14:33 | 0 |
 
