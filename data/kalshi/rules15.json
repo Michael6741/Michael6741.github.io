@@ -13,11 +13,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 22,
-    "profit": 11.7,
-    "per_bet": 0.532,
+    "n": 23,
+    "profit": 11.99,
+    "per_bet": 0.521,
     "win_rate": 1.0,
-    "roi": 0.0532,
+    "roi": 0.0521,
     "lo95_per_bet": null
    }
   },
@@ -34,12 +34,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 33,
-    "profit": -24.31,
-    "per_bet": -0.737,
-    "win_rate": 0.879,
-    "roi": -0.0737,
-    "lo95_per_bet": -1.953
+    "n": 34,
+    "profit": -23.96,
+    "per_bet": -0.705,
+    "win_rate": 0.882,
+    "roi": -0.0705,
+    "lo95_per_bet": -1.879
    }
   },
   {
@@ -55,12 +55,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 45,
-    "profit": -4.87,
-    "per_bet": -0.108,
-    "win_rate": 0.978,
-    "roi": -0.0108,
-    "lo95_per_bet": -0.56
+    "n": 47,
+    "profit": -4.65,
+    "per_bet": -0.099,
+    "win_rate": 0.979,
+    "roi": -0.0099,
+    "lo95_per_bet": -0.533
    }
   },
   {
@@ -118,12 +118,12 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 31,
-    "profit": -8.56,
-    "per_bet": -0.276,
-    "win_rate": 0.871,
-    "roi": -0.0276,
-    "lo95_per_bet": -1.718
+    "n": 33,
+    "profit": -6.3,
+    "per_bet": -0.191,
+    "win_rate": 0.879,
+    "roi": -0.0191,
+    "lo95_per_bet": -1.472
    }
   },
   {
@@ -139,11 +139,11 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 17,
-    "profit": 1.05,
-    "per_bet": 0.062,
+    "n": 18,
+    "profit": 1.14,
+    "per_bet": 0.063,
     "win_rate": 1.0,
-    "roi": 0.0062,
+    "roi": 0.0063,
     "lo95_per_bet": null
    }
   }
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-18T03:34:33+00:00"
+ "updated": "2026-12-18T04:33:58+00:00"
 }

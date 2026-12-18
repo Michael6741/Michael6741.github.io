@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-18T03:34:33+00:00",
+ "updated_utc": "2026-12-18T04:33:58+00:00",
  "status": {
-  "runner": "GitHub Actions 1000002870",
-  "markets_seen": 1952,
-  "placed": 1,
+  "runner": "GitHub Actions 1000002877",
+  "markets_seen": 1920,
+  "placed": 0,
   "fills": 0,
-  "settled": 1,
+  "settled": 17,
   "error": null
  },
  "rules": {
@@ -129,11 +129,11 @@
    "bets": 193,
    "pending": 0,
    "cancelled": 0,
-   "settled": 1,
-   "won": 1,
-   "staked": 10.07,
-   "profit": 4.93,
-   "roi": 0.4896
+   "settled": 18,
+   "won": 5,
+   "staked": 177.85,
+   "profit": -101.85,
+   "roi": -0.5727
   }
  },
  "recent": [
@@ -146,12 +146,12 @@
    "ticker": "poly:7626174",
    "title": "LSU Tigers vs. Connecticut Huskies (W) \u2014 Connecticut Huskies",
    "side": "o1",
-   "price": 0.51,
-   "contracts": 19,
-   "fee": 0.2374,
-   "cost": 9.93,
-   "mid": 0.465,
-   "hours_left": 62.4,
+   "price": "0.51",
+   "contracts": "19",
+   "fee": "0.2374",
+   "cost": "9.93",
+   "mid": "0.465",
+   "hours_left": "62.4",
    "end_utc": "2026-12-20 18:00",
    "status": "filled",
    "result": "",
