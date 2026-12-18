@@ -3,26 +3,26 @@ type: "stock-agent"
 family: "Momentum"
 champion: "no"
 setting: "n=10,lb=126,filt=0"
-paper_value: 9803.97
-sharpe_since_2008: 0.3925
-updated: "2026-12-17T22:34+00:00"
+paper_value: 9919.08
+sharpe_since_2008: 0.3956
+updated: "2026-12-18T22:33+00:00"
 tags: ['agent', 'stocks', 'momentum']
 ---
 # Momentum leaders (stock agent)
 
 **Rule:** Buys the S&P 500 stocks that rose most over the last 6 or 12 months (skipping the last month).
 
-## Right now (2026-12-17 close)
+## Right now (2026-12-18 close)
 - Settings in use: `n=10,lb=126,filt=0` (picked from 12 by [[How the stock side learns|self-tuning]])
-- Paper account: $9,803.97 from $10,000 since 2026-12-03 (-2.0%)
-- Last 12 months: -11.0%, worst drop -38%
+- Paper account: $9,919.08 from $10,000 since 2026-12-03 (-0.8%)
+- Last 12 months: -8.1%, worst drop -38%
 - Quarters as champion since 2011: 0
 
 ## Out-of-sample record (settings always picked with past data only)
 | Since | Per year | Sharpe | Worst drop |
 |---|---|---|---|
-| 2008 | +5.9% | 0.39 | -38% |
-| 2011 | +5.4% | 0.37 | -38% |
+| 2008 | +6.0% | 0.40 | -38% |
+| 2011 | +5.5% | 0.37 | -38% |
 
 ## Latest review ([[Stock review 2026 Q4]])
 Did not pass: Sharpe not high enough, lost most single years, worst drop too big, fails with triple costs, fails one day late, other settings weaker.
@@ -37,7 +37,7 @@ Did not pass: Sharpe not high enough, lost most single years, worst drop too big
 - 2026-07-01: `n=10,lb=126,filt=0` (Sharpe 0.60 on the history before)
 
 ## By year
-[[Stocks in 2008\|2008]] +0% · [[Stocks in 2009\|2009]] +27% · [[Stocks in 2010\|2010]] +1% · [[Stocks in 2011\|2011]] -4% · [[Stocks in 2012\|2012]] +6% · [[Stocks in 2013\|2013]] +41% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -6% · [[Stocks in 2016\|2016]] +7% · [[Stocks in 2017\|2017]] +20% · [[Stocks in 2018\|2018]] -4% · [[Stocks in 2019\|2019]] -2% · [[Stocks in 2020\|2020]] +16% · [[Stocks in 2021\|2021]] +28% · [[Stocks in 2022\|2022]] -22% · [[Stocks in 2023\|2023]] -1% · [[Stocks in 2024\|2024]] +17% · [[Stocks in 2025\|2025]] +8% · [[Stocks in 2026\|2026]] -12%
+[[Stocks in 2008\|2008]] +0% · [[Stocks in 2009\|2009]] +27% · [[Stocks in 2010\|2010]] +1% · [[Stocks in 2011\|2011]] -4% · [[Stocks in 2012\|2012]] +6% · [[Stocks in 2013\|2013]] +41% · [[Stocks in 2014\|2014]] +11% · [[Stocks in 2015\|2015]] -6% · [[Stocks in 2016\|2016]] +7% · [[Stocks in 2017\|2017]] +20% · [[Stocks in 2018\|2018]] -4% · [[Stocks in 2019\|2019]] -2% · [[Stocks in 2020\|2020]] +16% · [[Stocks in 2021\|2021]] +28% · [[Stocks in 2022\|2022]] -22% · [[Stocks in 2023\|2023]] -1% · [[Stocks in 2024\|2024]] +17% · [[Stocks in 2025\|2025]] +8% · [[Stocks in 2026\|2026]] -11%
 
 [[Stock brain]] · [[Stock leaderboard]]
 

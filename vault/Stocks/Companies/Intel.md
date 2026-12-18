@@ -2,7 +2,7 @@
 type: "company"
 ticker: "INTC"
 sector: "Technology"
-cagr: 0.0698
+cagr: 0.0699
 worst_drop: -0.708
 beta: 1.21
 tags: [stocks, company]
@@ -13,8 +13,8 @@ tags: [stocks, company]
 
 Once the world's leading chip maker. Lost its manufacturing lead and missed mobile and AI; the US government took about a 10% stake in 2025.
 
-## Measured (2005 to 2026-12-17, dividends reinvested)
-- $10,000 became $43,937: +7.0% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
+## Measured (2005 to 2026-12-18, dividends reinvested)
+- $10,000 became $44,095: +7.0% a year vs +10.5% for the [[S&P 500]] over the same years (trailed it)
 - [[Sharpe ratio]] 0.37 vs 0.62 · [[Volatility]] 39% · [[Beta]] 1.21 · [[Correlation]] with the market 0.59
 - Worst drop -71% (Apr 9, 2021 to Apr 8, 2025), back to the old high on Apr 10, 2026
 - Best year [[Stocks in 2023|2023]] +95% · worst year [[Stocks in 2024|2024]] -60%
