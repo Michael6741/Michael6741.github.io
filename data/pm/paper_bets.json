@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-19T13:17:53+00:00",
+ "updated_utc": "2026-12-19T13:33:48+00:00",
  "status": {
-  "runner": "GitHub Actions 1000003154",
+  "runner": "GitHub Actions 1000003159",
   "markets_seen": 2429,
   "placed": 0,
   "fills": 0,
-  "settled": 4,
+  "settled": 0,
   "error": null
  },
  "rules": {
@@ -265,8 +265,8 @@
    "end_utc": "2026-12-19 05:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.3,
+   "payout": "10.0",
+   "profit": "0.3",
    "settled_utc": "2026-12-19 13:17"
   },
   {
@@ -287,8 +287,8 @@
    "end_utc": "2026-12-19 05:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.3,
+   "payout": "10.0",
+   "profit": "0.3",
    "settled_utc": "2026-12-19 13:17"
   },
   {
@@ -309,8 +309,8 @@
    "end_utc": "2026-12-19 05:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.3,
+   "payout": "10.0",
+   "profit": "0.3",
    "settled_utc": "2026-12-19 13:17"
   },
   {
@@ -331,8 +331,8 @@
    "end_utc": "2026-12-19 05:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.3,
+   "payout": "10.0",
+   "profit": "0.3",
    "settled_utc": "2026-12-19 13:17"
   },
   {
