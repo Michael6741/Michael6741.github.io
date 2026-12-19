@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:25:46+00:00",
+ "updated": "2026-12-19T21:33:33+00:00",
  "source": "Kalshi public API (hourly snapshot)",
  "coins": {
   "BTC": {
@@ -7,42 +7,24 @@
    "open": [
     {
      "coin": "BTC",
-     "ticker": "KXBTC15M-26DEC191630-30",
-     "open": "2026-12-19T21:15:00Z",
-     "close": "2026-12-19T21:30:00Z",
-     "target": 47171.85,
+     "ticker": "KXBTC15M-26DEC191645-45",
+     "open": "2026-12-19T21:30:00Z",
+     "close": "2026-12-19T21:45:00Z",
+     "target": 47154.3,
      "final": null,
      "move_pct": null,
      "result": "",
      "status": "active",
-     "yes_bid": 0.75,
-     "yes_ask": 0.76,
-     "no_bid": 0.24,
-     "no_ask": 0.25,
-     "last": 0.76,
-     "volume": 2013138.63,
-     "open_interest": 648780.52
+     "yes_bid": 0.59,
+     "yes_ask": 0.6,
+     "no_bid": 0.4,
+     "no_ask": 0.41,
+     "last": 0.59,
+     "volume": 710618.01,
+     "open_interest": 339398.42
     }
    ],
    "settled": [
-    {
-     "coin": "BTC",
-     "ticker": "KXBTC15M-26DEC181630-30",
-     "open": "2026-12-18T21:15:00Z",
-     "close": "2026-12-18T21:30:00Z",
-     "target": 45503.52,
-     "final": 45504.03,
-     "move_pct": 0.0011,
-     "result": "yes",
-     "status": "finalized",
-     "yes_bid": 0.0,
-     "yes_ask": 1.0,
-     "no_bid": 0.0,
-     "no_ask": 1.0,
-     "last": 0.999,
-     "volume": 6948196.74,
-     "open_interest": 1276334.54
-    },
     {
      "coin": "BTC",
      "ticker": "KXBTC15M-26DEC181645-45",
@@ -1752,6 +1734,24 @@
      "last": 0.999,
      "volume": 7177999.13,
      "open_interest": 2545626.35
+    },
+    {
+     "coin": "BTC",
+     "ticker": "KXBTC15M-26DEC191630-30",
+     "open": "2026-12-19T21:15:00Z",
+     "close": "2026-12-19T21:30:00Z",
+     "target": 47171.85,
+     "final": 47154.3,
+     "move_pct": -0.0372,
+     "result": "no",
+     "status": "finalized",
+     "yes_bid": 0.0,
+     "yes_ask": 1.0,
+     "no_bid": 0.0,
+     "no_ask": 1.0,
+     "last": 0.001,
+     "volume": 4469514.95,
+     "open_interest": 1057354.1
     }
    ]
   },
@@ -1760,42 +1760,24 @@
    "open": [
     {
      "coin": "ETH",
-     "ticker": "KXETH15M-26DEC191630-30",
-     "open": "2026-12-19T21:15:00Z",
-     "close": "2026-12-19T21:30:00Z",
-     "target": 1556.79,
+     "ticker": "KXETH15M-26DEC191645-45",
+     "open": "2026-12-19T21:30:00Z",
+     "close": "2026-12-19T21:45:00Z",
+     "target": 1556.4,
      "final": null,
      "move_pct": null,
      "result": "",
      "status": "active",
-     "yes_bid": 0.81,
-     "yes_ask": 0.82,
-     "no_bid": 0.18,
-     "no_ask": 0.19,
-     "last": 0.82,
-     "volume": 72954.6,
-     "open_interest": 26038.7
+     "yes_bid": 0.52,
+     "yes_ask": 0.53,
+     "no_bid": 0.47,
+     "no_ask": 0.48,
+     "last": 0.52,
+     "volume": 27968.39,
+     "open_interest": 12159.63
     }
    ],
    "settled": [
-    {
-     "coin": "ETH",
-     "ticker": "KXETH15M-26DEC181630-30",
-     "open": "2026-12-18T21:15:00Z",
-     "close": "2026-12-18T21:30:00Z",
-     "target": 1493.98,
-     "final": 1495.14,
-     "move_pct": 0.0776,
-     "result": "yes",
-     "status": "finalized",
-     "yes_bid": 0.0,
-     "yes_ask": 1.0,
-     "no_bid": 0.0,
-     "no_ask": 1.0,
-     "last": 0.999,
-     "volume": 195970.92,
-     "open_interest": 47126.47
-    },
     {
      "coin": "ETH",
      "ticker": "KXETH15M-26DEC181645-45",
@@ -3505,6 +3487,24 @@
      "last": 0.999,
      "volume": 257185.49,
      "open_interest": 147190.98
+    },
+    {
+     "coin": "ETH",
+     "ticker": "KXETH15M-26DEC191630-30",
+     "open": "2026-12-19T21:15:00Z",
+     "close": "2026-12-19T21:30:00Z",
+     "target": 1556.79,
+     "final": 1556.4,
+     "move_pct": -0.0251,
+     "result": "no",
+     "status": "finalized",
+     "yes_bid": 0.0,
+     "yes_ask": 1.0,
+     "no_bid": 0.0,
+     "no_ask": 1.0,
+     "last": 0.001,
+     "volume": 299619.63,
+     "open_interest": 113720.13
     }
    ]
   }
