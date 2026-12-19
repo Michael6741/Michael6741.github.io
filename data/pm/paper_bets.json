@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-19T07:34:07+00:00",
+ "updated_utc": "2026-12-19T08:34:11+00:00",
  "status": {
-  "runner": "GitHub Actions 1000003109",
-  "markets_seen": 2374,
+  "runner": "GitHub Actions 1000003118",
+  "markets_seen": 2357,
   "placed": 0,
   "fills": 0,
-  "settled": 7,
+  "settled": 0,
   "error": null
  },
  "rules": {
