@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-19T11:34:01+00:00",
+ "updated_utc": "2026-12-19T12:34:09+00:00",
  "status": {
-  "runner": "GitHub Actions 1000003139",
-  "markets_seen": 2392,
-  "placed": 1,
+  "runner": "GitHub Actions 1000003147",
+  "markets_seen": 2391,
+  "placed": 0,
   "fills": 0,
-  "settled": 0,
+  "settled": 4,
   "error": null
  },
  "rules": {
@@ -129,11 +129,11 @@
    "bets": 321,
    "pending": 0,
    "cancelled": 0,
-   "settled": 100,
-   "won": 52,
-   "staked": 989.14,
-   "profit": -155.14,
-   "roi": -0.1568
+   "settled": 104,
+   "won": 56,
+   "staked": 1028.77,
+   "profit": -131.77,
+   "roi": -0.1281
   }
  },
  "recent": [
@@ -146,12 +146,12 @@
    "ticker": "poly:7651108",
    "title": "Texas Tech Red Raiders vs. Duke Blue Devils \u2014 Duke Blue Devils",
    "side": "o1",
-   "price": 0.64,
-   "contracts": 15,
-   "fee": 0.1728,
-   "cost": 9.77,
-   "mid": 0.59,
-   "hours_left": 60.4,
+   "price": "0.64",
+   "contracts": "15",
+   "fee": "0.1728",
+   "cost": "9.77",
+   "mid": "0.59",
+   "hours_left": "60.4",
    "end_utc": "2026-12-22 00:00",
    "status": "filled",
    "result": "",
