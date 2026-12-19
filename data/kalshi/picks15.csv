@@ -300,3 +300,5 @@ window_open,coin,rule,minute,side,price,result,won,profit
 2026-12-19T00:15:00Z,BTC,band:m11:97-99.5,11,no,0.977,down,1,0.21
 2026-12-19T00:15:00Z,BTC,band:m12:92-97,12,no,0.952,down,1,0.44
 2026-12-19T00:15:00Z,ETH,band:m11:97-99.5,11,no,0.979,down,1,0.19
+2026-12-19T00:30:00Z,BTC,band:m11:97-99.5,11,yes,0.992,up,1,0.07
+2026-12-19T00:45:00Z,BTC,band:m11:25-40,11,yes,0.28,up,1,24.7
