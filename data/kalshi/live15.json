@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:33:45+00:00",
+ "updated": "2026-12-19T17:44:01+00:00",
  "source": "Kalshi public API (hourly snapshot)",
  "coins": {
   "BTC": {
@@ -15,13 +15,13 @@
      "move_pct": null,
      "result": "",
      "status": "active",
-     "yes_bid": 0.23,
-     "yes_ask": 0.24,
-     "no_bid": 0.76,
-     "no_ask": 0.77,
-     "last": 0.24,
-     "volume": 761280.51,
-     "open_interest": 422048.84
+     "yes_bid": 0.953,
+     "yes_ask": 0.954,
+     "no_bid": 0.046,
+     "no_ask": 0.047,
+     "last": 0.953,
+     "volume": 3625967.94,
+     "open_interest": 566822.19
     }
    ],
    "settled": [
@@ -1768,13 +1768,13 @@
      "move_pct": null,
      "result": "",
      "status": "active",
-     "yes_bid": 0.2,
-     "yes_ask": 0.21,
-     "no_bid": 0.79,
-     "no_ask": 0.8,
-     "last": 0.21,
-     "volume": 24691.31,
-     "open_interest": 16528.5
+     "yes_bid": 0.999,
+     "yes_ask": 1.0,
+     "no_bid": 0.0,
+     "no_ask": 0.001,
+     "last": 0.999,
+     "volume": 184106.7,
+     "open_interest": 72193.85
     }
    ],
    "settled": [
