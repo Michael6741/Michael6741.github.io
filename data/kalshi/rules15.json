@@ -13,12 +13,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 52,
-    "profit": -14.75,
-    "per_bet": -0.284,
-    "win_rate": 0.923,
-    "roi": -0.0284,
-    "lo95_per_bet": -1.084
+    "n": 53,
+    "profit": -14.12,
+    "per_bet": -0.266,
+    "win_rate": 0.925,
+    "roi": -0.0266,
+    "lo95_per_bet": -1.046
    }
   },
   {
@@ -34,12 +34,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 55,
-    "profit": -34.91,
-    "per_bet": -0.635,
-    "win_rate": 0.891,
-    "roi": -0.0635,
-    "lo95_per_bet": -1.554
+    "n": 56,
+    "profit": -34.58,
+    "per_bet": -0.617,
+    "win_rate": 0.893,
+    "roi": -0.0617,
+    "lo95_per_bet": -1.493
    }
   },
   {
@@ -55,12 +55,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 78,
-    "profit": -20.86,
-    "per_bet": -0.267,
-    "win_rate": 0.962,
-    "roi": -0.0267,
-    "lo95_per_bet": -0.781
+    "n": 80,
+    "profit": -20.43,
+    "per_bet": -0.255,
+    "win_rate": 0.963,
+    "roi": -0.0255,
+    "lo95_per_bet": -0.755
    }
   },
   {
@@ -76,12 +76,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 69,
-    "profit": -0.48,
-    "per_bet": -0.007,
+    "n": 71,
+    "profit": -0.27,
+    "per_bet": -0.004,
     "win_rate": 0.986,
-    "roi": -0.0007,
-    "lo95_per_bet": -0.31
+    "roi": -0.0004,
+    "lo95_per_bet": -0.297
    }
   },
   {
@@ -97,12 +97,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 52,
-    "profit": -100.61,
-    "per_bet": -1.935,
-    "win_rate": 0.269,
-    "roi": -0.1935,
-    "lo95_per_bet": -5.555
+    "n": 53,
+    "profit": -78.0,
+    "per_bet": -1.472,
+    "win_rate": 0.283,
+    "roi": -0.1472,
+    "lo95_per_bet": -5.037
    }
   },
   {
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-19T21:33:37+00:00"
+ "updated": "2026-12-19T22:33:44+00:00"
 }
