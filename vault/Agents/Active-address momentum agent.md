@@ -2,14 +2,14 @@
 type: agent
 family: "On-chain"
 signal: "in"
-paper_value: 8346.51
-paper_return: -0.1653
-last_365d_return: -0.3384
+paper_value: 8442.55
+paper_return: -0.1557
+last_365d_return: -0.3247
 tests_passed: 1
 smart: "no"
 db_trades: 1790
 db_win_rate: 0.47
-updated: "2026-12-18 00:33 UTC"
+updated: "2026-12-19 00:33 UTC"
 tags: [agent, on-chain, in]
 ---
 # Active-address momentum agent
@@ -18,10 +18,10 @@ tags: [agent, on-chain, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] while 30-day active addresses are above their 90-day average. Strategy note: [[Active-address momentum]]
 
-## Right now (2026-12-17 close)
+## Right now (2026-12-18 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,346.51 from $10,000 (-16.5%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -33.8%, worst drop -45.9%, invested 39% of days
+- Paper account: $8,442.55 from $10,000 (-15.6%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -32.5%, worst drop -45.9%, invested 40% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-17]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-18]]
