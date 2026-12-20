@@ -97,12 +97,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 56,
-    "profit": -71.1,
-    "per_bet": -1.27,
-    "win_rate": 0.286,
-    "roi": -0.127,
-    "lo95_per_bet": -4.67
+    "n": 57,
+    "profit": -81.4,
+    "per_bet": -1.428,
+    "win_rate": 0.281,
+    "roi": -0.1428,
+    "lo95_per_bet": -4.792
    }
   },
   {
@@ -265,5 +265,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-20T01:03:08+00:00"
+ "updated": "2026-12-20T01:34:06+00:00"
 }
