@@ -13,18 +13,22 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 
 | Coin | Rule | Status | Since | Picks | Won | Profit | Cautious/bet |
 |---|---|---|---|---|---|---|---|
-| BTC | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 92 | 97% | P$-18.90 | -0.641 |
+| BTC | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 93 | 97% | P$-18.79 | -0.632 |
 | BTC | Buy the side priced 25-40c after 11 minutes | active | 2026-12-16 | 62 | 26% | P$-133.33 | -5.395 |
 | BTC | Buy the side priced 92-97c after 12 minutes | active | 2026-12-16 | 67 | 92% | P$-17.02 | -0.862 |
-| ETH | Buy the side priced 85-92c after 7 minutes | active | 2026-12-16 | 64 | 84% | P$-34.81 | -1.549 |
-| ETH | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 86 | 99% | P$+2.19 | -0.220 |
+| ETH | Buy the side priced 85-92c after 7 minutes | active | 2026-12-16 | 65 | 85% | P$-34.02 | -1.538 |
+| ETH | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 87 | 99% | P$+2.35 | -0.216 |
 | ETH | Buy the side priced 92-97c after 12 minutes | active | 2026-12-16 | 65 | 91% | P$-30.40 | -1.242 |
-| ETH | Buy the side priced 99-99.5c after 12 minutes | active | 2026-12-16 | 37 | 100% | P$+2.44 | +0.062 |
+| ETH | Buy the side priced 99-99.5c after 12 minutes | active | 2026-12-16 | 38 | 100% | P$+2.49 | +0.062 |
 
 ## Last 20 picks
 
 | Window (UTC) | Coin | Rule | Pick | Price | Result | Profit |
 |---|---|---|---|---|---|---|
+| 12-20 15:15 | ETH | band:m11:97-99.5 | YES | 98c | up ✓ | P$+0.16 |
+| 12-20 15:15 | BTC | band:m11:97-99.5 | YES | 99c | up ✓ | P$+0.11 |
+| 12-20 14:45 | ETH | band:m12:99-99.5 | NO | 99c | down ✓ | P$+0.05 |
+| 12-20 14:30 | ETH | band:m7:85-92 | NO | 92c | down ✓ | P$+0.79 |
 | 12-20 13:30 | ETH | band:m12:92-97 | NO | 92c | down ✓ | P$+0.71 |
 | 12-20 13:15 | ETH | band:m7:85-92 | NO | 88c | up ✗ | P$-9.77 |
 | 12-20 12:45 | ETH | band:m12:99-99.5 | YES | 99c | up ✓ | P$+0.05 |
@@ -41,10 +45,6 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 | 12-20 10:45 | BTC | band:m12:92-97 | NO | 96c | down ✓ | P$+0.41 |
 | 12-20 10:30 | ETH | band:m12:92-97 | YES | 97c | up ✓ | P$+0.29 |
 | 12-20 10:15 | BTC | band:m12:92-97 | NO | 94c | down ✓ | P$+0.56 |
-| 12-20 10:15 | BTC | band:m11:97-99.5 | NO | 98c | down ✓ | P$+0.18 |
-| 12-20 09:45 | ETH | band:m7:85-92 | NO | 92c | down ✓ | P$+0.78 |
-| 12-20 09:45 | ETH | band:m12:99-99.5 | NO | 99c | down ✓ | P$+0.08 |
-| 12-20 09:45 | ETH | band:m11:97-99.5 | NO | 98c | down ✓ | P$+0.19 |
 
 ## Changes
 
@@ -62,4 +62,4 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 - 2026-12-16 · BTC: 4301 windows, 2 of 221 rules passed (luck alone: 4.4), 0 switched on. Brier at minute 13: Kalshi 0.0674 vs our model 0.0781. Best in test: Volatility model beats Kalshi's ask by 5c+ at minute 14 (+40.9%, 830 bets); Buy the side priced 27-40c at minute 11 (+20.7%, 260 bets); Buy the side priced 27-42c at minute 11 (+16.9%, 297 bets)
 - 2026-12-16 · ETH: 4301 windows, 9 of 221 rules passed (luck alone: 2.6), 2 switched on. Brier at minute 13: Kalshi 0.0621 vs our model 0.0766. Best in test: Buy the side priced 10-25c at minute 13 (+22.9%, 199 bets); Buy the side priced 60-75c at minute 13 (+6.0%, 161 bets); Buy the side priced 85-92c at minute 7 (+4.4%, 283 bets)
 
-Updated 2026-12-20 14:44 UTC. Data: `data/kalshi/rules15.json`, `data/kalshi/picks15.csv`.
+Updated 2026-12-20 15:34 UTC. Data: `data/kalshi/rules15.json`, `data/kalshi/picks15.csv`.
