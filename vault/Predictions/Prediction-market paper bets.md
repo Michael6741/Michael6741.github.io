@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-20T02:35:36+00:00
+updated: 2026-12-20T03:33:57+00:00
 tags: [kalshi, paper, prediction-markets]
 ---
 # Prediction-market paper bets
@@ -9,7 +9,7 @@ tags: [kalshi, paper, prediction-markets]
 
 Paper bets at Kalshi's real prices in every category, following the rules that passed the [[Prediction markets study (Dec 2026)]]. No account, no money, no orders. Bets are P$10 each, a winning contract pays $1, fees are Kalshi's. "Resting" bets only count if Kalshi's trades went through our price within the hour; otherwise they are cancelled.
 
-- Last run 2026-12-20T02:35 UTC on GitHub Actions 1000003284: looked at 2390 markets, placed 18, fills checked 8, settled 4.
+- Last run 2026-12-20T03:33 UTC on GitHub Actions 1000003291: looked at 0 markets, placed 0, fills checked 0, settled 0. Error: poly settle: 403 Client Error: Forbidden for url: https://gamma-api.polymarket.com/markets/7597011 p
 
 | Rule | How | Bets | Settled | Won | Staked | Profit | Return | In the study |
 |---|---|---|---|---|---|---|---|---|
