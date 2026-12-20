@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-20T10:33:49+00:00",
+ "updated_utc": "2026-12-20T11:33:53+00:00",
  "status": {
-  "runner": "GitHub Actions 1000003349",
+  "runner": "GitHub Actions 1000003356",
   "markets_seen": 2266,
-  "placed": 0,
-  "fills": 2,
+  "placed": 1,
+  "fills": 0,
   "settled": 0,
   "error": null
  },
@@ -126,7 +126,7 @@
    "mode": "taker",
    "strict": false,
    "study_test_ret": null,
-   "bets": 371,
+   "bets": 372,
    "pending": 0,
    "cancelled": 0,
    "settled": 189,
@@ -137,6 +137,28 @@
   }
  },
  "recent": [
+  {
+   "placed_utc": "2026-12-20 11:33",
+   "rule": "poly-sports-second-outcome-50-70-2-3d",
+   "mode": "taker",
+   "series": "cbb-okl-smu-2026-12-22",
+   "category": "sports",
+   "ticker": "poly:7673607",
+   "title": "Oklahoma Sooners vs. SMU Mustangs \u2014 SMU Mustangs",
+   "side": "o1",
+   "price": 0.64,
+   "contracts": 15,
+   "fee": 0.1728,
+   "cost": 9.77,
+   "mid": 0.59,
+   "hours_left": 61.9,
+   "end_utc": "2026-12-23 01:30",
+   "status": "filled",
+   "result": "",
+   "payout": "",
+   "profit": "",
+   "settled_utc": ""
+  },
   {
    "placed_utc": "2026-12-20 09:34",
    "rule": "poly-sports-second-outcome-50-70-2-3d",
@@ -3413,28 +3435,6 @@
    "result": "",
    "payout": "",
    "profit": "",
-   "settled_utc": ""
-  },
-  {
-   "placed_utc": "2026-12-19 14:36",
-   "rule": "all-maker-no-95-99-1d",
-   "mode": "maker",
-   "series": "KXYTVIEWSW",
-   "category": "culture",
-   "ticker": "KXYTVIEWSW-POS26DEC20-8.5M",
-   "title": "Will Post Malone have above 8.5M daily views at any point during December 14, 2026 - Decem \u2014 Above 8.5M",
-   "side": "no",
-   "price": "0.91",
-   "contracts": "10",
-   "fee": "0.0",
-   "cost": "0",
-   "mid": "0.05",
-   "hours_left": "24.4",
-   "end_utc": "2026-12-22 15:00",
-   "status": "cancelled",
-   "result": "",
-   "payout": "",
-   "profit": "0",
    "settled_utc": ""
   }
  ],
