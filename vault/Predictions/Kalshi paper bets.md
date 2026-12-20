@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-20T03:33:54+00:00
+updated: 2026-12-20T04:33:57+00:00
 tags: [kalshi, paper]
 ---
 # Kalshi paper bets
@@ -9,15 +9,15 @@ tags: [kalshi, paper]
 
 Our forecasters' **paper** bets against Kalshi's real prices for Bitcoin and Ether. No account, no money: each bet is written down at the price Kalshi was really showing (the ask, plus Kalshi's fee) and settled from Kalshi's own result. A winning contract pays $1. Bets are P$10 each. The forecaster bettors bet only when their chance beats the price plus the fee by at least 3 cents; the "Sim" bettors follow rules picked by the [[Kalshi betting simulation]] on Kalshi's past markets.
 
-- Kalshi could not be reached on the last run (KXETH: 403 Client Error: Forbidden for url: https://api.elections.kalshi.com/trade-api/v2/).
+- Last run 2026-12-20T04:33 UTC on GitHub Actions 1000003298: looked at 96 markets, placed 13 bets, settled 13.
 
 | Bettor | Bets | Settled | Hit rate | Staked | Profit | Return | Brier ours | Brier Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Forecaster | 671 | 645 | 44% | $6,570.12 | $1,097.88 | +16.7% | 0.1776 | 0.1671 |
-| Forecaster + agents' lean | 1024 | 983 | 43% | $9,964.94 | -$964.94 | -9.7% | 0.1912 | 0.165 |
+| Forecaster | 676 | 647 | 44% | $6,590.87 | $1,102.13 | +16.7% | 0.1775 | 0.1672 |
+| Forecaster + agents' lean | 1032 | 994 | 43% | $10,076.73 | -$899.73 | -8.9% | 0.1903 | 0.1651 |
 | Sim candidate (unproven) | 22 | 20 | 5% | $210.66 | -$120.66 | -57.3% | 0.0623 | 0.0561 |
 
-**Bar before any Kalshi demo test** (from [[2026-12-08 Forecast lab review]]): 1179 of 500 settled markets, 3 of 30 days, our Brier below Kalshi's, and a profit after fees. Even then, a demo test needs Mikey's yes.
+**Bar before any Kalshi demo test** (from [[2026-12-08 Forecast lab review]]): 1190 of 500 settled markets, 4 of 30 days, our Brier below Kalshi's, and a profit after fees. Even then, a demo test needs Mikey's yes.
 
 Reading the numbers: Brier is the average squared gap between a forecast and what happened (lower is better). "Brier Kalshi" scores Kalshi's own mid price on the same bets, so it is the number to beat. Many markets share the same price move (one day's ladder all moves together), so a few hundred bets are far fewer independent tests than they look.
 
