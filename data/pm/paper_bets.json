@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-20T12:34:07+00:00",
+ "updated_utc": "2026-12-20T13:27:16+00:00",
  "status": {
-  "runner": "GitHub Actions 1000003365",
-  "markets_seen": 2265,
-  "placed": 0,
+  "runner": "GitHub Actions 1000003372",
+  "markets_seen": 2303,
+  "placed": 3,
   "fills": 0,
-  "settled": 0,
+  "settled": 16,
   "error": null
  },
  "rules": {
@@ -73,11 +73,11 @@
    "bets": 8,
    "pending": 0,
    "cancelled": 17,
-   "settled": 4,
-   "won": 3,
-   "staked": 38.4,
-   "profit": -8.4,
-   "roi": -0.2188
+   "settled": 8,
+   "won": 7,
+   "staked": 76.9,
+   "profit": -6.9,
+   "roi": -0.0897
   },
   "weather-maker-any-95-99-1d": {
    "label": "kalshi weather: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -87,11 +87,11 @@
    "bets": 8,
    "pending": 0,
    "cancelled": 17,
-   "settled": 4,
-   "won": 3,
-   "staked": 38.4,
-   "profit": -8.4,
-   "roi": -0.2188
+   "settled": 8,
+   "won": 7,
+   "staked": 76.9,
+   "profit": -6.9,
+   "roi": -0.0897
   },
   "all-maker-no-95-99-1d": {
    "label": "kalshi all categories: buy NO priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -101,11 +101,11 @@
    "bets": 11,
    "pending": 0,
    "cancelled": 116,
-   "settled": 5,
-   "won": 4,
-   "staked": 48.0,
-   "profit": -8.0,
-   "roi": -0.1667
+   "settled": 9,
+   "won": 8,
+   "staked": 86.5,
+   "profit": -6.5,
+   "roi": -0.0751
   },
   "all-maker-any-95-99-1d": {
    "label": "kalshi all categories: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -115,18 +115,18 @@
    "bets": 12,
    "pending": 0,
    "cancelled": 223,
-   "settled": 6,
-   "won": 5,
-   "staked": 57.5,
-   "profit": -7.5,
-   "roi": -0.1304
+   "settled": 10,
+   "won": 9,
+   "staked": 96.0,
+   "profit": -6.0,
+   "roi": -0.0625
   },
   "poly-sports-second-outcome-50-70-2-3d": {
    "label": "Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70\u00a2, 2-3 days before (checks the study's best Polymarket result at real prices)",
    "mode": "taker",
    "strict": false,
    "study_test_ret": null,
-   "bets": 372,
+   "bets": 375,
    "pending": 0,
    "cancelled": 0,
    "settled": 189,
@@ -137,6 +137,72 @@
   }
  },
  "recent": [
+  {
+   "placed_utc": "2026-12-20 13:27",
+   "rule": "poly-sports-second-outcome-50-70-2-3d",
+   "mode": "taker",
+   "series": "el1-man-ley-2026-09-26-halftime-result",
+   "category": "sports",
+   "ticker": "poly:4518304",
+   "title": "Mansfield Town FC leading at halftime? \u2014 No",
+   "side": "o1",
+   "price": 0.67,
+   "contracts": 14,
+   "fee": 0.1548,
+   "cost": 9.53,
+   "mid": 0.645,
+   "hours_left": 54.3,
+   "end_utc": "2026-12-22 19:45",
+   "status": "filled",
+   "result": "",
+   "payout": "",
+   "profit": "",
+   "settled_utc": ""
+  },
+  {
+   "placed_utc": "2026-12-20 13:27",
+   "rule": "poly-sports-second-outcome-50-70-2-3d",
+   "mode": "taker",
+   "series": "el1-man-ley-2026-09-26-more-markets",
+   "category": "sports",
+   "ticker": "poly:4519399",
+   "title": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 1.5 \u2014 Under",
+   "side": "o1",
+   "price": 0.65,
+   "contracts": 15,
+   "fee": 0.1706,
+   "cost": 9.92,
+   "mid": 0.62,
+   "hours_left": 54.3,
+   "end_utc": "2026-12-22 19:45",
+   "status": "filled",
+   "result": "",
+   "payout": "",
+   "profit": "",
+   "settled_utc": ""
+  },
+  {
+   "placed_utc": "2026-12-20 13:27",
+   "rule": "poly-sports-second-outcome-50-70-2-3d",
+   "mode": "taker",
+   "series": "cbb-pacfc-sacst-2026-12-22",
+   "category": "sports",
+   "ticker": "poly:7673562",
+   "title": "Pacific Tigers vs. Sacramento State Hornets \u2014 Sacramento State Hornets",
+   "side": "o1",
+   "price": 0.5,
+   "contracts": 20,
+   "fee": 0.25,
+   "cost": 10.25,
+   "mid": 0.49,
+   "hours_left": 61.5,
+   "end_utc": "2026-12-23 03:00",
+   "status": "filled",
+   "result": "",
+   "payout": "",
+   "profit": "",
+   "settled_utc": ""
+  },
   {
    "placed_utc": "2026-12-20 11:33",
    "rule": "poly-sports-second-outcome-50-70-2-3d",
@@ -462,10 +528,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.5,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-20 04:34",
@@ -484,10 +550,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.5,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-20 04:34",
@@ -506,10 +572,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.5,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-20 04:34",
@@ -528,10 +594,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.5,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-20 04:34",
@@ -2838,10 +2904,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -2860,10 +2926,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -2882,10 +2948,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -2904,10 +2970,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -3278,10 +3344,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -3300,10 +3366,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -3322,10 +3388,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -3344,10 +3410,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-20 13:27"
   },
   {
    "placed_utc": "2026-12-19 14:36",
@@ -3366,76 +3432,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-20 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
-  },
-  {
-   "placed_utc": "2026-12-19 14:36",
-   "rule": "weather-maker-any-95-99-1d",
-   "mode": "maker",
-   "series": "KXHIGHCHI",
-   "category": "weather",
-   "ticker": "KXHIGHCHI-26DEC19-T38",
-   "title": "Will the maximum temperature be <38\u00b0 on Dec 19, 2026? \u2014 37\u00b0 or below",
-   "side": "no",
-   "price": "0.98",
-   "contracts": "10",
-   "fee": "0.0",
-   "cost": "9.8",
-   "mid": "0.015",
-   "hours_left": "24.4",
-   "end_utc": "2026-12-20 05:59",
-   "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
-  },
-  {
-   "placed_utc": "2026-12-19 14:36",
-   "rule": "all-maker-no-95-99-1d",
-   "mode": "maker",
-   "series": "KXHIGHCHI",
-   "category": "weather",
-   "ticker": "KXHIGHCHI-26DEC19-T38",
-   "title": "Will the maximum temperature be <38\u00b0 on Dec 19, 2026? \u2014 37\u00b0 or below",
-   "side": "no",
-   "price": "0.98",
-   "contracts": "10",
-   "fee": "0.0",
-   "cost": "9.8",
-   "mid": "0.015",
-   "hours_left": "24.4",
-   "end_utc": "2026-12-20 05:59",
-   "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
-  },
-  {
-   "placed_utc": "2026-12-19 14:36",
-   "rule": "all-maker-any-95-99-1d",
-   "mode": "maker",
-   "series": "KXHIGHCHI",
-   "category": "weather",
-   "ticker": "KXHIGHCHI-26DEC19-T38",
-   "title": "Will the maximum temperature be <38\u00b0 on Dec 19, 2026? \u2014 37\u00b0 or below",
-   "side": "no",
-   "price": "0.98",
-   "contracts": "10",
-   "fee": "0.0",
-   "cost": "9.8",
-   "mid": "0.015",
-   "hours_left": "24.4",
-   "end_utc": "2026-12-20 05:59",
-   "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-20 13:27"
   }
  ],
  "bar": {
