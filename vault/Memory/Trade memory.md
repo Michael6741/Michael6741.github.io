@@ -1,9 +1,9 @@
 ---
 type: "memory"
-updated: "2026-12-20 18:29 UTC"
+updated: "2026-12-20 18:33 UTC"
 days_live: 17
 return: 0.0
-hold_return: -0.1439
+hold_return: -0.1445
 max_drawdown: 0.0
 fills: 0
 rides_closed: 0
