@@ -13,12 +13,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 72,
-    "profit": -23.96,
-    "per_bet": -0.333,
-    "win_rate": 0.917,
-    "roi": -0.0333,
-    "lo95_per_bet": -1.022
+    "n": 73,
+    "profit": -23.6,
+    "per_bet": -0.323,
+    "win_rate": 0.918,
+    "roi": -0.0323,
+    "lo95_per_bet": -0.972
    }
   },
   {
@@ -50,17 +50,17 @@
    "coin": "BTC",
    "id": "band:m11:97-99.5",
    "name": "Buy the side priced 97-99.5c after 11 minutes",
-   "status": "active",
+   "status": "retired",
    "since": "2026-12-16T00:00:00Z",
-   "until": null,
-   "why": "passed the first simulation (2026-12-15); on trial",
+   "until": "2026-12-20T23:33:56+00:00",
+   "why": "losing after 101 picks (P$-17.82 after fees)",
    "score": {
-    "n": 99,
-    "profit": -18.11,
-    "per_bet": -0.183,
+    "n": 101,
+    "profit": -17.82,
+    "per_bet": -0.176,
     "win_rate": 0.97,
-    "roi": -0.0183,
-    "lo95_per_bet": -0.582
+    "roi": -0.0176,
+    "lo95_per_bet": -0.571
    }
   },
   {
@@ -76,12 +76,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 91,
-    "profit": 3.04,
-    "per_bet": 0.033,
+    "n": 92,
+    "profit": 3.11,
+    "per_bet": 0.034,
     "win_rate": 0.989,
-    "roi": 0.0033,
-    "lo95_per_bet": -0.197
+    "roi": 0.0034,
+    "lo95_per_bet": -0.198
    }
   },
   {
@@ -204,6 +204,13 @@
    "rule": "Buy the side priced 99-99.5c after 12 minutes",
    "change": "switched on",
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial"
+  },
+  {
+   "date": "2026-12-20",
+   "coin": "BTC",
+   "rule": "Buy the side priced 97-99.5c after 11 minutes",
+   "change": "retired",
+   "why": "losing after 101 picks (P$-17.82 after fees)"
   }
  ],
  "weeks": [
@@ -265,5 +272,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-20T22:33:40+00:00"
+ "updated": "2026-12-20T23:33:56+00:00"
 }

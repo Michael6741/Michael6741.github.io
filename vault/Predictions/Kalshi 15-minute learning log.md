@@ -13,18 +13,22 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 
 | Coin | Rule | Status | Since | Picks | Won | Profit | Cautious/bet |
 |---|---|---|---|---|---|---|---|
-| BTC | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 99 | 97% | P$-18.11 | -0.582 |
 | BTC | Buy the side priced 25-40c after 11 minutes | active | 2026-12-16 | 67 | 27% | P$-112.34 | -4.941 |
-| BTC | Buy the side priced 92-97c after 12 minutes | active | 2026-12-16 | 72 | 92% | P$-23.96 | -1.022 |
+| BTC | Buy the side priced 92-97c after 12 minutes | active | 2026-12-16 | 73 | 92% | P$-23.60 | -0.972 |
 | ETH | Buy the side priced 85-92c after 7 minutes | active | 2026-12-16 | 71 | 84% | P$-37.15 | -1.461 |
-| ETH | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 91 | 99% | P$+3.04 | -0.197 |
+| ETH | Buy the side priced 97-99.5c after 11 minutes | active | 2026-12-16 | 92 | 99% | P$+3.11 | -0.198 |
 | ETH | Buy the side priced 92-97c after 12 minutes | active | 2026-12-16 | 70 | 91% | P$-28.08 | -1.121 |
 | ETH | Buy the side priced 99-99.5c after 12 minutes | active | 2026-12-16 | 39 | 100% | P$+2.57 | +0.062 |
+| BTC | Buy the side priced 97-99.5c after 11 minutes | retired | 2026-12-16 | 101 | 97% | P$-17.82 | -0.571 |
 
 ## Last 20 picks
 
 | Window (UTC) | Coin | Rule | Pick | Price | Result | Profit |
 |---|---|---|---|---|---|---|
+| 12-20 23:15 | BTC | band:m12:92-97 | YES | 96c | up ✓ | P$+0.36 |
+| 12-20 22:45 | BTC | band:m11:97-99.5 | NO | 99c | down ✓ | P$+0.08 |
+| 12-20 22:30 | ETH | band:m11:97-99.5 | NO | 99c | down ✓ | P$+0.07 |
+| 12-20 22:30 | BTC | band:m11:97-99.5 | NO | 98c | down ✓ | P$+0.21 |
 | 12-20 22:15 | BTC | band:m11:25-40 | YES | 30c | down ✗ | P$-10.39 |
 | 12-20 22:00 | ETH | band:m7:85-92 | YES | 85c | up ✓ | P$+1.55 |
 | 12-20 22:00 | BTC | band:m11:25-40 | YES | 25c | up ✓ | P$+29.47 |
@@ -41,13 +45,10 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 | 12-20 19:45 | ETH | band:m7:85-92 | YES | 85c | up ✓ | P$+1.55 |
 | 12-20 19:15 | BTC | band:m11:25-40 | YES | 30c | up ✓ | P$+22.61 |
 | 12-20 19:00 | BTC | band:m11:25-40 | YES | 38c | down ✗ | P$-10.31 |
-| 12-20 18:45 | BTC | band:m11:97-99.5 | YES | 99c | up ✓ | P$+0.08 |
-| 12-20 18:00 | ETH | band:m7:85-92 | NO | 86c | down ✓ | P$+1.44 |
-| 12-20 18:00 | ETH | band:m11:97-99.5 | NO | 97c | down ✓ | P$+0.24 |
-| 12-20 18:00 | BTC | band:m12:92-97 | YES | 95c | up ✓ | P$+0.46 |
 
 ## Changes
 
+- 2026-12-20 · BTC · **retired**: Buy the side priced 97-99.5c after 11 minutes (losing after 101 picks (P$-17.82 after fees))
 - 2026-12-16 · ETH · **switched on**: Buy the side priced 99-99.5c after 12 minutes (passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial)
 - 2026-12-16 · ETH · **switched on**: Buy the side priced 85-92c after 7 minutes (passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial)
 - 2026-12-16 · BTC · **nothing switched on**: (none) (2 rules passed, no more than the 4.4 that pass by luck alone)
@@ -62,4 +63,4 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 - 2026-12-16 · BTC: 4301 windows, 2 of 221 rules passed (luck alone: 4.4), 0 switched on. Brier at minute 13: Kalshi 0.0674 vs our model 0.0781. Best in test: Volatility model beats Kalshi's ask by 5c+ at minute 14 (+40.9%, 830 bets); Buy the side priced 27-40c at minute 11 (+20.7%, 260 bets); Buy the side priced 27-42c at minute 11 (+16.9%, 297 bets)
 - 2026-12-16 · ETH: 4301 windows, 9 of 221 rules passed (luck alone: 2.6), 2 switched on. Brier at minute 13: Kalshi 0.0621 vs our model 0.0766. Best in test: Buy the side priced 10-25c at minute 13 (+22.9%, 199 bets); Buy the side priced 60-75c at minute 13 (+6.0%, 161 bets); Buy the side priced 85-92c at minute 7 (+4.4%, 283 bets)
 
-Updated 2026-12-20 22:33 UTC. Data: `data/kalshi/rules15.json`, `data/kalshi/picks15.csv`.
+Updated 2026-12-20 23:33 UTC. Data: `data/kalshi/rules15.json`, `data/kalshi/picks15.csv`.
