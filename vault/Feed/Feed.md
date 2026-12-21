@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-21 17:33 UTC
+updated: 2026-12-21 18:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 53.9% · [[ETH]] dominance: 10.8%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-21 · SEC: [SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - 2026-12-18 · SEC: [SEC Rescinds Regulation NMS Rules 611 and 610(e)](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
 - 2026-12-18 · Fed speeches: [Bowman, Opening Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm)
 - 2026-12-18 · SEC: [SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-16 · SEC: [SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election](https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested)
 - 2026-12-16 · Fed speeches: [Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm)
 - 2026-12-15 · SEC: [SEC Hosts Examinations Summit With CFTC, FINRA and NFA](https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa)
-- 2026-12-15 · Fed speeches: [Bowman, Introductory Remarks](https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 94 | 102 |
+| [[BTC]] | 96 | 102 |
 | [[ETH]] | 13 | 11 |
 | [[ZEC]] | 3 | 3 |
 | [[AAVE]] | 2 | 0 |
@@ -103,17 +103,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-21 17:33 | 10 |
-| CNBC Economy | ok | 2026-12-21 17:33 | 30 |
-| CNBC Markets | ok | 2026-12-21 17:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-21 18:33 | 10 |
+| CNBC Economy | ok | 2026-12-21 18:33 | 30 |
+| CNBC Markets | ok | 2026-12-21 18:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-21 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-21 17:33 | 30 |
-| Decrypt | ok | 2026-12-21 17:33 | 35 |
+| Cointelegraph | ok | 2026-12-21 18:33 | 30 |
+| Decrypt | ok | 2026-12-21 18:33 | 35 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-21 17:33 | 15 |
-| Federal Reserve | ok | 2026-12-21 17:33 | 20 |
-| SEC | ok | 2026-12-21 17:33 | 25 |
+| Fed speeches | ok | 2026-12-21 18:33 | 15 |
+| Federal Reserve | ok | 2026-12-21 18:33 | 20 |
+| SEC | ok | 2026-12-21 18:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | failed | 2026-12-21 02:33 | 429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?sortBy=sub |
 
