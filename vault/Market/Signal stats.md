@@ -12,7 +12,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 ### Distance from the 50-day average (Twin Trend's signal)
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
-| 20%+ below | 347 | -1% | 47% | +5% | -36% |
+| 20%+ below | 348 | -1% | 47% | +5% | -36% |
 | 10-20% below | 699 | -0% | 49% | +4% | -25% |
 | 0-10% below | 1,489 | +3% | 57% | +6% | -23% |
 | 0-10% above | 1,571 | +3% | 55% | +14% | -18% |
@@ -23,7 +23,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
 | down 30%+ | 630 | +3% | 56% | +4% | -20% |
-| down 0-30% | 1,639 | +2% | 57% | +6% | -21% |
+| down 0-30% | 1,640 | +2% | 57% | +6% | -21% |
 | up 0-30% | 1,421 | +3% | 55% | +18% | -20% |
 | up 30-100% | 1,306 | +3% | 56% | +12% | -15% |
 | up 100%+ | 883 | +9% | 58% | +27% | -25% |
@@ -32,7 +32,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
 | 75%+ below | 753 | +5% | 65% | +34% | -17% |
-| 50-75% below | 1,986 | +2% | 54% | +7% | -21% |
+| 50-75% below | 1,987 | +2% | 54% | +7% | -21% |
 | 30-50% below | 1,400 | +1% | 52% | +7% | -22% |
 | 10-30% below | 908 | +6% | 61% | +30% | -21% |
 | within 10% | 922 | +4% | 57% | +11% | -16% |
@@ -41,7 +41,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 ### Distance from the 50-day average (Twin Trend's signal)
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
-| 20%+ below | 413 | +8% | 62% | +15% | -29% |
+| 20%+ below | 414 | +8% | 62% | +15% | -29% |
 | 10-20% below | 601 | -4% | 43% | +4% | -27% |
 | 0-10% below | 898 | -1% | 48% | -4% | -29% |
 | 0-10% above | 779 | +5% | 58% | +11% | -22% |
@@ -51,7 +51,7 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 ### 90-day change (momentum)
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
-| down 30%+ | 669 | +3% | 56% | +1% | -30% |
+| down 30%+ | 670 | +3% | 56% | +1% | -30% |
 | down 0-30% | 1,038 | -1% | 48% | +11% | -25% |
 | up 0-30% | 827 | -0% | 50% | +2% | -25% |
 | up 30-100% | 945 | +2% | 54% | +10% | -23% |
@@ -61,8 +61,8 @@ Read with care: neighbouring days overlap (day 1 and day 2 share 29 of their nex
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
 | 75%+ below | 773 | +6% | 60% | +15% | -29% |
-| 50-75% below | 1,371 | +3% | 56% | +19% | -23% |
-| 30-50% below | 1,005 | -1% | 47% | -2% | -31% |
+| 50-75% below | 1,372 | +3% | 56% | +19% | -23% |
+| 30-50% below | 1,005 | -1% | 47% | -3% | -31% |
 | 10-30% below | 583 | -5% | 43% | -2% | -27% |
 | within 10% | 390 | +10% | 60% | +16% | -26% |
 

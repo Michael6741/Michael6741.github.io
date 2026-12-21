@@ -2,14 +2,14 @@
 type: agent
 family: "Trend"
 signal: "in"
-paper_value: 9847.23
-paper_return: -0.0153
-last_365d_return: 0.0092
+paper_value: 9797.03
+paper_return: -0.0203
+last_365d_return: 0.0046
 tests_passed: 5
 smart: "no"
 db_trades: 100596
 db_win_rate: 0.146
-updated: "2026-12-20 00:33 UTC"
+updated: "2026-12-21 00:33 UTC"
 tags: [agent, trend, in]
 ---
 # Multi-length trend vote agent
@@ -18,10 +18,10 @@ tags: [agent, trend, in]
 
 **Rule:** Holds a third of the account in [[Bitcoin|BTC]] for each of its 10, 20 and 50-day averages it is above. Strategy note: [[Multi-length trend vote]]
 
-## Right now (2026-12-19 close)
+## Right now (2026-12-20 close)
 - Signal: **invested** (BTC 33%)
-- Paper account: $9,847.23 from $10,000 (-1.5%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +0.9%, worst drop -17.1%, invested 61% of days
+- Paper account: $9,797.03 from $10,000 (-2.0%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +0.5%, worst drop -17.1%, invested 61% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -57,4 +57,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-12 | out → in | $47,606 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-19]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-20]]
