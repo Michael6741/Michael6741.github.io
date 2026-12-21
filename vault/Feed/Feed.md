@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-21 14:33 UTC
+updated: 2026-12-21 15:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -48,7 +48,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 92 | 102 |
+| [[BTC]] | 93 | 102 |
 | [[ETH]] | 13 | 11 |
 | [[ZEC]] | 3 | 3 |
 | [[AAVE]] | 2 | 0 |
@@ -71,12 +71,12 @@ None yet.
 | [[Market sentiment]] | 3 | 4 |
 | [[DeFi]] | 3 | 2 |
 | [[Inflation]] | 2 | 3 |
+| [[S&P 500]] | 2 | 0 |
 | [[AI boom (2023-)]] | 1 | 1 |
 | [[Rate hikes and cuts]] | 1 | 0 |
 | [[Interest rates]] | 1 | 0 |
 | [[Nasdaq-100]] | 1 | 0 |
 | [[Leverage]] | 1 | 1 |
-| [[S&P 500]] | 1 | 0 |
 | [[Dividends]] | 1 | 0 |
 
 ## Daily news notes
@@ -103,17 +103,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-21 14:33 | 10 |
-| CNBC Economy | ok | 2026-12-21 14:33 | 30 |
-| CNBC Markets | ok | 2026-12-21 14:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-21 15:33 | 10 |
+| CNBC Economy | ok | 2026-12-21 15:33 | 30 |
+| CNBC Markets | ok | 2026-12-21 15:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-21 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-21 14:33 | 30 |
-| Decrypt | ok | 2026-12-21 14:33 | 36 |
+| Cointelegraph | ok | 2026-12-21 15:33 | 30 |
+| Decrypt | ok | 2026-12-21 15:33 | 35 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-21 14:33 | 15 |
-| Federal Reserve | ok | 2026-12-21 14:33 | 20 |
-| SEC | ok | 2026-12-21 14:33 | 25 |
+| Fed speeches | ok | 2026-12-21 15:33 | 15 |
+| Federal Reserve | ok | 2026-12-21 15:33 | 20 |
+| SEC | ok | 2026-12-21 15:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | failed | 2026-12-21 02:33 | 429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?sortBy=sub |
 

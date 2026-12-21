@@ -34,12 +34,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 81,
-    "profit": -22.87,
-    "per_bet": -0.282,
-    "win_rate": 0.926,
-    "roi": -0.0282,
-    "lo95_per_bet": -0.916
+    "n": 82,
+    "profit": -22.46,
+    "per_bet": -0.274,
+    "win_rate": 0.927,
+    "roi": -0.0274,
+    "lo95_per_bet": -0.898
    }
   },
   {
@@ -76,11 +76,11 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 105,
-    "profit": 4.76,
-    "per_bet": 0.045,
-    "win_rate": 0.99,
-    "roi": 0.0045,
+    "n": 106,
+    "profit": 4.9,
+    "per_bet": 0.046,
+    "win_rate": 0.991,
+    "roi": 0.0046,
     "lo95_per_bet": -0.157
    }
   },
@@ -118,12 +118,12 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 84,
-    "profit": -32.42,
-    "per_bet": -0.386,
-    "win_rate": 0.857,
-    "roi": -0.0386,
-    "lo95_per_bet": -1.296
+    "n": 85,
+    "profit": -31.08,
+    "per_bet": -0.366,
+    "win_rate": 0.859,
+    "roi": -0.0366,
+    "lo95_per_bet": -1.256
    }
   },
   {
@@ -272,5 +272,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-21T14:36:46+00:00"
+ "updated": "2026-12-21T15:34:05+00:00"
 }
