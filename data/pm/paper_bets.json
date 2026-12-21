@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-21T12:34:03+00:00",
+ "updated_utc": "2026-12-21T13:34:01+00:00",
  "status": {
-  "runner": "GitHub Actions 1000003579",
-  "markets_seen": 3194,
-  "placed": 0,
+  "runner": "GitHub Actions 1000003586",
+  "markets_seen": 3234,
+  "placed": 1,
   "fills": 0,
-  "settled": 0,
+  "settled": 8,
   "error": null
  },
  "rules": {
@@ -73,11 +73,11 @@
    "bets": 12,
    "pending": 0,
    "cancelled": 23,
-   "settled": 8,
-   "won": 7,
-   "staked": 76.9,
-   "profit": -6.9,
-   "roi": -0.0897
+   "settled": 10,
+   "won": 8,
+   "staked": 96.3,
+   "profit": -16.3,
+   "roi": -0.1693
   },
   "weather-maker-any-95-99-1d": {
    "label": "kalshi weather: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -87,11 +87,11 @@
    "bets": 12,
    "pending": 0,
    "cancelled": 23,
-   "settled": 8,
-   "won": 7,
-   "staked": 76.9,
-   "profit": -6.9,
-   "roi": -0.0897
+   "settled": 10,
+   "won": 8,
+   "staked": 96.3,
+   "profit": -16.3,
+   "roi": -0.1693
   },
   "all-maker-no-95-99-1d": {
    "label": "kalshi all categories: buy NO priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -101,11 +101,11 @@
    "bets": 16,
    "pending": 0,
    "cancelled": 157,
-   "settled": 10,
-   "won": 9,
-   "staked": 96.1,
-   "profit": -6.1,
-   "roi": -0.0635
+   "settled": 12,
+   "won": 10,
+   "staked": 115.5,
+   "profit": -15.5,
+   "roi": -0.1342
   },
   "all-maker-any-95-99-1d": {
    "label": "kalshi all categories: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -115,18 +115,18 @@
    "bets": 17,
    "pending": 0,
    "cancelled": 299,
-   "settled": 11,
-   "won": 10,
-   "staked": 105.6,
-   "profit": -5.6,
-   "roi": -0.053
+   "settled": 13,
+   "won": 11,
+   "staked": 125.0,
+   "profit": -15.0,
+   "roi": -0.12
   },
   "poly-sports-second-outcome-50-70-2-3d": {
    "label": "Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70\u00a2, 2-3 days before (checks the study's best Polymarket result at real prices)",
    "mode": "taker",
    "strict": false,
    "study_test_ret": null,
-   "bets": 477,
+   "bets": 478,
    "pending": 0,
    "cancelled": 0,
    "settled": 297,
@@ -137,6 +137,28 @@
   }
  },
  "recent": [
+  {
+   "placed_utc": "2026-12-21 13:34",
+   "rule": "poly-sports-second-outcome-50-70-2-3d",
+   "mode": "taker",
+   "series": "uae1-and-khf-2026-12-24-more-markets",
+   "category": "sports",
+   "ticker": "poly:7894763",
+   "title": "Spread: Al-Nasr Dubai CSC (-1.5) \u2014 Khor Fakkan Club",
+   "side": "o1",
+   "price": 0.64,
+   "contracts": 15,
+   "fee": 0.1728,
+   "cost": 9.77,
+   "mid": 0.62,
+   "hours_left": 71.3,
+   "end_utc": "2026-12-24 12:50",
+   "status": "filled",
+   "result": "",
+   "payout": "",
+   "profit": "",
+   "settled_utc": ""
+  },
   {
    "placed_utc": "2026-12-21 09:34",
    "rule": "poly-sports-second-outcome-50-70-2-3d",
@@ -3409,28 +3431,6 @@
    "mid": "0.625",
    "hours_left": "69.4",
    "end_utc": "2026-12-23 19:00",
-   "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
-  },
-  {
-   "placed_utc": "2026-12-20 21:34",
-   "rule": "poly-sports-second-outcome-50-70-2-3d",
-   "mode": "taker",
-   "series": "dota2-huliga-synaps-2026-12-16",
-   "category": "sports",
-   "ticker": "poly:7850885",
-   "title": "Games Total: O/U 2.5 \u2014 Under",
-   "side": "o1",
-   "price": "0.6",
-   "contracts": "16",
-   "fee": "0.192",
-   "cost": "9.79",
-   "mid": "0.58",
-   "hours_left": "72.4",
-   "end_utc": "2026-12-23 22:00",
    "status": "filled",
    "result": "",
    "payout": "",
