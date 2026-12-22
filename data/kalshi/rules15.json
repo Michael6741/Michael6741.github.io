@@ -13,12 +13,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 97,
-    "profit": -21.49,
-    "per_bet": -0.222,
-    "win_rate": 0.928,
-    "roi": -0.0222,
-    "lo95_per_bet": -0.761
+    "n": 99,
+    "profit": -20.65,
+    "per_bet": -0.209,
+    "win_rate": 0.929,
+    "roi": -0.0209,
+    "lo95_per_bet": -0.733
    }
   },
   {
@@ -34,12 +34,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 90,
-    "profit": -18.68,
-    "per_bet": -0.208,
-    "win_rate": 0.933,
-    "roi": -0.0208,
-    "lo95_per_bet": -0.761
+    "n": 91,
+    "profit": -18.31,
+    "per_bet": -0.201,
+    "win_rate": 0.934,
+    "roi": -0.0201,
+    "lo95_per_bet": -0.754
    }
   },
   {
@@ -76,12 +76,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 118,
-    "profit": 6.68,
-    "per_bet": 0.057,
+    "n": 119,
+    "profit": 6.86,
+    "per_bet": 0.058,
     "win_rate": 0.992,
-    "roi": 0.0057,
-    "lo95_per_bet": -0.122
+    "roi": 0.0058,
+    "lo95_per_bet": -0.121
    }
   },
   {
@@ -118,12 +118,12 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 90,
-    "profit": -25.24,
-    "per_bet": -0.28,
-    "win_rate": 0.867,
-    "roi": -0.028,
-    "lo95_per_bet": -1.119
+    "n": 92,
+    "profit": -23.38,
+    "per_bet": -0.254,
+    "win_rate": 0.87,
+    "roi": -0.0254,
+    "lo95_per_bet": -1.015
    }
   },
   {
@@ -139,12 +139,12 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 50,
-    "profit": 3.31,
+    "n": 51,
+    "profit": 3.36,
     "per_bet": 0.066,
     "win_rate": 1.0,
     "roi": 0.0066,
-    "lo95_per_bet": 0.063
+    "lo95_per_bet": 0.062
    }
   }
  ],
@@ -272,5 +272,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-22T06:33:59+00:00"
+ "updated": "2026-12-22T07:33:56+00:00"
 }
