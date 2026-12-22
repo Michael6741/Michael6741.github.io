@@ -9,6 +9,14 @@ The newest papers on trading and markets from [arXiv](https://arxiv.org) (quanti
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
 ## Stocks
+### [How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors](https://arxiv.org/abs/2612.31948v1)
+2026-12-19 · Honggao Cao · about [[Trading costs]]
+> People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage. Published studies using brokerage records can compare investment outcomes, ...
+
+### [Building AI Agents for Nonstationary Environments in Finance and Beyond](https://arxiv.org/abs/2612.30728v1)
+2026-12-18 · Irene Aldridge
+> Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends o...
+
 ### [Probabilistic mid-price forecasting with relative order book representations](https://arxiv.org/abs/2612.21695v1)
 2026-12-14 · Peiguang Zhang, Heping Fang, Peng Yang · about [[Market regime]]
 > Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relat...
@@ -161,15 +169,11 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-11-16 · Andrew Kangmin Kim, Aurora Neyan Zhou · about [[Volatility]]
 > This study examines whether an adaptively estimated principal eigenportfolio improves equity beta hedging relative to capitalisation-weighted and equal-weighted market benchmarks. Using stock returns from a historically changing S&P 500 universe, it constructs a portfolio from the leading principal component of an exponentially weighted second-moment matrix of volatility-standardised returns. The ...
 
-### [Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization for Multi-Asset Portfolios](https://arxiv.org/abs/2611.19903v1)
-2026-11-15 ·  Supriadi · about [[Momentum]] · [[Risk parity]] · [[Drawdown]] · [[Sharpe ratio]] · [[Market regime]]
-> Nested Clustered Optimization (NCO) insulates asset allocation from Markowitz covariance ill-conditioning. However, classical tree clustering relies on static pairwise Pearson correlation, failing to capture time-varying, asymmetric downside risk contagion across multi-asset markets. We propose a unified deep graph machine learning architecture: Dynamic Spatio-Temporal Graph Attention Networks wit...
-
-### [Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents](https://arxiv.org/abs/2611.18150v1)
-2026-11-13 · Boming Yang, Yuquan Wang, Jiaxian Guo, Yusuke Iwasawa · about [[Drawdown]]
-> Multi-agent LLM systems are built by fixing a cast of roles and then designing how the cast coordinates. Which agents should make up the group for a given task is left to the designer, and the same cast is reused for every task. Financial trading makes the cost of that choice visible: stocks trade differently, and the trading styles suited to one need not suit another. We study task-conditioned pe...
-
 ## Crypto
+### [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](https://arxiv.org/abs/2612.31824v1)
+2026-12-19 · Gustavo Didier, Marian Gidea, Ruslan Gokhman
+> We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series. Specifically, we introduce a new procedure for selecting suitable values for two parameters of the TDA method, namely the time delay used to embed the time series in a high-dimensional space and the size of the sliding window applied to the time se...
+
 ### [Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974v1)
 2026-12-12 ·  Supriadi · about [[Drawdown]] · [[Sharpe ratio]]
 > Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for next-period variance or Sharpe ratios often face compounding drag in bull markets or sequence-of-returns vulnerability nea...
@@ -221,6 +225,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [How market volatility responds to a preceding price trend: a lag-resolved measurement in cryptocurrencies and equities](https://arxiv.org/abs/2611.04533v1)
 2026-11-03 · Gulsah Bicki, Taylan Akdogan
 > We quantify the response of market volatility to a preceding price trend as a function of lag at minute resolution. The asymmetry of the response is investigated. The sample consists of trades in three of the largest cryptocurrencies on a single exchange and in three large US stocks and the S&P 500 exchange-traded fund between 2020 and 2026. For the cryptocurrencies the asymmetry is positive, matc...
+
+### [Yield, Exit Liquidity and Looping in Tokenised Real-World-Asset Funds: A Stock-Flow Simulation of Seventeen Funds on Solana Lending Venues](https://arxiv.org/abs/2612.31416v1)
+2026-11-02 · Stylianos Kampakis, Linas Stankevičius · about [[Volatility]] · [[On-chain data]]
+> Tokenisation lets investors trade fund shares on a blockchain at any hour, but the loans, receivables and bills inside those funds still take days or months to turn into cash. On Solana, many of these tokens are also posted as collateral and borrowed against, so a fund can be held partly by leveraged investors who may need to unwind at once. This paper asks what each fund really pays for its risks...
 
 ### [Sparse Autoencoders as Implicit Diversification Regularisers for Cross-Sectional Cryptocurrency Returns](https://arxiv.org/abs/2610.39205v1)
 2026-10-29 · Weijia Han, Lisha Qu
@@ -321,13 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [The Loop-Gain Matrix: Coupled Rebalancing Feedback and the Blind Spots of Scalar Stability Monitoring](https://arxiv.org/abs/2608.22768v1)
 2026-08-24 · Jihwan Woo
 > The stability of markets hosting leveraged exchange-traded products is governed not by any single product's loop gain but by the spectral radius of a loop-gain matrix, and scalar per-product monitoring underestimates system feedback by construction. Recent work measures the self-reinforcement of a leveraged fund's daily close rebalancing through a scalar loop gain and treats cross-asset spillovers...
-
-### [Short-horizon mean reversion in cryptocurrency markets: a matched cross-market measurement](https://arxiv.org/abs/2608.21888v1)
-2026-08-22 · Nadav A. Kitron, Jonathan M. Wengrowicz
-> At 15-minute horizons, directional mean reversion is far stronger and more pervasive in cryptocurrency markets than in US equities: scored under one matched, strictly out-of-sample protocol, 90% of 183 Binance pairs carry significant directional reversal against 2.7% of 187 US stocks and ETFs, in every focal coin-year since 2021. The signal lives in signs, not magnitudes: lag-one return autocorrel...
-
-### [Universality and Heterogeneity of Stylized Facts in Cryptocurrency and Equity Markets](https://arxiv.org/abs/2608.10852v2)
-2026-08-11 · Jaesung Kim, Changhee Cho, Jae Woo Lee
-> This study investigates whether the macroscopic statistical maturity of cryptocurrencies implies dynamical equivalence with an equity-market benchmark. We analyze one-minute data (2020--2025) for Bitcoin, Ethereum, XRP, and E-mini S\&P~500 futures using the Complexity--Entropy Causality Plane (CECP) and directed horizontal visibility graphs (DHVG). While conventional stylized facts overlap across ...
 
 Back to [[Feed]]

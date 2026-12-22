@@ -1,63 +1,62 @@
 {
- "updated": "2026-12-22T01:30:34+00:00",
+ "updated": "2026-12-22T02:33:48+00:00",
  "sources": {
   "_feeds": {
-   "tried": "2026-12-22T01:30:34+00:00"
+   "tried": "2026-12-22T02:33:48+00:00"
   },
   "CoinDesk": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": false,
    "last_ok": "2026-12-07T03:34:19+00:00",
    "items": 25,
    "error": "429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
   },
   "Cointelegraph": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 30
   },
   "Decrypt": {
-   "tried": "2026-12-22T01:30:34+00:00",
-   "ok": false,
-   "last_ok": "2026-12-22T00:33:27+00:00",
-   "items": 35,
-   "error": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=30)"
+   "tried": "2026-12-22T02:33:48+00:00",
+   "ok": true,
+   "last_ok": "2026-12-22T02:33:48+00:00",
+   "items": 35
   },
   "Bitcoin Magazine": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 10
   },
   "CNBC Markets": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 30
   },
   "CNBC Economy": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 30
   },
   "Federal Reserve": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 20
   },
   "Fed speeches": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 15
   },
   "SEC": {
-   "tried": "2026-12-22T01:30:34+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-22T01:30:34+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 25
   },
   "SEC EDGAR filings": {
@@ -66,23 +65,22 @@
    "error": "off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule)"
   },
   "FRED economy numbers": {
-   "tried": "2026-12-21T14:33:46+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": false,
    "last_ok": "2026-12-09T02:37:11+00:00",
    "items": 7,
    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=90)"
   },
   "arXiv papers": {
-   "tried": "2026-12-21T14:33:46+00:00",
-   "ok": false,
-   "last_ok": "2026-12-21T02:33:29+00:00",
-   "items": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?sortBy=submittedDate&sortOrder=descending&max_results=50&search_query=(abs:bitcoin%20OR%20abs:cryptocurrency%20OR%20abs:"
+   "tried": "2026-12-22T02:33:48+00:00",
+   "ok": true,
+   "last_ok": "2026-12-22T02:33:48+00:00",
+   "items": 4
   },
   "CoinGecko": {
-   "tried": "2026-12-21T20:33:22+00:00",
+   "tried": "2026-12-22T02:33:48+00:00",
    "ok": true,
-   "last_ok": "2026-12-21T20:33:22+00:00",
+   "last_ok": "2026-12-22T02:33:48+00:00",
    "items": 1
   }
  }

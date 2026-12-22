@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-22T01:31:42+00:00
+updated: 2026-12-22T02:36:19+00:00
 tags: [kalshi, paper, prediction-markets]
 ---
 # Prediction-market paper bets
@@ -9,7 +9,7 @@ tags: [kalshi, paper, prediction-markets]
 
 Paper bets at Kalshi's real prices in every category, following the rules that passed the [[Prediction markets study (Dec 2026)]]. No account, no money, no orders. Bets are P$10 each, a winning contract pays $1, fees are Kalshi's. "Resting" bets only count if Kalshi's trades went through our price within the hour; otherwise they are cancelled.
 
-- Last run 2026-12-22T01:31 UTC on GitHub Actions 1000003690: looked at 3363 markets, placed 17, fills checked 9, settled 0.
+- Last run 2026-12-22T02:36 UTC on GitHub Actions 1000003699: looked at 3322 markets, placed 0, fills checked 0, settled 0.
 
 | Rule | How | Bets | Settled | Won | Staked | Profit | Return | In the study |
 |---|---|---|---|---|---|---|---|---|
