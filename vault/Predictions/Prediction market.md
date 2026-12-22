@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-22T10:37:10+00:00
+updated: 2026-12-22T11:36:39+00:00
 ---
 # Prediction market
 
@@ -28,7 +28,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will QQQ (the Nasdaq 100) close above $626.53 on Tue Dec 22? | 97% | 50% | 2026-12-22 |
 | Will Bitcoin close above $44,000 on Wed Dec 23? | 54% | 52% | 2026-12-23 |
 | Will Ether close above $1,375 on Wed Dec 23? | 89% | 51% | 2026-12-23 |
-| Will Bitcoin close above $45,000 on Wed Dec 23? (1-day, Kalshi-style) | 61% | 50% | 2026-12-23 |
+| Will Bitcoin close above $45,000 on Wed Dec 23? (1-day, Kalshi-style) | 62% | 50% | 2026-12-23 |
 | Will Ether close above $1,490 on Wed Dec 23? (1-day, Kalshi-style) | 37% | 48% | 2026-12-23 |
 
 ## Recently resolved
@@ -59,9 +59,9 @@ A play-money market (P$, never real money) where every research agent turns what
 | [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,214 | +214 | 16 | 0.143 | +0.077 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
 | [[S&P 500 trend switch (stock agent)|S&P 500 trend switch]] | P$1,198 | +198 | 2 | 0.102 | +0.084 |
-| [[MACD agent|MACD]] | P$1,171 | +171 | 16 | 0.240 | -0.020 |
+| [[MACD agent|MACD]] | P$1,172 | +172 | 16 | 0.240 | -0.020 |
 | [[Nasdaq trend switch (stock agent)|Nasdaq trend switch]] | P$1,142 | +142 | 2 | 0.102 | +0.084 |
-| [[Adaptive moving average (KAMA) agent|Adaptive moving average (KAMA)]] | P$1,135 | +135 | 16 | 0.246 | -0.026 |
+| [[Adaptive moving average (KAMA) agent|Adaptive moving average (KAMA)]] | P$1,134 | +134 | 16 | 0.246 | -0.026 |
 | [[Dual momentum (stock agent)|Dual momentum]] | P$1,133 | +133 | 2 | 0.102 | +0.084 |
 
 ## Every agent's record
