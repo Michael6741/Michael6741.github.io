@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-22 07:33 UTC
+updated: 2026-12-22 08:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -17,8 +17,8 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - Inflation (CPI, past 12 months): 4.08%
 
 ## The whole crypto market (CoinGecko)
-- Total crypto market cap: $1.71 trillion (-2.8% in 24 hours)
-- [[BTC]] dominance: 53.2% · [[ETH]] dominance: 10.7%
+- Total crypto market cap: $1.67 trillion (-5.0% in 24 hours)
+- [[BTC]] dominance: 54.2% · [[ETH]] dominance: 10.6%
 
 ## Latest official releases (Fed, SEC)
 - 2026-12-21 · Federal Reserve: [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
@@ -59,7 +59,7 @@ None yet.
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Regulatory risk]] | 17 | 18 |
+| [[Regulatory risk]] | 18 | 18 |
 | [[Exchange risk]] | 10 | 8 |
 | [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 9 | 11 |
 | [[Stablecoins]] | 6 | 8 |
@@ -104,17 +104,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-22 07:33 | 10 |
-| CNBC Economy | ok | 2026-12-22 07:33 | 30 |
-| CNBC Markets | ok | 2026-12-22 07:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-22 08:33 | 10 |
+| CNBC Economy | ok | 2026-12-22 08:33 | 30 |
+| CNBC Markets | ok | 2026-12-22 08:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
-| CoinGecko | ok | 2026-12-22 02:33 | 1 |
-| Cointelegraph | ok | 2026-12-22 07:33 | 30 |
-| Decrypt | ok | 2026-12-22 07:33 | 35 |
+| CoinGecko | ok | 2026-12-22 08:33 | 1 |
+| Cointelegraph | ok | 2026-12-22 08:33 | 30 |
+| Decrypt | ok | 2026-12-22 08:33 | 35 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-22 07:33 | 15 |
-| Federal Reserve | ok | 2026-12-22 07:33 | 20 |
-| SEC | ok | 2026-12-22 07:33 | 25 |
+| Fed speeches | ok | 2026-12-22 08:33 | 15 |
+| Federal Reserve | ok | 2026-12-22 08:33 | 20 |
+| SEC | ok | 2026-12-22 08:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-22 02:33 | 4 |
 
