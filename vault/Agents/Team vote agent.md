@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9700.72
-paper_return: -0.0299
-last_365d_return: -0.1090
+paper_value: 9586.13
+paper_return: -0.0414
+last_365d_return: -0.1226
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-21 00:33 UTC"
+updated: "2026-12-22 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Team vote agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Each month, follows the 8 agents with the best Sharpe over the past year, weighted by that Sharpe. Strategy note: [[Team vote]]
 
-## Right now (2026-12-20 close)
-- Signal: **invested** ([[Bitcoin|BTC]] 48%)
-- Paper account: $9,700.72 from $10,000 (-3.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -10.9%, worst drop -14.9%, invested 74% of days
+## Right now (2026-12-21 close)
+- Signal: **invested** ([[Bitcoin|BTC]] 15%)
+- Paper account: $9,586.13 from $10,000 (-4.1%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -12.3%, worst drop -15.1%, invested 74% of days
 
 ## What the research says
 Notes about this agent: [[Beat the S&P 500 study (Dec 2026)]] · [[Lesson - Picking last year's best agents backfired]] · [[Team agents]] · [[Prediction market]]
@@ -54,4 +54,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-04 | in → out | $45,443 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-20]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-21]]

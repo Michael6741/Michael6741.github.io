@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9439.67
-paper_return: -0.0560
-last_365d_return: -0.0691
+paper_value: 9365.35
+paper_return: -0.0635
+last_365d_return: -0.0794
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-21 00:33 UTC"
+updated: "2026-12-22 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Market mood switch agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Each January, learns which 3 agents did best in bull, bear and sideways markets; each day follows the ones that suit today's mood. Strategy note: [[Market mood switch]]
 
-## Right now (2026-12-20 close)
+## Right now (2026-12-21 close)
 - Signal: **invested** ([[Bitcoin|BTC]] 33%)
-- Paper account: $9,439.67 from $10,000 (-5.6%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -6.9%, worst drop -20.6%, invested 76% of days
+- Paper account: $9,365.35 from $10,000 (-6.3%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -7.9%, worst drop -20.6%, invested 76% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]] · [[Prediction market]]
@@ -29,7 +29,7 @@ Lessons for team methods: [[Lesson - Combining agents did not beat Twin Trend]] 
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **2 of 9** made money (22%), average win +8.8%, average loss -3.2%
+- Last 365 days: **2 of 8** made money (25%), average win +8.8%, average loss -3.5%
 - Since 2019: **18 of 92** made money (20%), average win +39.6%, average loss -1.7%
 - Live paper: 0 of 1 closed votes made money (one open since 2026-12-12)
 
@@ -56,4 +56,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-03 | out → in | $52,753 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-20]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-21]]
