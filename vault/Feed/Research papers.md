@@ -9,6 +9,10 @@ The newest papers on trading and markets from [arXiv](https://arxiv.org) (quanti
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
 ## Stocks
+### [Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model](https://arxiv.org/abs/2612.35397v1)
+2026-12-21 · Ixandra Achitouv, Theodore Farmachidi
+> Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financi...
+
 ### [How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors](https://arxiv.org/abs/2612.31948v1)
 2026-12-19 · Honggao Cao · about [[Trading costs]]
 > People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage. Published studies using brokerage records can compare investment outcomes, ...
@@ -64,6 +68,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021v2)
 2026-12-01 · Christian Abou Hamad, Dorian Delacour, Theodore Gourgues-Nassans, Carl Handouka
 > End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to place a long-only optimizer inside the training loop so the model learns from the exact rule it will face in practice. We test whether this alignment actually helps or whether forbidding short sales instead blocks the learning s...
+
+### [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021v3)
+2026-12-01 · Christian Abou Hamad, Dorian Delacour, Theodore Gourgues-Nassans, Carl Handouka
+> End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to place a long-only optimizer inside the training loop to match the mandate. We test whether this alignment helps or whether forbidding short sales blocks the learning signal. Because a long-only minimum-variance portfolio holds f...
 
 ### [Two Faces of Financial Chaos](https://arxiv.org/abs/2611.41833v1)
 2026-11-30 · Masoud Ataei, Shengyuan Chen, Zijiang Yang, Sepideh Forouzi · about [[Volatility]] · [[Market regime]]
@@ -160,14 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Covariate-Indexed Inclusion Probabilities on Unbalanced Panels](https://arxiv.org/abs/2611.22730v1)
 2026-11-17 · Paul Schneider
 > We estimate the probability that an item with given covariates belongs to a set when the cross-section changes over time and items and periods are dependent. We propose two convex models whose fitted probabilities are nonnegative by construction and remain valid whatever the dependence between items, for which we establish consistency, finite-sample bounds and limit distributions for serially depe...
-
-### [Revisiting Equity-Bond Diversification under Tail Risk and Structural Market Change: Evidence from Global ETFs and Model-Implied Option Prices](https://arxiv.org/abs/2611.21897v1)
-2026-11-16 · Farzana Afroz, Abootaleb Shirvani, Nicholas Appiah, Svetlozar T. Rachev · about [[Volatility]] · [[Sharpe ratio]]
-> This study examines thirty equity--bond and multi-asset exchange-traded funds (ETFs) listed in the United States, Canada, and Australia using daily U.S.-dollar returns over 2020--2024. A rolling-window framework compares minimum-variance and Conditional Value-at-Risk (CVaR) portfolio optimization under long-only and long--short constraints against an equally weighted benchmark. Performance is asse...
-
-### [EWMA Principal Eigenportfolios of Equity Returns: Market Representation and Beta-Hedging Performance](https://arxiv.org/abs/2611.20363v1)
-2026-11-16 · Andrew Kangmin Kim, Aurora Neyan Zhou · about [[Volatility]]
-> This study examines whether an adaptively estimated principal eigenportfolio improves equity beta hedging relative to capitalisation-weighted and equal-weighted market benchmarks. Using stock returns from a historically changing S&P 500 universe, it constructs a portfolio from the leading principal component of an exponentially weighted second-moment matrix of volatility-standardised returns. The ...
 
 ## Crypto
 ### [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](https://arxiv.org/abs/2612.31824v1)
