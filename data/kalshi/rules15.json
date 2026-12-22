@@ -97,12 +97,12 @@
    "until": null,
    "why": "passed the first simulation (2026-12-15); on trial",
    "score": {
-    "n": 93,
-    "profit": -52.34,
-    "per_bet": -0.563,
-    "win_rate": 0.301,
-    "roi": -0.0563,
-    "lo95_per_bet": -3.661
+    "n": 94,
+    "profit": -62.73,
+    "per_bet": -0.667,
+    "win_rate": 0.298,
+    "roi": -0.0667,
+    "lo95_per_bet": -3.731
    }
   },
   {
@@ -113,17 +113,17 @@
    "coin": "ETH",
    "id": "band:m7:85-92",
    "name": "Buy the side priced 85-92c after 7 minutes",
-   "status": "active",
+   "status": "retired",
    "since": "2026-12-16T05:09:11+00:00",
-   "until": null,
-   "why": "passed the 2026-12-16 re-test: test 283 bets, ROI +4.4%, cautious +0.103/bet; 2.6 rules pass by luck alone, so on trial",
+   "until": "2026-12-22T22:02:48+00:00",
+   "why": "losing after 100 picks (P$-14.60 after fees)",
    "score": {
-    "n": 99,
-    "profit": -15.94,
-    "per_bet": -0.161,
-    "win_rate": 0.879,
-    "roi": -0.0161,
-    "lo95_per_bet": -0.901
+    "n": 100,
+    "profit": -14.6,
+    "per_bet": -0.146,
+    "win_rate": 0.88,
+    "roi": -0.0146,
+    "lo95_per_bet": -0.889
    }
   },
   {
@@ -218,6 +218,13 @@
    "rule": "Buy the side priced 92-97c after 12 minutes",
    "change": "retired",
    "why": "losing after 100 picks (P$-20.29 after fees)"
+  },
+  {
+   "date": "2026-12-22",
+   "coin": "ETH",
+   "rule": "Buy the side priced 85-92c after 7 minutes",
+   "change": "retired",
+   "why": "losing after 100 picks (P$-14.60 after fees)"
   }
  ],
  "weeks": [
@@ -279,5 +286,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-22T21:34:11+00:00"
+ "updated": "2026-12-22T22:02:49+00:00"
 }
