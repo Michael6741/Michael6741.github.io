@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9729.78
-paper_return: -0.0270
-last_365d_return: 0.0046
+paper_value: 9788.77
+paper_return: -0.0211
+last_365d_return: 0.0131
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-22 00:33 UTC"
+updated: "2026-12-23 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Conviction sizing agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] and ETH in proportion to how many of the 7 trend agents agree, sized to about 40% yearly volatility. Strategy note: [[Conviction sizing]]
 
-## Right now (2026-12-21 close)
-- Signal: **invested** (BTC 4%, ETH 15%)
-- Paper account: $9,729.78 from $10,000 (-2.7%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +0.5%, worst drop -13.0%, invested 82% of days
+## Right now (2026-12-22 close)
+- Signal: **invested** (BTC 18%, ETH 19%)
+- Paper account: $9,788.77 from $10,000 (-2.1%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +1.3%, worst drop -13.0%, invested 82% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]] · [[Prediction market]]
@@ -29,12 +29,12 @@ Lessons for team methods: [[Lesson - Combining agents did not beat Twin Trend]] 
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **4 of 24** made money (17%), average win +5.3%, average loss -1.3%
+- Last 365 days: **4 of 23** made money (17%), average win +5.3%, average loss -1.3%
 - Since 2019: **71 of 249** made money (29%), average win +6.4%, average loss -1.1%
 - Live paper: 0 of 4 closed votes made money (one open since 2026-12-12)
 
 ## Team details ([[Team agents]])
-- Trend agents agreeing: BTC 14%, ETH 57%
+- Trend agents agreeing: BTC 71%, ETH 71%
 
 ### Tested from 2019-01-01 vs [[Twin Trend]] ([[Walk-forward test]])
 | | This agent | Twin Trend |
@@ -56,4 +56,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-05 | in → out | $43,018 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-21]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-22]]

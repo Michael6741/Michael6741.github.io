@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Trend"
-signal: "out"
-paper_value: 9794.94
-paper_return: -0.0205
-last_365d_return: 0.1369
+signal: "in"
+paper_value: 9780.25
+paper_return: -0.0220
+last_365d_return: 0.1352
 tests_passed: 4
 smart: "no"
 db_trades: 110842
 db_win_rate: 0.292
-updated: "2026-12-22 00:33 UTC"
-tags: [agent, trend, out]
+updated: "2026-12-23 00:33 UTC"
+tags: [agent, trend, in]
 ---
 # Time-series momentum agent
 
@@ -18,10 +18,10 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while it is up over the last 14 days. Strategy note: [[Time-series momentum]]
 
-## Right now (2026-12-21 close)
-- Signal: **in cash** (all cash)
-- Paper account: $9,794.94 from $10,000 (-2.1%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +13.7%, worst drop -17.6%, invested 44% of days
+## Right now (2026-12-22 close)
+- Signal: **invested** (BTC 100%)
+- Paper account: $9,780.25 from $10,000 (-2.2%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +13.5%, worst drop -17.6%, invested 44% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -44,7 +44,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: **7 of 22** made money (32%), average win +6.7%, average loss -2.1%
 - Since 2019: **60 of 177** made money (34%), average win +13.6%, average loss -3.0%
-- Live paper: 0 of 1 closed votes made money
+- Live paper: 0 of 1 closed votes made money (one open since 2026-12-22)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 4 of 6 tests · 2019-2026: +55.6%/yr, Sharpe 1.24, worst drop -50.3%
@@ -52,8 +52,9 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-22 | out → in | $47,976 |
 | 2026-12-21 | in → out | $44,996 |
 | 2026-12-18 | out → in | $45,697 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-21]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-22]]
