@@ -71,17 +71,17 @@
    "coin": "ETH",
    "id": "band:m11:97-99.5",
    "name": "Buy the side priced 97-99.5c after 11 minutes",
-   "status": "active",
+   "status": "retired",
    "since": "2026-12-16T00:00:00Z",
-   "until": null,
-   "why": "passed the first simulation (2026-12-15); on trial",
+   "until": "2026-12-23T01:39:12+00:00",
+   "why": "losing after 140 picks (P$-0.36 after fees)",
    "score": {
-    "n": 137,
-    "profit": 9.23,
-    "per_bet": 0.067,
-    "win_rate": 0.993,
-    "roi": 0.0067,
-    "lo95_per_bet": -0.094
+    "n": 140,
+    "profit": -0.36,
+    "per_bet": -0.003,
+    "win_rate": 0.986,
+    "roi": -0.0003,
+    "lo95_per_bet": -0.219
    }
   },
   {
@@ -225,6 +225,13 @@
    "rule": "Buy the side priced 85-92c after 7 minutes",
    "change": "retired",
    "why": "losing after 100 picks (P$-14.60 after fees)"
+  },
+  {
+   "date": "2026-12-23",
+   "coin": "ETH",
+   "rule": "Buy the side priced 97-99.5c after 11 minutes",
+   "change": "retired",
+   "why": "losing after 140 picks (P$-0.36 after fees)"
   }
  ],
  "weeks": [
@@ -286,5 +293,5 @@
   }
  ],
  "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-23T00:34:09+00:00"
+ "updated": "2026-12-23T01:39:12+00:00"
 }

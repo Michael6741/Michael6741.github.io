@@ -1,23 +1,24 @@
 [
  {
-  "name": "Sim candidate",
-  "status": "unproven",
-  "label": "buy NO when YES costs 85-95\u00a2, 12-30h, above+below",
+  "name": "Sim pick 1",
+  "status": "passed",
+  "label": "buy YES when YES costs 5-15\u00a2, 30h+, above+below+range",
   "rule": {
    "family": "longshot",
-   "hmin": 12,
-   "hmax": 30,
+   "hmin": 30,
+   "hmax": 1000000000.0,
    "kinds": [
     "above",
-    "below"
+    "below",
+    "range"
    ],
-   "plo": 0.85,
-   "phi": 0.95,
-   "dir": "no",
+   "plo": 0.05,
+   "phi": 0.15,
+   "dir": "yes",
    "lo": 0.0,
    "hi": 1.0,
    "side": "both",
-   "id": 722
+   "id": 1229
   }
  }
 ]
