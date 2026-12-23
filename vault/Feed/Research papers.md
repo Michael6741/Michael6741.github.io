@@ -9,6 +9,10 @@ The newest papers on trading and markets from [arXiv](https://arxiv.org) (quanti
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
 ## Stocks
+### [Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision](https://arxiv.org/abs/2612.36065v1)
+2026-12-22 · Nick Firoozye, Philip Treleaven · about [[Market regime]] · [[Backtesting]]
+> Passive limit-order execution depends on the volume resting ahead in the price-level queue, which is exact in order-by-order (Level-3, L3) feeds but unobservable in aggregated depth-by-price (Level-2, L2) feeds. Existing L2 backtesters and execution engines either assume fixed heuristics based on queue fraction or ignore cancellations altogether. We cast L2 queue-position tracking as an online est...
+
 ### [Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model](https://arxiv.org/abs/2612.35397v1)
 2026-12-21 · Ixandra Achitouv, Theodore Farmachidi
 > Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financi...
@@ -164,10 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers](https://arxiv.org/abs/2611.23126v1)
 2026-11-17 · Chariton Chalvatzis
 > More historical data can improve estimation while introducing relationships that transfer poorly to current market conditions. We therefore examine how training quantity and historical selection interact with forecast horizon in intraday equity prediction. We deploy twelve configurations which combine four sampling and validation policies with 6, 12 and 24 month training quantities under a fixed c...
-
-### [Covariate-Indexed Inclusion Probabilities on Unbalanced Panels](https://arxiv.org/abs/2611.22730v1)
-2026-11-17 · Paul Schneider
-> We estimate the probability that an item with given covariates belongs to a set when the cross-section changes over time and items and periods are dependent. We propose two convex models whose fitted probabilities are nonnegative by construction and remain valid whatever the dependence between items, for which we establish consistency, finite-sample bounds and limit distributions for serially depe...
 
 ## Crypto
 ### [Parameter Selection for Topological Data Analysis of Financial Market Instabilities](https://arxiv.org/abs/2612.31824v1)
