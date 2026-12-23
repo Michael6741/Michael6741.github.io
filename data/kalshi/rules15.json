@@ -29,17 +29,17 @@
    "coin": "ETH",
    "id": "band:m12:92-97",
    "name": "Buy the side priced 92-97c after 12 minutes",
-   "status": "active",
+   "status": "retired",
    "since": "2026-12-16T00:00:00Z",
-   "until": null,
-   "why": "passed the first simulation (2026-12-15); on trial",
+   "until": "2026-12-23T05:36:36+00:00",
+   "why": "losing after 100 picks (P$-23.55 after fees)",
    "score": {
-    "n": 99,
-    "profit": -23.92,
-    "per_bet": -0.242,
-    "win_rate": 0.929,
-    "roi": -0.0242,
-    "lo95_per_bet": -0.817
+    "n": 100,
+    "profit": -23.55,
+    "per_bet": -0.236,
+    "win_rate": 0.93,
+    "roi": -0.0236,
+    "lo95_per_bet": -0.76
    }
   },
   {
@@ -139,8 +139,8 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 61,
-    "profit": 4.02,
+    "n": 62,
+    "profit": 4.09,
     "per_bet": 0.066,
     "win_rate": 1.0,
     "roi": 0.0066,
@@ -232,6 +232,27 @@
    "rule": "Buy the side priced 97-99.5c after 11 minutes",
    "change": "retired",
    "why": "losing after 140 picks (P$-0.36 after fees)"
+  },
+  {
+   "date": "2026-12-23",
+   "coin": "BTC",
+   "rule": "(none)",
+   "change": "nothing switched on",
+   "why": "1 rules passed, no more than the 3.4 that pass by luck alone"
+  },
+  {
+   "date": "2026-12-23",
+   "coin": "ETH",
+   "rule": "(none)",
+   "change": "nothing switched on",
+   "why": "2 rules passed, no more than the 4.6 that pass by luck alone"
+  },
+  {
+   "date": "2026-12-23",
+   "coin": "ETH",
+   "rule": "Buy the side priced 92-97c after 12 minutes",
+   "change": "retired",
+   "why": "losing after 100 picks (P$-23.55 after fees)"
   }
  ],
  "weeks": [
@@ -290,8 +311,64 @@
      "switched_on": 2
     }
    }
+  },
+  {
+   "date": "2026-12-23",
+   "rules_tested": 428,
+   "coins": {
+    "BTC": {
+     "windows": 4969,
+     "passed": 1,
+     "passed_by_luck": 3.4,
+     "brier_kalshi_m13": 0.0684,
+     "brier_model_m13": 0.0795,
+     "best": [
+      {
+       "rule": "Volatility model beats Kalshi's ask by 5c+ at minute 14",
+       "test_roi": 0.3636,
+       "test_n": 947
+      },
+      {
+       "rule": "Volatility model beats Kalshi's ask by 5c+ at minute 11",
+       "test_roi": 0.297,
+       "test_n": 792
+      },
+      {
+       "rule": "Volatility model beats Kalshi's ask by 10c+ at minute 12",
+       "test_roi": 0.2148,
+       "test_n": 464
+      }
+     ],
+     "switched_on": 0
+    },
+    "ETH": {
+     "windows": 4969,
+     "passed": 2,
+     "passed_by_luck": 4.6,
+     "brier_kalshi_m13": 0.0619,
+     "brier_model_m13": 0.0773,
+     "best": [
+      {
+       "rule": "Buy the side priced 27-42c at minute 12",
+       "test_roi": 0.1702,
+       "test_n": 241
+      },
+      {
+       "rule": "Volatility model beats Kalshi's ask by 2c+ at minute 13",
+       "test_roi": 0.1533,
+       "test_n": 1379
+      },
+      {
+       "rule": "Volatility model beats Kalshi's ask by 5c+ at minute 1",
+       "test_roi": 0.1449,
+       "test_n": 185
+      }
+     ],
+     "switched_on": 0
+    }
+   }
   }
  ],
- "last_weekly": "2026-12-16T05:09:11+00:00",
- "updated": "2026-12-23T04:34:03+00:00"
+ "last_weekly": "2026-12-23T05:36:35+00:00",
+ "updated": "2026-12-23T05:36:36+00:00"
 }
