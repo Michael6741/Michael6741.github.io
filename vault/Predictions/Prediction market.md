@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-24T22:41:19+00:00
+updated: 2026-12-24T23:39:12+00:00
 ---
 # Prediction market
 
@@ -29,7 +29,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will Bitcoin close above $47,000 on Thu Dec 31? | 77% | 50% | 2026-12-31 |
 | Will Bitcoin close above $47,000 on Fri Dec 25? (1-day, Kalshi-style) | 85% | 50% | 2026-12-25 |
 | Will Ether close above $1,520 on Fri Dec 25? (1-day, Kalshi-style) | 79% | 52% | 2026-12-25 |
-| Will Ether close above $1,525 on Thu Dec 31? | 61% | 50% | 2026-12-31 |
+| Will Ether close above $1,525 on Thu Dec 31? | 64% | 50% | 2026-12-31 |
 
 ## Recently resolved
 | Question | Answer | Final crowd chance | Actual |
@@ -53,15 +53,15 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| Market baseline | P$1,588 | +588 | 23 | 0.191 |  |
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,521 | +521 | 21 | 0.128 | +0.064 |
+| Market baseline | P$1,590 | +590 | 23 | 0.191 |  |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,527 | +527 | 21 | 0.128 | +0.064 |
 | [[MACD agent|MACD]] | P$1,365 | +365 | 21 | 0.209 | -0.017 |
 | [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,316 | +316 | 21 | 0.203 | -0.012 |
 | [[Team vote agent|Team vote]] | P$1,296 | +296 | 21 | 0.209 | -0.017 |
 | [[Active-address momentum agent|Active-address momentum]] | P$1,275 | +275 | 21 | 0.203 | -0.012 |
 | [[All-weather mix (stock agent)|All-weather mix]] | P$1,231 | +231 | 2 | 0.124 | +0.062 |
 | [[Day-of-week agent|Day-of-week]] | P$1,218 | +218 | 21 | 0.200 | -0.008 |
-| [[Conviction sizing agent|Conviction sizing]] | P$1,214 | +214 | 21 | 0.196 | -0.004 |
+| [[Conviction sizing agent|Conviction sizing]] | P$1,216 | +216 | 21 | 0.196 | -0.004 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
 
 ## Every agent's record
