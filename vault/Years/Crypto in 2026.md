@@ -1,14 +1,14 @@
 ---
 type: "year"
 year: 2026
-btc_return: -0.4518
+btc_return: -0.4629
 btc_worst_drop: -0.5567
 tags: [year, market]
 ---
 # Crypto in 2026
 
-- [[BTC]]: -45% ($87,517 → $47,976), high $97,044, low $43,018, worst drop inside the year -56%
-- [[ETH]]: -48%
+- [[BTC]]: -46% ($87,517 → $47,003), high $97,044, low $43,018, worst drop inside the year -56%
+- [[ETH]]: -49%
 - Market mood ([[Market regime]]): bull 20% of days, bear 75%, sideways 5%
 
 ## Best and worst coins
@@ -17,8 +17,8 @@ Worst: [[DOT]] -67%, [[FIL]] -66%, [[BCH]] -64%
 
 ## Agents this year (rules replayed on BTC, after costs)
 - [[Twin Trend]]: +20%
-- Best: [[Time-series momentum agent|Time-series momentum]] +13%, [[Moving-average filter agent|Moving-average filter]] +9%
-- Worst: [[Day-of-week agent|Day-of-week]] -57%, [[Turn of the month agent|Turn of the month]] -48%, [[Exchange net flows agent|Exchange net flows]] -46%
+- Best: [[Time-series momentum agent|Time-series momentum]] +11%, [[Moving-average filter agent|Moving-average filter]] +7%
+- Worst: [[Day-of-week agent|Day-of-week]] -58%, [[Turn of the month agent|Turn of the month]] -49%, [[ETH-BTC rotation agent|ETH-BTC rotation]] -47%
 
 ## What happened
 Events: [[2025-26 bear market]]

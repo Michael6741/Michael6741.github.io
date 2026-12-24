@@ -9,7 +9,7 @@ tests_passed: 1
 smart: "no"
 db_trades: 37890
 db_win_rate: 0.548
-updated: "2026-12-23 00:33 UTC"
+updated: "2026-12-24 00:33 UTC"
 tags: [agent, mean-reversion, out]
 ---
 # Bollinger band reversion agent
@@ -18,7 +18,7 @@ tags: [agent, mean-reversion, out]
 
 **Rule:** Buys [[Bitcoin|BTC]] 2.5 standard deviations below its 20-day average, sells back at the average. Strategy note: [[Bollinger band reversion]]
 
-## Right now (2026-12-22 close)
+## Right now (2026-12-23 close)
 - Signal: **in cash** (all cash)
 - Paper account: $8,733.94 from $10,000 (-12.7%) since 2026-12-03
 - Same rules over the last 365 days, after costs: -25.9%, worst drop -40.1%, invested 23% of days
@@ -55,4 +55,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-22 | in → out | $47,976 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-22]]
+Family: [[Mean reversion]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-23]]
