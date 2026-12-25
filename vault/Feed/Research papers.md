@@ -13,6 +13,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-12-24 · Tomonori Kanno
 > We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by ...
 
+### [How Fair Can Auto-Deleveraging Be Without Increasing Risk?](https://arxiv.org/abs/2612.40535v1)
+2026-12-24 · Pranay Anchuri
+> Perpetual futures let traders go long or short on an asset by posting equity against a position. When the price moves faster than an exchange can liquidate losing positions, the exchange forcibly closes winning positions to cover the losses. This is called auto-deleveraging. The exchange must decide which accounts to cut, by how much, and how fair the cuts are. Campbell et al. showed how to cut po...
+
 ### [Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision](https://arxiv.org/abs/2612.36065v1)
 2026-12-22 · Nick Firoozye, Philip Treleaven · about [[Market regime]] · [[Backtesting]]
 > Passive limit-order execution depends on the volume resting ahead in the price-level queue, which is exact in order-by-order (Level-3, L3) feeds but unobservable in aggregated depth-by-price (Level-2, L2) feeds. Existing L2 backtesters and execution engines either assume fixed heuristics based on queue fraction or ignore cancellations altogether. We cast L2 queue-position tracking as an online est...
@@ -164,10 +168,6 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Stock bubbles in limited participation models with power utilities](https://arxiv.org/abs/2611.24912v1)
 2026-11-18 · Kasper Larsen
 > We prove that the equilibrium state-price deflated cum-dividend stock-price process in Guasoni, Larsen, and Leoni (2025) is a strict local martingale. Our result is based on proving that the unrestricted trader faces an endogenously complete model.
-
-### [When Price Charts Rhyme: Historical Visual Retrieval for Stock Return Prediction](https://arxiv.org/abs/2611.23723v1)
-2026-11-18 · Hui Chen, Haoyu Liu, Ke Wu, Dexin Zhou · about [[Sharpe ratio]]
-> We study whether visually similar price histories predict similar future returns, using a vision model to retrieve each stock's most similar charts from three decades of U.S. price histories. A representation pretrained only on natural images already retrieves neighbors whose realized returns predict the cross-section of stock returns. Aligning the representation with subsequent returns more than ...
 
 ## Crypto
 ### [Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets](https://arxiv.org/abs/2612.39882v1)
