@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-24T22:33:49+00:00
+updated: 2026-12-25T01:34:00+00:00
 tags: [kalshi, paper, prediction-markets]
 ---
 # Prediction-market paper bets
@@ -9,7 +9,7 @@ tags: [kalshi, paper, prediction-markets]
 
 Paper bets at Kalshi's real prices in every category, following the rules that passed the [[Prediction markets study (Dec 2026)]]. No account, no money, no orders. Bets are P$10 each, a winning contract pays $1, fees are Kalshi's. "Resting" bets only count if Kalshi's trades went through our price within the hour; otherwise they are cancelled.
 
-- Last run 2026-12-24T22:33 UTC on GitHub Actions 1000004275: looked at 5049 markets, placed 11, fills checked 0, settled 10.
+- Last run 2026-12-25T01:34 UTC on GitHub Actions 1000004301: looked at 5010 markets, placed 44, fills checked 3, settled 16.
 
 | Rule | How | Bets | Settled | Won | Staked | Profit | Return | In the study |
 |---|---|---|---|---|---|---|---|---|
@@ -19,9 +19,9 @@ Paper bets at Kalshi's real prices in every category, following the rules that p
 | kalshi commodities: buy either side priced 85-95¢, 1h before, pay the ask (taker) | taker | 52 | 52 | 50 | $497.06 | $20.94 | +4.2% | +2.9% |
 | kalshi weather: buy NO priced 95-99¢, 1d before, resting order (maker) | maker | 32 | 27 | 25 | $260.60 | $-10.60 | -4.1% | +1.9% |
 | kalshi weather: buy either side priced 95-99¢, 1d before, resting order (maker) | maker | 33 | 27 | 25 | $260.60 | $-10.60 | -4.1% | +2.0% |
-| kalshi all categories: buy NO priced 95-99¢, 1d before, resting order (maker) | maker | 39 | 32 | 29 | $308.70 | $-18.70 | -6.1% | +1.5% |
-| kalshi all categories: buy either side priced 95-99¢, 1d before, resting order (maker) | maker | 44 | 35 | 32 | $337.30 | $-17.30 | -5.1% | +1.3% |
-| Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70¢, 2-3 days before (checks the study's best Polymarket result at real prices) | taker | 1532 | 532 | 284 | $5,264.47 | $-695.47 | -13.2% | – |
+| kalshi all categories: buy NO priced 95-99¢, 1d before, resting order (maker) | maker | 38 | 32 | 29 | $308.70 | $-18.70 | -6.1% | +1.5% |
+| kalshi all categories: buy either side priced 95-99¢, 1d before, resting order (maker) | maker | 42 | 35 | 32 | $337.30 | $-17.30 | -5.1% | +1.3% |
+| Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70¢, 2-3 days before (checks the study's best Polymarket result at real prices) | taker | 1576 | 548 | 289 | $5,422.60 | $-777.60 | -14.3% | – |
 
 The bar before anything beyond paper: 300+ settled bets over 30+ days, still profitable after fees, and Mikey's yes. Bets on favourites win small and often and lose big and rarely, so a good-looking month can be wiped out by one bad week.
 
