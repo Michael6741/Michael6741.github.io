@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-25T04:34:01+00:00
+updated: 2026-12-25T05:34:23+00:00
 tags: [kalshi, paper, prediction-markets]
 ---
 # Prediction-market paper bets
@@ -9,7 +9,7 @@ tags: [kalshi, paper, prediction-markets]
 
 Paper bets at Kalshi's real prices in every category, following the rules that passed the [[Prediction markets study (Dec 2026)]]. No account, no money, no orders. Bets are P$10 each, a winning contract pays $1, fees are Kalshi's. "Resting" bets only count if Kalshi's trades went through our price within the hour; otherwise they are cancelled.
 
-- Last run 2026-12-25T04:34 UTC on GitHub Actions 1000004324: looked at 5000 markets, placed 27, fills checked 0, settled 15.
+- Last run 2026-12-25T05:34 UTC on GitHub Actions 1000004331: looked at 4450 markets, placed 7, fills checked 0, settled 33.
 
 | Rule | How | Bets | Settled | Won | Staked | Profit | Return | In the study |
 |---|---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Paper bets at Kalshi's real prices in every category, following the rules that p
 | kalshi weather: buy either side priced 95-99¢, 1d before, resting order (maker) | maker | 36 | 27 | 25 | $260.60 | $-10.60 | -4.1% | +2.0% |
 | kalshi all categories: buy NO priced 95-99¢, 1d before, resting order (maker) | maker | 42 | 32 | 29 | $308.70 | $-18.70 | -6.1% | +1.5% |
 | kalshi all categories: buy either side priced 95-99¢, 1d before, resting order (maker) | maker | 46 | 35 | 32 | $337.30 | $-17.30 | -5.1% | +1.3% |
-| Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70¢, 2-3 days before (checks the study's best Polymarket result at real prices) | taker | 1589 | 563 | 302 | $5,569.09 | $-716.09 | -12.9% | – |
+| Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70¢, 2-3 days before (checks the study's best Polymarket result at real prices) | taker | 1596 | 596 | 325 | $5,895.88 | $-670.88 | -11.4% | – |
 
 The bar before anything beyond paper: 300+ settled bets over 30+ days, still profitable after fees, and Mikey's yes. Bets on favourites win small and often and lose big and rarely, so a good-looking month can be wiped out by one bad week.
 
