@@ -139,8 +139,8 @@
    "until": null,
    "why": "passed the 2026-12-16 re-test: test 135 bets, ROI +0.7%, cautious +0.065/bet; 2.6 rules pass by luck alone, so on trial",
    "score": {
-    "n": 79,
-    "profit": 5.26,
+    "n": 80,
+    "profit": 5.34,
     "per_bet": 0.067,
     "win_rate": 1.0,
     "roi": 0.0067,
@@ -377,5 +377,5 @@
   }
  ],
  "last_weekly": "2026-12-23T05:36:35+00:00",
- "updated": "2026-12-25T15:34:11+00:00"
+ "updated": "2026-12-25T16:33:59+00:00"
 }
