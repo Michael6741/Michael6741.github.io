@@ -2,14 +2,14 @@
 type: agent
 family: "New data"
 signal: "in"
-paper_value: 8737.37
-paper_return: -0.1263
-last_365d_return: -0.4620
+paper_value: 9127.79
+paper_return: -0.0872
+last_365d_return: -0.4387
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-24 00:33 UTC"
+updated: "2026-12-25 00:33 UTC"
 tags: [agent, new-data, in]
 ---
 # Fear & Greed contrarian agent
@@ -18,10 +18,10 @@ tags: [agent, new-data, in]
 
 **Rule:** Buys [[Bitcoin|BTC]] when the Fear & Greed index (7-day average) is below 25 and sells above 75. Strategy note: [[Fear & Greed contrarian]]
 
-## Right now (2026-12-23 close)
+## Right now (2026-12-24 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,737.37 from $10,000 (-12.6%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -46.2%, worst drop -55.7%, invested 100% of days
+- Paper account: $9,127.79 from $10,000 (-8.7%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -43.9%, worst drop -55.7%, invested 100% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]] · [[Prediction market]]
@@ -29,12 +29,12 @@ Lessons for new data methods: [[Lesson - Combining agents did not beat Twin Tren
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes (holding since 2025-03-02, -50.2%)
+- Last 365 days: no completed votes (holding since 2025-03-02, -47.9%)
 - Since 2019: **3 of 3** made money (100%), average win +16.1%
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## Team details ([[Team agents]])
-- [[Fear and Greed index]] now: 10 (data to 2026-12-23)
+- [[Fear and Greed index]] now: 13 (data to 2026-12-24)
 
 ### Tested from 2019-01-01 vs [[Twin Trend]] ([[Walk-forward test]])
 | | This agent | Twin Trend |
@@ -52,4 +52,4 @@ Did not beat Twin Trend, so the bot does not use it.
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-23]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-24]]

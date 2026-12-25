@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-24 23:30 UTC
+updated: 2026-12-25 00:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -38,7 +38,7 @@ None yet.
 ## Companies in the news (headline count)
 | Company | Last 7 days | 7 days before |
 |---|---|---|
-| [[Nvidia]] | 3 | 5 |
+| [[Nvidia]] | 2 | 4 |
 | [[JPMorgan Chase]] | 2 | 0 |
 | [[Microsoft]] | 2 | 3 |
 | [[Alphabet (Google)]] | 2 | 1 |
@@ -48,36 +48,32 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 84 | 84 |
-| [[ETH]] | 9 | 9 |
-| [[SOL]] | 4 | 1 |
-| [[ZEC]] | 3 | 4 |
-| [[UNI]] | 1 | 0 |
+| [[BTC]] | 66 | 86 |
+| [[ETH]] | 7 | 9 |
+| [[SOL]] | 2 | 3 |
+| [[ZEC]] | 2 | 5 |
 | [[AAVE]] | 1 | 1 |
 
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Regulatory risk]] | 16 | 15 |
-| [[Stablecoins]] | 13 | 7 |
-| [[Exchange risk]] | 10 | 8 |
-| [[Bull market]] | 9 | 1 |
-| [[Federal Reserve]] | 6 | 2 |
-| [[On-chain data]] | 4 | 2 |
-| [[DeFi]] | 3 | 0 |
-| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 3 | 13 |
-| [[Bear market]] | 2 | 5 |
-| [[Market sentiment]] | 2 | 2 |
-| [[Inflation]] | 2 | 2 |
+| [[Stablecoins]] | 12 | 8 |
+| [[Regulatory risk]] | 10 | 16 |
+| [[Exchange risk]] | 8 | 9 |
+| [[Bull market]] | 6 | 4 |
+| [[On-chain data]] | 3 | 2 |
+| [[Inflation]] | 2 | 1 |
 | [[Leverage]] | 2 | 1 |
 | [[S&P 500]] | 2 | 0 |
 | [[Smart contract risk]] | 2 | 8 |
-| [[Rate hikes and cuts]] | 1 | 0 |
-| [[Interest rates]] | 1 | 0 |
+| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 2 | 13 |
+| [[Federal Reserve]] | 2 | 6 |
 | [[Nasdaq-100]] | 1 | 0 |
+| [[Market sentiment]] | 1 | 2 |
 | [[Dividends]] | 1 | 0 |
+| [[Bear market]] | 1 | 6 |
 | [[Treasury bonds]] | 1 | 0 |
-| [[AI boom (2023-)]] | 1 | 2 |
+| [[AI boom (2023-)]] | 1 | 1 |
 
 ## Daily news notes
 - [[News 2026-12-24]]
@@ -103,17 +99,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-24 23:30 | 10 |
-| CNBC Economy | ok | 2026-12-24 23:30 | 30 |
-| CNBC Markets | ok | 2026-12-24 23:30 | 30 |
+| Bitcoin Magazine | ok | 2026-12-25 00:33 | 10 |
+| CNBC Economy | ok | 2026-12-25 00:33 | 30 |
+| CNBC Markets | ok | 2026-12-25 00:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-24 20:33 | 1 |
-| Cointelegraph | ok | 2026-12-24 23:30 | 30 |
-| Decrypt | ok | 2026-12-24 23:30 | 37 |
+| Cointelegraph | ok | 2026-12-25 00:33 | 30 |
+| Decrypt | ok | 2026-12-25 00:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-24 23:30 | 15 |
-| Federal Reserve | ok | 2026-12-24 23:30 | 20 |
-| SEC | ok | 2026-12-24 23:30 | 25 |
+| Fed speeches | ok | 2026-12-25 00:33 | 15 |
+| Federal Reserve | ok | 2026-12-25 00:33 | 20 |
+| SEC | ok | 2026-12-25 00:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-24 14:33 | 0 |
 

@@ -1,16 +1,16 @@
 ---
 type: agent
 family: "Trend"
-signal: "out"
-paper_value: 9874.85
-paper_return: -0.0125
-last_365d_return: -0.1356
+signal: "in"
+paper_value: 9860.04
+paper_return: -0.0140
+last_365d_return: -0.1369
 tests_passed: 2
 smart: "no"
 db_trades: 128928
 db_win_rate: 0.223
-updated: "2026-12-24 00:33 UTC"
-tags: [agent, trend, out]
+updated: "2026-12-25 00:33 UTC"
+tags: [agent, trend, in]
 ---
 # Adaptive moving average (KAMA) agent
 
@@ -18,10 +18,10 @@ tags: [agent, trend, out]
 
 **Rule:** Holds [[Bitcoin|BTC]] while it is above an average that speeds up in trends and slows in chop. Strategy note: [[Adaptive moving average (KAMA)]]
 
-## Right now (2026-12-23 close)
-- Signal: **in cash** (all cash)
-- Paper account: $9,874.85 from $10,000 (-1.3%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -13.6%, worst drop -22.6%, invested 39% of days
+## Right now (2026-12-24 close)
+- Signal: **invested** (BTC 100%)
+- Paper account: $9,860.04 from $10,000 (-1.4%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -13.7%, worst drop -22.6%, invested 39% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -44,7 +44,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 Each vote is one stretch holding a position, from buying to selling, after costs.
 - Last 365 days: **4 of 22** made money (18%), average win +7.1%, average loss -2.3%
 - Since 2019: **42 of 158** made money (27%), average win +16.1%, average loss -3.2%
-- Live paper: 0 of 1 closed votes made money
+- Live paper: 0 of 1 closed votes made money (one open since 2026-12-24)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
 - Passed 2 of 6 tests · 2019-2026: +32.3%/yr, Sharpe 0.88, worst drop -63.0%
@@ -52,8 +52,9 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 ## Signal changes (memory)
 | Close | Change | BTC price |
 |---|---|---|
+| 2026-12-24 | out → in | $49,181 |
 | 2026-12-23 | in → out | $47,003 |
 | 2026-12-22 | out → in | $47,976 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-23]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-24]]
