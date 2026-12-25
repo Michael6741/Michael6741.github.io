@@ -1,6 +1,6 @@
 ---
 type: forecast
-updated: 2026-12-25T06:11:42+00:00
+updated: 2026-12-25T06:34:15+00:00
 tags: [kalshi, paper]
 ---
 # Kalshi paper bets
@@ -9,12 +9,12 @@ tags: [kalshi, paper]
 
 Our forecasters' **paper** bets against Kalshi's real prices for Bitcoin and Ether. No account, no money: each bet is written down at the price Kalshi was really showing (the ask, plus Kalshi's fee) and settled from Kalshi's own result. A winning contract pays $1. Bets are P$10 each. The forecaster bettors bet only when their chance beats the price plus the fee by at least 3 cents; the "Sim" bettors follow rules picked by the [[Kalshi betting simulation]] on Kalshi's past markets.
 
-- Last run 2026-12-25T06:11 UTC on GitHub Actions 1000004339: looked at 64 markets, placed 9 bets, settled 15.
+- Last run 2026-12-25T06:34 UTC on GitHub Actions 1000004344: looked at 64 markets, placed 5 bets, settled 0.
 
 | Bettor | Bets | Settled | Hit rate | Staked | Profit | Return | Brier ours | Brier Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Forecaster | 1477 | 1443 | 45% | $14,687.85 | $737.15 | +5.0% | 0.1645 | 0.1598 |
-| Forecaster + agents' lean | 2318 | 2279 | 44% | $23,109.47 | -$2,177.47 | -9.4% | 0.1814 | 0.1628 |
+| Forecaster | 1481 | 1443 | 45% | $14,687.85 | $737.15 | +5.0% | 0.1645 | 0.1598 |
+| Forecaster + agents' lean | 2319 | 2279 | 44% | $23,109.47 | -$2,177.47 | -9.4% | 0.1814 | 0.1628 |
 | Sim candidate (unproven) | 29 | 29 | 3% | $305.68 | -$215.68 | -70.6% | 0.0465 | 0.0427 |
 | Sim pick 1 (passed) | 30 | 0 | – | $0.00 | $0.00 | – | – | – |
 
