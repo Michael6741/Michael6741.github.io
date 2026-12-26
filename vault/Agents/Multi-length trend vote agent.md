@@ -2,14 +2,14 @@
 type: agent
 family: "Trend"
 signal: "in"
-paper_value: 9928.95
-paper_return: -0.0071
-last_365d_return: 0.0157
+paper_value: 10020.26
+paper_return: 0.0020
+last_365d_return: 0.0273
 tests_passed: 5
 smart: "no"
 db_trades: 100596
 db_win_rate: 0.146
-updated: "2026-12-25 00:33 UTC"
+updated: "2026-12-26 00:06 UTC"
 tags: [agent, trend, in]
 ---
 # Multi-length trend vote agent
@@ -18,10 +18,10 @@ tags: [agent, trend, in]
 
 **Rule:** Holds a third of the account in [[Bitcoin|BTC]] for each of its 10, 20 and 50-day averages it is above. Strategy note: [[Multi-length trend vote]]
 
-## Right now (2026-12-24 close)
+## Right now (2026-12-25 close)
 - Signal: **invested** (BTC 67%)
-- Paper account: $9,928.95 from $10,000 (-0.7%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +1.6%, worst drop -17.1%, invested 61% of days
+- Paper account: $10,020.26 from $10,000 (+0.2%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +2.7%, worst drop -17.1%, invested 62% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -42,7 +42,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **3 of 24** made money (12%), average win +10.2%, average loss -1.3%
+- Last 365 days: **3 of 23** made money (13%), average win +10.2%, average loss -1.4%
 - Since 2019: **26 of 162** made money (16%), average win +31.2%, average loss -2.0%
 - Live paper: 0 of 2 closed votes made money (one open since 2026-12-22)
 
@@ -58,4 +58,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-14 | in → out | $45,703 |
 | 2026-12-12 | out → in | $47,606 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-24]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-25]]

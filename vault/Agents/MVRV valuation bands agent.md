@@ -2,14 +2,14 @@
 type: agent
 family: "On-chain"
 signal: "in"
-paper_value: 10959.08
-paper_return: 0.0959
-last_365d_return: 0.0806
+paper_value: 11108.63
+paper_return: 0.1109
+last_365d_return: 0.0959
 tests_passed: 5
 smart: "no"
 db_trades: 1460
 db_win_rate: 0.346
-updated: "2026-12-25 00:33 UTC"
+updated: "2026-12-26 00:06 UTC"
 tags: [agent, on-chain, in]
 ---
 # MVRV valuation bands agent
@@ -18,10 +18,10 @@ tags: [agent, on-chain, in]
 
 **Rule:** Buys [[Bitcoin|BTC]] when market value falls below its realized value (MVRV under 1), sells above 3.5. Strategy note: [[MVRV valuation bands]]
 
-## Right now (2026-12-24 close)
+## Right now (2026-12-25 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $10,959.08 from $10,000 (+9.6%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +8.1%, worst drop -12.8%, invested 6% of days
+- Paper account: $11,108.63 from $10,000 (+11.1%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +9.6%, worst drop -12.8%, invested 6% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Paid on-chain data for MVRV]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -41,8 +41,8 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes (holding since 2026-12-04, +8.1%)
-- Since 2019: no completed votes (holding since 2026-12-04, +8.1%)
+- Last 365 days: no completed votes (holding since 2026-12-04, +9.6%)
+- Since 2019: no completed votes (holding since 2026-12-04, +9.6%)
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-04)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-04 | out → in | $45,443 |
 | 2026-12-02 | start → out | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-24]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-25]]

@@ -2,14 +2,14 @@
 type: agent
 family: "On-chain"
 signal: "in"
-paper_value: 9050.71
-paper_return: -0.0949
-last_365d_return: -0.4972
+paper_value: 9174.25
+paper_return: -0.0826
+last_365d_return: -0.4878
 tests_passed: 1
 smart: "no"
 db_trades: 3398
 db_win_rate: 0.529
-updated: "2026-12-25 00:33 UTC"
+updated: "2026-12-26 00:06 UTC"
 tags: [agent, on-chain, in]
 ---
 # Exchange net flows agent
@@ -18,10 +18,10 @@ tags: [agent, on-chain, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] while more money left exchanges than arrived over 90 days. Strategy note: [[Exchange net flows]]
 
-## Right now (2026-12-24 close)
+## Right now (2026-12-25 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,050.71 from $10,000 (-9.5%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -49.7%, worst drop -60.3%, invested 100% of days
+- Paper account: $9,174.25 from $10,000 (-8.3%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -48.8%, worst drop -60.3%, invested 100% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -42,8 +42,8 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: no completed votes (holding since 2026-02-06, -30.5%)
-- Since 2019: **0 of 1** made money (0%), average loss -39.5%
+- Last 365 days: no completed votes (holding since 2026-02-06, -29.5%)
+- Since 2019: **0 of 1** made money (0%), average loss -40.3%
 - Live paper: 0 of 0 closed votes made money (one open since 2026-12-02)
 
 ## From the research ([[Strategy shootout (Dec 2026)]])
@@ -54,4 +54,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 |---|---|---|
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-24]]
+Family: [[On-chain data]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-25]]

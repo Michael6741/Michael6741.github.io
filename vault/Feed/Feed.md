@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-25 23:33 UTC
+updated: 2026-12-26 00:06 UTC
 tags: [feed]
 ---
 # Feed
@@ -38,42 +38,38 @@ None yet.
 ## Companies in the news (headline count)
 | Company | Last 7 days | 7 days before |
 |---|---|---|
-| [[Nvidia]] | 2 | 4 |
-| [[JPMorgan Chase]] | 2 | 0 |
 | [[Microsoft]] | 2 | 3 |
 | [[Alphabet (Google)]] | 2 | 1 |
 | [[Berkshire Hathaway]] | 1 | 0 |
+| [[JPMorgan Chase]] | 1 | 1 |
+| [[Nvidia]] | 1 | 5 |
 | [[Morgan Stanley]] | 1 | 0 |
 
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 71 | 86 |
-| [[ETH]] | 8 | 9 |
+| [[BTC]] | 57 | 85 |
+| [[ETH]] | 6 | 11 |
 | [[SOL]] | 2 | 3 |
-| [[ZEC]] | 2 | 5 |
-| [[AAVE]] | 1 | 1 |
+| [[ZEC]] | 2 | 3 |
 | [[DOGE]] | 1 | 0 |
 
 ## Topics in the news
 | Topic | Last 7 days | 7 days before |
 |---|---|---|
-| [[Stablecoins]] | 12 | 8 |
-| [[Regulatory risk]] | 10 | 16 |
-| [[Exchange risk]] | 9 | 9 |
-| [[Bull market]] | 7 | 4 |
-| [[On-chain data]] | 3 | 2 |
-| [[Smart contract risk]] | 3 | 8 |
-| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 3 | 13 |
-| [[Inflation]] | 2 | 1 |
-| [[Leverage]] | 2 | 1 |
+| [[Stablecoins]] | 10 | 10 |
+| [[Exchange risk]] | 7 | 11 |
+| [[Regulatory risk]] | 7 | 16 |
+| [[Bull market]] | 6 | 5 |
+| [[Smart contract risk]] | 3 | 7 |
+| [[Spot Bitcoin ETFs approved (2024)\|ETFs]] | 3 | 10 |
 | [[S&P 500]] | 2 | 0 |
-| [[Federal Reserve]] | 2 | 6 |
-| [[Nasdaq-100]] | 1 | 0 |
-| [[Market sentiment]] | 1 | 2 |
+| [[Federal Reserve]] | 2 | 5 |
 | [[Dividends]] | 1 | 0 |
-| [[Bear market]] | 1 | 6 |
+| [[Bear market]] | 1 | 5 |
 | [[Treasury bonds]] | 1 | 0 |
+| [[Leverage]] | 1 | 1 |
+| [[Inflation]] | 1 | 2 |
 | [[AI boom (2023-)]] | 1 | 1 |
 
 ## Daily news notes
