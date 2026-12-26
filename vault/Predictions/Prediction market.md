@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-26T18:35:50+00:00
+updated: 2026-12-26T19:36:05+00:00
 ---
 # Prediction market
 
@@ -29,7 +29,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will Bitcoin close above $47,000 on Thu Dec 31? | 74% | 50% | 2026-12-31 |
 | Will Ether close above $1,525 on Thu Dec 31? | 55% | 50% | 2026-12-31 |
 | Will Bitcoin close above $49,750 on Sun Dec 27? (1-day, Kalshi-style) | 41% | 52% | 2026-12-27 |
-| Will Ether close above $1,590 on Sun Dec 27? (1-day, Kalshi-style) | 41% | 48% | 2026-12-27 |
+| Will Ether close above $1,590 on Sun Dec 27? (1-day, Kalshi-style) | 46% | 48% | 2026-12-27 |
 
 ## Recently resolved
 | Question | Answer | Final crowd chance | Actual |
@@ -53,13 +53,13 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| Market baseline | P$1,631 | +631 | 25 | 0.187 |  |
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,600 | +600 | 23 | 0.120 | +0.067 |
-| [[MACD agent|MACD]] | P$1,394 | +394 | 23 | 0.205 | -0.018 |
-| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,340 | +340 | 23 | 0.200 | -0.013 |
+| Market baseline | P$1,634 | +634 | 25 | 0.187 |  |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,607 | +607 | 23 | 0.120 | +0.067 |
+| [[MACD agent|MACD]] | P$1,391 | +391 | 23 | 0.205 | -0.018 |
+| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,338 | +338 | 23 | 0.200 | -0.013 |
 | [[Team vote agent|Team vote]] | P$1,307 | +307 | 23 | 0.205 | -0.018 |
 | [[Active-address momentum agent|Active-address momentum]] | P$1,301 | +301 | 23 | 0.200 | -0.013 |
-| [[Conviction sizing agent|Conviction sizing]] | P$1,262 | +262 | 23 | 0.185 | +0.002 |
+| [[Conviction sizing agent|Conviction sizing]] | P$1,266 | +266 | 23 | 0.185 | +0.002 |
 | [[All-weather mix (stock agent)|All-weather mix]] | P$1,231 | +231 | 2 | 0.124 | +0.062 |
 | [[Day-of-week agent|Day-of-week]] | P$1,220 | +220 | 23 | 0.197 | -0.010 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
