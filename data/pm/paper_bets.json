@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-27T12:34:00+00:00",
+ "updated_utc": "2026-12-27T13:34:24+00:00",
  "status": {
-  "runner": "GitHub Actions 1000004808",
-  "markets_seen": 2285,
+  "runner": "GitHub Actions 1000004816",
+  "markets_seen": 2323,
   "placed": 0,
   "fills": 0,
-  "settled": 8,
+  "settled": 10,
   "error": null
  },
  "rules": {
@@ -73,11 +73,11 @@
    "bets": 41,
    "pending": 0,
    "cancelled": 43,
-   "settled": 39,
-   "won": 37,
-   "staked": 377.1,
-   "profit": -7.1,
-   "roi": -0.0188
+   "settled": 41,
+   "won": 39,
+   "staked": 396.1,
+   "profit": -6.1,
+   "roi": -0.0154
   },
   "weather-maker-any-95-99-1d": {
    "label": "kalshi weather: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -87,11 +87,11 @@
    "bets": 43,
    "pending": 0,
    "cancelled": 44,
-   "settled": 40,
-   "won": 38,
-   "staked": 386.7,
-   "profit": -6.7,
-   "roi": -0.0173
+   "settled": 43,
+   "won": 41,
+   "staked": 415.5,
+   "profit": -5.5,
+   "roi": -0.0132
   },
   "all-maker-no-95-99-1d": {
    "label": "kalshi all categories: buy NO priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -101,11 +101,11 @@
    "bets": 48,
    "pending": 0,
    "cancelled": 307,
-   "settled": 45,
-   "won": 42,
-   "staked": 435.0,
-   "profit": -15.0,
-   "roi": -0.0345
+   "settled": 47,
+   "won": 44,
+   "staked": 454.0,
+   "profit": -14.0,
+   "roi": -0.0308
   },
   "all-maker-any-95-99-1d": {
    "label": "kalshi all categories: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -115,11 +115,11 @@
    "bets": 53,
    "pending": 0,
    "cancelled": 533,
-   "settled": 49,
-   "won": 46,
-   "staked": 473.2,
-   "profit": -13.2,
-   "roi": -0.0279
+   "settled": 52,
+   "won": 49,
+   "staked": 502.0,
+   "profit": -12.0,
+   "roi": -0.0239
   },
   "poly-sports-second-outcome-50-70-2-3d": {
    "label": "Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70\u00a2, 2-3 days before (checks the study's best Polymarket result at real prices)",
@@ -506,10 +506,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-27 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-27 13:34"
   },
   {
    "placed_utc": "2026-12-27 04:34",
@@ -528,10 +528,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-27 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-27 13:34"
   },
   {
    "placed_utc": "2026-12-27 04:34",
@@ -550,10 +550,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-27 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-27 13:34"
   },
   {
    "placed_utc": "2026-12-27 04:34",
@@ -572,10 +572,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-27 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-27 13:34"
   },
   {
    "placed_utc": "2026-12-27 04:34",
@@ -594,10 +594,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-27 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "yes",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-27 13:34"
   },
   {
    "placed_utc": "2026-12-27 04:34",
@@ -616,10 +616,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-27 06:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "yes",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-27 13:34"
   },
   {
    "placed_utc": "2026-12-27 02:36",
