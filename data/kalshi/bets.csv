@@ -4800,3 +4800,4 @@ placed_utc,bettor,coin,series,ticker,kind,floor,cap,close_utc,hours_left,spot,ou
 2026-12-27 16:17,Forecaster + agents' lean,ETH,KXETH,KXETH-26DEC2712-B1602,range,1600,1604.99,2026-12-27 17:00,0.71,1598.28,0.1063,0.21,no,0.81,12,0.13,9.85,,,,
 2026-12-27 16:17,Forecaster + agents' lean,ETH,KXETH,KXETH-26DEC2712-B1592,range,1590,1594.99,2026-12-27 17:00,0.71,1598.28,0.3382,0.21,yes,0.22,45,0.55,10.45,,,,
 2026-12-27 16:17,Forecaster + agents' lean,ETH,KXETH,KXETH-26DEC2712-B1587,range,1585,1589.99,2026-12-27 17:00,0.71,1598.28,0.1252,0.055,yes,0.07,142,0.65,10.59,,,,
+2026-12-27 16:33,Forecaster + agents' lean,BTC,KXBTCD,KXBTCD-26DEC2712-T49899.99,above,49899.99,,2026-12-27 17:00,0.44,49875.52,0.3645,0.425,no,0.58,17,0.29,10.15,,,,
