@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-27T00:36:53+00:00
+updated: 2026-12-27T01:35:35+00:00
 ---
 # Prediction market
 
@@ -29,7 +29,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will Bitcoin close above $47,000 on Thu Dec 31? | 59% | 50% | 2026-12-31 |
 | Will Ether close above $1,525 on Thu Dec 31? | 54% | 50% | 2026-12-31 |
 | Will Bitcoin close above $49,750 on Sun Dec 27? (1-day, Kalshi-style) | 42% | 52% | 2026-12-27 |
-| Will Ether close above $1,590 on Sun Dec 27? (1-day, Kalshi-style) | 29% | 48% | 2026-12-27 |
+| Will Ether close above $1,590 on Sun Dec 27? (1-day, Kalshi-style) | 31% | 48% | 2026-12-27 |
 
 ## Recently resolved
 | Question | Answer | Final crowd chance | Actual |
@@ -53,15 +53,15 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| Market baseline | P$1,606 | +606 | 25 | 0.187 |  |
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,541 | +541 | 23 | 0.120 | +0.067 |
-| [[MACD agent|MACD]] | P$1,399 | +399 | 23 | 0.205 | -0.018 |
+| Market baseline | P$1,609 | +609 | 25 | 0.187 |  |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,543 | +543 | 23 | 0.120 | +0.067 |
+| [[MACD agent|MACD]] | P$1,398 | +398 | 23 | 0.205 | -0.018 |
 | [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,308 | +308 | 23 | 0.200 | -0.013 |
 | [[Active-address momentum agent|Active-address momentum]] | P$1,284 | +284 | 23 | 0.200 | -0.013 |
 | [[Team vote agent|Team vote]] | P$1,278 | +278 | 23 | 0.205 | -0.018 |
 | [[All-weather mix (stock agent)|All-weather mix]] | P$1,231 | +231 | 2 | 0.124 | +0.062 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
-| [[Conviction sizing agent|Conviction sizing]] | P$1,206 | +206 | 23 | 0.185 | +0.002 |
+| [[Conviction sizing agent|Conviction sizing]] | P$1,209 | +209 | 23 | 0.185 | +0.002 |
 | [[Day-of-week agent|Day-of-week]] | P$1,204 | +204 | 23 | 0.197 | -0.010 |
 
 ## Every agent's record
