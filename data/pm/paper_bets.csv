@@ -2550,7 +2550,7 @@ placed_utc,rule,mode,series,category,ticker,title,side,price,contracts,fee,cost,
 2026-12-24 22:33,poly-sports-second-outcome-50-70-2-3d,taker,nfl-sf-kc-2026-12-27,sports,poly:7841806,2Q Spread: 49ers (-3.5) — Chiefs,o1,0.65,15,0.1706,9.92,0.625,70.9,2026-12-27 21:25,filled,win,15.0,5.08,2026-12-28 00:33
 2026-12-24 22:33,poly-sports-second-outcome-50-70-2-3d,taker,nfl-sf-kc-2026-12-27,sports,poly:7841905,49ers vs. Chiefs: 3Q O/U 10.5 — Under,o1,0.66,15,0.1683,10.07,0.625,70.9,2026-12-27 21:25,filled,win,15.0,4.93,2026-12-28 00:33
 2026-12-24 22:33,poly-sports-second-outcome-50-70-2-3d,taker,nfl-was-min-2026-12-27,sports,poly:7839576,Vikings Team Total: O/U 26.5 — Under,o1,0.6,16,0.192,9.79,0.55,50.4,2026-12-27 01:00,filled,win,16.0,6.21,2026-12-27 04:34
-2026-12-25 01:34,poly-sports-second-outcome-50-70-2-3d,taker,nba-por-det-2026-12-27,sports,poly:7788170,Trail Blazers vs. Pistons — Pistons,o1,0.59,16,0.1935,9.63,0.58,70.4,2026-12-28 00:00,filled,,,,
+2026-12-25 01:34,poly-sports-second-outcome-50-70-2-3d,taker,nba-por-det-2026-12-27,sports,poly:7788170,Trail Blazers vs. Pistons — Pistons,o1,0.59,16,0.1935,9.63,0.58,70.4,2026-12-28 00:00,filled,win,16.0,6.37,2026-12-28 03:33
 2026-12-25 01:34,poly-sports-second-outcome-50-70-2-3d,taker,nba-ind-den-2026-12-27,sports,poly:7788175,Pacers vs. Nuggets — Nuggets,o1,0.62,16,0.1885,10.11,0.615,71.4,2026-12-28 01:00,filled,,,,
 2026-12-25 01:34,poly-sports-second-outcome-50-70-2-3d,taker,nba-mem-lal-2026-12-27,sports,poly:7788186,Grizzlies vs. Lakers — Lakers,o1,0.65,15,0.1706,9.92,0.64,72.4,2026-12-28 02:00,filled,,,,
 2026-12-25 01:34,poly-sports-second-outcome-50-70-2-3d,taker,nfl-ari-no-2026-12-27,sports,poly:7840704,Cardinals vs. Saints: 1H O/U 22.5 — Under,o1,0.5,20,0.25,10.25,0.485,64.4,2026-12-27 18:00,filled,loss,0.0,-10.25,2026-12-27 21:34
@@ -2756,7 +2756,7 @@ placed_utc,rule,mode,series,category,ticker,title,side,price,contracts,fee,cost,
 2026-12-25 19:34,poly-sports-second-outcome-50-70-2-3d,taker,por-gil-aro-2026-12-28-more-markets,sports,poly:7961309,Gil Vicente FC vs. FC Arouca: FC Arouca 1st Half O/U 0.5 — Under,o1,0.66,15,0.1683,10.07,0.645,71.2,2026-12-28 18:45,filled,,,,
 2026-12-25 19:54,poly-sports-second-outcome-50-70-2-3d,taker,cfb-army-vtech-2026-12-28,sports,poly:7826791,Spread: Virginia Tech (-5.5) — Army,o1,0.66,15,0.1683,10.07,0.63,71.1,2026-12-28 19:00,filled,,,,
 2026-12-25 19:54,poly-sports-second-outcome-50-70-2-3d,taker,por-gil-aro-2026-12-28-more-markets,sports,poly:7961286,Gil Vicente FC vs. FC Arouca: Both Teams to Score — No,o1,0.56,17,0.2094,9.73,0.515,70.8,2026-12-28 18:45,filled,,,,
-2026-12-25 20:34,poly-sports-second-outcome-50-70-2-3d,taker,nba-atl-sas-2026-12-27,sports,poly:7788171,Hawks vs. Spurs — Spurs,o1,0.68,14,0.1523,9.67,0.665,51.4,2026-12-28 00:00,filled,,,,
+2026-12-25 20:34,poly-sports-second-outcome-50-70-2-3d,taker,nba-atl-sas-2026-12-27,sports,poly:7788171,Hawks vs. Spurs — Spurs,o1,0.68,14,0.1523,9.67,0.665,51.4,2026-12-28 00:00,filled,win,14.0,4.33,2026-12-28 03:33
 2026-12-25 20:34,poly-sports-second-outcome-50-70-2-3d,taker,nfl-sf-kc-2026-12-27,sports,poly:7841937,49ers 1H Team Total: O/U 10.5 — Under,o1,0.5,20,0.25,10.25,0.45,48.8,2026-12-27 21:25,filled,win,20.0,9.75,2026-12-28 00:33
 2026-12-25 20:34,poly-sports-second-outcome-50-70-2-3d,taker,cfb-army-vtech-2026-12-28,sports,poly:7826781,Spread: Army (-4.5) — Virginia Tech,o1,0.68,14,0.1523,9.67,0.66,70.4,2026-12-28 19:00,filled,,,,
 2026-12-25 20:34,poly-sports-second-outcome-50-70-2-3d,taker,por-por-nac-2026-12-28-more-markets,sports,poly:7961192,Spread: FC Porto (-2.5) — CD Nacional,o1,0.5,20,0.25,10.25,0.485,72.2,2026-12-28 20:45,filled,,,,
@@ -3172,3 +3172,5 @@ placed_utc,rule,mode,series,category,ticker,title,side,price,contracts,fee,cost,
 2026-12-28 02:35,culture-taker-any-95-99-6-12h,taker,KXRT,culture,KXRT-ART-80,Artificial Rotten Tomatoes score? — Above 80,yes,0.97,10,0.03,9.73,0.965,12.4,2027-01-11 15:00,filled,,,,
 2026-12-28 02:35,culture-taker-any-95-99-6-12h,taker,KXRT,culture,KXRT-JUM-45,Jumanji: Open World Rotten Tomatoes score? — Above 45,no,0.98,10,0.02,9.82,0.025,12.4,2026-12-28 15:00,filled,,,,
 2026-12-28 02:35,culture-taker-no-95-99-6-12h,taker,KXRT,culture,KXRT-JUM-45,Jumanji: Open World Rotten Tomatoes score? — Above 45,no,0.98,10,0.02,9.82,0.025,12.4,2026-12-28 15:00,filled,,,,
+2026-12-28 03:33,culture-taker-any-95-99-6-12h,taker,KXRT,culture,KXRT-ANG-30,The Angry Birds Movie 3 Rotten Tomatoes score? — Above 30,no,0.99,10,0.01,9.91,0.015,11.4,2026-12-28 15:00,filled,,,,
+2026-12-28 03:33,culture-taker-no-95-99-6-12h,taker,KXRT,culture,KXRT-ANG-30,The Angry Birds Movie 3 Rotten Tomatoes score? — Above 30,no,0.99,10,0.01,9.91,0.015,11.4,2026-12-28 15:00,filled,,,,
