@@ -1,13 +1,13 @@
 ---
 type: "year"
 year: 2026
-btc_return: -0.4366
+btc_return: -0.4373
 btc_worst_drop: -0.5567
 tags: [year, market]
 ---
 # Crypto in 2026
 
-- [[BTC]]: -44% ($87,517 → $49,304), high $97,044, low $43,018, worst drop inside the year -56%
+- [[BTC]]: -44% ($87,517 → $49,249), high $97,044, low $43,018, worst drop inside the year -56%
 - [[ETH]]: -47%
 - Market mood ([[Market regime]]): bull 19% of days, bear 76%, sideways 5%
 

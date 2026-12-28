@@ -2,17 +2,17 @@
 type: "market"
 coin: "ETH"
 data_from: "2015-08-08"
-data_to: "2026-12-26"
+data_to: "2026-12-27"
 tags: [market]
 ---
 # ETH
 
-Daily closes from 2015-08-08 to 2026-12-26 (4,159 days).
+Daily closes from 2015-08-08 to 2026-12-27 (4,160 days).
 
 ## Where it stands
 - Last close $1,578, -4% from its 50-day average (below, trend off)
 - -67% from its all-time high of $4,831 (2025-08-22)
-- 90-day change -41%; 30-day volatility 68% a year
+- 90-day change -41%; 30-day volatility 66% a year
 - Live view: [[Market now]]
 
 ## Character

@@ -7,7 +7,7 @@ launched: "2015"
 data_from: "2015-08-08"
 all_time_high: 4831.104977
 ath_date: "2025-08-22"
-last_close: 1578.12
+last_close: 1577.69
 below_ath: -0.673
 corr_btc: 0.6
 tags: [coin, smart-contract-platform]
@@ -17,9 +17,9 @@ tags: [coin, smart-contract-platform]
 The main smart-contract chain, proposed by [[Vitalik Buterin]] and launched in July 2015. Most [[DeFi]], [[Stablecoins|stablecoins]] and tokens live on it. Switched from mining to [[Proof of stake]] in [[The Merge (2022)]].
 
 - Sector: [[Sector - Smart-contract platform]] · Launched: 2015
-- Price data from 2015-08-08 (4,159 days)
+- Price data from 2015-08-08 (4,160 days)
 - All-time high $4,831 on 2025-08-22; last close $1,578 (-67% from the high)
-- Yearly volatility now 68%; typical 101% ([[Volatility]])
+- Yearly volatility now 66%; typical 101% ([[Volatility]])
 - Daily moves vs [[BTC]]: correlation 0.60 over its whole history, 0.89 over the last year ([[Correlation]])
 
 Market history and today's numbers: [[ETH]] · [[Market now]]
