@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-28T12:34:16+00:00",
+ "updated_utc": "2026-12-28T13:34:16+00:00",
  "status": {
-  "runner": "GitHub Actions 1000005017",
-  "markets_seen": 2502,
-  "placed": 1,
+  "runner": "GitHub Actions 1000005024",
+  "markets_seen": 2560,
+  "placed": 0,
   "fills": 0,
-  "settled": 0,
+  "settled": 24,
   "error": null
  },
  "rules": {
@@ -73,11 +73,11 @@
    "bets": 47,
    "pending": 0,
    "cancelled": 45,
-   "settled": 41,
-   "won": 39,
-   "staked": 396.1,
-   "profit": -6.1,
-   "roi": -0.0154
+   "settled": 47,
+   "won": 45,
+   "staked": 454.0,
+   "profit": -4.0,
+   "roi": -0.0088
   },
   "weather-maker-any-95-99-1d": {
    "label": "kalshi weather: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -87,11 +87,11 @@
    "bets": 49,
    "pending": 0,
    "cancelled": 46,
-   "settled": 43,
-   "won": 41,
-   "staked": 415.5,
-   "profit": -5.5,
-   "roi": -0.0132
+   "settled": 49,
+   "won": 47,
+   "staked": 473.4,
+   "profit": -3.4,
+   "roi": -0.0072
   },
   "all-maker-no-95-99-1d": {
    "label": "kalshi all categories: buy NO priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -101,11 +101,11 @@
    "bets": 55,
    "pending": 0,
    "cancelled": 340,
-   "settled": 48,
-   "won": 45,
-   "staked": 463.8,
-   "profit": -13.8,
-   "roi": -0.0298
+   "settled": 54,
+   "won": 51,
+   "staked": 521.7,
+   "profit": -11.7,
+   "roi": -0.0224
   },
   "all-maker-any-95-99-1d": {
    "label": "kalshi all categories: buy either side priced 95-99\u00a2, 1d before, resting order (maker)",
@@ -115,11 +115,11 @@
    "bets": 60,
    "pending": 0,
    "cancelled": 583,
-   "settled": 53,
-   "won": 50,
-   "staked": 511.8,
-   "profit": -11.8,
-   "roi": -0.0231
+   "settled": 59,
+   "won": 56,
+   "staked": 569.7,
+   "profit": -9.7,
+   "roi": -0.017
   },
   "poly-sports-second-outcome-50-70-2-3d": {
    "label": "Polymarket sports: buy the second outcome (e.g. the home team or Under) when its real ask is 50-70\u00a2, 2-3 days before (checks the study's best Polymarket result at real prices)",
@@ -146,12 +146,12 @@
    "ticker": "poly:7854488",
    "title": "Xavier Musketeers vs. Georgetown Hoyas \u2014 Georgetown Hoyas",
    "side": "o1",
-   "price": 0.5,
-   "contracts": 20,
-   "fee": 0.25,
-   "cost": 10.25,
-   "mid": 0.455,
-   "hours_left": 60.4,
+   "price": "0.5",
+   "contracts": "20",
+   "fee": "0.25",
+   "cost": "10.25",
+   "mid": "0.455",
+   "hours_left": "60.4",
    "end_utc": "2026-12-31 01:00",
    "status": "filled",
    "result": "",
@@ -418,10 +418,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-28 04:33",
@@ -440,10 +440,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-28 04:33",
@@ -462,10 +462,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-28 04:33",
@@ -484,10 +484,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:00",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.4,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-28 04:33",
@@ -2596,10 +2596,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2618,10 +2618,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2640,10 +2640,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2662,10 +2662,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2772,10 +2772,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2794,10 +2794,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2816,10 +2816,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2838,10 +2838,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2948,10 +2948,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2970,10 +2970,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -2992,10 +2992,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3014,10 +3014,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 04:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.2,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3036,10 +3036,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3058,10 +3058,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3080,10 +3080,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3102,10 +3102,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.3,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3124,10 +3124,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3146,10 +3146,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3168,10 +3168,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
@@ -3190,10 +3190,10 @@
    "hours_left": "24.4",
    "end_utc": "2026-12-28 05:59",
    "status": "filled",
-   "result": "",
-   "payout": "",
-   "profit": "",
-   "settled_utc": ""
+   "result": "no",
+   "payout": 10.0,
+   "profit": 0.6,
+   "settled_utc": "2026-12-28 13:34"
   },
   {
    "placed_utc": "2026-12-27 14:36",
