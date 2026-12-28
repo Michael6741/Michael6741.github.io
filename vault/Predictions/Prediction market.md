@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-28T09:34:33+00:00
+updated: 2026-12-28T10:34:41+00:00
 ---
 # Prediction market
 
