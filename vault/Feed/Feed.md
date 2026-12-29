@@ -1,6 +1,6 @@
 ---
 type: feed
-updated: 2026-12-29 18:54 UTC
+updated: 2026-12-29 19:33 UTC
 tags: [feed]
 ---
 # Feed
@@ -21,6 +21,7 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - [[BTC]] dominance: 54.2% · [[ETH]] dominance: 10.6%
 
 ## Latest official releases (Fed, SEC)
+- 2026-12-29 · Federal Reserve: [Agencies release annual asset-size thresholds under Community Reinvestment Act regulations](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm)
 - 2026-12-21 · Federal Reserve: [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
 - 2026-12-21 · SEC: [SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme](https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million)
 - 2026-12-18 · SEC: [SEC Rescinds Regulation NMS Rules 611 and 610(e)](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
@@ -30,7 +31,6 @@ What the research crawler found. It runs every hour with the bots, on the Window
 - 2026-12-17 · Federal Reserve: [Federal Reserve Board issues enforcement action with former employee of Heritage State Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm)
 - 2026-12-17 · Federal Reserve: [Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm)
 - 2026-12-16 · SEC: [SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election](https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested)
-- 2026-12-16 · Fed speeches: [Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm)
 
 ## Latest company filings ([[Company filings|all]])
 None yet.
@@ -46,7 +46,7 @@ None yet.
 ## Coins in the news (headline count)
 | Coin | Last 7 days | 7 days before |
 |---|---|---|
-| [[BTC]] | 63 | 79 |
+| [[BTC]] | 64 | 79 |
 | [[ETH]] | 8 | 12 |
 | [[ZEC]] | 2 | 3 |
 | [[AAVE]] | 2 | 2 |
@@ -94,17 +94,17 @@ Older days stay in this folder. Machine-readable copies are in `data/feed/`.
 ## Sources
 | Source | Status | Last success (UTC) | Items or error |
 |---|---|---|---|
-| Bitcoin Magazine | ok | 2026-12-29 18:33 | 10 |
-| CNBC Economy | ok | 2026-12-29 18:33 | 30 |
-| CNBC Markets | ok | 2026-12-29 18:33 | 30 |
+| Bitcoin Magazine | ok | 2026-12-29 19:33 | 10 |
+| CNBC Economy | ok | 2026-12-29 19:33 | 30 |
+| CNBC Markets | ok | 2026-12-29 19:33 | 30 |
 | CoinDesk | failed | 2026-12-07 03:34 | 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rs |
 | CoinGecko | ok | 2026-12-29 14:33 | 1 |
-| Cointelegraph | ok | 2026-12-29 18:33 | 30 |
-| Decrypt | ok | 2026-12-29 18:33 | 37 |
+| Cointelegraph | ok | 2026-12-29 19:33 | 30 |
+| Decrypt | ok | 2026-12-29 19:33 | 37 |
 | FRED economy numbers | failed | 2026-12-09 02:37 | HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=9 |
-| Fed speeches | ok | 2026-12-29 18:33 | 15 |
-| Federal Reserve | ok | 2026-12-29 18:33 | 20 |
-| SEC | ok | 2026-12-29 18:33 | 25 |
+| Fed speeches | ok | 2026-12-29 19:33 | 15 |
+| Federal Reserve | ok | 2026-12-29 19:33 | 20 |
+| SEC | ok | 2026-12-29 19:33 | 25 |
 | SEC EDGAR filings | failed | never | off until the repository variable SEC_USER_AGENT gives SEC a contact (SEC's rule) |
 | arXiv papers | ok | 2026-12-29 14:33 | 2 |
 
