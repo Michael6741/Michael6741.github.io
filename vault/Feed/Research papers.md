@@ -9,6 +9,10 @@ The newest papers on trading and markets from [arXiv](https://arxiv.org) (quanti
 Careful: a paper's backtest isn't proof. Most published trading results fade out of sample ([[Overfitting]], [[Lesson - Great backtests can be fake]]).
 
 ## Stocks
+### [A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors](https://arxiv.org/abs/2612.42943v1)
+2026-12-26 · Artur Sepp · about [[Backtesting]]
+> We develop the sign-guided Lasso for multi-response regression of asset returns on correlated factors in short samples. A gate pools the multi-factor evidence on each loading across a learned asset cluster. It imposes the pooled sign where that evidence is strong and a zero where it is weak, and a sparse-group Lasso refits the loadings under these restrictions. We establish when each restriction h...
+
 ### [Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices](https://arxiv.org/abs/2612.40219v1)
 2026-12-24 · Tomonori Kanno
 > We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by ...
@@ -165,11 +169,11 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 2026-11-19 · Siddharta Laloux, Bhargavi Srinivasan
 > We study the intrinsic geometry of the Nikkei-225 through the discrete Ollivier-Ricci curvature (ORC) of its empirical correlation graph, using the graph Ricci flow and surgery methodology of arXiv:2510.15942. The 226-node correlation graph, built from daily returns between January 2020 and June 2026, is ORC-spherical: every edge has strictly positive curvature before any flow, close to the equal-...
 
-### [Stock bubbles in limited participation models with power utilities](https://arxiv.org/abs/2611.24912v1)
-2026-11-18 · Kasper Larsen
-> We prove that the equilibrium state-price deflated cum-dividend stock-price process in Guasoni, Larsen, and Leoni (2025) is a strict local martingale. Our result is based on proving that the unrestricted trader faces an endogenously complete model.
-
 ## Crypto
+### [What Backtests Cannot See](https://arxiv.org/abs/2612.43535v1)
+2026-12-27 · Marcell Molnár · about [[Volatility]] · [[Backtesting]] · [[Trading costs]]
+> Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers ever...
+
 ### [Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets](https://arxiv.org/abs/2612.39882v1)
 2026-12-23 · Benjamin Gillen, Gourab Mukherjee, Austin Pollok
 > We consider the use of dollar-denominated stablecoins as settlement assets and stores of value. Financial intermediaries that settle transactions require sufficient liquidity to meet payment obligations, whereas those holding stablecoins for customers must safeguard the assets entrusted to them. Distinguishing between these uses is difficult, as blockchain records provide limited information about...
@@ -325,9 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Quantum Circuit Learning for Volatility Modeling: Multifractal Analysis of Realized Volatility Time Series](https://arxiv.org/abs/2609.04569v1)
 2026-09-03 · Tetsuya Takaishi
 > Herein, we propose a quantum circuit learning framework for modeling the realized volatility (RV) of Bitcoin and investigate the statistical properties of the predicted time series through multifractal analysis. Unlike conventional GARCH-type models, which require a pre-specified functional form for the volatility process, a parameterized quantum circuit directly approximates the volatility functi...
-
-### [Pricing and Calibration of Bitcoin Inverse Options via the Rough Bergomi Model](https://arxiv.org/abs/2608.27575v1)
-2026-08-27 · Riccardo Caruso
-> Bitcoin inverse options, traded on the Deribit exchange and settled in the underlying cryptocurrency rather than in fiat currency, combine extreme and genuinely rough volatility dynamics with a non-linear, currency-dependent payoff structure. This paper develops and empirically validates a pricing and calibration framework for these instruments based on the rough Bergomi (rBergomi) model of Bayer,...
 
 Back to [[Feed]]
