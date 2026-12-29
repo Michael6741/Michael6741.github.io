@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9868.81
-paper_return: -0.0131
-last_365d_return: 0.0246
+paper_value: 9863.57
+paper_return: -0.0136
+last_365d_return: 0.0227
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-28 00:33 UTC"
+updated: "2026-12-29 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Conviction sizing agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] and ETH in proportion to how many of the 7 trend agents agree, sized to about 40% yearly volatility. Strategy note: [[Conviction sizing]]
 
-## Right now (2026-12-27 close)
-- Signal: **invested** (BTC 20%, ETH 22%)
-- Paper account: $9,868.81 from $10,000 (-1.3%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +2.5%, worst drop -13.0%, invested 82% of days
+## Right now (2026-12-28 close)
+- Signal: **invested** (BTC 21%, ETH 22%)
+- Paper account: $9,863.57 from $10,000 (-1.4%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +2.3%, worst drop -13.0%, invested 82% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]] · [[Prediction market]]
@@ -29,7 +29,7 @@ Lessons for team methods: [[Lesson - Combining agents did not beat Twin Trend]] 
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **4 of 22** made money (18%), average win +5.3%, average loss -1.4%
+- Last 365 days: **4 of 21** made money (19%), average win +5.3%, average loss -1.4%
 - Since 2019: **71 of 249** made money (29%), average win +6.4%, average loss -1.1%
 - Live paper: 0 of 4 closed votes made money (one open since 2026-12-12)
 
@@ -56,4 +56,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-05 | in → out | $43,018 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-27]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-28]]

@@ -2,14 +2,14 @@
 type: agent
 family: "Calendar"
 signal: "in"
-paper_value: 8307.48
-paper_return: -0.1693
-last_365d_return: -0.5591
+paper_value: 8289.3
+paper_return: -0.1711
+last_365d_return: -0.5610
 tests_passed: 0
 smart: "no"
 db_trades: 195411
 db_win_rate: 0.465
-updated: "2026-12-28 00:33 UTC"
+updated: "2026-12-29 00:33 UTC"
 tags: [agent, calendar, in]
 ---
 # Day-of-week agent
@@ -18,10 +18,10 @@ tags: [agent, calendar, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] every day except Sunday. Strategy note: [[Day-of-week]]
 
-## Right now (2026-12-27 close)
+## Right now (2026-12-28 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,307.48 from $10,000 (-16.9%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -55.9%, worst drop -64.0%, invested 86% of days
+- Paper account: $8,289.30 from $10,000 (-17.1%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -56.1%, worst drop -64.0%, invested 86% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Calendar effects are noise]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -58,4 +58,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-19 | in → out | $47,045 |
 | 2026-12-13 | out → in | $47,568 |
 
-Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-27]]
+Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-28]]
