@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-29T04:34:18+00:00",
+ "updated_utc": "2026-12-29T05:34:33+00:00",
  "status": {
-  "runner": "GitHub Actions 1000005154",
-  "markets_seen": 2848,
+  "runner": "GitHub Actions 1000005161",
+  "markets_seen": 2775,
   "placed": 0,
   "fills": 0,
-  "settled": 29,
+  "settled": 22,
   "error": null
  },
  "rules": {
@@ -129,11 +129,11 @@
    "bets": 1845,
    "pending": 0,
    "cancelled": 0,
-   "settled": 1731,
-   "won": 1059,
-   "staked": 17103.69,
-   "profit": -122.69,
-   "roi": -0.0072
+   "settled": 1753,
+   "won": 1080,
+   "staked": 17320.89,
+   "profit": -0.89,
+   "roi": -0.0001
   }
  },
  "recent": [
