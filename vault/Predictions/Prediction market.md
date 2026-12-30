@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-30T15:37:41+00:00
+updated: 2026-12-30T16:18:26+00:00
 ---
 # Prediction market
 
@@ -29,7 +29,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will Bitcoin close above $47,000 on Thu Dec 31? | 60% | 50% | 2026-12-31 |
 | Will Ether close above $1,525 on Thu Dec 31? | 44% | 50% | 2026-12-31 |
 | Will Bitcoin close above $48,000 on Thu Dec 31? (1-day, Kalshi-style) | 76% | 51% | 2026-12-31 |
-| Will Ether close above $1,540 on Thu Dec 31? (1-day, Kalshi-style) | 80% | 47% | 2026-12-31 |
+| Will Ether close above $1,540 on Thu Dec 31? (1-day, Kalshi-style) | 76% | 47% | 2026-12-31 |
 
 ## Recently resolved
 | Question | Answer | Final crowd chance | Actual |
@@ -53,14 +53,14 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,623 | +623 | 27 | 0.127 | +0.064 |
-| Market baseline | P$1,453 | +453 | 29 | 0.191 |  |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,615 | +615 | 27 | 0.127 | +0.064 |
+| Market baseline | P$1,450 | +450 | 29 | 0.191 |  |
 | [[MACD agent|MACD]] | P$1,341 | +341 | 27 | 0.209 | -0.018 |
 | [[All-weather mix (stock agent)|All-weather mix]] | P$1,231 | +231 | 2 | 0.124 | +0.062 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
 | [[S&P 500 trend switch (stock agent)|S&P 500 trend switch]] | P$1,198 | +198 | 2 | 0.102 | +0.084 |
 | [[Moving-average crossover agent|Moving-average crossover]] | P$1,187 | +187 | 27 | 0.213 | -0.022 |
-| [[Active-address momentum agent|Active-address momentum]] | P$1,177 | +177 | 27 | 0.205 | -0.014 |
+| [[Active-address momentum agent|Active-address momentum]] | P$1,179 | +179 | 27 | 0.205 | -0.014 |
 | [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,163 | +163 | 27 | 0.205 | -0.014 |
 | [[Bollinger band reversion agent|Bollinger band reversion]] | P$1,162 | +162 | 27 | 0.192 | -0.001 |
 
