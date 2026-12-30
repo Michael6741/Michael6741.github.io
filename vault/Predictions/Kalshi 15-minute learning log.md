@@ -48,6 +48,8 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 
 ## Changes
 
+- 2026-12-30 · ETH · **nothing switched on**: (none) (1 rules passed, no more than the 1.4 that pass by luck alone)
+- 2026-12-30 · BTC · **nothing switched on**: (none) (1 rules passed, no more than the 2.2 that pass by luck alone)
 - 2026-12-29 · ETH · **retired**: Buy the side priced 99-99.5c after 12 minutes (losing after 111 picks (P$-2.50 after fees))
 - 2026-12-23 · BTC · **retired**: Buy the side priced 25-40c after 11 minutes (losing after 100 picks (P$-72.57 after fees))
 - 2026-12-23 · ETH · **retired**: Buy the side priced 92-97c after 12 minutes (losing after 100 picks (P$-23.55 after fees))
@@ -68,9 +70,11 @@ Bar for anything beyond paper: 300+ picks, profit after fees, cautious range abo
 
 ## Weekly re-tests
 
+- 2026-12-30 · BTC: 5637 windows, 1 of 172 rules passed (luck alone: 2.2), 0 switched on. Brier at minute 13: Kalshi 0.0692 vs our model 0.0801. Best in test: Volatility model beats Kalshi's ask by 10c+ at minute 12 (+31.2%, 511 bets); Volatility model beats Kalshi's ask by 5c+ at minute 11 (+21.8%, 903 bets); Buy the side priced 25-40c at minute 14 (+15.9%, 107 bets)
+- 2026-12-30 · ETH: 5637 windows, 1 of 172 rules passed (luck alone: 1.4), 0 switched on. Brier at minute 13: Kalshi 0.0614 vs our model 0.0764. Best in test: Fade the price: 1.5 typical moves over/under target at minute 13, buy the other side if ask > 0.03 (+57.9%, 114 bets); Volatility model beats Kalshi's ask by 10c+ at minute 12 (+22.6%, 748 bets); Volatility model beats Kalshi's ask by 5c+ at minute 12 (+18.1%, 1277 bets)
 - 2026-12-23 · BTC: 4969 windows, 1 of 214 rules passed (luck alone: 3.4), 0 switched on. Brier at minute 13: Kalshi 0.0684 vs our model 0.0795. Best in test: Volatility model beats Kalshi's ask by 5c+ at minute 14 (+36.4%, 947 bets); Volatility model beats Kalshi's ask by 5c+ at minute 11 (+29.7%, 792 bets); Volatility model beats Kalshi's ask by 10c+ at minute 12 (+21.5%, 464 bets)
 - 2026-12-23 · ETH: 4969 windows, 2 of 214 rules passed (luck alone: 4.6), 0 switched on. Brier at minute 13: Kalshi 0.0619 vs our model 0.0773. Best in test: Buy the side priced 27-42c at minute 12 (+17.0%, 241 bets); Volatility model beats Kalshi's ask by 2c+ at minute 13 (+15.3%, 1379 bets); Volatility model beats Kalshi's ask by 5c+ at minute 1 (+14.5%, 185 bets)
 - 2026-12-16 · BTC: 4301 windows, 2 of 221 rules passed (luck alone: 4.4), 0 switched on. Brier at minute 13: Kalshi 0.0674 vs our model 0.0781. Best in test: Volatility model beats Kalshi's ask by 5c+ at minute 14 (+40.9%, 830 bets); Buy the side priced 27-40c at minute 11 (+20.7%, 260 bets); Buy the side priced 27-42c at minute 11 (+16.9%, 297 bets)
 - 2026-12-16 · ETH: 4301 windows, 9 of 221 rules passed (luck alone: 2.6), 2 switched on. Brier at minute 13: Kalshi 0.0621 vs our model 0.0766. Best in test: Buy the side priced 10-25c at minute 13 (+22.9%, 199 bets); Buy the side priced 60-75c at minute 13 (+6.0%, 161 bets); Buy the side priced 85-92c at minute 7 (+4.4%, 283 bets)
 
-Updated 2026-12-30 05:34 UTC. Data: `data/kalshi/rules15.json`, `data/kalshi/picks15.csv`.
+Updated 2026-12-30 06:36 UTC. Data: `data/kalshi/rules15.json`, `data/kalshi/picks15.csv`.
