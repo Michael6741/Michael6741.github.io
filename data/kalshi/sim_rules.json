@@ -2,6 +2,28 @@
  {
   "name": "Sim pick 1",
   "status": "passed",
+  "label": "buy YES when YES costs 2-10\u00a2, 30h+, above+below+range",
+  "rule": {
+   "family": "longshot",
+   "hmin": 30,
+   "hmax": 1000000000.0,
+   "kinds": [
+    "above",
+    "below",
+    "range"
+   ],
+   "plo": 0.02,
+   "phi": 0.1,
+   "dir": "yes",
+   "lo": 0.0,
+   "hi": 1.0,
+   "side": "both",
+   "id": 1227
+  }
+ },
+ {
+  "name": "Sim pick 2",
+  "status": "passed",
   "label": "buy YES when YES costs 5-15\u00a2, 30h+, above+below+range",
   "rule": {
    "family": "longshot",

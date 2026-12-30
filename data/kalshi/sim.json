@@ -1,27 +1,27 @@
 {
- "updated_utc": "2026-12-23T01:39:01+00:00",
+ "updated_utc": "2026-12-30T02:40:55+00:00",
  "data": {
-  "markets": 77193,
-  "events": 6596,
-  "snapshots": 381083,
+  "markets": 83446,
+  "events": 7195,
+  "snapshots": 413141,
   "first_day": "2026-10-10",
-  "last_day": "2026-12-23",
-  "test_from": "2026-11-24",
+  "last_day": "2026-12-30",
+  "test_from": "2026-11-28",
   "by_series": {
-   "KXBTC": 21484,
-   "KXBTCD": 27864,
-   "KXETH": 10686,
-   "KXETHD": 17159
+   "KXBTC": 23316,
+   "KXBTCD": 30188,
+   "KXETH": 11414,
+   "KXETHD": 18528
   }
  },
  "brier_all_snapshots": {
-  "n": 381083,
-  "forecaster": 0.1125,
-  "kalshi": 0.1078
+  "n": 413141,
+  "forecaster": 0.1116,
+  "kalshi": 0.1071
  },
  "rules_tried": 1560,
- "rules_with_test_bets": 968,
- "rules_positive_on_test": 184,
+ "rules_with_test_bets": 933,
+ "rules_positive_on_test": 171,
  "pass_bar": {
   "min_test_bets": 30,
   "min_test_events": 10,
@@ -30,40 +30,59 @@
  "live_rule": {
   "label": "Our live 'Forecaster' bettor's rule",
   "train": {
-   "bets": 18831,
-   "events": 3660,
-   "profit": -17945.13,
-   "roi": -0.0949,
-   "hit": 0.518,
-   "t": -6.16
+   "bets": 20588,
+   "events": 3973,
+   "profit": -20832.5,
+   "roi": -0.1007,
+   "hit": 0.517,
+   "t": -6.93
   },
   "test": {
-   "bets": 11109,
-   "events": 2004,
-   "profit": -10381.32,
-   "roi": -0.0929,
-   "hit": 0.507,
-   "t": -4.58
+   "bets": 11723,
+   "events": 2220,
+   "profit": -9913.46,
+   "roi": -0.0839,
+   "hit": 0.503,
+   "t": -4.19
   }
  },
  "passed": [
   {
-   "label": "buy YES when YES costs 5-15\u00a2, 30h+, above+below+range",
+   "label": "buy YES when YES costs 2-10\u00a2, 30h+, above+below+range",
    "train": {
-    "bets": 121,
-    "events": 17,
-    "profit": 90.98,
-    "roi": 0.0709,
-    "hit": 0.083,
-    "t": 0.3
+    "bets": 138,
+    "events": 20,
+    "profit": 1127.63,
+    "roi": 0.7679,
+    "hit": 0.101,
+    "t": 2.1
    },
    "test": {
-    "bets": 55,
+    "bets": 58,
+    "events": 10,
+    "profit": 1160.9,
+    "roi": 1.8812,
+    "hit": 0.207,
+    "t": 3.09
+   }
+  },
+  {
+   "label": "buy YES when YES costs 5-15\u00a2, 30h+, above+below+range",
+   "train": {
+    "bets": 140,
+    "events": 21,
+    "profit": 138.82,
+    "roi": 0.0935,
+    "hit": 0.086,
+    "t": 0.45
+   },
+   "test": {
+    "bets": 61,
     "events": 11,
-    "profit": 532.16,
-    "roi": 0.913,
-    "hit": 0.145,
-    "t": 2.22
+    "profit": 901.94,
+    "roi": 1.3961,
+    "hit": 0.23,
+    "t": 3.32
    }
   }
  ],
@@ -71,229 +90,191 @@
   {
    "label": "buy NO when YES costs 85-95\u00a2, 30h+, above+below",
    "train": {
-    "bets": 93,
-    "events": 12,
-    "profit": 2659.52,
-    "roi": 2.7097,
-    "hit": 0.43,
-    "t": 3.14
+    "bets": 103,
+    "events": 14,
+    "profit": 2615.97,
+    "roi": 2.4065,
+    "hit": 0.398,
+    "t": 2.89
    },
    "test": {
-    "bets": 26,
+    "bets": 18,
     "events": 7,
-    "profit": 160.02,
-    "roi": 0.5841,
-    "hit": 0.231,
-    "t": 0.91
+    "profit": 182.57,
+    "roi": 0.9638,
+    "hit": 0.278,
+    "t": 1.08
    }
   },
   {
    "label": "buy NO when YES costs 75-90\u00a2, 30h+, above+below",
    "train": {
-    "bets": 92,
-    "events": 12,
-    "profit": 1608.11,
-    "roi": 1.6684,
-    "hit": 0.5,
-    "t": 3.53
+    "bets": 106,
+    "events": 14,
+    "profit": 1715.58,
+    "roi": 1.545,
+    "hit": 0.481,
+    "t": 3.65
    },
    "test": {
-    "bets": 38,
+    "bets": 27,
     "events": 7,
-    "profit": 351.73,
-    "roi": 0.8854,
-    "hit": 0.421,
-    "t": 2.46
-   }
-  },
-  {
-   "label": "buy NO when YES costs 85-95\u00a2, 12-30h, above+below",
-   "train": {
-    "bets": 430,
-    "events": 86,
-    "profit": 4885.05,
-    "roi": 1.0755,
-    "hit": 0.221,
-    "t": 2.28
-   },
-   "test": {
-    "bets": 234,
-    "events": 50,
-    "profit": -55.85,
-    "roi": -0.0226,
-    "hit": 0.107,
-    "t": -0.06
+    "profit": 212.89,
+    "roi": 0.7546,
+    "hit": 0.407,
+    "t": 1.38
    }
   },
   {
    "label": "buy YES when YES costs 2-10\u00a2, 30h+, range",
    "train": {
-    "bets": 108,
-    "events": 12,
-    "profit": 1180.57,
-    "roi": 1.0271,
-    "hit": 0.111,
-    "t": 2.45
+    "bets": 123,
+    "events": 14,
+    "profit": 1287.13,
+    "roi": 0.9834,
+    "hit": 0.114,
+    "t": 2.66
    },
    "test": {
-    "bets": 40,
+    "bets": 38,
     "events": 6,
-    "profit": 374.61,
-    "roi": 0.8806,
-    "hit": 0.125,
-    "t": 2.57
+    "profit": 429.61,
+    "roi": 1.0624,
+    "hit": 0.132,
+    "t": 2.93
+   }
+  },
+  {
+   "label": "buy NO when YES costs 85-95\u00a2, 12-30h, above+below",
+   "train": {
+    "bets": 465,
+    "events": 94,
+    "profit": 4577.28,
+    "roi": 0.9319,
+    "hit": 0.206,
+    "t": 2.12
+   },
+   "test": {
+    "bets": 253,
+    "events": 56,
+    "profit": -318.74,
+    "roi": -0.1193,
+    "hit": 0.095,
+    "t": -0.36
    }
   },
   {
    "label": "buy YES when YES costs 2-10\u00a2, 30h+, above+below+range",
    "train": {
-    "bets": 122,
-    "events": 17,
-    "profit": 1031.7,
-    "roi": 0.7947,
-    "hit": 0.098,
-    "t": 1.93
+    "bets": 138,
+    "events": 20,
+    "profit": 1127.63,
+    "roi": 0.7679,
+    "hit": 0.101,
+    "t": 2.1
    },
    "test": {
-    "bets": 50,
-    "events": 9,
-    "profit": 812.25,
-    "roi": 1.5275,
-    "hit": 0.16,
-    "t": 2.58
+    "bets": 58,
+    "events": 10,
+    "profit": 1160.9,
+    "roi": 1.8812,
+    "hit": 0.207,
+    "t": 3.09
    }
   },
   {
    "label": "buy NO when YES costs 85-95\u00a2, 2-12h, above+below+range",
    "train": {
-    "bets": 447,
-    "events": 92,
-    "profit": 2963.02,
-    "roi": 0.6267,
-    "hit": 0.166,
-    "t": 1.69
+    "bets": 486,
+    "events": 101,
+    "profit": 2626.98,
+    "roi": 0.5111,
+    "hit": 0.154,
+    "t": 1.49
    },
    "test": {
-    "bets": 265,
-    "events": 60,
-    "profit": -1070.47,
-    "roi": -0.3824,
-    "hit": 0.079,
-    "t": -1.55
+    "bets": 283,
+    "events": 68,
+    "profit": -805.73,
+    "roi": -0.2695,
+    "hit": 0.092,
+    "t": -1.14
    }
   },
   {
    "label": "buy NO when YES costs 85-95\u00a2, 2-12h, above+below",
    "train": {
-    "bets": 445,
-    "events": 90,
-    "profit": 2908.0,
-    "roi": 0.6178,
-    "hit": 0.164,
-    "t": 1.66
+    "bets": 483,
+    "events": 98,
+    "profit": 2582.5,
+    "roi": 0.5055,
+    "hit": 0.153,
+    "t": 1.46
    },
    "test": {
-    "bets": 261,
-    "events": 56,
-    "profit": -1187.34,
-    "roi": -0.4306,
-    "hit": 0.073,
-    "t": -1.75
-   }
-  },
-  {
-   "label": "follow a 1.0% move over 4h, 30h+, above+below, pays 5-95\u00a2",
-   "train": {
-    "bets": 85,
-    "events": 12,
-    "profit": 458.36,
-    "roi": 0.5277,
-    "hit": 0.576,
-    "t": 1.63
-   },
-   "test": {
-    "bets": 51,
-    "events": 9,
-    "profit": 33.05,
-    "roi": 0.0637,
-    "hit": 0.51,
-    "t": 0.33
+    "bets": 277,
+    "events": 62,
+    "profit": -1001.37,
+    "roi": -0.3422,
+    "hit": 0.083,
+    "t": -1.45
    }
   },
   {
    "label": "buy NO when YES costs 75-90\u00a2, 12-30h, above+below",
    "train": {
-    "bets": 417,
-    "events": 87,
-    "profit": 2266.57,
-    "roi": 0.5187,
-    "hit": 0.278,
-    "t": 1.72
+    "bets": 452,
+    "events": 95,
+    "profit": 2072.72,
+    "roi": 0.4376,
+    "hit": 0.265,
+    "t": 1.56
    },
    "test": {
-    "bets": 248,
-    "events": 51,
-    "profit": 132.72,
-    "roi": 0.0511,
-    "hit": 0.214,
-    "t": 0.19
+    "bets": 269,
+    "events": 57,
+    "profit": -46.45,
+    "roi": -0.0165,
+    "hit": 0.201,
+    "t": -0.07
    }
   },
   {
-   "label": "follow a 1.0% move over 1h, 30h+, above+below, pays 5-95\u00a2",
+   "label": "follow a 1.0% move over 4h, 30h+, above+below, pays 5-95\u00a2",
    "train": {
-    "bets": 72,
-    "events": 12,
-    "profit": 317.48,
-    "roi": 0.4311,
-    "hit": 0.514,
-    "t": 1.15
+    "bets": 102,
+    "events": 14,
+    "profit": 445.7,
+    "roi": 0.428,
+    "hit": 0.569,
+    "t": 1.55
    },
    "test": {
-    "bets": 50,
+    "bets": 45,
     "events": 9,
-    "profit": 24.06,
-    "roi": 0.0471,
-    "hit": 0.48,
-    "t": 0.18
+    "profit": 140.97,
+    "roi": 0.3064,
+    "hit": 0.533,
+    "t": 1.09
    }
   },
   {
-   "label": "follow a 0.5% move over 1h, 30h+, above+below, pays 5-95\u00a2",
+   "label": "forecaster 50% + Kalshi 50%, edge 2\u00a2, 12-30h, range, pays 15-85\u00a2",
    "train": {
-    "bets": 84,
-    "events": 12,
-    "profit": 365.42,
-    "roi": 0.4266,
-    "hit": 0.5,
-    "t": 1.04
+    "bets": 52,
+    "events": 37,
+    "profit": 202.16,
+    "roi": 0.3766,
+    "hit": 0.423,
+    "t": 1.88
    },
    "test": {
-    "bets": 51,
-    "events": 9,
-    "profit": 47.86,
-    "roi": 0.092,
-    "hit": 0.51,
-    "t": 0.5
-   }
-  },
-  {
-   "label": "follow a 0.5% move over 4h, 30h+, above+below, pays 5-95\u00a2",
-   "train": {
-    "bets": 87,
-    "events": 12,
-    "profit": 376.79,
-    "roi": 0.4237,
-    "hit": 0.506,
-    "t": 1.05
-   },
-   "test": {
-    "bets": 51,
-    "events": 9,
-    "profit": 66.16,
-    "roi": 0.127,
-    "hit": 0.529,
-    "t": 0.77
+    "bets": 18,
+    "events": 11,
+    "profit": -19.15,
+    "roi": -0.1046,
+    "hit": 0.389,
+    "t": -0.37
    }
   },
   {
@@ -307,31 +288,50 @@
     "t": 2.99
    },
    "test": {
-    "bets": 38,
-    "events": 14,
-    "profit": 10.31,
-    "roi": 0.0273,
-    "hit": 0.632,
-    "t": 0.16
+    "bets": 40,
+    "events": 16,
+    "profit": -10.08,
+    "roi": -0.0253,
+    "hit": 0.6,
+    "t": -0.16
    }
   },
   {
-   "label": "buy NO when YES costs 75-90\u00a2, 2-12h, above+below",
+   "label": "follow a 0.5% move over 1h, 30h+, above+below, pays 5-95\u00a2",
    "train": {
-    "bets": 393,
-    "events": 88,
-    "profit": 1372.84,
-    "roi": 0.3332,
-    "hit": 0.232,
-    "t": 1.2
+    "bets": 101,
+    "events": 14,
+    "profit": 358.55,
+    "roi": 0.348,
+    "hit": 0.505,
+    "t": 1.02
    },
    "test": {
-    "bets": 247,
-    "events": 56,
-    "profit": -1199.9,
-    "roi": -0.4637,
-    "hit": 0.113,
-    "t": -2.33
+    "bets": 45,
+    "events": 9,
+    "profit": 167.96,
+    "roi": 0.3651,
+    "hit": 0.533,
+    "t": 1.2
+   }
+  },
+  {
+   "label": "forecaster, edge 6\u00a2, 12-30h, range, pays 5-95\u00a2, YES only",
+   "train": {
+    "bets": 71,
+    "events": 42,
+    "profit": 240.59,
+    "roi": 0.3245,
+    "hit": 0.296,
+    "t": 1.72
+   },
+   "test": {
+    "bets": 12,
+    "events": 7,
+    "profit": -11.3,
+    "roi": -0.0902,
+    "hit": 0.25,
+    "t": -0.22
    }
   },
   {
@@ -345,69 +345,107 @@
     "t": 2.44
    },
    "test": {
-    "bets": 74,
-    "events": 16,
-    "profit": 35.98,
-    "roi": 0.0488,
-    "hit": 0.514,
-    "t": 0.16
+    "bets": 75,
+    "events": 17,
+    "profit": 25.51,
+    "roi": 0.0341,
+    "hit": 0.507,
+    "t": 0.11
    }
   },
   {
-   "label": "follow a 2.0% move over 4h, 30h+, above+below, pays 5-95\u00a2",
+   "label": "forecaster, edge 2\u00a2, 30h+, range, pays 5-95\u00a2",
    "train": {
-    "bets": 67,
-    "events": 11,
-    "profit": 207.67,
-    "roi": 0.3035,
-    "hit": 0.478,
-    "t": 0.73
+    "bets": 58,
+    "events": 14,
+    "profit": 188.76,
+    "roi": 0.3134,
+    "hit": 0.293,
+    "t": 1.29
    },
    "test": {
-    "bets": 50,
+    "bets": 22,
+    "events": 5,
+    "profit": 186.07,
+    "roi": 0.8023,
+    "hit": 0.182,
+    "t": 1.43
+   }
+  },
+  {
+   "label": "follow a 0.5% move over 4h, 30h+, above+below, pays 5-95\u00a2",
+   "train": {
+    "bets": 104,
+    "events": 14,
+    "profit": 331.21,
+    "roi": 0.3122,
+    "hit": 0.5,
+    "t": 0.91
+   },
+   "test": {
+    "bets": 45,
     "events": 9,
-    "profit": -68.41,
-    "roi": -0.1354,
-    "hit": 0.44,
-    "t": -0.54
+    "profit": 224.97,
+    "roi": 0.4859,
+    "hit": 0.578,
+    "t": 1.88
    }
   },
   {
-   "label": "forecaster, edge 6\u00a2, 12-30h, range, pays 5-95\u00a2, YES only",
+   "label": "buy YES when YES costs 5-15\u00a2, 30h+, range",
    "train": {
-    "bets": 67,
-    "events": 39,
-    "profit": 210.0,
-    "roi": 0.3,
-    "hit": 0.284,
-    "t": 1.53
+    "bets": 117,
+    "events": 14,
+    "profit": 380.75,
+    "roi": 0.3065,
+    "hit": 0.103,
+    "t": 1.37
    },
    "test": {
-    "bets": 16,
-    "events": 10,
-    "profit": 19.29,
-    "roi": 0.1157,
-    "hit": 0.312,
-    "t": 0.32
+    "bets": 37,
+    "events": 6,
+    "profit": 366.86,
+    "roi": 0.9332,
+    "hit": 0.135,
+    "t": 2.79
    }
   },
   {
-   "label": "buy NO when YES costs 75-90\u00a2, 2-12h, above+below+range",
+   "label": "forecaster, edge 2\u00a2, 30h+, range, pays 5-95\u00a2, YES only",
    "train": {
-    "bets": 406,
-    "events": 101,
-    "profit": 1270.44,
-    "roi": 0.2985,
-    "hit": 0.227,
-    "t": 1.11
+    "bets": 50,
+    "events": 13,
+    "profit": 156.61,
+    "roi": 0.2964,
+    "hit": 0.14,
+    "t": 1.08
    },
    "test": {
-    "bets": 257,
-    "events": 66,
-    "profit": -1085.47,
-    "roi": -0.4032,
-    "hit": 0.125,
-    "t": -2.04
+    "bets": 21,
+    "events": 5,
+    "profit": 236.1,
+    "roi": 1.0592,
+    "hit": 0.19,
+    "t": 2.28
+   }
+  },
+  {
+   "label": "forecaster, edge 6\u00a2, 12-30h, range, pays 15-85\u00a2, YES only",
+   "train": {
+    "bets": 51,
+    "events": 36,
+    "profit": 154.41,
+    "roi": 0.2916,
+    "hit": 0.353,
+    "t": 1.46
+   },
+   "test": {
+    "bets": 10,
+    "events": 6,
+    "profit": 9.81,
+    "roi": 0.0942,
+    "hit": 0.3,
+    "t": 0.21
    }
   },
   {
@@ -421,31 +459,12 @@
     "t": 1.8
    },
    "test": {
-    "bets": 89,
-    "events": 20,
-    "profit": 143.22,
-    "roi": 0.1595,
-    "hit": 0.449,
-    "t": 0.45
-   }
-  },
-  {
-   "label": "forecaster, edge 2\u00a2, 12-30h, above+below, pays 5-95\u00a2, NO only",
-   "train": {
-    "bets": 432,
-    "events": 79,
-    "profit": 1214.3,
-    "roi": 0.2842,
-    "hit": 0.671,
-    "t": 1.3
-   },
-   "test": {
-    "bets": 185,
-    "events": 47,
-    "profit": -448.61,
-    "roi": -0.2419,
-    "hit": 0.508,
-    "t": -2.34
+    "bets": 95,
+    "events": 22,
+    "profit": 79.87,
+    "roi": 0.0831,
+    "hit": 0.421,
+    "t": 0.25
    }
   }
  ],
@@ -453,22 +472,43 @@
   {
    "name": "Sim pick 1",
    "status": "passed",
-   "label": "buy YES when YES costs 5-15\u00a2, 30h+, above+below+range",
+   "label": "buy YES when YES costs 2-10\u00a2, 30h+, above+below+range",
    "train": {
-    "bets": 121,
-    "events": 17,
-    "profit": 90.98,
-    "roi": 0.0709,
-    "hit": 0.083,
-    "t": 0.3
+    "bets": 138,
+    "events": 20,
+    "profit": 1127.63,
+    "roi": 0.7679,
+    "hit": 0.101,
+    "t": 2.1
    },
    "test": {
-    "bets": 55,
+    "bets": 58,
+    "events": 10,
+    "profit": 1160.9,
+    "roi": 1.8812,
+    "hit": 0.207,
+    "t": 3.09
+   }
+  },
+  {
+   "name": "Sim pick 2",
+   "status": "passed",
+   "label": "buy YES when YES costs 5-15\u00a2, 30h+, above+below+range",
+   "train": {
+    "bets": 140,
+    "events": 21,
+    "profit": 138.82,
+    "roi": 0.0935,
+    "hit": 0.086,
+    "t": 0.45
+   },
+   "test": {
+    "bets": 61,
     "events": 11,
-    "profit": 532.16,
-    "roi": 0.913,
-    "hit": 0.145,
-    "t": 2.22
+    "profit": 901.94,
+    "roi": 1.3961,
+    "hit": 0.23,
+    "t": 3.32
    }
   }
  ]
