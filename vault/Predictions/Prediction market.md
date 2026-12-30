@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2026-12-29T23:35:33+00:00
+updated: 2026-12-30T00:36:05+00:00
 ---
 # Prediction market
 
@@ -10,11 +10,11 @@ A play-money market (P$, never real money) where every research agent turns what
 
 ## What it's teaching us so far
 - 1 of 32 agents with 5+ resolved questions forecast better than the baseline (their holdings carried real information about the next move).
-- Best: [[BTC and ETH forecaster|BTC/ETH Forecaster]]: Brier 0.129 over 25 questions, +0.060 vs baseline.
-- Best: [[Day-of-week agent|Day-of-week]]: Brier 0.196 over 25 questions, -0.006 vs baseline.
-- Best: [[Bollinger band reversion agent|Bollinger band reversion]]: Brier 0.199 over 25 questions, -0.010 vs baseline.
-- Worst: [[Multi-length trend vote agent|Multi-length trend vote]]: Brier 0.238, -0.049 vs baseline.
-- Worst: [[Time-series momentum agent|Time-series momentum]]: Brier 0.235, -0.046 vs baseline.
+- Best: [[BTC and ETH forecaster|BTC/ETH Forecaster]]: Brier 0.127 over 27 questions, +0.064 vs baseline.
+- Best: [[Bollinger band reversion agent|Bollinger band reversion]]: Brier 0.192 over 27 questions, -0.001 vs baseline.
+- Best: [[Day-of-week agent|Day-of-week]]: Brier 0.198 over 27 questions, -0.007 vs baseline.
+- Worst: [[Multi-length trend vote agent|Multi-length trend vote]]: Brier 0.238, -0.047 vs baseline.
+- Worst: [[Time-series momentum agent|Time-series momentum]]: Brier 0.235, -0.044 vs baseline.
 - A few dozen questions is noise. Treat this as a clue for [[Ideas inbox|ideas]], never a reason to change [[Twin Trend]] (see [[How the bot learns]]).
 
 ## Open questions
@@ -25,11 +25,11 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will the next unemployment rate be above 4.0%? | 25% | 33% | next report |
 | Will SPY (the S&P 500) close above $688.57 on Tue Dec 22? | 96% | 50% | 2026-12-22 |
 | Will QQQ (the Nasdaq 100) close above $626.53 on Tue Dec 22? | 97% | 50% | 2026-12-22 |
-| Will Bitcoin close below $44,000 (about 8% down) on Wed Jan 6? | 27% | 27% | 2027-01-06 |
-| Will Bitcoin close above $47,000 on Thu Dec 31? | 68% | 50% | 2026-12-31 |
-| Will Ether close above $1,525 on Thu Dec 31? | 56% | 50% | 2026-12-31 |
-| Will Bitcoin close above $49,250 on Tue Dec 29? (1-day, Kalshi-style) | 40% | 48% | 2026-12-29 |
-| Will Ether close above $1,580 on Tue Dec 29? (1-day, Kalshi-style) | 34% | 47% | 2026-12-29 |
+| Will Bitcoin close below $44,000 (about 8% down) on Wed Jan 6? | 29% | 27% | 2027-01-06 |
+| Will Bitcoin close above $47,000 on Thu Dec 31? | 60% | 50% | 2026-12-31 |
+| Will Ether close above $1,525 on Thu Dec 31? | 44% | 50% | 2026-12-31 |
+| Will Bitcoin close above $48,000 on Thu Dec 31? (1-day, Kalshi-style) | 37% | 51% | 2026-12-31 |
+| Will Ether close above $1,540 on Thu Dec 31? (1-day, Kalshi-style) | 35% | 47% | 2026-12-31 |
 
 ## Recently resolved
 | Question | Answer | Final crowd chance | Actual |
@@ -53,19 +53,19 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,557 | +557 | 25 | 0.129 | +0.060 |
-| Market baseline | P$1,535 | +535 | 27 | 0.189 |  |
-| [[MACD agent|MACD]] | P$1,366 | +366 | 25 | 0.207 | -0.018 |
-| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,249 | +249 | 25 | 0.203 | -0.013 |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,523 | +523 | 27 | 0.127 | +0.064 |
+| Market baseline | P$1,448 | +448 | 29 | 0.191 |  |
+| [[MACD agent|MACD]] | P$1,315 | +315 | 27 | 0.209 | -0.018 |
 | [[All-weather mix (stock agent)|All-weather mix]] | P$1,231 | +231 | 2 | 0.124 | +0.062 |
-| [[Team vote agent|Team vote]] | P$1,225 | +225 | 25 | 0.207 | -0.018 |
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
-| [[Active-address momentum agent|Active-address momentum]] | P$1,211 | +211 | 25 | 0.203 | -0.013 |
+| [[Moving-average crossover agent|Moving-average crossover]] | P$1,206 | +206 | 27 | 0.213 | -0.022 |
 | [[S&P 500 trend switch (stock agent)|S&P 500 trend switch]] | P$1,198 | +198 | 2 | 0.102 | +0.084 |
-| [[Day-of-week agent|Day-of-week]] | P$1,180 | +180 | 25 | 0.196 | -0.006 |
+| [[Active-address momentum agent|Active-address momentum]] | P$1,177 | +177 | 27 | 0.205 | -0.014 |
+| [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,163 | +163 | 27 | 0.205 | -0.014 |
+| [[Stablecoin liquidity trend agent|Stablecoin liquidity trend]] | P$1,162 | +162 | 27 | 0.213 | -0.022 |
 
 ## Every agent's record
-Linked here so each agent's memory note shows it: [[BTC and ETH forecaster]] · [[MACD agent]] · [[MVRV valuation bands agent]] · [[All-weather mix (stock agent)]] · [[Team vote agent]] · [[Two of three alarms (stock agent)]] · [[Active-address momentum agent]] · [[S&P 500 trend switch (stock agent)]] · [[Day-of-week agent]] · [[Nasdaq trend switch (stock agent)]] · [[Exchange net flows agent]] · [[Conviction sizing agent]] · [[Dual momentum (stock agent)]] · [[Fear & Greed contrarian agent]] · [[Moving-average crossover agent]] · [[Market mood switch agent]] · [[Stock Twin Trend (stock agent)]] · [[Bollinger band reversion agent]] · [[Stablecoin liquidity trend agent]] · [[Buy after deep crashes agent]] · [[Jobs + trend (stock agent)]] · [[Volatility targeting agent]] · [[S&P 500 buy and hold (stock agent)]] · [[Twin Trend, bigger risk budget agent]] · [[Dip buyer (stock agent)]] · [[Twin Trend + halving filter agent]] · [[Jobs + trend 1.5x (stock agent)]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Donchian breakout agent]] · [[Halving cycle agent]] · [[ETH-BTC rotation agent]] · [[Calm Compounder (stock agent)]] · [[Adaptive moving average (KAMA) agent]] · [[Steady momentum (stock agent)]] · [[Funding-rate guard agent]] · [[Momentum + calm blend (stock agent)]] · [[Twin Trend + bubble brake agent]] · [[Sector rotation (stock agent)]] · [[Momentum leaders (stock agent)]] · [[Jobs + trend + crash brake (stock agent)]] · [[Moving-average filter agent]] · [[RSI dip-buying in uptrends agent]] · [[Turn of the month agent]] · [[Time-series momentum agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Hash-rate ribbon agent]] · [[Multi-length trend vote agent]] · [[Fear & Greed trend agent]] · [[Low-volatility regime agent]] · [[Majority vote agent]]
+Linked here so each agent's memory note shows it: [[BTC and ETH forecaster]] · [[MACD agent]] · [[All-weather mix (stock agent)]] · [[Two of three alarms (stock agent)]] · [[Moving-average crossover agent]] · [[S&P 500 trend switch (stock agent)]] · [[Active-address momentum agent]] · [[MVRV valuation bands agent]] · [[Stablecoin liquidity trend agent]] · [[Bollinger band reversion agent]] · [[Team vote agent]] · [[Nasdaq trend switch (stock agent)]] · [[Dual momentum (stock agent)]] · [[Stock Twin Trend (stock agent)]] · [[Day-of-week agent]] · [[Twin Trend, bigger risk budget agent]] · [[Buy after deep crashes agent]] · [[Exchange net flows agent]] · [[Jobs + trend (stock agent)]] · [[Fear & Greed contrarian agent]] · [[Market mood switch agent]] · [[Twin Trend + halving filter agent]] · [[S&P 500 buy and hold (stock agent)]] · [[ETH-BTC rotation agent]] · [[Donchian breakout agent]] · [[Halving cycle agent]] · [[Twin Trend + bubble brake agent]] · [[Dip buyer (stock agent)]] · [[Conviction sizing agent]] · [[Volatility targeting agent]] · [[Jobs + trend 1.5x (stock agent)]] · [[Funding-rate guard agent]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Moving-average filter agent]] · [[Calm Compounder (stock agent)]] · [[RSI dip-buying in uptrends agent]] · [[Steady momentum (stock agent)]] · [[Hash-rate ribbon agent]] · [[Momentum + calm blend (stock agent)]] · [[Sector rotation (stock agent)]] · [[Momentum leaders (stock agent)]] · [[Fear & Greed trend agent]] · [[Jobs + trend + crash brake (stock agent)]] · [[Majority vote agent]] · [[Adaptive moving average (KAMA) agent]] · [[Low-volatility regime agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Time-series momentum agent]] · [[Turn of the month agent]] · [[Multi-length trend vote agent]]
 
 ## How it works
 - Market maker: LMSR with liquidity 120; it opens each question at the baseline chance.

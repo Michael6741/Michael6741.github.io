@@ -2,14 +2,14 @@
 type: agent
 family: "Calendar"
 signal: "in"
-paper_value: 8289.3
-paper_return: -0.1711
-last_365d_return: -0.5610
+paper_value: 8129.92
+paper_return: -0.1870
+last_365d_return: -0.5663
 tests_passed: 0
 smart: "no"
 db_trades: 195411
 db_win_rate: 0.465
-updated: "2026-12-29 00:33 UTC"
+updated: "2026-12-30 00:33 UTC"
 tags: [agent, calendar, in]
 ---
 # Day-of-week agent
@@ -18,10 +18,10 @@ tags: [agent, calendar, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] every day except Sunday. Strategy note: [[Day-of-week]]
 
-## Right now (2026-12-28 close)
+## Right now (2026-12-29 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $8,289.30 from $10,000 (-17.1%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -56.1%, worst drop -64.0%, invested 86% of days
+- Paper account: $8,129.92 from $10,000 (-18.7%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -56.6%, worst drop -64.0%, invested 86% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Lesson - Calendar effects are noise]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -42,7 +42,7 @@ Its self-tuning version didn't clear the bar, so it keeps its original settings.
 
 ## Votes that made money
 Each vote is one stretch holding a position, from buying to selling, after costs.
-- Last 365 days: **22 of 52** made money (42%), average win +4.1%, average loss -5.3%
+- Last 365 days: **21 of 51** made money (41%), average win +4.2%, average loss -5.3%
 - Since 2019: **210 of 416** made money (50%), average win +6.4%, average loss -5.3%
 - Live paper: 1 of 4 closed votes made money (one open since 2026-12-27)
 
@@ -58,4 +58,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-19 | in → out | $47,045 |
 | 2026-12-13 | out → in | $47,568 |
 
-Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-28]]
+Family: [[Seasonality]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-29]]
