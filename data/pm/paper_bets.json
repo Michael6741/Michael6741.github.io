@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-31T22:34:04+00:00",
+ "updated_utc": "2026-12-31T23:34:31+00:00",
  "status": {
-  "runner": "GitHub Actions 1000005715",
-  "markets_seen": 2053,
+  "runner": "GitHub Actions 1000005724",
+  "markets_seen": 2026,
   "placed": 0,
   "fills": 0,
-  "settled": 12,
+  "settled": 1,
   "error": null
  },
  "rules": {
@@ -129,11 +129,11 @@
    "bets": 2147,
    "pending": 0,
    "cancelled": 0,
-   "settled": 1835,
+   "settled": 1836,
    "won": 1129,
-   "staked": 18133.84,
-   "profit": 2.16,
-   "roi": 0.0001
+   "staked": 18143.91,
+   "profit": -7.91,
+   "roi": -0.0004
   }
  },
  "recent": [
@@ -243,8 +243,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.56,
+   "payout": "10.0",
+   "profit": "0.56",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -265,8 +265,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.56,
+   "payout": "10.0",
+   "profit": "0.56",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -287,8 +287,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "yes",
-   "payout": 11.0,
-   "profit": 1.34,
+   "payout": "11.0",
+   "profit": "1.34",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -309,8 +309,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "yes",
-   "payout": 10.0,
-   "profit": 0.65,
+   "payout": "10.0",
+   "profit": "0.65",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -331,8 +331,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "yes",
-   "payout": 10.0,
-   "profit": 0.56,
+   "payout": "10.0",
+   "profit": "0.56",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -353,8 +353,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "yes",
-   "payout": 11.0,
-   "profit": 1.23,
+   "payout": "11.0",
+   "profit": "1.23",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -375,8 +375,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "no",
-   "payout": 11.0,
-   "profit": 1.13,
+   "payout": "11.0",
+   "profit": "1.13",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -397,8 +397,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "no",
-   "payout": 11.0,
-   "profit": 1.13,
+   "payout": "11.0",
+   "profit": "1.13",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -419,8 +419,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.56,
+   "payout": "10.0",
+   "profit": "0.56",
    "settled_utc": "2026-12-31 22:34"
   },
   {
@@ -441,8 +441,8 @@
    "end_utc": "2026-12-31 22:00",
    "status": "filled",
    "result": "no",
-   "payout": 10.0,
-   "profit": 0.56,
+   "payout": "10.0",
+   "profit": "0.56",
    "settled_utc": "2026-12-31 22:34"
   },
   {

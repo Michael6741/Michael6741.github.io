@@ -1,13 +1,13 @@
 {
  "source": "Michael6741/twin-trend-live (Alpaca paper account, runs Twin Trend)",
- "runs": 742,
+ "runs": 743,
  "first_run": "2026-12-03T15:52:36+00:00",
- "last_run": "2026-12-31T22:33:21+00:00",
+ "last_run": "2026-12-31T23:06:23+00:00",
  "account": "paper",
  "trading_enabled": true,
  "start_equity": 100000.0,
- "equity": 99711.26,
- "return": -0.0028874000000000954,
+ "equity": 99744.87,
+ "return": -0.002551300000000034,
  "daily": [
   [
    "2026-12-02",
@@ -123,7 +123,7 @@
   ],
   [
    "2026-12-30",
-   99711.26
+   99744.87
   ]
  ],
  "orders": [],
