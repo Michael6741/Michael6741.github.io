@@ -9,7 +9,7 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 ### BTC
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
-| under 40% | 1,137 | +6% | 65% | +25% | -19% |
+| under 40% | 1,138 | +6% | 65% | +25% | -19% |
 | 40-60% | 1,828 | +2% | 54% | +9% | -19% |
 | 60-80% | 1,227 | +1% | 53% | +4% | -18% |
 | 80-120% | 1,068 | +8% | 63% | +22% | -17% |
@@ -19,7 +19,7 @@ How wild the market was (30-day volatility, yearly), and what happened over the 
 | When | Days | Next 30d (median) | Up after 30d | Next 90d (median) | Bad case 30d (worst 10%) |
 |---|---|---|---|---|---|
 | under 40% | 173 | -1% | 45% | +21% | -23% |
-| 40-60% | 780 | -1% | 48% | +9% | -26% |
+| 40-60% | 781 | -1% | 48% | +9% | -26% |
 | 60-80% | 1,146 | +1% | 53% | -3% | -25% |
 | 80-120% | 1,255 | +3% | 55% | +10% | -25% |
 | over 120% | 775 | +8% | 58% | +31% | -32% |
