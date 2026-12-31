@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-31T06:33:56+00:00",
+ "updated_utc": "2026-12-31T07:33:40+00:00",
  "status": {
-  "runner": "GitHub Actions 1000005578",
+  "runner": "GitHub Actions 1000005585",
   "markets_seen": 32,
-  "placed": 0,
-  "settled": 12,
+  "placed": 1,
+  "settled": 0,
   "error": null
  },
  "lean": {
@@ -21,9 +21,9 @@
  },
  "bettors": {
   "Forecaster": {
-   "bets": 2303,
+   "bets": 2304,
    "settled": 2274,
-   "open": 29,
+   "open": 30,
    "wins": 996,
    "hit_rate": 0.438,
    "staked": 23142.6,
@@ -47,9 +47,9 @@
      "brier_kalshi": 0.1484
     },
     "range": {
-     "bets": 758,
+     "bets": 759,
      "settled": 756,
-     "open": 2,
+     "open": 3,
      "wins": 365,
      "hit_rate": 0.483,
      "staked": 7630.32,
@@ -75,9 +75,9 @@
      "brier_kalshi": 0.156
     },
     "ETH": {
-     "bets": 951,
+     "bets": 952,
      "settled": 941,
-     "open": 10,
+     "open": 11,
      "wins": 367,
      "hit_rate": 0.39,
      "staked": 9628.12,
@@ -103,9 +103,9 @@
      "brier_kalshi": 0.1552
     },
     "2 to 30 hours": {
-     "bets": 197,
+     "bets": 198,
      "settled": 185,
-     "open": 12,
+     "open": 13,
      "wins": 89,
      "hit_rate": 0.481,
      "staked": 1875.88,
@@ -1730,6 +1730,26 @@
    "profit": ""
   },
   {
+   "placed_utc": "2026-12-31 07:33",
+   "bettor": "Forecaster",
+   "coin": "ETH",
+   "ticker": "KXETH-26DEC3117-B1610",
+   "kind": "range",
+   "floor": 1590,
+   "cap": 1629.99,
+   "close_utc": "2026-12-31 22:00",
+   "hours_left": 14.44,
+   "spot": 1645.12,
+   "our_p": 0.2157,
+   "kalshi_mid": 0.27,
+   "side": "no",
+   "price": 0.74,
+   "contracts": 13,
+   "cost": 9.8,
+   "result": "",
+   "profit": ""
+  },
+  {
    "placed_utc": "2026-12-25 21:33",
    "bettor": "Forecaster",
    "coin": "BTC",
@@ -2288,26 +2308,6 @@
    "cost": "10.58",
    "result": "",
    "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-25 22:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-27JAN0117-B1690",
-   "kind": "range",
-   "floor": "1670",
-   "cap": "1709.99",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "167.44",
-   "spot": "1591.03",
-   "our_p": "0.0478",
-   "kalshi_mid": "0.095",
-   "side": "no",
-   "price": "0.91",
-   "contracts": "10",
-   "cost": "9.16",
-   "result": "",
-   "profit": ""
   }
  ],
  "recent": [
@@ -2329,7 +2329,7 @@
    "contracts": "33",
    "cost": "10.39",
    "result": "yes",
-   "profit": -10.39
+   "profit": "-10.39"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2349,7 +2349,7 @@
    "contracts": "33",
    "cost": "10.39",
    "result": "yes",
-   "profit": -10.39
+   "profit": "-10.39"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2369,7 +2369,7 @@
    "contracts": "83",
    "cost": "10.58",
    "result": "yes",
-   "profit": -10.58
+   "profit": "-10.58"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2389,7 +2389,7 @@
    "contracts": "83",
    "cost": "10.58",
    "result": "yes",
-   "profit": -10.58
+   "profit": "-10.58"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2409,7 +2409,7 @@
    "contracts": "21",
    "cost": "10.24",
    "result": "yes",
-   "profit": -10.24
+   "profit": "-10.24"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2429,7 +2429,7 @@
    "contracts": "58",
    "cost": "10.44",
    "result": "yes",
-   "profit": 47.56
+   "profit": "47.56"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2449,7 +2449,7 @@
    "contracts": "83",
    "cost": "10.58",
    "result": "yes",
-   "profit": -10.58
+   "profit": "-10.58"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2469,7 +2469,7 @@
    "contracts": "83",
    "cost": "10.58",
    "result": "yes",
-   "profit": -10.58
+   "profit": "-10.58"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2489,7 +2489,7 @@
    "contracts": "16",
    "cost": "10.19",
    "result": "no",
-   "profit": 5.81
+   "profit": "5.81"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2509,7 +2509,7 @@
    "contracts": "16",
    "cost": "10.19",
    "result": "no",
-   "profit": 5.81
+   "profit": "5.81"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2529,7 +2529,7 @@
    "contracts": "15",
    "cost": "9.7",
    "result": "no",
-   "profit": 5.3
+   "profit": "5.3"
   },
   {
    "placed_utc": "2026-12-31 05:34",
@@ -2549,7 +2549,7 @@
    "contracts": "99",
    "cost": "10.53",
    "result": "no",
-   "profit": -10.53
+   "profit": "-10.53"
   },
   {
    "placed_utc": "2026-12-31 04:33",
