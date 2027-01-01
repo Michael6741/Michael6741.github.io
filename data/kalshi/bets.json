@@ -1,10 +1,10 @@
 {
- "updated_utc": "2027-01-01T16:33:33+00:00",
+ "updated_utc": "2027-01-01T17:30:56+00:00",
  "status": {
-  "runner": "GitHub Actions 1000005865",
+  "runner": "GitHub Actions 1000005872",
   "markets_seen": 32,
-  "placed": 5,
-  "settled": 28,
+  "placed": 12,
+  "settled": 5,
   "error": null
  },
  "lean": {
@@ -21,22 +21,22 @@
  },
  "bettors": {
   "Forecaster": {
-   "bets": 2566,
-   "settled": 2543,
-   "open": 23,
+   "bets": 2571,
+   "settled": 2544,
+   "open": 27,
    "wins": 1064,
    "hit_rate": 0.418,
-   "staked": 25912.56,
-   "profit": -1671.56,
-   "roi": -0.0645,
-   "fees": 1032.46,
-   "brier_ours": 0.1638,
+   "staked": 25922.28,
+   "profit": -1681.28,
+   "roi": -0.0649,
+   "fees": 1032.74,
+   "brier_ours": 0.1639,
    "brier_kalshi": 0.1545,
    "by_kind": {
     "above": {
-     "bets": 1698,
+     "bets": 1701,
      "settled": 1679,
-     "open": 19,
+     "open": 22,
      "wins": 654,
      "hit_rate": 0.39,
      "staked": 17189.06,
@@ -47,24 +47,24 @@
      "brier_kalshi": 0.1445
     },
     "range": {
-     "bets": 868,
-     "settled": 864,
-     "open": 4,
+     "bets": 870,
+     "settled": 865,
+     "open": 5,
      "wins": 410,
-     "hit_rate": 0.475,
-     "staked": 8723.5,
-     "profit": -829.5,
-     "roi": -0.0951,
-     "fees": 306.63,
-     "brier_ours": 0.1855,
-     "brier_kalshi": 0.1739
+     "hit_rate": 0.474,
+     "staked": 8733.22,
+     "profit": -839.22,
+     "roi": -0.0961,
+     "fees": 306.91,
+     "brier_ours": 0.1858,
+     "brier_kalshi": 0.174
     }
    },
    "by_coin": {
     "BTC": {
-     "bets": 1511,
+     "bets": 1515,
      "settled": 1499,
-     "open": 12,
+     "open": 16,
      "wins": 673,
      "hit_rate": 0.449,
      "staked": 15222.56,
@@ -75,31 +75,31 @@
      "brier_kalshi": 0.1537
     },
     "ETH": {
-     "bets": 1055,
-     "settled": 1044,
+     "bets": 1056,
+     "settled": 1045,
      "open": 11,
      "wins": 391,
-     "hit_rate": 0.375,
-     "staked": 10690.0,
-     "profit": -147.0,
-     "roi": -0.0138,
-     "fees": 455.86,
-     "brier_ours": 0.1662,
-     "brier_kalshi": 0.1555
+     "hit_rate": 0.374,
+     "staked": 10699.72,
+     "profit": -156.72,
+     "roi": -0.0146,
+     "fees": 456.14,
+     "brier_ours": 0.1664,
+     "brier_kalshi": 0.1557
     }
    },
    "by_horizon": {
     "under 2 hours": {
-     "bets": 2286,
-     "settled": 2285,
-     "open": 1,
+     "bets": 2291,
+     "settled": 2286,
+     "open": 5,
      "wins": 935,
      "hit_rate": 0.409,
-     "staked": 23298.64,
-     "profit": -2278.64,
-     "roi": -0.0978,
-     "fees": 935.99,
-     "brier_ours": 0.1621,
+     "staked": 23308.36,
+     "profit": -2288.36,
+     "roi": -0.0982,
+     "fees": 936.27,
+     "brier_ours": 0.1622,
      "brier_kalshi": 0.1516
     },
     "2 to 30 hours": {
@@ -159,9 +159,9 @@
     },
     {
      "bin": "30-40%",
-     "ours_n": 329,
+     "ours_n": 330,
      "ours_said": 0.342,
-     "ours_hit": 0.362,
+     "ours_hit": 0.364,
      "kalshi_n": 312,
      "kalshi_said": 0.345,
      "kalshi_hit": 0.349
@@ -171,9 +171,9 @@
      "ours_n": 153,
      "ours_said": 0.443,
      "ours_hit": 0.438,
-     "kalshi_n": 192,
+     "kalshi_n": 193,
      "kalshi_said": 0.446,
-     "kalshi_hit": 0.531
+     "kalshi_hit": 0.534
     },
     {
      "bin": "50-60%",
@@ -288,55 +288,55 @@
     ],
     [
      "2027-01-01",
-     -1671.56
+     -1681.28
     ]
    ]
   },
   "Forecaster + agents' lean": {
-   "bets": 3967,
-   "settled": 3938,
-   "open": 29,
-   "wins": 1692,
+   "bets": 3974,
+   "settled": 3942,
+   "open": 32,
+   "wins": 1694,
    "hit_rate": 0.43,
-   "staked": 39972.18,
-   "profit": -4828.18,
-   "roi": -0.1208,
-   "fees": 1516.07,
-   "brier_ours": 0.1808,
-   "brier_kalshi": 0.1579,
+   "staked": 40013.51,
+   "profit": -4836.51,
+   "roi": -0.1209,
+   "fees": 1517.85,
+   "brier_ours": 0.1806,
+   "brier_kalshi": 0.1578,
    "by_kind": {
     "above": {
-     "bets": 2258,
-     "settled": 2238,
-     "open": 20,
-     "wins": 897,
+     "bets": 2263,
+     "settled": 2240,
+     "open": 23,
+     "wins": 898,
      "hit_rate": 0.401,
-     "staked": 22791.9,
-     "profit": -3131.9,
+     "staked": 22812.66,
+     "profit": -3134.66,
      "roi": -0.1374,
-     "fees": 903.78,
-     "brier_ours": 0.1826,
+     "fees": 904.7,
+     "brier_ours": 0.1825,
      "brier_kalshi": 0.1561
     },
     "range": {
-     "bets": 1709,
-     "settled": 1700,
+     "bets": 1711,
+     "settled": 1702,
      "open": 9,
-     "wins": 795,
+     "wins": 796,
      "hit_rate": 0.468,
-     "staked": 17180.28,
-     "profit": -1696.28,
-     "roi": -0.0987,
-     "fees": 612.29,
-     "brier_ours": 0.1784,
-     "brier_kalshi": 0.1603
+     "staked": 17200.85,
+     "profit": -1701.85,
+     "roi": -0.0989,
+     "fees": 613.15,
+     "brier_ours": 0.1782,
+     "brier_kalshi": 0.1602
     }
    },
    "by_coin": {
     "BTC": {
-     "bets": 1655,
+     "bets": 1659,
      "settled": 1645,
-     "open": 10,
+     "open": 14,
      "wins": 729,
      "hit_rate": 0.443,
      "staked": 16684.12,
@@ -347,32 +347,32 @@
      "brier_kalshi": 0.1556
     },
     "ETH": {
-     "bets": 2312,
-     "settled": 2293,
-     "open": 19,
-     "wins": 963,
+     "bets": 2315,
+     "settled": 2297,
+     "open": 18,
+     "wins": 965,
      "hit_rate": 0.42,
-     "staked": 23288.06,
-     "profit": -2716.06,
-     "roi": -0.1166,
-     "fees": 890.88,
-     "brier_ours": 0.1912,
-     "brier_kalshi": 0.1595
+     "staked": 23329.39,
+     "profit": -2724.39,
+     "roi": -0.1168,
+     "fees": 892.66,
+     "brier_ours": 0.191,
+     "brier_kalshi": 0.1594
     }
    },
    "by_horizon": {
     "under 2 hours": {
-     "bets": 3629,
-     "settled": 3625,
-     "open": 4,
-     "wins": 1556,
+     "bets": 3636,
+     "settled": 3629,
+     "open": 7,
+     "wins": 1558,
      "hit_rate": 0.429,
-     "staked": 36804.49,
-     "profit": -4467.49,
-     "roi": -0.1214,
-     "fees": 1400.96,
-     "brier_ours": 0.1803,
-     "brier_kalshi": 0.1566
+     "staked": 36845.82,
+     "profit": -4475.82,
+     "roi": -0.1215,
+     "fees": 1402.74,
+     "brier_ours": 0.1802,
+     "brier_kalshi": 0.1565
     },
     "2 to 30 hours": {
      "bets": 255,
@@ -413,18 +413,18 @@
     },
     {
      "bin": "10-20%",
-     "ours_n": 890,
+     "ours_n": 891,
      "ours_said": 0.15,
      "ours_hit": 0.218,
-     "kalshi_n": 764,
+     "kalshi_n": 765,
      "kalshi_said": 0.148,
-     "kalshi_hit": 0.164
+     "kalshi_hit": 0.163
     },
     {
      "bin": "20-30%",
-     "ours_n": 792,
+     "ours_n": 794,
      "ours_said": 0.247,
-     "ours_hit": 0.318,
+     "ours_hit": 0.317,
      "kalshi_n": 640,
      "kalshi_said": 0.246,
      "kalshi_hit": 0.253
@@ -434,7 +434,7 @@
      "ours_n": 460,
      "ours_said": 0.343,
      "ours_hit": 0.391,
-     "kalshi_n": 479,
+     "kalshi_n": 480,
      "kalshi_said": 0.345,
      "kalshi_hit": 0.365
     },
@@ -443,9 +443,9 @@
      "ours_n": 244,
      "ours_said": 0.444,
      "ours_hit": 0.545,
-     "kalshi_n": 314,
+     "kalshi_n": 315,
      "kalshi_said": 0.444,
-     "kalshi_hit": 0.487
+     "kalshi_hit": 0.486
     },
     {
      "bin": "50-60%",
@@ -458,9 +458,9 @@
     },
     {
      "bin": "60-70%",
-     "ours_n": 198,
+     "ours_n": 199,
      "ours_said": 0.656,
-     "ours_hit": 0.783,
+     "ours_hit": 0.784,
      "kalshi_n": 219,
      "kalshi_said": 0.647,
      "kalshi_hit": 0.731
@@ -479,9 +479,9 @@
      "ours_n": 285,
      "ours_said": 0.849,
      "ours_hit": 0.916,
-     "kalshi_n": 318,
+     "kalshi_n": 319,
      "kalshi_said": 0.852,
-     "kalshi_hit": 0.877
+     "kalshi_hit": 0.878
     },
     {
      "bin": "90-100%",
@@ -560,7 +560,7 @@
     ],
     [
      "2027-01-01",
-     -4828.18
+     -4836.51
     ]
    ]
   },
@@ -1110,7 +1110,7 @@
   }
  },
  "bar": {
-  "settled_markets": 4533,
+  "settled_markets": 4538,
   "need_markets": 500,
   "first_bet": "2026-12-16 04:33",
   "days": 16,
@@ -1118,102 +1118,242 @@
  },
  "open": [
   {
-   "placed_utc": "2027-01-01 16:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETHD-27JAN0112-T1614.99",
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster",
+   "coin": "BTC",
+   "ticker": "KXBTCD-27JAN0113-T49299.99",
    "kind": "above",
-   "floor": 1614.99,
+   "floor": 49299.99,
    "cap": "",
-   "close_utc": "2027-01-01 17:00",
-   "hours_left": 0.44,
-   "spot": 1614.57,
-   "our_p": 0.2666,
-   "kalshi_mid": 0.455,
-   "side": "no",
-   "price": 0.55,
-   "contracts": 18,
-   "cost": 10.22,
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.4119,
+   "kalshi_mid": 0.325,
+   "side": "yes",
+   "price": 0.33,
+   "contracts": 30,
+   "cost": 10.37,
    "result": "",
    "profit": ""
   },
   {
-   "placed_utc": "2027-01-01 16:33",
+   "placed_utc": "2027-01-01 17:30",
    "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETHD-27JAN0112-T1609.99",
+   "coin": "BTC",
+   "ticker": "KXBTCD-27JAN0113-T49299.99",
    "kind": "above",
-   "floor": 1609.99,
+   "floor": 49299.99,
    "cap": "",
-   "close_utc": "2027-01-01 17:00",
-   "hours_left": 0.44,
-   "spot": 1614.57,
-   "our_p": 0.6784,
-   "kalshi_mid": 0.875,
-   "side": "no",
-   "price": 0.14,
-   "contracts": 71,
-   "cost": 10.54,
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.3806,
+   "kalshi_mid": 0.325,
+   "side": "yes",
+   "price": 0.33,
+   "contracts": 30,
+   "cost": 10.37,
    "result": "",
    "profit": ""
   },
   {
-   "placed_utc": "2027-01-01 16:33",
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster",
+   "coin": "BTC",
+   "ticker": "KXBTCD-27JAN0113-T49399.99",
+   "kind": "above",
+   "floor": 49399.99,
+   "cap": "",
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.1682,
+   "kalshi_mid": 0.095,
+   "side": "yes",
+   "price": 0.1,
+   "contracts": 99,
+   "cost": 10.53,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "BTC",
+   "ticker": "KXBTCD-27JAN0113-T49399.99",
+   "kind": "above",
+   "floor": 49399.99,
+   "cap": "",
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.1541,
+   "kalshi_mid": 0.095,
+   "side": "yes",
+   "price": 0.1,
+   "contracts": 99,
+   "cost": 10.53,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "BTC",
+   "ticker": "KXBTCD-27JAN0113-T49099.99",
+   "kind": "above",
+   "floor": 49099.99,
+   "cap": "",
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.8798,
+   "kalshi_mid": 0.925,
+   "side": "no",
+   "price": 0.08,
+   "contracts": 124,
+   "cost": 10.56,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster",
+   "coin": "BTC",
+   "ticker": "KXBTC-27JAN0113-B49250",
+   "kind": "range",
+   "floor": 49200,
+   "cap": 49299.99,
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.3092,
+   "kalshi_mid": 0.39,
+   "side": "no",
+   "price": 0.62,
+   "contracts": 16,
+   "cost": 10.19,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "BTC",
+   "ticker": "KXBTC-27JAN0113-B49250",
+   "kind": "range",
+   "floor": 49200,
+   "cap": 49299.99,
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.3152,
+   "kalshi_mid": 0.39,
+   "side": "no",
+   "price": 0.62,
+   "contracts": 16,
+   "cost": 10.19,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster",
+   "coin": "BTC",
+   "ticker": "KXBTC-27JAN0113-B49150",
+   "kind": "range",
+   "floor": 49100,
+   "cap": 49199.99,
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 49269.1,
+   "our_p": 0.1681,
+   "kalshi_mid": 0.22,
+   "side": "no",
+   "price": 0.79,
+   "contracts": 12,
+   "cost": 9.62,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETHD-27JAN0113-T1624.99",
+   "kind": "above",
+   "floor": 1624.99,
+   "cap": "",
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 1623.74,
+   "our_p": 0.2279,
+   "kalshi_mid": 0.39,
+   "side": "no",
+   "price": 0.62,
+   "contracts": 16,
+   "cost": 10.19,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETHD-27JAN0113-T1619.99",
+   "kind": "above",
+   "floor": 1619.99,
+   "cap": "",
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 1623.74,
+   "our_p": 0.5931,
+   "kalshi_mid": 0.805,
+   "side": "no",
+   "price": 0.21,
+   "contracts": 47,
+   "cost": 10.42,
+   "result": "",
+   "profit": ""
+  },
+  {
+   "placed_utc": "2027-01-01 17:30",
    "bettor": "Forecaster",
    "coin": "ETH",
-   "ticker": "KXETH-27JAN0112-B1612",
-   "kind": "range",
-   "floor": 1610,
-   "cap": 1614.99,
-   "close_utc": "2027-01-01 17:00",
-   "hours_left": 0.44,
-   "spot": 1614.57,
-   "our_p": 0.3602,
-   "kalshi_mid": 0.44,
-   "side": "no",
-   "price": 0.59,
-   "contracts": 16,
-   "cost": 9.72,
+   "ticker": "KXETHD-27JAN0113-T1629.99",
+   "kind": "above",
+   "floor": 1629.99,
+   "cap": "",
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 1623.74,
+   "our_p": 0.1325,
+   "kalshi_mid": 0.075,
+   "side": "yes",
+   "price": 0.08,
+   "contracts": 124,
+   "cost": 10.56,
    "result": "",
    "profit": ""
   },
   {
-   "placed_utc": "2027-01-01 16:33",
+   "placed_utc": "2027-01-01 17:30",
    "bettor": "Forecaster + agents' lean",
    "coin": "ETH",
-   "ticker": "KXETH-27JAN0112-B1617",
+   "ticker": "KXETH-27JAN0113-B1617",
    "kind": "range",
    "floor": 1615,
    "cap": 1619.99,
-   "close_utc": "2027-01-01 17:00",
-   "hours_left": 0.44,
-   "spot": 1614.57,
-   "our_p": 0.1883,
-   "kalshi_mid": 0.37,
-   "side": "no",
-   "price": 0.65,
-   "contracts": 15,
-   "cost": 9.99,
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2027-01-01 16:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-27JAN0112-B1607",
-   "kind": "range",
-   "floor": 1605,
-   "cap": 1609.99,
-   "close_utc": "2027-01-01 17:00",
-   "hours_left": 0.44,
-   "spot": 1614.57,
-   "our_p": 0.2298,
-   "kalshi_mid": 0.105,
+   "close_utc": "2027-01-01 18:00",
+   "hours_left": 0.48,
+   "spot": 1623.74,
+   "our_p": 0.2762,
+   "kalshi_mid": 0.15,
    "side": "yes",
-   "price": 0.12,
-   "contracts": 83,
-   "cost": 10.58,
+   "price": 0.17,
+   "contracts": 58,
+   "cost": 10.44,
    "result": "",
    "profit": ""
   },
@@ -2176,149 +2316,109 @@
    "cost": "10.39",
    "result": "",
    "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-26 21:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-27JAN0117-B1490",
-   "kind": "range",
-   "floor": "1470",
-   "cap": "1509.99",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "144.44",
-   "spot": "1567.68",
-   "our_p": "0.1368",
-   "kalshi_mid": "0.095",
-   "side": "yes",
-   "price": "0.1",
-   "contracts": "99",
-   "cost": "10.53",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-27 09:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETHD-27JAN0117-T1669.99",
-   "kind": "above",
-   "floor": "1669.99",
-   "cap": "",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "132.44",
-   "spot": "1592.91",
-   "our_p": "0.1937",
-   "kalshi_mid": "0.245",
-   "side": "no",
-   "price": "0.76",
-   "contracts": "13",
-   "cost": "10.05",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-27 10:33",
-   "bettor": "Forecaster",
-   "coin": "BTC",
-   "ticker": "KXBTCD-27JAN0117-T48999.99",
-   "kind": "above",
-   "floor": "48999.99",
-   "cap": "",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "131.44",
-   "spot": "49786.89",
-   "our_p": "0.6476",
-   "kalshi_mid": "0.595",
-   "side": "yes",
-   "price": "0.6",
-   "contracts": "16",
-   "cost": "9.87",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-28 02:35",
-   "bettor": "Sim pick 1 (passed)",
-   "coin": "BTC",
-   "ticker": "KXBTC-27JAN0117-B46750",
-   "kind": "range",
-   "floor": "46500",
-   "cap": "46999.99",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "115.4",
-   "spot": "48613.49",
-   "our_p": "0.0427",
-   "kalshi_mid": "0.04",
-   "side": "yes",
-   "price": "0.05",
-   "contracts": "199",
-   "cost": "10.62",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-28 02:35",
-   "bettor": "Sim pick 1 (passed)",
-   "coin": "ETH",
-   "ticker": "KXETHD-27JAN0117-T1669.99",
-   "kind": "above",
-   "floor": "1669.99",
-   "cap": "",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "115.4",
-   "spot": "1560.08",
-   "our_p": "0.2103",
-   "kalshi_mid": "0.145",
-   "side": "yes",
-   "price": "0.15",
-   "contracts": "66",
-   "cost": "10.49",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-28 05:33",
-   "bettor": "Sim pick 1 (passed)",
-   "coin": "BTC",
-   "ticker": "KXBTC-27JAN0117-B46250",
-   "kind": "range",
-   "floor": "46000",
-   "cap": "46499.99",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "112.44",
-   "spot": "48212.77",
-   "our_p": "0.0426",
-   "kalshi_mid": "0.045",
-   "side": "yes",
-   "price": "0.05",
-   "contracts": "199",
-   "cost": "10.62",
-   "result": "",
-   "profit": ""
-  },
-  {
-   "placed_utc": "2026-12-28 05:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "ETH",
-   "ticker": "KXETH-27JAN0117-B1570",
-   "kind": "range",
-   "floor": "1550",
-   "cap": "1589.99",
-   "close_utc": "2027-01-01 22:00",
-   "hours_left": "112.44",
-   "spot": "1551.76",
-   "our_p": "0.1163",
-   "kalshi_mid": "0.175",
-   "side": "no",
-   "price": "0.83",
-   "contracts": "12",
-   "cost": "10.08",
-   "result": "",
-   "profit": ""
   }
  ],
  "recent": [
+  {
+   "placed_utc": "2027-01-01 16:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETHD-27JAN0112-T1614.99",
+   "kind": "above",
+   "floor": "1614.99",
+   "cap": "",
+   "close_utc": "2027-01-01 17:00",
+   "hours_left": "0.44",
+   "spot": "1614.57",
+   "our_p": "0.2666",
+   "kalshi_mid": "0.455",
+   "side": "no",
+   "price": "0.55",
+   "contracts": "18",
+   "cost": "10.22",
+   "result": "no",
+   "profit": 7.78
+  },
+  {
+   "placed_utc": "2027-01-01 16:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETHD-27JAN0112-T1609.99",
+   "kind": "above",
+   "floor": "1609.99",
+   "cap": "",
+   "close_utc": "2027-01-01 17:00",
+   "hours_left": "0.44",
+   "spot": "1614.57",
+   "our_p": "0.6784",
+   "kalshi_mid": "0.875",
+   "side": "no",
+   "price": "0.14",
+   "contracts": "71",
+   "cost": "10.54",
+   "result": "yes",
+   "profit": -10.54
+  },
+  {
+   "placed_utc": "2027-01-01 16:33",
+   "bettor": "Forecaster",
+   "coin": "ETH",
+   "ticker": "KXETH-27JAN0112-B1612",
+   "kind": "range",
+   "floor": "1610",
+   "cap": "1614.99",
+   "close_utc": "2027-01-01 17:00",
+   "hours_left": "0.44",
+   "spot": "1614.57",
+   "our_p": "0.3602",
+   "kalshi_mid": "0.44",
+   "side": "no",
+   "price": "0.59",
+   "contracts": "16",
+   "cost": "9.72",
+   "result": "yes",
+   "profit": -9.72
+  },
+  {
+   "placed_utc": "2027-01-01 16:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETH-27JAN0112-B1617",
+   "kind": "range",
+   "floor": "1615",
+   "cap": "1619.99",
+   "close_utc": "2027-01-01 17:00",
+   "hours_left": "0.44",
+   "spot": "1614.57",
+   "our_p": "0.1883",
+   "kalshi_mid": "0.37",
+   "side": "no",
+   "price": "0.65",
+   "contracts": "15",
+   "cost": "9.99",
+   "result": "no",
+   "profit": 5.01
+  },
+  {
+   "placed_utc": "2027-01-01 16:33",
+   "bettor": "Forecaster + agents' lean",
+   "coin": "ETH",
+   "ticker": "KXETH-27JAN0112-B1607",
+   "kind": "range",
+   "floor": "1605",
+   "cap": "1609.99",
+   "close_utc": "2027-01-01 17:00",
+   "hours_left": "0.44",
+   "spot": "1614.57",
+   "our_p": "0.2298",
+   "kalshi_mid": "0.105",
+   "side": "yes",
+   "price": "0.12",
+   "contracts": "83",
+   "cost": "10.58",
+   "result": "no",
+   "profit": -10.58
+  },
   {
    "placed_utc": "2027-01-01 15:33",
    "bettor": "Forecaster",
@@ -2337,7 +2437,7 @@
    "contracts": "28",
    "cost": "10.25",
    "result": "yes",
-   "profit": -10.25
+   "profit": "-10.25"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2357,7 +2457,7 @@
    "contracts": "28",
    "cost": "10.25",
    "result": "yes",
-   "profit": -10.25
+   "profit": "-10.25"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2377,7 +2477,7 @@
    "contracts": "58",
    "cost": "10.44",
    "result": "yes",
-   "profit": -10.44
+   "profit": "-10.44"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2397,7 +2497,7 @@
    "contracts": "58",
    "cost": "10.44",
    "result": "yes",
-   "profit": -10.44
+   "profit": "-10.44"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2417,7 +2517,7 @@
    "contracts": "62",
    "cost": "10.51",
    "result": "yes",
-   "profit": 51.49
+   "profit": "51.49"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2437,7 +2537,7 @@
    "contracts": "111",
    "cost": "10.63",
    "result": "yes",
-   "profit": -10.63
+   "profit": "-10.63"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2457,7 +2557,7 @@
    "contracts": "166",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2477,7 +2577,7 @@
    "contracts": "166",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2497,7 +2597,7 @@
    "contracts": "13",
    "cost": "9.67",
    "result": "no",
-   "profit": 3.33
+   "profit": "3.33"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2517,7 +2617,7 @@
    "contracts": "13",
    "cost": "9.67",
    "result": "no",
-   "profit": 3.33
+   "profit": "3.33"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2537,7 +2637,7 @@
    "contracts": "76",
    "cost": "10.49",
    "result": "no",
-   "profit": -10.49
+   "profit": "-10.49"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2557,7 +2657,7 @@
    "contracts": "76",
    "cost": "10.49",
    "result": "no",
-   "profit": -10.49
+   "profit": "-10.49"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2577,7 +2677,7 @@
    "contracts": "14",
    "cost": "10.15",
    "result": "no",
-   "profit": 3.85
+   "profit": "3.85"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2597,7 +2697,7 @@
    "contracts": "14",
    "cost": "10.15",
    "result": "no",
-   "profit": 3.85
+   "profit": "3.85"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2617,7 +2717,7 @@
    "contracts": "166",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2637,7 +2737,7 @@
    "contracts": "166",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2657,7 +2757,7 @@
    "contracts": "11",
    "cost": "9.45",
    "result": "yes",
-   "profit": -9.45
+   "profit": "-9.45"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2677,7 +2777,7 @@
    "contracts": "11",
    "cost": "9.45",
    "result": "yes",
-   "profit": -9.45
+   "profit": "-9.45"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2697,7 +2797,7 @@
    "contracts": "90",
    "cost": "10.52",
    "result": "yes",
-   "profit": -10.52
+   "profit": "-10.52"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2717,7 +2817,7 @@
    "contracts": "90",
    "cost": "10.52",
    "result": "yes",
-   "profit": -10.52
+   "profit": "-10.52"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2737,7 +2837,7 @@
    "contracts": "199",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2757,7 +2857,7 @@
    "contracts": "199",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2777,7 +2877,7 @@
    "contracts": "17",
    "cost": "10.15",
    "result": "yes",
-   "profit": -10.15
+   "profit": "-10.15"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2797,7 +2897,7 @@
    "contracts": "17",
    "cost": "10.15",
    "result": "yes",
-   "profit": -10.15
+   "profit": "-10.15"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2817,7 +2917,7 @@
    "contracts": "12",
    "cost": "9.39",
    "result": "no",
-   "profit": 2.61
+   "profit": "2.61"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2837,7 +2937,7 @@
    "contracts": "12",
    "cost": "9.39",
    "result": "no",
-   "profit": 2.61
+   "profit": "2.61"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2857,7 +2957,7 @@
    "contracts": "199",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 15:33",
@@ -2877,7 +2977,7 @@
    "contracts": "199",
    "cost": "10.62",
    "result": "no",
-   "profit": -10.62
+   "profit": "-10.62"
   },
   {
    "placed_utc": "2027-01-01 14:35",
@@ -3418,106 +3518,6 @@
    "cost": "10.44",
    "result": "no",
    "profit": "-10.44"
-  },
-  {
-   "placed_utc": "2027-01-01 13:33",
-   "bettor": "Forecaster",
-   "coin": "BTC",
-   "ticker": "KXBTCD-27JAN0109-T49399.99",
-   "kind": "above",
-   "floor": "49399.99",
-   "cap": "",
-   "close_utc": "2027-01-01 14:00",
-   "hours_left": "0.44",
-   "spot": "49473.57",
-   "our_p": "0.6655",
-   "kalshi_mid": "0.785",
-   "side": "no",
-   "price": "0.22",
-   "contracts": "45",
-   "cost": "10.45",
-   "result": "yes",
-   "profit": "-10.45"
-  },
-  {
-   "placed_utc": "2027-01-01 13:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "BTC",
-   "ticker": "KXBTCD-27JAN0109-T49399.99",
-   "kind": "above",
-   "floor": "49399.99",
-   "cap": "",
-   "close_utc": "2027-01-01 14:00",
-   "hours_left": "0.44",
-   "spot": "49473.57",
-   "our_p": "0.647",
-   "kalshi_mid": "0.785",
-   "side": "no",
-   "price": "0.22",
-   "contracts": "45",
-   "cost": "10.45",
-   "result": "yes",
-   "profit": "-10.45"
-  },
-  {
-   "placed_utc": "2027-01-01 13:33",
-   "bettor": "Forecaster",
-   "coin": "BTC",
-   "ticker": "KXBTCD-27JAN0109-T49599.99",
-   "kind": "above",
-   "floor": "49599.99",
-   "cap": "",
-   "close_utc": "2027-01-01 14:00",
-   "hours_left": "0.44",
-   "spot": "49473.57",
-   "our_p": "0.2588",
-   "kalshi_mid": "0.085",
-   "side": "yes",
-   "price": "0.09",
-   "contracts": "111",
-   "cost": "10.63",
-   "result": "no",
-   "profit": "-10.63"
-  },
-  {
-   "placed_utc": "2027-01-01 13:33",
-   "bettor": "Forecaster + agents' lean",
-   "coin": "BTC",
-   "ticker": "KXBTCD-27JAN0109-T49599.99",
-   "kind": "above",
-   "floor": "49599.99",
-   "cap": "",
-   "close_utc": "2027-01-01 14:00",
-   "hours_left": "0.44",
-   "spot": "49473.57",
-   "our_p": "0.2454",
-   "kalshi_mid": "0.085",
-   "side": "yes",
-   "price": "0.09",
-   "contracts": "111",
-   "cost": "10.63",
-   "result": "no",
-   "profit": "-10.63"
-  },
-  {
-   "placed_utc": "2027-01-01 13:33",
-   "bettor": "Forecaster",
-   "coin": "BTC",
-   "ticker": "KXBTCD-27JAN0109-T49299.99",
-   "kind": "above",
-   "floor": "49299.99",
-   "cap": "",
-   "close_utc": "2027-01-01 14:00",
-   "hours_left": "0.44",
-   "spot": "49473.57",
-   "our_p": "0.8193",
-   "kalshi_mid": "0.955",
-   "side": "no",
-   "price": "0.05",
-   "contracts": "199",
-   "cost": "10.62",
-   "result": "yes",
-   "profit": "-10.62"
   }
  ],
  "scoreboard": {
