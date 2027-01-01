@@ -1,13 +1,13 @@
 {
  "source": "Michael6741/twin-trend-live (Alpaca paper account, runs Twin Trend)",
- "runs": 743,
+ "runs": 744,
  "first_run": "2026-12-03T15:52:36+00:00",
- "last_run": "2026-12-31T23:06:23+00:00",
+ "last_run": "2027-01-01T00:06:42+00:00",
  "account": "paper",
  "trading_enabled": true,
  "start_equity": 100000.0,
- "equity": 99744.87,
- "return": -0.002551300000000034,
+ "equity": 99703.16,
+ "return": -0.002968399999999982,
  "daily": [
   [
    "2026-12-02",
@@ -124,8 +124,25 @@
   [
    "2026-12-30",
    99744.87
+  ],
+  [
+   "2026-12-31",
+   99703.16
   ]
  ],
- "orders": [],
- "order_count": 0
+ "orders": [
+  {
+   "coin": "ETH",
+   "side": "buy",
+   "qty": 0.31223655,
+   "limit": 1609.51,
+   "usd": 500.0,
+   "capped": true,
+   "status": "pending_new",
+   "order_id": "b95a5a79-07a5-402c-8759-3c5e7bcbc240",
+   "close_day": "2026-12-31",
+   "time_utc": "2027-01-01T00:06:42+00:00"
+  }
+ ],
+ "order_count": 1
 }

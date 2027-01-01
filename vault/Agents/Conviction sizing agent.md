@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 10001.33
-paper_return: 0.0001
-last_365d_return: 0.0290
+paper_value: 9917.07
+paper_return: -0.0083
+last_365d_return: 0.0301
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2026-12-31 00:33 UTC"
+updated: "2027-01-01 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Conviction sizing agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] and ETH in proportion to how many of the 7 trend agents agree, sized to about 40% yearly volatility. Strategy note: [[Conviction sizing]]
 
-## Right now (2026-12-30 close)
+## Right now (2026-12-31 close)
 - Signal: **invested** (BTC 21%, ETH 23%)
-- Paper account: $10,001.33 from $10,000 (+0.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +2.9%, worst drop -13.0%, invested 82% of days
+- Paper account: $9,917.07 from $10,000 (-0.8%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +3.0%, worst drop -13.0%, invested 82% of days
 
 ## What the research says
 Notes about this agent: [[Team agents]] · [[Prediction market]]
@@ -56,4 +56,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-05 | in → out | $43,018 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-30]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-31]]
