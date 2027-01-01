@@ -46,4 +46,4 @@ Live view: the 15-minute panel on the home page (live Kalshi inside the desktop 
 | 12-31 22:45–23:00 | $1,607.56 | $1,604.92 | -0.164% | DOWN |
 | 12-31 22:30–22:45 | $1,603.27 | $1,607.56 | +0.268% | UP |
 
-Updated 2027-01-01 00:34 UTC. Data: `data/kalshi/windows15.csv`.
+Updated 2027-01-01 00:44 UTC. Data: `data/kalshi/windows15.csv`.
