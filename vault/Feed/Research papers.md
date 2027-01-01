@@ -170,6 +170,10 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 > This paper defines six causal, long-only trading rules from OHLCV bars, adapting ideas from mechanics, stochastic dynamics, critical transitions, statistical physics, and volume-mediated price models. The rules are Candle Acceleration; an acceleration-gap adaptation of the coefficient-of-restitution (COR) dip indicator; Oscillator Well; Critical Slowing; Spin Consensus; and Volume Propulsion. Each...
 
 ## Crypto
+### [The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs](https://arxiv.org/abs/2612.49486v1)
+2026-12-30 · Ajay Kumar Verma, Shravya Barkam · about [[Mean reversion]] · [[Trading costs]]
+> A pairs trade buys one of two similar assets when it appears undervalued and sells the other. It earns a profit if the gap between their prices closes, a movement known as mean reversion. This paper examines how much of such a recovery an investor can retain after delayed execution and trading costs. We apply one trading rule to more than one hundred pairs of exchange-traded funds and cryptocurren...
+
 ### [What Backtests Cannot See](https://arxiv.org/abs/2612.43535v1)
 2026-12-27 · Marcell Molnár · about [[Volatility]] · [[Backtesting]] · [[Trading costs]]
 > Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers ever...
@@ -325,9 +329,5 @@ Careful: a paper's backtest isn't proof. Most published trading results fade out
 ### [Artificial Intelligence in Equity and Crypto Markets: Progress, Profitability Evidence, and the Limits of Automated Investing](https://arxiv.org/abs/2609.04917v1)
 2026-09-04 · Linsen Zhu, Mengqing Cai
 > Artificial intelligence (AI) now supports investment workflows from data and prediction through research, portfolios, execution, and tool use. Technical capability, however, is not evidence of investment profitability. This critical state-of-the-art review examines public research available through 31 August 2026 on listed equities, exchange-traded funds, centralized crypto spot, perpetual futures...
-
-### [Quantum Circuit Learning for Volatility Modeling: Multifractal Analysis of Realized Volatility Time Series](https://arxiv.org/abs/2609.04569v1)
-2026-09-03 · Tetsuya Takaishi
-> Herein, we propose a quantum circuit learning framework for modeling the realized volatility (RV) of Bitcoin and investigate the statistical properties of the predicted time series through multifractal analysis. Unlike conventional GARCH-type models, which require a pre-specified functional form for the volatility process, a parameterized quantum circuit directly approximates the volatility functi...
 
 Back to [[Feed]]
