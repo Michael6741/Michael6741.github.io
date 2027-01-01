@@ -1,6 +1,6 @@
 ---
 type: market
-updated: 2027-01-01T15:39:45+00:00
+updated: 2027-01-01T16:41:19+00:00
 ---
 # Prediction market
 
@@ -28,7 +28,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | Will Bitcoin close below $44,000 (about 8% down) on Wed Jan 6? | 18% | 27% | 2027-01-06 |
 | Will Bitcoin close above $49,500 on Fri Jan 8? | 48% | 49% | 2027-01-08 |
 | Will Bitcoin close above $49,250 on Sat Jan 2? (1-day, Kalshi-style) | 46% | 51% | 2027-01-02 |
-| Will Ether close above $1,600 on Sat Jan 2? (1-day, Kalshi-style) | 57% | 49% | 2027-01-02 |
+| Will Ether close above $1,600 on Sat Jan 2? (1-day, Kalshi-style) | 60% | 49% | 2027-01-02 |
 | Will Ether close above $1,600 on Fri Jan 8? | 58% | 49% | 2027-01-08 |
 
 ## Recently resolved
@@ -53,10 +53,10 @@ A play-money market (P$, never real money) where every research agent turns what
 ## Leaderboard (top 10 by money)
 | Trader | Money | Profit | Resolved | Brier | vs baseline |
 |---|---|---|---|---|---|
-| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,994 | +994 | 31 | 0.119 | +0.064 |
-| Market baseline | P$1,755 | +755 | 33 | 0.183 |  |
+| [[BTC and ETH forecaster|BTC/ETH Forecaster]] | P$1,997 | +997 | 31 | 0.119 | +0.064 |
+| Market baseline | P$1,756 | +756 | 33 | 0.183 |  |
 | [[MACD agent|MACD]] | P$1,436 | +436 | 31 | 0.202 | -0.019 |
-| [[Conviction sizing agent|Conviction sizing]] | P$1,340 | +340 | 31 | 0.191 | -0.009 |
+| [[Conviction sizing agent|Conviction sizing]] | P$1,342 | +342 | 31 | 0.191 | -0.009 |
 | [[Active-address momentum agent|Active-address momentum]] | P$1,302 | +302 | 31 | 0.198 | -0.015 |
 | [[MVRV valuation bands agent|MVRV valuation bands]] | P$1,293 | +293 | 31 | 0.198 | -0.015 |
 | [[Team vote agent|Team vote]] | P$1,244 | +244 | 31 | 0.202 | -0.019 |
@@ -65,7 +65,7 @@ A play-money market (P$, never real money) where every research agent turns what
 | [[Two of three alarms (stock agent)|Two of three alarms]] | P$1,213 | +213 | 2 | 0.102 | +0.084 |
 
 ## Every agent's record
-Linked here so each agent's memory note shows it: [[BTC and ETH forecaster]] · [[MACD agent]] · [[Conviction sizing agent]] · [[Active-address momentum agent]] · [[MVRV valuation bands agent]] · [[Team vote agent]] · [[All-weather mix (stock agent)]] · [[Market mood switch agent]] · [[Two of three alarms (stock agent)]] · [[Day-of-week agent]] · [[S&P 500 trend switch (stock agent)]] · [[Exchange net flows agent]] · [[Fear & Greed contrarian agent]] · [[Nasdaq trend switch (stock agent)]] · [[Dual momentum (stock agent)]] · [[Stock Twin Trend (stock agent)]] · [[Volatility targeting agent]] · [[Moving-average crossover agent]] · [[Jobs + trend (stock agent)]] · [[S&P 500 buy and hold (stock agent)]] · [[Bollinger band reversion agent]] · [[Buy after deep crashes agent]] · [[Dip buyer (stock agent)]] · [[Jobs + trend 1.5x (stock agent)]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Adaptive moving average (KAMA) agent]] · [[Twin Trend + halving filter agent]] · [[Halving cycle agent]] · [[Stablecoin liquidity trend agent]] · [[Calm Compounder (stock agent)]] · [[Steady momentum (stock agent)]] · [[Twin Trend, bigger risk budget agent]] · [[Momentum + calm blend (stock agent)]] · [[Donchian breakout agent]] · [[Turn of the month agent]] · [[ETH-BTC rotation agent]] · [[Sector rotation (stock agent)]] · [[Momentum leaders (stock agent)]] · [[Time-series momentum agent]] · [[Jobs + trend + crash brake (stock agent)]] · [[Funding-rate guard agent]] · [[Multi-length trend vote agent]] · [[RSI dip-buying in uptrends agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Moving-average filter agent]] · [[Twin Trend + bubble brake agent]] · [[Majority vote agent]] · [[Hash-rate ribbon agent]] · [[Fear & Greed trend agent]] · [[Low-volatility regime agent]]
+Linked here so each agent's memory note shows it: [[BTC and ETH forecaster]] · [[MACD agent]] · [[Conviction sizing agent]] · [[Active-address momentum agent]] · [[MVRV valuation bands agent]] · [[Team vote agent]] · [[All-weather mix (stock agent)]] · [[Market mood switch agent]] · [[Two of three alarms (stock agent)]] · [[Day-of-week agent]] · [[S&P 500 trend switch (stock agent)]] · [[Fear & Greed contrarian agent]] · [[Exchange net flows agent]] · [[Nasdaq trend switch (stock agent)]] · [[Dual momentum (stock agent)]] · [[Stock Twin Trend (stock agent)]] · [[Volatility targeting agent]] · [[Moving-average crossover agent]] · [[Jobs + trend (stock agent)]] · [[S&P 500 buy and hold (stock agent)]] · [[Bollinger band reversion agent]] · [[Buy after deep crashes agent]] · [[Dip buyer (stock agent)]] · [[Jobs + trend 1.5x (stock agent)]] · [[S&P 500 + Bitcoin trend slice (stock agent)]] · [[Adaptive moving average (KAMA) agent]] · [[Twin Trend + halving filter agent]] · [[Halving cycle agent]] · [[Stablecoin liquidity trend agent]] · [[Calm Compounder (stock agent)]] · [[Twin Trend, bigger risk budget agent]] · [[Steady momentum (stock agent)]] · [[Momentum + calm blend (stock agent)]] · [[Turn of the month agent]] · [[ETH-BTC rotation agent]] · [[Donchian breakout agent]] · [[Sector rotation (stock agent)]] · [[Momentum leaders (stock agent)]] · [[Time-series momentum agent]] · [[Jobs + trend + crash brake (stock agent)]] · [[Funding-rate guard agent]] · [[Multi-length trend vote agent]] · [[RSI dip-buying in uptrends agent]] · [[Equal-weight S&P 500 (stock agent)]] · [[Moving-average filter agent]] · [[Twin Trend + bubble brake agent]] · [[Majority vote agent]] · [[Hash-rate ribbon agent]] · [[Fear & Greed trend agent]] · [[Low-volatility regime agent]]
 
 ## How it works
 - Market maker: LMSR with liquidity 120; it opens each question at the baseline chance.
