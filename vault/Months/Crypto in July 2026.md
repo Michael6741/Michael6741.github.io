@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[UNI]] +56%, [[XMR]] +16%
 - Worst coins: [[ATOM]] -21%, [[XLM]] -13%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in June 2026]] ← [[Crypto in 2026]] → [[Crypto in August 2026]]

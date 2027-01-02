@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[ZEC]] +237%, [[DASH]] +70%
 - Worst coins: [[AVAX]] -41%, [[EOS]] -35%
 - Events: [[2025-26 bear market]] · [[October 2025 liquidation crash]]
-- Cycle: [[BTC bull market 2022-2025]] · [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bull market 2022-2025]] · [[BTC bear market 2025-2027]]
 
 [[Crypto in September 2025]] ← [[Crypto in 2025]] → [[Crypto in November 2025]]

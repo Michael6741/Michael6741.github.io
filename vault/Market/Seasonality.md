@@ -6,7 +6,7 @@ tags: [market]
 
 | Month | Years | Median month | Up months |
 |---|---|---|---|
-| Jan | 16 | +5% | 56% |
+| Jan | 17 | +1% | 53% |
 | Feb | 16 | +12% | 69% |
 | Mar | 16 | -1% | 50% |
 | Apr | 16 | +10% | 69% |

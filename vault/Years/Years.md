@@ -23,5 +23,6 @@ One note per year of crypto history, each with its months, events, cycles, best 
 - [[Crypto in 2024]]
 - [[Crypto in 2025]]
 - [[Crypto in 2026]]
+- [[Crypto in 2027]]
 
 See also: [[Market cycles]] · [[Market events]] · [[Seasonality]]

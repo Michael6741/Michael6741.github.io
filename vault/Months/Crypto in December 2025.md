@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[ZEC]] +50%, [[BCH]] +15%
 - Worst coins: [[ICP]] -23%, [[HBAR]] -20%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in November 2025]] ← [[Crypto in 2025]] → [[Crypto in January 2026]]

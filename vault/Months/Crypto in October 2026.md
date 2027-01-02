@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[XMR]] +10%, [[ZEC]] -6%
 - Worst coins: [[VET]] -33%, [[HBAR]] -30%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in September 2026]] ← [[Crypto in 2026]] → [[Crypto in November 2026]]

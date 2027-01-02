@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[AAVE]] +6%, [[UNI]] -7%
 - Worst coins: [[ADA]] -37%, [[XTZ]] -36%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in May 2026]] ← [[Crypto in 2026]] → [[Crypto in July 2026]]

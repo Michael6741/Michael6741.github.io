@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[ZEC]] +40%, [[DOGE]] +16%
 - Worst coins: [[UNI]] -11%, [[XLM]] -6%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in March 2026]] ← [[Crypto in 2026]] → [[Crypto in May 2026]]

@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[HBAR]] +13%, [[DOT]] +12%
 - Worst coins: [[ZEC]] -28%, [[DASH]] -25%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in January 2026]] ← [[Crypto in 2026]] → [[Crypto in March 2026]]

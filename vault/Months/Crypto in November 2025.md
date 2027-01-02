@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[XMR]] +25%, [[ICP]] +12%
 - Worst coins: [[ADA]] -32%, [[SOL]] -28%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in October 2025]] ← [[Crypto in 2025]] → [[Crypto in December 2025]]

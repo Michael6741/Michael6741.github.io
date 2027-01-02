@@ -24,4 +24,4 @@ Worst: [[ATOM]] -56%, [[EOS]] -50%, [[FIL]] -42%
 Events: [[FTX collapse (2022)]] · [[USDC depeg (2023)]] · [[Shanghai upgrade (2023)]] · [[SEC sues Binance and Coinbase (2023)]] · [[BlackRock files for a bitcoin ETF (2023)]] · [[Binance settlement (2023)]] · [[Spot Bitcoin ETFs approved (2024)]] · [[Fourth halving (2024)]] · [[Spot ether ETFs launch (2024)]] · [[Bitcoin passes $100,000 (2024)]] · [[Bybit hack (2025)]] · [[US strategic bitcoin reserve (2025)]] · [[2025-26 bear market]]
 Years: [[Crypto in 2022]] · [[Crypto in 2023]] · [[Crypto in 2024]] · [[Crypto in 2025]]
 
-← [[BTC bear market 2021-2022]] · [[Market cycles]] · [[BTC bear market 2025-2026]] →
+← [[BTC bear market 2021-2022]] · [[Market cycles]] · [[BTC bear market 2025-2027]] →

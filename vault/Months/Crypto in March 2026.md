@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[ZEC]] +17%, [[TRX]] +12%
 - Worst coins: [[DOT]] -19%, [[FIL]] -14%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in February 2026]] ← [[Crypto in 2026]] → [[Crypto in April 2026]]

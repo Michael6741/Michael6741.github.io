@@ -7,8 +7,8 @@ launched: "2009"
 data_from: "2010-07-18"
 all_time_high: 124824.453667
 ath_date: "2025-10-06"
-last_close: 49315.76
-below_ath: -0.605
+last_close: 47320.01
+below_ath: -0.621
 corr_btc: 1.0
 tags: [coin, store-of-value]
 ---
@@ -17,8 +17,8 @@ tags: [coin, store-of-value]
 The first cryptocurrency, created by [[Satoshi Nakamoto]]. Secured by [[Proof of work]] mining, with a fixed 21 million supply cut in half every four years by the [[Bitcoin halving]]. Everything else in crypto still tends to move with it.
 
 - Sector: [[Sector - Store of value]] · Launched: 2009
-- Price data from 2010-07-18 (6,011 days)
-- All-time high $124,824 on 2025-10-06; last close $49,316 (-60% from the high)
+- Price data from 2010-07-18 (6,012 days)
+- All-time high $124,824 on 2025-10-06; last close $47,320 (-62% from the high)
 - Yearly volatility now 67%; typical 88% ([[Volatility]])
 
 Market history and today's numbers: [[BTC]] · [[Market now]]

@@ -22,8 +22,8 @@ Worst: [[DOT]] -67%, [[FIL]] -66%, [[BCH]] -64%
 
 ## What happened
 Events: [[2025-26 bear market]]
-Cycles: [[BTC bear market 2025-2026]]
+Cycles: [[BTC bear market 2025-2027]]
 
 Months: [[Crypto in January 2026\|Jan]] · [[Crypto in February 2026\|Feb]] · [[Crypto in March 2026\|Mar]] · [[Crypto in April 2026\|Apr]] · [[Crypto in May 2026\|May]] · [[Crypto in June 2026\|Jun]] · [[Crypto in July 2026\|Jul]] · [[Crypto in August 2026\|Aug]] · [[Crypto in September 2026\|Sep]] · [[Crypto in October 2026\|Oct]] · [[Crypto in November 2026\|Nov]] · [[Crypto in December 2026\|Dec]]
 
-← [[Crypto in 2025]] · [[Years]] ·
+← [[Crypto in 2025]] · [[Years]] · [[Crypto in 2027]] →

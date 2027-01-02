@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[TRX]] -6%, [[XTZ]] -10%
 - Worst coins: [[FIL]] -40%, [[XMR]] -34%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in October 2026]] ← [[Crypto in 2026]] → [[Crypto in December 2026]]

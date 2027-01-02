@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[ZEC]] +84%, [[VET]] +44%
 - Worst coins: [[FIL]] -3%, [[TRX]] +2%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in July 2026]] ← [[Crypto in 2026]] → [[Crypto in September 2026]]

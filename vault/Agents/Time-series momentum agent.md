@@ -2,14 +2,14 @@
 type: agent
 family: "Trend"
 signal: "in"
-paper_value: 9700.76
-paper_return: -0.0299
-last_365d_return: 0.1086
+paper_value: 9180.08
+paper_return: -0.0820
+last_365d_return: 0.0497
 tests_passed: 4
 smart: "no"
 db_trades: 110842
 db_win_rate: 0.292
-updated: "2027-01-01 00:33 UTC"
+updated: "2027-01-02 00:33 UTC"
 tags: [agent, trend, in]
 ---
 # Time-series momentum agent
@@ -18,10 +18,10 @@ tags: [agent, trend, in]
 
 **Rule:** Holds [[Bitcoin|BTC]] while it is up over the last 14 days. Strategy note: [[Time-series momentum]]
 
-## Right now (2026-12-31 close)
+## Right now (2027-01-01 close)
 - Signal: **invested** (BTC 100%)
-- Paper account: $9,700.76 from $10,000 (-3.0%) since 2026-12-03
-- Same rules over the last 365 days, after costs: +10.9%, worst drop -17.6%, invested 45% of days
+- Paper account: $9,180.08 from $10,000 (-8.2%) since 2026-12-03
+- Same rules over the last 365 days, after costs: +5.0%, worst drop -17.6%, invested 45% of days
 
 ## What the research says
 Notes about this agent: [[Strategy shootout (Dec 2026)]] · [[Smarter agents]] · [[Trade database]] · [[Prediction market]]
@@ -58,4 +58,4 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 | 2026-12-21 | in → out | $44,996 |
 | 2026-12-18 | out → in | $45,697 |
 
-Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-31]]
+Family: [[Trend following]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2027-01-01]]

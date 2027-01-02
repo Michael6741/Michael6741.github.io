@@ -2,14 +2,14 @@
 type: agent
 family: "Team"
 signal: "in"
-paper_value: 9705.46
-paper_return: -0.0295
-last_365d_return: -0.1142
+paper_value: 9446.52
+paper_return: -0.0553
+last_365d_return: -0.1352
 tests_passed: n/a
 smart: "no"
 db_trades: 0
 db_win_rate: 0
-updated: "2027-01-01 00:33 UTC"
+updated: "2027-01-02 00:33 UTC"
 tags: [agent, team, in]
 ---
 # Team vote agent
@@ -18,10 +18,10 @@ tags: [agent, team, in]
 
 **Rule:** Each month, follows the 8 agents with the best Sharpe over the past year, weighted by that Sharpe. Strategy note: [[Team vote]]
 
-## Right now (2026-12-31 close)
-- Signal: **invested** ([[Bitcoin|BTC]] 50%)
-- Paper account: $9,705.46 from $10,000 (-2.9%) since 2026-12-03
-- Same rules over the last 365 days, after costs: -11.4%, worst drop -15.5%, invested 74% of days
+## Right now (2027-01-01 close)
+- Signal: **invested** ([[Bitcoin|BTC]] 46%)
+- Paper account: $9,446.52 from $10,000 (-5.5%) since 2026-12-03
+- Same rules over the last 365 days, after costs: -13.5%, worst drop -16.2%, invested 74% of days
 
 ## What the research says
 Notes about this agent: [[Beat the S&P 500 study (Dec 2026)]] · [[Lesson - Picking last year's best agents backfired]] · [[Team agents]] · [[Prediction market]]
@@ -34,7 +34,7 @@ Each vote is one stretch holding a position, from buying to selling, after costs
 - Live paper: 0 of 1 closed votes made money (one open since 2026-12-12)
 
 ## Team details ([[Team agents]])
-- Following now: [[Time-series momentum agent|Time-series momentum]] (32%), [[Moving-average filter agent|Moving-average filter]] (27%), [[MACD agent|MACD]] (15%), [[Buy after deep crashes agent|Buy after deep crashes]] (11%), [[Moving-average crossover agent|Moving-average crossover]] (11%), [[Multi-length trend vote agent|Multi-length trend vote]] (4%)
+- Following now: [[Time-series momentum agent|Time-series momentum]] (34%), [[Moving-average filter agent|Moving-average filter]] (30%), [[Buy after deep crashes agent|Buy after deep crashes]] (12%), [[Moving-average crossover agent|Moving-average crossover]] (12%), [[Multi-length trend vote agent|Multi-length trend vote]] (12%)
 
 ### Tested from 2019-01-01 vs [[Twin Trend]] ([[Walk-forward test]])
 | | This agent | Twin Trend |
@@ -54,4 +54,4 @@ Did not beat Twin Trend, so the bot does not use it.
 | 2026-12-04 | in → out | $45,443 |
 | 2026-12-02 | start → in | $58,868 |
 
-Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2026-12-31]]
+Family: [[Team agents]] · Compare: [[Twin Trend]] · All agents: [[Agent leaderboard]] · Today: [[2027-01-01]]

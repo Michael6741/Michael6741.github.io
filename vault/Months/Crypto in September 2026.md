@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[NEAR]] +183%, [[ZEC]] +73%
 - Worst coins: [[TRX]] +5%, [[XMR]] +8%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in August 2026]] ← [[Crypto in 2026]] → [[Crypto in October 2026]]

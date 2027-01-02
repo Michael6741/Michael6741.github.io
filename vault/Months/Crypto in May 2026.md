@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[NEAR]] +80%, [[XLM]] +62%
 - Worst coins: [[BCH]] -33%, [[VET]] -15%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
 [[Crypto in April 2026]] ← [[Crypto in 2026]] → [[Crypto in June 2026]]

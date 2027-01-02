@@ -14,6 +14,6 @@ tags: [month, market]
 - Best coins: [[ETH]] -4%, [[BTC]] -17%
 - Worst coins: [[BTC]] -17%, [[ETH]] -4%
 - Events: [[2025-26 bear market]]
-- Cycle: [[BTC bear market 2025-2026]]
+- Cycle: [[BTC bear market 2025-2027]]
 
-[[Crypto in November 2026]] ← [[Crypto in 2026]] →
+[[Crypto in November 2026]] ← [[Crypto in 2026]] → [[Crypto in January 2027]]
