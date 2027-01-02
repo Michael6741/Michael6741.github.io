@@ -1,9 +1,9 @@
 ---
 type: "memory"
-updated: "2027-01-02 02:33 UTC"
+updated: "2027-01-02 03:33 UTC"
 days_live: 30
 return: -0.0143
-hold_return: -0.1399
+hold_return: -0.1392
 max_drawdown: -0.019
 fills: 2
 rides_closed: 1
@@ -20,7 +20,7 @@ tags:
 
 ## Scoreboard
 - [[Paper trading|Paper account]]: $9,856.77 from $10,000.00 (-1.4%) over 30 days
-- Holding 50/50 BTC+ETH over the same time: -14.0%
+- Holding 50/50 BTC+ETH over the same time: -13.9%
 - Worst [[Drawdown|drop]] so far: -1.9% (backtest worst -28%, stress tests -36%)
 - Fills: 2 · [[Trading costs|fees and slippage]] paid: $9.58
 - Completed rides: 1 · winners: 0 · [[Whipsaw|whipsaws]] (loss in under 10 days): 1
@@ -37,6 +37,6 @@ tags:
 ## Lessons so far
 - 0 of 1 completed rides made money. Trend-following usually wins less than half the time and earns its keep on a few long rides.
 - 1 whipsaw(s): in and out at a loss within 10 days. That's the cost of the trend filter.
-- Versus just holding: bot -1.4%, holding -14.0%. Ahead of holding so far.
+- Versus just holding: bot -1.4%, holding -13.9%. Ahead of holding so far.
 
 See also: [[Twin Trend]] · [[Market now]] · [[Lessons learned]] · [[How the bot learns]] · [[Home]]
